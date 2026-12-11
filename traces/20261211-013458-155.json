@@ -1,0 +1,696 @@
+{
+  "run_id": "20261211-013458-155",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": null,
+    "party_size": 2,
+    "cuisines": [
+      "guamanian"
+    ],
+    "diets": [],
+    "allergies": [],
+    "budget": null,
+    "style": null,
+    "date": "2026-12-15",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "open",
+      "text": "open on Tuesday 2026-12-15 at 19:00",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves guamanian food",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find a Mission, San Francisco restaurant open Tuesday 2026-12-15 at 19:00 that serves Guamanian food for 2 people.",
+    "web_queries": [
+      "Mission San Francisco Guamanian restaurant",
+      "Mission San Francisco dinner for 2",
+      "Mission San Francisco Tuesday open 7 pm"
+    ],
+    "site_terms": "Mission San Francisco Guamanian open Tuesday 7 pm"
+  },
+  "ranked": [
+    {
+      "key": "prubechu.com",
+      "origin": "kb",
+      "id": "osm-node-4148116889",
+      "name": "Prubechu",
+      "website": "https://www.prubechu.com/",
+      "phone": "+1 415-853-0671",
+      "address": "2224 Mission Street, San Francisco, CA",
+      "lat": 37.7613271,
+      "lon": -122.4194967,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4148116889",
+        "https://www.prubechu.com/",
+        "https://www.prubechu.com",
+        "https://www.prubechu.com/menu",
+        "https://www.prubechu.com/resy",
+        "https://www.sfchronicle.com/food/article/SF-s-only-Guamanian-restaurant-Prubechu-14879159.php",
+        "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+        "https://nationaltoday.com/us/ca/san-francisco/news/2026/02/09/prubechu-offers-guamanian-cuisine-and-acoustic-ambiance-for-group-dinners",
+        "https://www.sfchronicle.com/food/article/Guamanian-restaurant-Prubechu-finds-a-new-home-14452721.php",
+        "https://restaurantsforkings.com/city/san-francisco/prubechu-sf"
+      ],
+      "judgments": {
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "closing hours not quoted from the source (closed on Tuesdays)",
+          "source_url": "https://www.prubechu.com/",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"serving dishes from Guam and the Mariana Islands\"",
+          "source_url": "https://www.prubechu.com/",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [
+        "open"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.41,
+      "fit": 64,
+      "trust": 100,
+      "overall": 72,
+      "rank": 1
+    }
+  ],
+  "excluded": [],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T20:04:38.776+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": null,
+          "party_size": 2,
+          "cuisines": [
+            "guamanian"
+          ],
+          "diets": [],
+          "allergies": [],
+          "budget": null,
+          "style": null,
+          "date": "2026-12-15",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 284,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":2,\"cuisines\":[\"guamanian\"],\"diets\":[],\"allergies\":[],\"date\":\"2026-12-15\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- open on Tuesday 2026-12-15 at 19:00\n- serves guamanian food",
+          "ms": 3284,
+          "input_tokens": 352,
+          "output_tokens": 86,
+          "output": {
+            "summary": "Find a Mission, San Francisco restaurant open Tuesday 2026-12-15 at 19:00 that serves Guamanian food for 2 people.",
+            "web_queries": [
+              "Mission San Francisco Guamanian restaurant",
+              "Mission San Francisco dinner for 2",
+              "Mission San Francisco Tuesday open 7 pm"
+            ],
+            "site_terms": "Mission San Francisco Guamanian open Tuesday 7 pm"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "open",
+              "text": "open on Tuesday 2026-12-15 at 19:00",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves guamanian food",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find a Mission, San Francisco restaurant open Tuesday 2026-12-15 at 19:00 that serves Guamanian food for 2 people.",
+        "web_queries": [
+          "Mission San Francisco Guamanian restaurant",
+          "Mission San Francisco dinner for 2",
+          "Mission San Francisco Tuesday open 7 pm"
+        ],
+        "site_terms": "Mission San Francisco Guamanian open Tuesday 7 pm"
+      },
+      "ms": 3284
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T20:04:42.061+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "guamanian"
+        ],
+        "budget": null,
+        "diets": [],
+        "party_size": 2
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "guamanian"
+            ],
+            "max_price": null,
+            "diets": [],
+            "party_size": 2,
+            "text": null
+          },
+          "matched": 1,
+          "fully_verified": 1
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "Prubechu"
+        ],
+        "matched": 1,
+        "fully_verified": 1
+      },
+      "ms": 0
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T20:04:42.062+00:00",
+      "input": {
+        "restaurants": [
+          "Prubechu"
+        ],
+        "terms": "Mission San Francisco Guamanian open Tuesday 7 pm"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Prubechu Mission San Francisco Guamanian open Tuesday 7 pm",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 951,
+          "results": [
+            "https://www.prubechu.com",
+            "https://www.prubechu.com/menu",
+            "https://www.prubechu.com/resy"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-4148116889": [
+          "https://www.prubechu.com",
+          "https://www.prubechu.com/menu",
+          "https://www.prubechu.com/resy"
+        ]
+      },
+      "ms": 952
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T20:04:43.015+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco Guamanian restaurant",
+          "Mission San Francisco dinner for 2",
+          "Mission San Francisco Tuesday open 7 pm"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Guamanian restaurant",
+          "include_domains": null,
+          "ms": 3020,
+          "results": [
+            "https://nationaltoday.com/us/ca/san-francisco/news/2026/02/09/prubechu-offers-guamanian-cuisine-and-acoustic-ambiance-for-group-dinners",
+            "https://www.sfchronicle.com/food/article/SF-s-only-Guamanian-restaurant-Prubechu-14879159.php",
+            "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+            "https://restaurantsforkings.com/city/san-francisco/prubechu-sf",
+            "https://www.sfchronicle.com/food/article/Guamanian-restaurant-Prubechu-finds-a-new-home-14452721.php"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco dinner for 2",
+          "include_domains": null,
+          "ms": 926,
+          "results": [
+            "https://www.groupon.com/local/san-francisco/mission/food-and-drink",
+            "https://thebolditalic.com/the-san-francisco-dinner-map-for-under-50",
+            "https://restaurantsforkings.com/rankings/san-francisco/team-dinner/2026",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+            "https://www.opentable.com/r/pasta-supply-co-new-opening-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Tuesday open 7 pm",
+          "include_domains": null,
+          "ms": 2446,
+          "results": [
+            "https://besttime.app/app/United-States/San-Francisco-The-Mission/restaurant",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+            "https://find-open.com/san-francisco/grand-mission-donuts-bakery-6360571",
+            "https://mindtrip.ai/restaurant/san-francisco-california/mission-blue/re-GGKAVHCI",
+            "https://tacotuesday.com/taco-tuesday-san-francisco-a-neighborhood-by-neighborhood-guide"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://nationaltoday.com/us/ca/san-francisco/news/2026/02/09/prubechu-offers-guamanian-cuisine-and-acoustic-ambiance-for-group-dinners",
+        "https://www.sfchronicle.com/food/article/SF-s-only-Guamanian-restaurant-Prubechu-14879159.php",
+        "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+        "https://restaurantsforkings.com/city/san-francisco/prubechu-sf",
+        "https://www.sfchronicle.com/food/article/Guamanian-restaurant-Prubechu-finds-a-new-home-14452721.php",
+        "https://www.groupon.com/local/san-francisco/mission/food-and-drink",
+        "https://thebolditalic.com/the-san-francisco-dinner-map-for-under-50",
+        "https://restaurantsforkings.com/rankings/san-francisco/team-dinner/2026",
+        "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+        "https://www.opentable.com/r/pasta-supply-co-new-opening-san-francisco",
+        "https://besttime.app/app/United-States/San-Francisco-The-Mission/restaurant",
+        "https://find-open.com/san-francisco/grand-mission-donuts-bakery-6360571",
+        "https://mindtrip.ai/restaurant/san-francisco-california/mission-blue/re-GGKAVHCI",
+        "https://tacotuesday.com/taco-tuesday-san-francisco-a-neighborhood-by-neighborhood-guide"
+      ],
+      "ms": 6392
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T20:04:49.410+00:00",
+      "input": {
+        "kb_candidates": 1,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 4754,
+          "input": "Group: 2 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [open] open on Tuesday 2026-12-15 at 19:00 (hard)\n- [cuisine] serves guamanian food (hard)\n\nRestaurants:\n### id: osm-node-4148116889\nKnowledge-base record: {\"name\": \"Prubechu\", \"cuisines\": [\"guamanian\"], \"description\": \"Prubechu is a Chamorro restaurant in the Mission serving dishes from Guam and the Mariana Islands, with a fiesta tasting menu, à la carte plates, sides, and drinks.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 20 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Join us at the bar for a chat\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Large Party & Private Dining\\\"\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Resy\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"CHAMORRO SWEET ROLLS & TUBA BUTTER (v)\\\"\"}, \"vegan\": {\"level\": \"some_options\", \"evidence\": \"\\\"PICKLE BAG (V/gf)\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"CHICKEN & COLLARDS EMPANADA (gf)\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"Regardless of this list, please be sure to let your server know upon arrival of all allergies & dietary restrictions within your group.\", \"menu_highlights\": [\"FIESTA TABLE\", \"PICKLE BAG\", \"CHAMORRO SWEET ROLLS & TUBA BUTTER\", \"LECHEN BIRENGHENAS\", \"CHICKEN & COLLARDS EMPANADA\", \"MUSHROOM & TOASTED RICE EMPANADA\", \"CHAMORRO STYLE CORN CHOWDER\", \"GULF SHRIMP KELAGUEN & TITIYAS\"], \"hours\": {\"osm\": \"Mo-Tu off; We-Sa 12:00-15:00,17:00-21:30; Su 11:00-15:00\", \"osm_checked\": \"2025-02-01\", \"website_text\": \"M-T [closed] W-Sa 12p-3pm | 5pm-9:30p Su 11a–3p\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.prubechu.com/\"}\nOwn-site page https://www.prubechu.com: # About\n## Chamorro in the mission\n# FROM GUAM WITH LOVE.\n\n## 2224 Mission St, SF\n\n## 415-853-0671\n\nPrubechu started in 2014 by Chef Shawn Naputi and business partner Shawn Camacho. A couple island boys born and raised on Guam had a vision and passion for sharing their Chamorro culture through food and hospitality. Prubechu serves classic flavors and dishes from Guam and the Mariana Islands. [...] Chef Shawn interprets the classics by drawing inspiration from what is available seasonally and locally while maintaining the soul and integrity of each dish. At Prubechu you will find iconic Chamorro dishes as well as creative takes on flavors and experiences that we hold dear.\n\nReservations are highly encouraged.\n\nFor parties of 9+ guests, please e-mail info@prubechu.com.\n\nreserve your table\n\nBring the Prubechu Fiesta Table to your celebration. [...] Inquire with the link below for a custom quote.\n\nINQUIRE NOW\n\n# FIESTA TABLE 96\n\nCHEF’S CHOICE TASTING MENU\n\n\\requires entire table participation\n\n# A la Carte\n\nPICKLE BAG (V/gf) 9.49\n\nCHAMORRO SWEET ROLLS & TUBA BUTTER (v) 12.14  \nbutter whipped w/ coconut vinegar\n\nLECHEN BIRENGHENAS (V/gf\\) 17.17  \nbbq’d eggplant marinated in coconut milk, lemon, scallions, sungolds & caramelized soy sauce\nOwn-site page https://www.prubechu.com/menu: # A la Carte\n## MENU KEY\nv - vegetarian  \nV - vegan  \ngf - gluten-free  \n\\ = can be made vegetarian, vegan, or gluten-free upon request\n\nRegardless of this list, please be sure to let your server know upon arrival of all allergies & dietary restrictions within your group. We are more than happy to help you choose dishes that are safe for you to enjoy. [...] Explore our curated selection of wines, beers, and low ABV/non-alcoholic cocktails crafted with care.  \nDive into the world of natural wines on our menu, where vineyard and cellar practices take center stage—chemical-free farming, no machines, and zero additives, just pure grape essence.  \nWe prioritize local partnerships, sourcing all our beer from nearby breweries. [...] At Prubechu, we're on a mission to make your drink experience as enjoyable as our food. Discover a diverse range of beverages because we believe there's something for everyone. No exclusivity here—whether you're a connoisseur or just starting, we're here to guide you. Our cocktails are a playful blend of unique flavors, ensuring a fun and memorable experience that complements our eclectic food menu.\n\nJoin us at the bar for a chat and savor the perfect drink to complement your dining experience!\nOwn-site page https://www.prubechu.com/resy: Large Party & Private Dining Resy Home About Menu Catering Gift Card Welcome Shop Sign In My Account Large Party & Private Dining Resy Home About Menu Catering Gift Card Welcome Shop Sign In My Account Resy Reservations are highly encouraged. For parties of 9+ guests, please e-mail info@prubechu.com . reserve your table Cart ( 0 )\n",
+          "ms": 3071,
+          "input_tokens": 2000,
+          "output_tokens": 153,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-4148116889",
+                "judgments": [
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"W-Sa 12:00-15:00,17:00-21:30\"",
+                    "source_url": "https://www.prubechu.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "12:00-15:00",
+                      "17:00-21:30"
+                    ]
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"serving dishes from Guam and the Mariana Islands\"",
+                    "source_url": "https://www.prubechu.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 15943,
+          "input": "Group: 2 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [open] open on Tuesday 2026-12-15 at 19:00 (hard)\n- [cuisine] serves guamanian food (hard)\n\nSearch results:\n### https://nationaltoday.com/us/ca/san-francisco/news/2026/02/09/prubechu-offers-guamanian-cuisine-and-acoustic-ambiance-for-group-dinners\nTitle: Chamorro Restaurant Prubechu Offers Family-Style Guamanian Fare in San Francisco's Mission District - National Today\n# Chamorro Restaurant Prubechu Offers Family-Style Guamanian Fare in San Francisco's Mission District\nPrubechu, a Guamanian restaurant in San Francisco's Mission neighborhood, serves up family-style Chamorro cuisine in a welcoming atmosphere with live acoustic guitar music. Opened in 2014 by chef Shawn Naputi and business partner Shawn Camacho, the restaurant recently moved locations and shifted to an a la carte menu format, making it an excellent choice for group gatherings and special occasions. [...] \n\n## Why it matters\nGuamanian food is a rarity in the Bay Area, so Prubechu provides a unique dining experience that celebrates the flavors and culture of the Mariana Islands. The restaurant's spacious, heated patio and family-style service make it an ideal venue for hosting larger groups and celebrations. [...] \n\n## The details\nPrubechu's menu features Chamorro specialties like red rice cooked with achiote, golai hagon suni (collard greens braised in coconut milk with turmeric and lemon), and ko'ko wings rubbed in a delicious blend of coriander, fennel, and turmeric. The wings come with a side of lemon fina'denne' sauce, a signature condiment from Guam and the Marianas.\n### https://www.sfchronicle.com/food/article/SF-s-only-Guamanian-restaurant-Prubechu-14879159.php\nTitle: SF’s only Guamanian restaurant, Prubechu, reopens in Mission District\nA little more than a year after leaving its home in San Francisco’s Mission District, Prubechu, the city’s only Guamanian restaurant, returns to the neighborhood on Tuesday with a new, larger space and a focus on family-style dining.\n\nThe restaurant occupies the space of Commonwealth, a popular Mission District restaurant that closed earlier this year [...] Prubechu, which first opened in San Francisco in 2014, operated for years with a tasting menu highlighting Chamorro fare — the food of Guam, which blends Japanese, Spanish, American and Filipino influences. The new iteration drops the tasting menu in favor of a la carte options and a $55 family-style menu.\n\nAdvertisement\n\nArticle continues below this ad [...] Prubechu’s offerings include Chamorro empanadas with toasted rice, achiote and mushrooms; bone-in short ribs braised with garlic; and the Chamorro dish tinaktak, or coconut-braised beef.\n\nThe owners, Shawn Camacho and Shawn Naputi, both from Guam, plan to offer alcohol, though they have yet to determine when that will happen, so none will be served initially. Prubechu debuted as dinner-only but will eventually have quick-service lunch and brunch.\n### https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf\nTitle: The 25 Best Restaurants In The Mission - San Francisco - The Infatuation\n# The Best Restaurants In The Mission\n## Prubechu\nThe Guamanian spot in the Mission has a well-spaced outdoor seating area, a chill vibe, and an excellent menu you’ll want to take your time going through. Come here and share the creamy tinaktak with handmade egg noodles and coconut beef, tender ko’ko’ wings and tangy lemon fina’denne sauce, Chamorro BBQ plates, and fluffy banana donuts for dessert.\n\nREAD THE REVIEW\n\nRESERVE A TABLE\n\nA platter of ribs and red rice at Prubechu\n\nphoto credit: Erin Ng\n\nThe ko'ko' wings at Prubechu\n### https://restaurantsforkings.com/city/san-francisco/prubechu-sf\nTitle: PRUBECHU, Mission / Excelsior, San Francisco\n# PRUBECHU\nPrice\n\n$$\n\nShawn Naputi and Shawn Camacho's Mission Guamanian-Chamorro restaurant - where the kelaguen, the kadon pika, and the specific Chamorro culinary tradition whose availability in the continental United States is essentially limited to the San Francisco Bay Area's Guamanian community communicate what the indigenous Pacific Island culinary identity looks like when its most passionate available advocates apply themselves to sharing it.\n\n## The Verdict\n\nPRUBECHU is the Mission [...] Guamanian-Chamorro restaurant from Shawn Naputi and Shawn Camacho whose specific identity is built on the Chamorro culinary tradition - the indigenous Pacific Island cooking whose kelaguen (the specific citrus-cured raw protein preparation that communicates the Pacific maritime culture's most essential available seafood technique), the kadon pika (the coconut-braised chicken whose specific chilli composition communicates the Chamorro comfort food tradition), and the red rice [...] reference.\n\nOn Mission Street for the Guamanian-Chamorro restaurant that communicates the most specifically Pacific Island available culinary identity in San Francisco - the kelaguen, the kadon pika, and the Chamorro heritage that the Bay Area's Guamanian community has sustained as the most authentic available continental United States expression.\n### https://www.sfchronicle.com/food/article/Guamanian-restaurant-Prubechu-finds-a-new-home-14452721.php\nTitle: Guamanian restaurant Prubechu finds a new home — in the Mission’s former Commonwealth space\n# Guamanian restaurant Prubechu finds a new home — in the Mission’s former Commonwealth space\nJohn Storey / Special to the Chronicle\n\nThe journey is over for Shawn Camacho and Shawn Naputi, the owners of San Francisco’s only Guamanian restaurant Prubechu.\n\nA little more than a year after leaving their Mission District home at 2847 Mission St., the business is relocating to nearby 2224 Mission St., which most recently housed one of the neighborhood’s best restaurants in Commonwealth. [...] In its original form, Prubechu had a tasting menu with dishes like pork ribs, Chamorro empanadas and gollai hagun suni — a stewed d",
+          "ms": 7412,
+          "input_tokens": 4869,
+          "output_tokens": 1161,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Prubechu",
+                "website": "https://www.prubechu.com",
+                "phone": null,
+                "address": "2847 Mission St. / 2224 Mission St., San Francisco, CA",
+                "in_area": true,
+                "source_url": "https://www.sfchronicle.com/food/article/SF-s-only-Guamanian-restaurant-Prubechu-14879159.php",
+                "judgments": [
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says it \"returns to the neighborhood on Tuesday\" but does not give Tuesday hours for 2026-12-15 at 19:00.",
+                    "source_url": "https://www.sfchronicle.com/food/article/SF-s-only-Guamanian-restaurant-Prubechu-14879159.php",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"San Francisco’s only Guamanian restaurant Prubechu\"",
+                    "source_url": "https://www.sfchronicle.com/food/article/SF-s-only-Guamanian-restaurant-Prubechu-14879159.php",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Prubechu",
+                "website": "https://www.prubechu.com",
+                "phone": null,
+                "address": "2224 Mission St., San Francisco, CA",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source describes the restaurant but does not list Tuesday hours.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"The Guamanian spot in the Mission\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Prubechu",
+                "website": null,
+                "phone": null,
+                "address": "Mission District, San Francisco",
+                "in_area": true,
+                "source_url": "https://nationaltoday.com/us/ca/san-francisco/news/2026/02/09/prubechu-offers-guamanian-cuisine-and-acoustic-ambiance-for-group-dinners",
+                "judgments": [
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says it is \"an excellent choice for group gatherings and special occasions\" but does not provide Tuesday hours for 2026-12-15 at 19:00.",
+                    "source_url": "https://nationaltoday.com/us/ca/san-francisco/news/2026/02/09/prubechu-offers-guamanian-cuisine-and-acoustic-ambiance-for-group-dinners",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Prubechu, a Guamanian restaurant in San Francisco's Mission neighborhood\"",
+                    "source_url": "https://nationaltoday.com/us/ca/san-francisco/news/2026/02/09/prubechu-offers-guamanian-cuisine-and-acoustic-ambiance-for-group-dinners",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Prubechu",
+                "website": null,
+                "phone": null,
+                "address": "Mission District, San Francisco",
+                "in_area": true,
+                "source_url": "https://www.sfchronicle.com/food/article/Guamanian-restaurant-Prubechu-finds-a-new-home-14452721.php",
+                "judgments": [
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says Prubechu \"could open in early December,\" but does not give Tuesday hours for 2026-12-15 at 19:00.",
+                    "source_url": "https://www.sfchronicle.com/food/article/Guamanian-restaurant-Prubechu-finds-a-new-home-14452721.php",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"San Francisco’s only Guamanian restaurant Prubechu\"",
+                    "source_url": "https://www.sfchronicle.com/food/article/Guamanian-restaurant-Prubechu-finds-a-new-home-14452721.php",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Prubechu",
+                "website": null,
+                "phone": null,
+                "address": "Mission / Excelsior, San Francisco",
+                "in_area": true,
+                "source_url": "https://restaurantsforkings.com/city/san-francisco/prubechu-sf",
+                "judgments": [
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives a price and description, but no opening hours for Tuesday 2026-12-15 at 19:00.",
+                    "source_url": "https://restaurantsforkings.com/city/san-francisco/prubechu-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Shawn Naputi and Shawn Camacho's Mission Guamanian-Chamorro restaurant\"",
+                    "source_url": "https://restaurantsforkings.com/city/san-francisco/prubechu-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Prubechu",
+          "requirement": "open",
+          "was": "match",
+          "now": "unknown",
+          "why": "computed mismatch without a quote"
+        },
+        {
+          "restaurant": "Prubechu",
+          "requirement": "cuisine",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        }
+      ],
+      "output": {
+        "Prubechu": {
+          "open": "unknown",
+          "cuisine": "match"
+        }
+      },
+      "ms": 7420
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T20:04:56.831+00:00",
+      "input": {
+        "web_restaurants_with_site": [
+          "Prubechu",
+          "Prubechu"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://www.prubechu.com",
+          "status": "ok"
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://www.prubechu.com",
+          "status": "ok"
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "kept": 6,
+        "dropped": []
+      },
+      "ms": 1318
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T20:04:58.152+00:00",
+      "input": {
+        "candidates": 6,
+        "hard_requirements": [
+          "cuisine",
+          "open"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Prubechu",
+          "into": "Prubechu"
+        },
+        {
+          "merged": "Prubechu",
+          "into": "Prubechu"
+        },
+        {
+          "merged": "Prubechu",
+          "into": "Prubechu"
+        },
+        {
+          "merged": "Prubechu",
+          "into": "Prubechu"
+        },
+        {
+          "merged": "Prubechu",
+          "into": "Prubechu"
+        }
+      ],
+      "output": {
+        "kept": [
+          "Prubechu"
+        ],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T20:04:58.153+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 1
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Prubechu",
+          "overall": 72,
+          "fit": 64,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 100
+          }
+        }
+      ],
+      "ms": 0
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": false,
+        "detail": "report problems: ['no report']"
+      },
+      "pipeline_complete": {
+        "pass": false,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[72]"
+      }
+    },
+    "passed": 7,
+    "total": 9,
+    "picks": 1,
+    "from_kb": 1,
+    "from_web": 0,
+    "origins": [
+      "kb"
+    ],
+    "seconds": 19.4,
+    "model_calls": 3,
+    "tokens": 8621
+  }
+}

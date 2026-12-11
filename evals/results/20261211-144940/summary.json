@@ -1,0 +1,216 @@
+[
+  {
+    "case": "brief_holiday_group",
+    "run": 1,
+    "passed": 18,
+    "total": 19,
+    "failed": {
+      "site_tools_worked": "1/1 tool calls failed: ['HTTPError: HTTP Error 432: ']"
+    },
+    "top3": [
+      "Taqueria La Cumbre",
+      "Prubechu",
+      "Rosamunde Sausage Grill"
+    ],
+    "seconds": 35.1
+  },
+  {
+    "case": "brief_holiday_group",
+    "run": 2,
+    "passed": 14,
+    "total": 14,
+    "failed": {},
+    "top3": [
+      "Prubechu",
+      "Taqueria La Cumbre",
+      "Rosamunde Sausage Grill"
+    ],
+    "seconds": 23.1
+  },
+  {
+    "case": "big_group_vegan",
+    "run": 1,
+    "passed": 13,
+    "total": 13,
+    "failed": {},
+    "top3": [
+      "Señor Sisig",
+      "Rosamunde Sausage Grill",
+      "Cha-Ya Vegetarian"
+    ],
+    "seconds": 15.9
+  },
+  {
+    "case": "big_group_vegan",
+    "run": 2,
+    "passed": 13,
+    "total": 13,
+    "failed": {},
+    "top3": [
+      "Señor Sisig",
+      "Rosamunde Sausage Grill",
+      "Cha-Ya Vegetarian"
+    ],
+    "seconds": 12.0
+  },
+  {
+    "case": "small_group_vegan",
+    "run": 1,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Shizen",
+      "Taqueria La Cumbre",
+      "Curry Up Now"
+    ],
+    "seconds": 12.9
+  },
+  {
+    "case": "small_group_vegan",
+    "run": 2,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Shizen",
+      "Cha-Ya Vegetarian",
+      "Taqueria La Cumbre"
+    ],
+    "seconds": 16.0
+  },
+  {
+    "case": "gluten_free_korean",
+    "run": 1,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [],
+    "seconds": 2.5
+  },
+  {
+    "case": "gluten_free_korean",
+    "run": 2,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [],
+    "seconds": 2.5
+  },
+  {
+    "case": "cheap_mexican",
+    "run": 1,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Pancho Villa",
+      "Taqueria El Buen Sabor",
+      "La Santaneca de la Mission"
+    ],
+    "seconds": 15.6
+  },
+  {
+    "case": "cheap_mexican",
+    "run": 2,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Pancho Villa",
+      "Taqueria El Buen Sabor",
+      "La Santaneca de la Mission"
+    ],
+    "seconds": 15.9
+  },
+  {
+    "case": "closed_day",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "Prubechu"
+    ],
+    "seconds": 8.3
+  },
+  {
+    "case": "closed_day",
+    "run": 2,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [],
+    "seconds": 5.3
+  },
+  {
+    "case": "closed_day_early",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [],
+    "seconds": 5.2
+  },
+  {
+    "case": "closed_day_early",
+    "run": 2,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [],
+    "seconds": 5.5
+  },
+  {
+    "case": "dish_birria_tacos",
+    "run": 1,
+    "passed": 14,
+    "total": 14,
+    "failed": {},
+    "top3": [
+      "Doña Mago",
+      "Taqueria Los Altos",
+      "YAMO"
+    ],
+    "seconds": 9.9
+  },
+  {
+    "case": "dish_birria_tacos",
+    "run": 2,
+    "passed": 14,
+    "total": 14,
+    "failed": {},
+    "top3": [
+      "Doña Mago",
+      "Taqueria Los Altos",
+      "YAMO"
+    ],
+    "seconds": 10.1
+  },
+  {
+    "case": "dish_not_invented",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "YAMO",
+      "Shizen",
+      "Pink Onion"
+    ],
+    "seconds": 13.3
+  },
+  {
+    "case": "dish_not_invented",
+    "run": 2,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "YAMO",
+      "Shizen",
+      "Pink Onion"
+    ],
+    "seconds": 8.3
+  }
+]

@@ -1,0 +1,2461 @@
+{
+  "run_id": "20261211-020408-473",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 8,
+    "cuisines": [],
+    "diets": [
+      "halal",
+      "gluten_free"
+    ],
+    "allergies": [],
+    "budget": "$$",
+    "style": null,
+    "date": "2026-12-18",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 8 together",
+      "hard": true
+    },
+    {
+      "key": "diet_halal",
+      "text": "has halal options",
+      "hard": true
+    },
+    {
+      "key": "diet_gluten_free",
+      "text": "has gluten-free options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Friday 2026-12-18 at 19:00",
+      "hard": true
+    },
+    {
+      "key": "budget",
+      "text": "typical main course within $$",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission District San Francisco restaurants that can seat 8 together, offer halal and gluten-free options, fit $$, and are open Friday 2026-12-18 at 7:00 pm.",
+    "web_queries": [
+      "Mission San Francisco halal gluten-free $$ restaurant",
+      "Mission San Francisco group of 8 restaurant $$",
+      "Mission San Francisco Friday 7pm open halal gluten-free"
+    ],
+    "site_terms": "halal gluten-free group reservation Friday hours Mission SF $$"
+  },
+  "ranked": [
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/sf-valencia",
+        "https://www.curryupnow.com/locations",
+        "https://curryupnow.com/blog/indian-food-catering-oakland",
+        "https://glufind.com/gluten-free-restaurants/san-francisco-ca"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Office lunches, weddings, and parties for ten to five hundred\"",
+          "source_url": "https://www.curryupnow.com/locations",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"All meat is halal.\"",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": "quoted"
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Gluten-Free Builds\"",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Fr-Sa 11:30-23:00\"",
+          "source_url": "https://www.curryupnow.com/locations",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 75,
+          "evidence": "“$$”",
+          "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+          "basis": "inferred",
+          "from": "web"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 88,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.35,
+      "fit": 91,
+      "trust": 100,
+      "penalties": [],
+      "overall": 93,
+      "rank": 1
+    },
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+        "https://www.tlctaco.com/private-events-venue/buy-out",
+        "https://www.tlctaco.com/menus"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+          "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Health Note: Tacos are a Gluten-Free Option\"",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday-Saturday: 11am – 2am\"",
+          "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 75,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 82,
+      "trust": 100,
+      "penalties": [],
+      "overall": 86,
+      "rank": 2
+    },
+    {
+      "key": "prubechu.com",
+      "origin": "kb",
+      "id": "osm-node-4148116889",
+      "name": "Prubechu",
+      "website": "https://www.prubechu.com/",
+      "phone": "+1 415-853-0671",
+      "address": "2224 Mission Street, San Francisco, CA",
+      "lat": 37.7613271,
+      "lon": -122.4194967,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4148116889",
+        "https://www.prubechu.com/",
+        "https://www.prubechu.com/menu",
+        "https://www.prubechu.com/resy",
+        "https://www.prubechu.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Large Party & Private Dining\"",
+          "source_url": "https://www.prubechu.com/resy",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://www.prubechu.com/menu",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"CHICKEN & COLLARDS EMPANADA (gf)\"",
+          "source_url": "https://www.prubechu.com/menu",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Fr-Sa 12:00-15:00,17:00-21:30\"",
+          "source_url": "https://www.prubechu.com/",
+          "basis": "inferred"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 20 main-course prices on the menu)",
+          "source_url": "https://www.prubechu.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 71,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.41,
+      "fit": 79,
+      "trust": 100,
+      "penalties": [],
+      "overall": 84,
+      "rank": 3
+    },
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://www.sfpanchovilla.com",
+        "https://sfpanchovilla.com",
+        "http://sfpanchovilla.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+          "source_url": "https://www.sfpanchovilla.com",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://www.sfpanchovilla.com",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention gluten-free options.",
+          "source_url": "https://www.sfpanchovilla.com",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Hours: 10:00 AM - 10:00 PM Daily\"",
+          "source_url": "https://www.sfpanchovilla.com",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "diet_gluten_free"
+      ],
+      "factors": {
+        "requirements": 57,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 69,
+      "trust": 100,
+      "penalties": [],
+      "overall": 76,
+      "rank": 4
+    },
+    {
+      "key": "apnachulhasf.com",
+      "origin": "kb",
+      "id": "osm-node-12761648701",
+      "name": "Apna Chulha",
+      "website": "https://apnachulhasf.com/",
+      "phone": "+1 415-400-4774",
+      "address": "550 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.764041,
+      "lon": -122.4219626,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/12761648701",
+        "https://apnachulhasf.com/",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/drink-menu",
+        "https://apnachulhasf.com/specials",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/about"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Holiday Parties The perfect venue for your Holiday Party!\"",
+          "source_url": "https://apnachulhasf.com/about",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://apnachulhasf.com/food-menu",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention gluten-free options.",
+          "source_url": "https://apnachulhasf.com/food-menu",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday: 11 AM-3 PM | 5-11 PM\"",
+          "source_url": "https://apnachulhasf.com/about",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 55 main-course prices on the menu)",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "diet_gluten_free"
+      ],
+      "factors": {
+        "requirements": 57,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.25,
+      "fit": 69,
+      "trust": 100,
+      "penalties": [],
+      "overall": 76,
+      "rank": 5
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/party",
+        "https://rosamundesausagegrill.com/about"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Book your party today!\"",
+          "source_url": "https://rosamundesausagegrill.com/party",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://rosamundesausagegrill.com/food-menu",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"Gluten Free Bun +$3.00\"",
+          "source_url": "https://rosamundesausagegrill.com/food-menu",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Thursday-Saturday 11:30 AM - 11:00 PM\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 2 main-course prices on the menu)",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 71,
+        "nearby": 60,
+        "verified": 100
+      },
+      "distance_km": 1.49,
+      "fit": 68,
+      "trust": 100,
+      "penalties": [],
+      "overall": 75,
+      "rank": 6
+    },
+    {
+      "key": "chayasf.com",
+      "origin": "kb",
+      "id": "osm-node-9405814283",
+      "name": "Cha-Ya Vegetarian",
+      "website": "https://www.chayasf.com/",
+      "phone": "+1 415-252-7825",
+      "address": "762 Valencia Street, San Francisco, CA",
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/9405814283",
+        "https://www.chayasf.com/",
+        "https://cha-ya-vegetarian-japanese-restaurant.square.site/",
+        "https://www.chayasf.com",
+        "https://chayasf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"20% gratuity will be added for parties of 6 or more\"",
+          "source_url": "https://chayasf.com",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://chayasf.com",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"We have a very limited number of items that are gluten free.\"",
+          "source_url": "https://chayasf.com",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Friday\" is not listed in the posted hours; the site says \"CLOSED on Tuesday\" and \"Dinner Nightly 5:00PM - 8:45PM\"",
+          "source_url": "https://www.chayasf.com",
+          "basis": "inferred"
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state a price level or typical main-course price band.",
+          "source_url": "https://www.chayasf.com",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 48,
+        "nearby": 99,
+        "verified": 100
+      },
+      "distance_km": 0.51,
+      "fit": 63,
+      "trust": 100,
+      "penalties": [],
+      "overall": 71,
+      "rank": 7
+    },
+    {
+      "key": "hihatsf.com",
+      "origin": "kb",
+      "id": "osm-node-4069228330",
+      "name": "Hi Hat",
+      "website": "https://hihatsf.com/",
+      "phone": "+1 415-795-1139",
+      "address": "1432 Valencia Street, San Francisco, CA",
+      "lat": 37.7499316,
+      "lon": -122.4206245,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4069228330",
+        "https://hihatsf.com/",
+        "https://hihatsf.com/menu/menu.html",
+        "https://hihatsf.com",
+        "https://hihatsf.com/menu/menu.html"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention seating a group of 8 together or large-party accommodations.",
+          "source_url": "https://hihatsf.com",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://hihatsf.com/menu/menu.html",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"g=gluten free\"",
+          "source_url": "https://hihatsf.com/menu/menu.html",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Saturday-Sunday 3pm to 10 pm Monday-Friay 4pm to 10pm\"",
+          "source_url": "https://hihatsf.com",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 30 main-course prices on the menu)",
+          "source_url": "https://hihatsf.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 52,
+        "nearby": 53,
+        "verified": 100
+      },
+      "distance_km": 1.68,
+      "fit": 52,
+      "trust": 100,
+      "penalties": [],
+      "overall": 63,
+      "rank": 8
+    },
+    {
+      "key": "name:kitava",
+      "origin": "web",
+      "id": null,
+      "name": "Kitava",
+      "website": null,
+      "phone": null,
+      "address": "2011 Mission St, San Francisco, CA 94110",
+      "lat": 37.764844360578,
+      "lon": -122.419576447468,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether Kitava can seat a group of 8 together.",
+          "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options for Kitava.",
+          "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 95,
+          "evidence": "“Kitava is another 100% gluten free restaurant located in the Mission.”",
+          "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 75,
+          "evidence": "“$$”",
+          "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+          "basis": "inferred"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 34,
+        "nearby": 100,
+        "verified": 0
+      },
+      "distance_km": 0.02,
+      "fit": 53,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 24,
+      "rank": 9
+    },
+    {
+      "key": "name:pica pica arepa kitchen",
+      "origin": "web",
+      "id": null,
+      "name": "Pica Pica Arepa Kitchen",
+      "website": null,
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether Pica Pica Arepa Kitchen can seat a group of 8 together.",
+          "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options for Pica Pica Arepa Kitchen.",
+          "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 95,
+          "evidence": "“this bold, 100% gluten-free restaurant in San Francisco”",
+          "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state a price band for Pica Pica Arepa Kitchen.",
+          "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+          "basis": null
+        }
+      },
+      "area": null,
+      "to_confirm": [
+        "party",
+        "diet_halal",
+        "open",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 19,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 14,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "location unknown",
+          "factor": 0.8
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 5,
+      "rank": 10
+    }
+  ],
+  "excluded": [
+    {
+      "name": "YAMO",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"So if you have a big group...this place ain't for you!\")"
+      ],
+      "website": "https://yamosf.net/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"maximum party size is four people\")"
+      ],
+      "website": "https://www.shizensf.com/"
+    },
+    {
+      "name": "Señor Sisig",
+      "stage": "kb_search",
+      "reasons": [
+        "price $$$ above $$"
+      ],
+      "website": "https://www.senorsisig.com/"
+    },
+    {
+      "name": "San Ho Won",
+      "stage": "kb_search",
+      "reasons": [
+        "gluten_free: none (our dishes cannot be prepared without it.)"
+      ],
+      "website": "https://www.sanhowon.com/"
+    },
+    {
+      "name": "Mission Curry House",
+      "stage": "checker",
+      "reasons": [
+        "diet_gluten_free: “the gluten free naan was not safe from cross-contamination so I did not order.”"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T20:33:41.379+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 8,
+          "cuisines": [],
+          "diets": [
+            "halal",
+            "gluten_free"
+          ],
+          "allergies": [],
+          "budget": "$$",
+          "style": null,
+          "date": "2026-12-18",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 430,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":8,\"cuisines\":[],\"diets\":[\"halal\",\"gluten_free\"],\"allergies\":[],\"budget\":\"$$\",\"date\":\"2026-12-18\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- can seat a group of 8 together\n- has halal options\n- has gluten-free options\n- open on Friday 2026-12-18 at 19:00\n- typical main course within $$",
+          "ms": 4096,
+          "input_tokens": 390,
+          "output_tokens": 101,
+          "output": {
+            "summary": "Find Mission District San Francisco restaurants that can seat 8 together, offer halal and gluten-free options, fit $$, and are open Friday 2026-12-18 at 7:00 pm.",
+            "web_queries": [
+              "Mission San Francisco halal gluten-free $$ restaurant",
+              "Mission San Francisco group of 8 restaurant $$",
+              "Mission San Francisco Friday 7pm open halal gluten-free"
+            ],
+            "site_terms": "halal gluten-free group reservation Friday hours Mission SF $$"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 8 together",
+              "hard": true
+            },
+            {
+              "key": "diet_halal",
+              "text": "has halal options",
+              "hard": true
+            },
+            {
+              "key": "diet_gluten_free",
+              "text": "has gluten-free options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Friday 2026-12-18 at 19:00",
+              "hard": true
+            },
+            {
+              "key": "budget",
+              "text": "typical main course within $$",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission District San Francisco restaurants that can seat 8 together, offer halal and gluten-free options, fit $$, and are open Friday 2026-12-18 at 7:00 pm.",
+        "web_queries": [
+          "Mission San Francisco halal gluten-free $$ restaurant",
+          "Mission San Francisco group of 8 restaurant $$",
+          "Mission San Francisco Friday 7pm open halal gluten-free"
+        ],
+        "site_terms": "halal gluten-free group reservation Friday hours Mission SF $$"
+      },
+      "ms": 4096
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T20:33:45.478+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [],
+        "budget": "$$",
+        "diets": [
+          "halal",
+          "gluten_free"
+        ],
+        "party_size": 8
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": "$$",
+            "diets": [
+              "halal",
+              "gluten_free"
+            ],
+            "party_size": 8,
+            "text": null
+          },
+          "matched": 25,
+          "fully_verified": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "YAMO",
+          "reasons": [
+            "not for groups (\"So if you have a big group...this place ain't for you!\")"
+          ]
+        },
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "not for groups (\"maximum party size is four people\")"
+          ]
+        },
+        {
+          "excluded": "Señor Sisig",
+          "reasons": [
+            "price $$$ above $$"
+          ]
+        },
+        {
+          "excluded": "San Ho Won",
+          "reasons": [
+            "gluten_free: none (our dishes cannot be prepared without it.)"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Hi Hat",
+          "Cha-Ya Vegetarian"
+        ],
+        "matched": 25,
+        "fully_verified": 0
+      },
+      "ms": 2
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T20:33:45.481+00:00",
+      "input": {
+        "restaurants": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Hi Hat",
+          "Cha-Ya Vegetarian"
+        ],
+        "terms": "halal gluten-free group reservation Friday hours Mission SF $$"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Prubechu halal gluten-free group reservation Friday hours Mission SF $$",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 590,
+          "results": [
+            "https://www.prubechu.com/menu",
+            "https://www.prubechu.com/resy",
+            "https://www.prubechu.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria La Cumbre halal gluten-free group reservation Friday hours Mission SF $$",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 678,
+          "results": [
+            "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+            "https://www.tlctaco.com/private-events-venue/buy-out",
+            "https://www.tlctaco.com/menus"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Apna Chulha halal gluten-free group reservation Friday hours Mission SF $$",
+          "include_domains": [
+            "apnachulhasf.com"
+          ],
+          "ms": 965,
+          "results": [
+            "https://apnachulhasf.com/specials",
+            "https://apnachulhasf.com/food-menu",
+            "https://apnachulhasf.com/about"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Curry Up Now halal gluten-free group reservation Friday hours Mission SF $$",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1668,
+          "results": [
+            "https://www.curryupnow.com/sf-valencia",
+            "https://www.curryupnow.com/locations",
+            "https://curryupnow.com/blog/indian-food-catering-oakland"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Hi Hat halal gluten-free group reservation Friday hours Mission SF $$",
+          "include_domains": [
+            "hihatsf.com"
+          ],
+          "ms": 1144,
+          "results": [
+            "https://hihatsf.com",
+            "https://hihatsf.com/menu/menu.html"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Pancho Villa halal gluten-free group reservation Friday hours Mission SF $$",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 1982,
+          "results": [
+            "https://www.sfpanchovilla.com",
+            "https://sfpanchovilla.com",
+            "http://sfpanchovilla.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Rosamunde Sausage Grill halal gluten-free group reservation Friday hours Mission SF $$",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 2000,
+          "results": [
+            "https://rosamundesausagegrill.com/food-menu",
+            "https://rosamundesausagegrill.com/party",
+            "https://rosamundesausagegrill.com/about"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Cha-Ya Vegetarian halal gluten-free group reservation Friday hours Mission SF $$",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 1325,
+          "results": [
+            "https://www.chayasf.com",
+            "https://chayasf.com"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-1168850885": [
+          "https://rosamundesausagegrill.com/food-menu",
+          "https://rosamundesausagegrill.com/party",
+          "https://rosamundesausagegrill.com/about"
+        ],
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "https://www.tlctaco.com/private-events-venue/buy-out",
+          "https://www.tlctaco.com/menus"
+        ],
+        "osm-node-4148116889": [
+          "https://www.prubechu.com/menu",
+          "https://www.prubechu.com/resy",
+          "https://www.prubechu.com"
+        ],
+        "osm-node-12761648701": [
+          "https://apnachulhasf.com/specials",
+          "https://apnachulhasf.com/food-menu",
+          "https://apnachulhasf.com/about"
+        ],
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/sf-valencia",
+          "https://www.curryupnow.com/locations",
+          "https://curryupnow.com/blog/indian-food-catering-oakland"
+        ],
+        "osm-node-418513730": [
+          "https://www.sfpanchovilla.com",
+          "https://sfpanchovilla.com",
+          "http://sfpanchovilla.com"
+        ],
+        "osm-node-4069228330": [
+          "https://hihatsf.com",
+          "https://hihatsf.com/menu/menu.html"
+        ],
+        "osm-node-9405814283": [
+          "https://www.chayasf.com",
+          "https://chayasf.com"
+        ]
+      },
+      "ms": 2004
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T20:33:47.488+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco halal gluten-free $$ restaurant",
+          "Mission San Francisco group of 8 restaurant $$",
+          "Mission San Francisco Friday 7pm open halal gluten-free"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco halal gluten-free $$ restaurant",
+          "include_domains": null,
+          "ms": 2661,
+          "results": [
+            "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+            "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+            "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/takeout",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco group of 8 restaurant $$",
+          "include_domains": null,
+          "ms": 1751,
+          "results": [
+            "https://blog.resy.com/2024/11/group-dining-san-francisco",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+            "https://www.tripadvisor.com/Restaurants-g60713-zfn7222624-zfp9-San_Francisco_California.html",
+            "https://www.theinfatuation.com/san-francisco/guides/best-big-group-restaurants-san-francisco",
+            "https://usmenuguide.com/places/united-states/california/san-francisco/mission-chinese-food-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Friday 7pm open halal gluten-free",
+          "include_domains": null,
+          "ms": 2059,
+          "results": [
+            "https://www.corner.inc/place/20049",
+            "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+            "https://tried.reviews/sf/gluten-free",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/dedicated-facilities",
+            "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+        "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+        "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/takeout",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district",
+        "https://blog.resy.com/2024/11/group-dining-san-francisco",
+        "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+        "https://www.tripadvisor.com/Restaurants-g60713-zfn7222624-zfp9-San_Francisco_California.html",
+        "https://www.theinfatuation.com/san-francisco/guides/best-big-group-restaurants-san-francisco",
+        "https://usmenuguide.com/places/united-states/california/san-francisco/mission-chinese-food-san-francisco",
+        "https://www.corner.inc/place/20049",
+        "https://tried.reviews/sf/gluten-free",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/dedicated-facilities",
+        "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants"
+      ],
+      "ms": 6472
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T20:33:53.961+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 17650,
+          "input": "Group: 8 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_halal] has halal options (hard)\n- [diet_gluten_free] has gluten-free options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n\nSearch results:\n### https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170\nTitle: Top 7 gluten-free food restaurants in San Francisco, december 2026 - Restaurant Guru\nEscape From New York Pizza Pizzeria 4.8 3677 votes $ $$$ Closed until 10AM Pizza, Gluten-free, Vegetarian options 11. Mariposa Baking Company Desserts 4.8 1185 votes $ $ $$ Closed until 9:30AM Gluten-free, Donuts, Vegetarian options Embarcadero 12. Curry Up Now Indian Restaurant & Catering Restaurant 4.8 2711 votes $ $ $$ Closed until 11AM Indian, Vegetarian, Gluten-free, Halal, Vegan 16th Street Mission 13. [...] Dancing Yak Restaurant & Bar Restaurant, Pub & bar 4.8 2671 votes $ $ $$ Closed until 11:30AM Nepalese, Gluten-free, Cocktail bars, Vegetarian options 16th Street Mission 17. Kung Food Chinese 4.8 1483 votes $ $$$ Closed until 11AM Chinese, Vegetarian, Gluten-free 18. Peña Pachamama Vegetarian, Restaurant 4.8 1392 votes $ $ $$ Closed until 5:30PM Vegan, Gluten-free, Fusion, Latin American, South American, Vegetarian options Montgomery Street 19. [...] Bluestone Lane Front Street Coffee Shop Cafe, Desserts, Coffee house 4.8 740 votes $ $ $$ Closed until 7AM Gluten-free, Vegetarian options Embarcadero 20. Pica Pica Arepa Kitchen Restaurant 4.8 3940 votes $ $ $$ Closed until 11AM Latin American, Gluten-free, Venezuelan, Vegetarian 16th Street Mission 1 2 3 4 5 &lt;link href=\"\n### https://glufind.com/gluten-free-restaurants/san-francisco-ca\nTitle: 139 Best Gluten-Free Restaurants in San Francisco, CA (2026) | GluFind\n# 139Best Gluten-Free Restaurants in San Francisco, CA\n## Tips for Celiac Diners in San Francisco\n### Curry Up Now Indian Restaurant & Catering\nIndian restaurant · Burrito restaurant · Caterer\n\nMission District · 659 Valencia St, San Francisco, CA 94110, United States\n\n“Halal, keto, gluten-free, and all the flavors that hit just right.”\n\n-per their website\n\nGF evidence from:Google ListingWebsiteMenu Page\n\n4.3(1217 reviews)\n\nView detailsWebsiteDirections\n\n### Doppio Zero San Francisco\n\nGF Options\n\nSouthern Italian restaurant · Bar · Brunch restaurant\n\nHayes Valley / Civic Center · 395 Hayes St, San Francisco, CA 94102, United States\n### https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco\nTitle: Gluten-Free Restaurants in San Francisco | Top 31 in 2026 | Cozymeal\n# 31 Best Gluten-Free Restaurants in San Francisco in 2026\n## The 31 Best Gluten-Free San Francisco Restaurants\n### 1. Kitava\nKitava | 2011 Mission St., San Francisco, CA 94110 | $$\n\nvia Kitava\n\n### 2. Pica Pica Arepa Kitchen\n\nTucked in the heart of the Mission District, this bold, 100% gluten-free restaurant in San Francisco is where Caribbean sweetness meets South American spice. Since reopening in 2021, Pica Pica has been dishing out Venezuelan family recipes that are fresh and packed with flavor.\n\nThe Vibe\n### https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/takeout\nTitle: Gluten-Free Takeout in Mission District, San Francisco - 2026\nFind Me GF Find Me Gluten Free Local Chains PREMIUM DOWNLOAD OUR APP More Download our App! Sign Up Sign In FAQ Gluten-Free Takeout in Mission District, San Francisco 1. Tacolicious (11) 3 safety ratings 741 Valencia St, San Francisco, CA 94110 $$ • Restaurant GF Menu GF menu items: Tacos, Tortilla Chips Featured review snippet \"Most of the menu is gluten free and the kitchen is careful about cross-contamination if you let them know about your allergy.\" 2. [...] Kitava (133) 2011 Mission St, San Francisco, CA 94110 $$ • Health Food Restaurant Reported to be dedicated gluten-free GF menu items: Rice Bowls, Sesame Chicken, Cookies, Salad, Fries & more Featured review snippet \"I had a BYO bowl, large portion size!\" 13. Panchita's Pupusería & Restaurant (34) 14 safety ratings 3091 16th St, San Francisco, CA 94103 $ • Salvadoran Restaurant GF Menu GF menu items: Pupusas, Soup, Tamales, Tortillas, Fries & more Featured review snippet \"Phenomenal food. [...] A tad pricey, but it’s SF. It’s great stuff.\" 14. Freekeh (2) 3126 16th St, San Francisco, CA 94103 $$ • Middle Eastern Restaurant GF Menu GF menu items: Dessert, Pita, Wraps Featured review snippet \"Lots of GF options clearly marked, including GF pita and chips for dip.\" 15. Big Lantern (1) 3170 16th St, San Francisco, CA 94103 $ • Chinese Restaurant No GF Menu GF menu items: Noodles, Dumplings, Chili 16.\n### https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district\nTitle: Best Gluten-Free Restaurants in Mission District, San Francisco - 2026\nPrubechu (4) 2224 Mission St #A, San Francisco, CA 94110 $$ • Restaurant GF Menu GF menu items: Wings, Fried Chicken, Empanadas Featured review snippet \"I can’t speak precisely to their celiac safety, since I can tolerate a reasonable amount of cross contamination.\" 8. [...] Mission Curry House (10) 3 safety ratings 2434 Mission St, San Francisco, CA 94110 $$ • Indian Restaurant GF Menu GF menu items: Bread/Buns, Curry Featured review snippet \"When asked, the gluten free naan was not safe from cross-contamination so I did not order.\" 18. [...] Boogaloos (5) 3 safety ratings 3296 22nd St, San Francisco, CA 94110 $$ • Restaurant No GF Menu GF menu items: Tortillas, Acai Bowls Featured review snippet \"As others have said, many naturally gluten free items, such as hash browns, eggs, bacon and polenta.\" 43. Mission Bowling Club (3) 3176 17th Street, San Francisco, CA 94110 $$ GF Menu Featured review snippet \"Went out of their way to make me a gluten-free meal outside what they had on the menu.\" 44.\n### https://blog.resy.com/2024/11/group-dining-san-francisco\nTitle: Where to Dine With a Group in San Francisco — Resy | Right This Wa",
+          "ms": 10104,
+          "input_tokens": 5549,
+          "output_tokens": 1814,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Curry Up Now",
+                "website": null,
+                "phone": null,
+                "address": "659 Valencia St, San Francisco, CA 94110, United States",
+                "in_area": true,
+                "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether Curry Up Now can seat a group of 8 together.",
+                    "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Halal, keto, gluten-free, and all the flavors that hit just right.”",
+                    "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Halal, keto, gluten-free, and all the flavors that hit just right.”",
+                    "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Friday hours for Curry Up Now.",
+                    "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“$$”",
+                    "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Pica Pica Arepa Kitchen",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether Pica Pica Arepa Kitchen can seat a group of 8 together.",
+                    "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options for Pica Pica Arepa Kitchen.",
+                    "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“this bold, 100% gluten-free restaurant in San Francisco”",
+                    "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Friday hours for Pica Pica Arepa Kitchen.",
+                    "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band for Pica Pica Arepa Kitchen.",
+                    "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Mission Curry House",
+                "website": null,
+                "phone": null,
+                "address": "2434 Mission St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether Mission Curry House can seat a group of 8 together.",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options for Mission Curry House.",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "mismatch",
+                    "score": 90,
+                    "evidence": "“the gluten free naan was not safe from cross-contamination so I did not order.”",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Friday hours for Mission Curry House.",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“$$”",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Kitava",
+                "website": null,
+                "phone": null,
+                "address": "2011 Mission St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether Kitava can seat a group of 8 together.",
+                    "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options for Kitava.",
+                    "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Kitava is another 100% gluten free restaurant located in the Mission.”",
+                    "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Friday hours for Kitava.",
+                    "source_url": "https://www.endlessdistances.com/gluten-free-san-francisco-restaurants",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“$$”",
+                    "source_url": "https://www.cozymeal.com/magazine/gluten-free-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "The Bite",
+                "website": null,
+                "phone": null,
+                "address": "996 Mission St, San Francisco",
+                "in_area": false,
+                "source_url": "https://www.corner.inc/place/20049",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether The Bite can seat a group of 8 together.",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Halal, vegan, and gluten-free options”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Halal, vegan, and gluten-free options”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Friday hours for The Bite.",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band for The Bite.",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 36380,
+          "input": "Group: 8 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_halal] has halal options (hard)\n- [diet_gluten_free] has gluten-free options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n\nRestaurants:\n### id: osm-node-1168850885\nKnowledge-base record: {\"name\": \"Rosamunde Sausage Grill\", \"cuisines\": [\"german\", \"grill\"], \"description\": \"Rosamunde Sausage Grill is a German-inspired California biergarten in San Francisco serving sausages, sandwiches, comfort food, and beer and wine. The site describes it as a casual pub-style spot and offers catering, parties, and online ordering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 2 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Our casual, pub-style setting\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Choose us for your next special occasion or get-together\\\"\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Book your party today!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan options\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan options\\\"\"}, \"gluten_free\": {\"level\": \"some_options\", \"evidence\": \"\\\"Gluten Free Bun +$3.00\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Currywurst\", \"Cheeseburger\", \"Grilled Chicken Sandwich\", \"Schnitzel\", \"Smoked Hot Beer Sausage\", \"Cheddar Brat\", \"Knockwurst\", \"Beyond Brat\"], \"hours\": {\"osm\": \"Th-Sa 11:30-24:00; Su-We 11:30-22:00\", \"osm_checked\": \"2026-09-24\", \"website_text\": \"Monday-Sunday 11:30 AM - 10:00 PM (Kitchen closes at 9:30 PM)\\nTuesday-Wednesday 11:30 AM - 10:00 PM (Kitchen closes at 10:00 PM)\\nThursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://rosamundesausagegrill.com/\"}\nOwn-site page https://rosamundesausagegrill.com/food-menu: # Our Menu\n## Sausage Menu\n​Includes two free classic toppings. Special toppings +$1.00 | Gluten Free Bun +$3.00• Classic Toppings: Sauerkraut, Grilled Onions, Pickled Onions, Sweet Peppers, Hot Peppers, Jalapeño Slaw, Relish• Special Toppings: House Beer Cheese, Spicy Beef Chili, Crumbled Bacon, Mango Chutney\n\nChoose one or two sausages with sauerkraut, German potato salad + sweet & tangy baked beans\n\nChoice of two grilled sausages, with mustard, pickles, and Jarlsberg cheese [...] \n## Sides\nSliced beets, radish, mustard vinaigrette\n\nCarrot, radish, dill pickle\n\n​Order sausage for business luncheons, meetings, get-togethers & events!  \nOr, customize your own order (classic toppings, condiments, and pickles included).  \nSub Gluten Free French Roll +$3.00 | French Roll +$2.00 [...] \n## Grilled Sausage Platters\nChoice of 15 grilled sausages & house mustards (French rolls + toppings not included)\n\nAdd a French roll to your meal\n\nAdd or substitute a Gluten-free roll\n\nOne plastic serving tong\n\nOne plastic serving spoon\n\n## Sausage List\n\nA La Carte | Add Sausages to A Combo Package $16-$17\n\nSmoked, spicy pork & beef\n\nSmoked pork & Wisconsin sharp cheddar\n\nGrass-fed beef\n\nSmoked pork with garlic, wine & spices\n\nClassic German pork bratwurst\n\nSpicy & smoked with Sauza Tequila Gold\n\nSpicy pork\nOwn-site page https://rosamundesausagegrill.com/party: id=\"time-options\" class=\"form-field\"&gt;&lt;option class=\"option-list\"&gt;11:30 AM&lt;/option&gt;&lt;option class=\"option-list\"&gt;11:45 AM&lt;/option&gt;&lt;option class=\"option-list\"&gt;12:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;12:15 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;12:30 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;12:45 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;01:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;01:15 [...] PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;01:30 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;01:45 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;02:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;02:15 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;02:30 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;02:45 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;03:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;03:15 PM&lt;/option&gt;&lt;option [...] class=\"option-list\"&gt;03:30 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;03:45 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;04:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;04:15 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;04:30 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;04:45 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;05:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;05:15 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;05:30\nOwn-site page https://rosamundesausagegrill.com/about: # About us\n## Rosamunde Sausage Grill\n\nGerman Classics with a Twist, Fresh from the Grill.\n\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine. [...] The menu also features favorites such as schnitzel, cheesy spaetzle, pretzels with beer cheese, and our famous cheeseburger. With plenty of choices and craft beers to match, Rosamunde is a casual spot to enjoy good food with friends, day or night.\n\nWhether you stop in for a quick lunch, a laid-back dinner, or a late-night bite, Rosamunde reflects the spirit of San Francisco: diverse, approachable, and always full of flavor.\n\n### id: osm-node-4818955821\nKnowledge-base record: {\"name\": \"Taqueria La Cumbre\", \"cuisines\": [\"mexican\"], \"description\": \"Taqueria La Cumbre is a Mexican restaurant with locations in San Mateo and San Francisco. The site highlights burritos, tacos, vegetarian and vegan i",
+          "ms": 13223,
+          "input_tokens": 10912,
+          "output_tokens": 2283,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Book your party today!\"",
+                    "source_url": "https://rosamundesausagegrill.com/party",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://rosamundesausagegrill.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Gluten Free Bun +$3.00\"",
+                    "source_url": "https://rosamundesausagegrill.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Thursday-Saturday 11:30 AM - 11:00 PM\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+                    "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Health Note: Tacos are a Gluten-Free Option\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Friday-Saturday: 11am – 2am\"",
+                    "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-26:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4148116889",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Large Party & Private Dining\"",
+                    "source_url": "https://www.prubechu.com/resy",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.prubechu.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"CHICKEN & COLLARDS EMPANADA (gf)\"",
+                    "source_url": "https://www.prubechu.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "\"Fr-Sa 12:00-15:00,17:00-21:30\"",
+                    "source_url": "https://www.prubechu.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "12:00-15:00",
+                      "17:00-21:30"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-12761648701",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Holiday Parties The perfect venue for your Holiday Party!\"",
+                    "source_url": "https://apnachulhasf.com/about",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://apnachulhasf.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention gluten-free options.",
+                    "source_url": "https://apnachulhasf.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Friday: 11 AM-3 PM | 5-11 PM\"",
+                    "source_url": "https://apnachulhasf.com/about",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-15:00",
+                      "17:00-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Office lunches, weddings, and parties for ten to five hundred\"",
+                    "source_url": "https://www.curryupnow.com/locations",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"All meat is halal.\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Gluten-Free Builds\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Fr-Sa 11:30-23:00\"",
+                    "source_url": "https://www.curryupnow.com/locations",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give a price level or typical main-course price band for this location.",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+                    "source_url": "https://www.sfpanchovilla.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.sfpanchovilla.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention gluten-free options.",
+                    "source_url": "https://www.sfpanchovilla.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Hours: 10:00 AM - 10:00 PM Daily\"",
+                    "source_url": "https://www.sfpanchovilla.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "10:00-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4069228330",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention seating a group of 8 together or large-party accommodations.",
+                    "source_url": "https://hihatsf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://hihatsf.com/menu/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"g=gluten free\"",
+                    "source_url": "https://hihatsf.com/menu/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Saturday-Sunday 3pm to 10 pm Monday-Friay 4pm to 10pm\"",
+                    "source_url": "https://hihatsf.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "16:00-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-9405814283",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"20% gratuity will be added for parties of 6 or more\"",
+                    "source_url": "https://chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"We have a very limited number of items that are gluten free.\"",
+                    "source_url": "https://chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "\"Friday\" is not listed in the posted hours; the site says \"CLOSED on Tuesday\" and \"Dinner Nightly 5:00PM - 8:45PM\"",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "17:00-20:45"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price level or typical main-course price band.",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Mission Curry House",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Kitava",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "The Bite",
+          "dropped": "not placed in the requested area"
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Prubechu",
+          "requirement": "open",
+          "was": "mismatch",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Prubechu",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_halal",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Hi Hat",
+          "requirement": "diet_gluten_free",
+          "score": "90 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "requirement": "open",
+          "was": "mismatch",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 70 (KB level some_options)"
+        }
+      ],
+      "output": {
+        "Rosamunde Sausage Grill": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "match",
+          "budget": "match"
+        },
+        "Taqueria La Cumbre": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "match",
+          "budget": "match"
+        },
+        "Prubechu": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "match",
+          "budget": "match"
+        },
+        "Apna Chulha": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "unknown",
+          "open": "match",
+          "budget": "match"
+        },
+        "Curry Up Now": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Pancho Villa": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "unknown",
+          "open": "match",
+          "budget": "match"
+        },
+        "Hi Hat": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "match",
+          "budget": "match"
+        },
+        "Cha-Ya Vegetarian": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "match",
+          "budget": "unknown"
+        },
+        "Pica Pica Arepa Kitchen": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "unknown"
+        },
+        "Mission Curry House": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "mismatch",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Kitava": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        }
+      },
+      "ms": 13226
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T20:34:07.191+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Curry Up Now",
+          "Mission Curry House",
+          "Kitava"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "659 Valencia St, San Francisco, CA 94110, United States",
+          "results": [
+            "659 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1215
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2011 Mission St, San Francisco, CA 94110",
+          "results": [
+            "2011 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1252
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2434 Mission St, San Francisco, CA 94110",
+          "results": [
+            "2434 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1266
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Curry Up Now",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Mission Curry House",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Kitava",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 12,
+        "dropped": [],
+        "located": {
+          "Curry Up Now": "Mission",
+          "Pica Pica Arepa Kitchen": null,
+          "Mission Curry House": "Mission",
+          "Kitava": "Mission"
+        }
+      },
+      "ms": 1277
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T20:34:08.470+00:00",
+      "input": {
+        "candidates": 12,
+        "hard_requirements": [
+          "budget",
+          "diet_gluten_free",
+          "diet_halal",
+          "open",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Curry Up Now",
+          "into": "Curry Up Now"
+        },
+        {
+          "excluded": "Mission Curry House",
+          "reasons": [
+            "diet_gluten_free: “the gluten free naan was not safe from cross-contamination so I did not order.”"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Hi Hat",
+          "Cha-Ya Vegetarian",
+          "Pica Pica Arepa Kitchen",
+          "Kitava"
+        ],
+        "excluded": [
+          "Mission Curry House"
+        ]
+      },
+      "ms": 1
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T20:34:08.472+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 10
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Curry Up Now",
+          "overall": 93,
+          "fit": 91,
+          "trust": 100,
+          "factors": {
+            "requirements": 88,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Taqueria La Cumbre",
+          "overall": 86,
+          "fit": 82,
+          "trust": 100,
+          "factors": {
+            "requirements": 75,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Prubechu",
+          "overall": 84,
+          "fit": 79,
+          "trust": 100,
+          "factors": {
+            "requirements": 71,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Pancho Villa",
+          "overall": 76,
+          "fit": 69,
+          "trust": 100,
+          "factors": {
+            "requirements": 57,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Apna Chulha",
+          "overall": 76,
+          "fit": 69,
+          "trust": 100,
+          "factors": {
+            "requirements": 57,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 75,
+          "fit": 68,
+          "trust": 100,
+          "factors": {
+            "requirements": 71,
+            "nearby": 60,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Cha-Ya Vegetarian",
+          "overall": 71,
+          "fit": 63,
+          "trust": 100,
+          "factors": {
+            "requirements": 48,
+            "nearby": 99,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Hi Hat",
+          "overall": 63,
+          "fit": 52,
+          "trust": 100,
+          "factors": {
+            "requirements": 52,
+            "nearby": 53,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 9,
+          "name": "Kitava",
+          "overall": 24,
+          "fit": 53,
+          "trust": 0,
+          "factors": {
+            "requirements": 34,
+            "nearby": 100,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "Pica Pica Arepa Kitchen",
+          "overall": 5,
+          "fit": 14,
+          "trust": 0,
+          "factors": {
+            "requirements": 19,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": false,
+        "detail": "report problems: ['no report']"
+      },
+      "pipeline_complete": {
+        "pass": false,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[93, 86, 84, 76, 76, 75, 71, 63, 24, 5]"
+      }
+    },
+    "passed": 7,
+    "total": 9,
+    "picks": 10,
+    "from_kb": 8,
+    "from_web": 2,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "web",
+      "web"
+    ],
+    "seconds": 27.1,
+    "model_calls": 3,
+    "tokens": 21049
+  }
+}

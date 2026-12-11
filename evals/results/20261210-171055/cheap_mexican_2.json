@@ -1,0 +1,1455 @@
+{
+  "case": {
+    "id": "cheap_mexican",
+    "why": "Budget $ must rule out $$ taquerias and keep the $ ones.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 3,
+      "cuisines": [
+        "mexican"
+      ],
+      "budget": "$",
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "must_exclude": [
+        "Taqueria La Cumbre"
+      ],
+      "any_in_top": {
+        "names": [
+          "Pancho Villa",
+          "Taqueria El Buen Sabor"
+        ],
+        "k": 2
+      }
+    }
+  },
+  "checks": {
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[99, 99, 69, 56, 56, 53, 53, 53, 44, 44, 28]"
+    },
+    "excludes Taqueria La Cumbre": {
+      "pass": true,
+      "detail": "excluded=['taqueria la cumbre']"
+    },
+    "one of ['Pancho Villa', 'Taqueria El Buen Sabor'] in top 2": {
+      "pass": true,
+      "detail": "top 2=['Pancho Villa', 'Taqueria El Buen Sabor']"
+    }
+  },
+  "requirements": [
+    {
+      "key": "budget",
+      "text": "typical main course within $",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves mexican food",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco restaurants serving Mexican food with typical main courses in the $ budget for 3 people.",
+    "web_queries": [
+      "Mission San Francisco mexican cheap main course",
+      "Mission San Francisco 3 people mexican restaurant $",
+      "Mission San Francisco mexican affordable dinner"
+    ],
+    "site_terms": "menu prices tacos burritos plates Mission San Francisco"
+  },
+  "ranked": [
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://www.sfpanchovilla.com/online-ordering",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 98,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 99,
+      "trust": 100,
+      "overall": 99,
+      "rank": 1
+    },
+    {
+      "key": "taqueriaelbuensabor.com",
+      "origin": "kb",
+      "id": "osm-node-4163759705",
+      "name": "Taqueria El Buen Sabor",
+      "website": "https://www.taqueriaelbuensabor.com",
+      "phone": "+1 415-552-8816",
+      "address": "699 Valencia Street, San Francisco, CA",
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4163759705",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+        "https://www.taqueriaelbuensabor.com/my-account"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 98,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.4,
+      "fit": 99,
+      "trust": 100,
+      "overall": 99,
+      "rank": 2
+    },
+    {
+      "key": "lolosf.com",
+      "origin": "kb",
+      "id": "osm-node-3881392635",
+      "name": "Loló",
+      "website": "https://www.lolosf.com/",
+      "phone": "+1 415-643-5656",
+      "address": "974 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.757371,
+      "lon": -122.4213131,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/3881392635",
+        "https://www.lolosf.com/",
+        "https://www.lolosf.com/dine-in",
+        "https://www.lolosf.com/take-out",
+        "https://www.lolosf.com/dine-in",
+        "https://www.lolosf.com"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state a price level or enough menu pricing to determine whether the typical main course is within $.",
+          "source_url": "https://www.lolosf.com/",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"mexican\", \"californian\"]",
+          "source_url": "https://www.lolosf.com/",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [
+        "budget"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 85,
+        "verified": 100
+      },
+      "distance_km": 0.86,
+      "fit": 60,
+      "trust": 100,
+      "overall": 69,
+      "rank": 3
+    },
+    {
+      "key": "name:la oaxaque a",
+      "origin": "web",
+      "id": null,
+      "name": "La Oaxaqueña",
+      "website": null,
+      "phone": "(415) 714-9119",
+      "address": "2128 Mission St, San Francisco, CA 94110",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://dimhour.com/san-francisco/v/la-oaxaquena"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 100,
+          "evidence": "Price\n\n$",
+          "source_url": "https://dimhour.com/san-francisco/v/la-oaxaquena",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "A Mexican restaurant at 2128 Mission Street in San Francisco's Mission District",
+          "source_url": "https://dimhour.com/san-francisco/v/la-oaxaquena",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 100,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 71,
+      "trust": 0,
+      "overall": 56,
+      "rank": 4
+    },
+    {
+      "key": "name:el farolito",
+      "origin": "web",
+      "id": null,
+      "name": "El Farolito",
+      "website": null,
+      "phone": null,
+      "address": "2779 Mission Street",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.sftourismtips.com/cheap-eats-san-francisco.html"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 100,
+          "evidence": "many specials and other options at sensible prices.",
+          "source_url": "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "El Farolito is a classic Mexican spot in the Mission District.",
+          "source_url": "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 100,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 71,
+      "trust": 0,
+      "overall": 56,
+      "rank": 5
+    },
+    {
+      "key": "name:el gallo giro",
+      "origin": "web",
+      "id": null,
+      "name": "El Gallo Giro",
+      "website": null,
+      "phone": null,
+      "address": "986 Treat Ave, San Francisco, CA 94110",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 90,
+          "evidence": "Perfect For:LunchCheap Eats",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "Mexican",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 95,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 68,
+      "trust": 0,
+      "overall": 53,
+      "rank": 6
+    },
+    {
+      "key": "name:la palma mexicatessen molino y tortilleria",
+      "origin": "web",
+      "id": null,
+      "name": "La Palma Mexicatessen Molino y Tortilleria",
+      "website": null,
+      "phone": null,
+      "address": "2884 24th St, San Francisco, CA 94110",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 90,
+          "evidence": "Perfect For:LunchCheap Eats",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "Mexican",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 95,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 68,
+      "trust": 0,
+      "overall": 53,
+      "rank": 7
+    },
+    {
+      "key": "name:el rey taquiza artesanal",
+      "origin": "web",
+      "id": null,
+      "name": "El Rey Taquiza Artesanal",
+      "website": null,
+      "phone": null,
+      "address": "2491 Mission St, San Francisco, California 94110",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 90,
+          "evidence": "Perfect For:Late NightsCheap EatsWalk-Ins",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "Mexican",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 95,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 68,
+      "trust": 0,
+      "overall": 53,
+      "rank": 8
+    },
+    {
+      "key": "name:taquer a el farolito",
+      "origin": "web",
+      "id": null,
+      "name": "Taquería El Farolito",
+      "website": null,
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://restaurantor.com/united-states/california/san-francisco"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 60,
+          "evidence": "El Farolito is a basic and affordable taqueria in the Mission District",
+          "source_url": "https://restaurantor.com/united-states/california/san-francisco",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "excellent Mexican food.",
+          "source_url": "https://restaurantor.com/united-states/california/san-francisco",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 80,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 57,
+      "trust": 0,
+      "overall": 44,
+      "rank": 9
+    },
+    {
+      "key": "name:al carajo",
+      "origin": "web",
+      "id": null,
+      "name": "Al Carajo",
+      "website": null,
+      "phone": null,
+      "address": "3224 1/2 22nd St, San Francisco, CA 94110",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "match",
+          "score": 60,
+          "evidence": "For $14 for 2 tacos, we felt the burrito was a better value for roughly the same price.",
+          "source_url": "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "Mexican restaurant · Mission ·",
+          "source_url": "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 80,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 57,
+      "trust": 0,
+      "overall": 44,
+      "rank": 10
+    },
+    {
+      "key": "name:chuy s fiestas",
+      "origin": "web",
+      "id": null,
+      "name": "Chuy's Fiestas",
+      "website": null,
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district"
+      ],
+      "judgments": {
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "What is missing: a clearly stated typical main-course price or price range for Chuy's Fiestas on the source snippet.",
+          "source_url": "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "Come to Chuy Fiesta Restaurant and enjoy our delicious Mexican food",
+          "source_url": "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [
+        "budget"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 36,
+      "trust": 0,
+      "overall": 28,
+      "rank": 11
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Taqueria La Cumbre",
+      "stage": "kb_search",
+      "reasons": [
+        "price $$ above $"
+      ],
+      "website": "https://www.tlctaco.com/"
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T11:43:45.743+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 3,
+          "cuisines": [
+            "mexican"
+          ],
+          "budget": "$",
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 251,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":3,\"cuisines\":[\"mexican\"],\"diets\":[],\"allergies\":[],\"budget\":\"$\"}\nHoliday: none\nRequirements to search for:\n- typical main course within $\n- serves mexican food",
+          "ms": 6836,
+          "input_tokens": 327,
+          "output_tokens": 74,
+          "output": {
+            "summary": "Find Mission, San Francisco restaurants serving Mexican food with typical main courses in the $ budget for 3 people.",
+            "web_queries": [
+              "Mission San Francisco mexican cheap main course",
+              "Mission San Francisco 3 people mexican restaurant $",
+              "Mission San Francisco mexican affordable dinner"
+            ],
+            "site_terms": "menu prices tacos burritos plates Mission San Francisco"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "budget",
+              "text": "typical main course within $",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves mexican food",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco restaurants serving Mexican food with typical main courses in the $ budget for 3 people.",
+        "web_queries": [
+          "Mission San Francisco mexican cheap main course",
+          "Mission San Francisco 3 people mexican restaurant $",
+          "Mission San Francisco mexican affordable dinner"
+        ],
+        "site_terms": "menu prices tacos burritos plates Mission San Francisco"
+      },
+      "ms": 6836
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T11:43:52.580+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "mexican"
+        ],
+        "budget": "$",
+        "diets": null,
+        "party_size": 3
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "mexican"
+            ],
+            "max_price": "$",
+            "diets": [],
+            "party_size": 3,
+            "text": null
+          },
+          "matched": 3,
+          "fully_verified": 2
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "Taqueria La Cumbre",
+          "reasons": [
+            "price $$ above $"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Taqueria El Buen Sabor",
+          "Pancho Villa",
+          "Loló"
+        ],
+        "matched": 3,
+        "fully_verified": 2
+      },
+      "ms": 3
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T11:43:52.584+00:00",
+      "input": {
+        "restaurants": [
+          "Taqueria El Buen Sabor",
+          "Pancho Villa",
+          "Loló"
+        ],
+        "terms": "menu prices tacos burritos plates Mission San Francisco"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Pancho Villa menu prices tacos burritos plates Mission San Francisco",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 856,
+          "results": [
+            "https://www.sfpanchovilla.com/online-ordering",
+            "https://www.sfpanchovilla.com/our-menu",
+            "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria El Buen Sabor menu prices tacos burritos plates Mission San Francisco",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 1198,
+          "results": [
+            "https://www.taqueriaelbuensabor.com",
+            "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+            "https://www.taqueriaelbuensabor.com/my-account"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Loló menu prices tacos burritos plates Mission San Francisco",
+          "include_domains": [
+            "lolosf.com"
+          ],
+          "ms": 1743,
+          "results": [
+            "https://www.lolosf.com/take-out",
+            "https://www.lolosf.com/dine-in",
+            "https://www.lolosf.com"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-4163759705": [
+          "https://www.taqueriaelbuensabor.com",
+          "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+          "https://www.taqueriaelbuensabor.com/my-account"
+        ],
+        "osm-node-418513730": [
+          "https://www.sfpanchovilla.com/online-ordering",
+          "https://www.sfpanchovilla.com/our-menu",
+          "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026"
+        ],
+        "osm-node-3881392635": [
+          "https://www.lolosf.com/take-out",
+          "https://www.lolosf.com/dine-in",
+          "https://www.lolosf.com"
+        ]
+      },
+      "ms": 1748
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T11:43:54.335+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco mexican cheap main course",
+          "Mission San Francisco 3 people mexican restaurant $",
+          "Mission San Francisco mexican affordable dinner"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco mexican cheap main course",
+          "include_domains": null,
+          "ms": 1673,
+          "results": [
+            "https://www.quora.com/What-are-some-of-the-best-places-to-get-cheap-food-in-San-Francisco",
+            "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+            "https://zippicks.com/san-francisco/mission/best-mexican",
+            "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+            "https://www.tripadvisor.com/Restaurants-g60713-zfn7222624-zfp16-San_Francisco_California.html"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco 3 people mexican restaurant $",
+          "include_domains": null,
+          "ms": 1070,
+          "results": [
+            "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+            "https://www.facebook.com/SFStandard/videos/san-francisco-is-officially-home-to-the-worlds-first-and-only-three-michelin-sta/1370455874981217",
+            "https://dimhour.com/san-francisco/v/la-oaxaquena",
+            "https://zippicks.com/san-francisco/mission/best-mexican",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco mexican affordable dinner",
+          "include_domains": null,
+          "ms": 1066,
+          "results": [
+            "https://www.accio.com/biz-cheap/cheap-dining-san-francisco",
+            "https://restaurantor.com/united-states/california/san-francisco",
+            "https://el-tesoro-taqueria-grill.wheree.com",
+            "https://10best.usatoday.com/food-drink/mission-districts-best-san-francisco-ca",
+            "https://www.quora.com/What-are-the-cheapest-places-to-eat-in-San-Francisco"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.quora.com/What-are-some-of-the-best-places-to-get-cheap-food-in-San-Francisco",
+        "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+        "https://zippicks.com/san-francisco/mission/best-mexican",
+        "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+        "https://www.tripadvisor.com/Restaurants-g60713-zfn7222624-zfp16-San_Francisco_California.html",
+        "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+        "https://www.facebook.com/SFStandard/videos/san-francisco-is-officially-home-to-the-worlds-first-and-only-three-michelin-sta/1370455874981217",
+        "https://dimhour.com/san-francisco/v/la-oaxaquena",
+        "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+        "https://www.accio.com/biz-cheap/cheap-dining-san-francisco",
+        "https://restaurantor.com/united-states/california/san-francisco",
+        "https://el-tesoro-taqueria-grill.wheree.com",
+        "https://10best.usatoday.com/food-drink/mission-districts-best-san-francisco-ca",
+        "https://www.quora.com/What-are-the-cheapest-places-to-eat-in-San-Francisco"
+      ],
+      "ms": 3811
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T11:43:58.147+00:00",
+      "input": {
+        "kb_candidates": 3,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 14047,
+          "input": "Group: 3 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [budget] typical main course within $ (hard)\n- [cuisine] serves mexican food (hard)\n\nRestaurants:\n### id: osm-node-4163759705\nKnowledge-base record: {\"name\": \"Taqueria El Buen Sabor\", \"cuisines\": [\"mexican\"], \"description\": \"A family-owned and operated authentic Mexican taqueria and restaurant in San Francisco’s Mission District.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"Call to Order\\\"\"}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burrito\\\"\"}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"“Consuming raw or undercooked meats, POULTRY, seafood, shellfish, or EGGs may increase your risk of foodborne illness, especially if you have certain medical conditions.”\", \"menu_highlights\": [\"Burrito Regular\", \"Burrito Special\", \"Burrito Super\", \"Shrimp Burrito\", \"Vegetarian Burrito\", \"Super Vegetarian Burrito\", \"Carne Asada\", \"Camarones A La Diabla\"], \"hours\": {\"osm\": \"Su-Th 10:00-21:30; Fr-Sa 10:00-22:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": \"Monday to Sunday 11:00 am - 9:30 pm\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.taqueriaelbuensabor.com\"}\nOwn-site page https://www.taqueriaelbuensabor.com: # Celebrating 30Years!\nWelcome to Taqueria El Buen Sabor — a family-owned and operated authentic Mexican taqueria and restaurant in San Francisco’s Mission District, proudly serving the community for over 30 years.\n\n​\n\nOur name means “The Good Taste,” and that’s exactly what we’ve been known for since day one: fresh Mexican food made with real flavour and tradition.\n\n​ [...] \n\nFrom sizzling carne asada tacos to our famous al pastor burritos, everything on our menu is made in-house using quality ingredients and time-honoured family recipes. Whether you’re craving a quick lunch, a hearty dinner, or late-night tacos, our taqueria is your go-to spot for authentic Mexican food in San Francisco.\n\n​ [...] \n\nWe’re proud to be one of the local Mexican restaurants San Francisco locals have trusted for decades. Come by, say hola, and taste what makes El Buen Sabor a true neighbourhood favourite.\n\n​\n\n​\n\nHours\n\n​\n\nMonday to Sunday 11:00 am - 9:30 pm\n\n​\n\nOur Location\n\n699 Valencia St, San Francisco, CA 94110\n\nSan Francisco Taqueria El Buen Sabor.jpgLa Taqueria San Francisco | El Buen Sabor | Mexican Food\nOwn-site page https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco: top of page Taqueria El Buen Sabor San Francisco Home Order Online Menu Call Us Find Us More... Use tab to navigate through the menu items. order online bottom of page\nOwn-site page https://www.taqueriaelbuensabor.com/my-account: top of page Taqueria El Buen Sabor San Francisco Home Order Online Menu Call Us Find Us More... Use tab to navigate through the menu items. bottom of page\n\n### id: osm-node-418513730\nKnowledge-base record: {\"name\": \"Pancho Villa\", \"cuisines\": [\"mexican\"], \"description\": \"Pancho Villa Taqueria is a Mexican taqueria in San Francisco serving Mission-style burritos, tacos, and catering. The site says it has been serving the Mission since 1985 and offers pickup/delivery.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"Order Pickup / Delivery\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Perfect for meetings, parties, and campus events.\\\"\"}, \"takes_reservations\": {\"value\": \"no\", \"evidence\": \"\\\"acceptsReservations\\\": false\"}, \"dietary\": {\"vegetarian\": {\"level\": \"some_options\", \"evidence\": \"\\\"vegetarian options\\\"\"}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"No lard, no preservatives, no shortcuts.\", \"menu_highlights\": [\"Super Burrito Supreme\", \"Regular Burrito\", \"Especial Burrito\", \"Super Vegetarian Burrito\", \"Chile Relleno Burrito\", \"Taco Deluxe\", \"Prawn Taco\", \"Fish Guachinango Taco\"], \"hours\": {\"osm\": \"Mo-Su 10:00-22:00\", \"osm_checked\": \"2026-05-02\", \"website_text\": \"Hours: 10:00 AM - 10:00 PM Daily\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.sfpanchovilla.com/\"}\nOwn-site page https://www.sfpanchovilla.com/online-ordering: # Online Ordering\n## Our Menu\n### BURRITOS\nChoice of meat, rice, beans, cheese, guacamole, sour cream, lettuce, tomato, and salsa.\n\n$16.90\n\nChoice of meat, rice, beans, cheese, guacamole, and salsa.\n\n$14.95\n\nChoice of meat, rice, beans, cheese, and salsa.\n\n$13.40\n\nChoice of meat, rice, beans, and salsa.\n\n$11.95\n\nSmaller-sized burrito with meat, rice, beans, and salsa.\n\n$10.50\n\nChoice of meat and salsa only.\n\n$14.25\n\nChoice of two meats, rice, beans, and salsa.\n\n$12.90\n\n(All include rice, beans, and salsa)\n\n$13.65 [...] $10.95\n\n$12.95\n\nWith rice, beans, and salsa. Make it super by adding cheese, guacamole, sour cream, lettuce, and tomato.\n\n$12.95\n\n$9.85\n\n### SIDE ORDERS and TRAYS\n\n$3.95\n\n$3.95\n\n$3.50\n\n$3.85\n\n$4.75\n\n$6.35\n\n$3.95\n\n$4.95\n\n$3.95\n\n$4.95\n\n$2.75\n\n$2.75\n\n$4.25\n\n$5.65\n\n$5.50\n\n$5.95\n\n$6.75\n\nTACOS\n\n### TACOS\n\nChoice of meat, beans, cheese, guacamole, sour cream, lettuce, tomato, and salsa. Make it a dinner by adding rice, beans, salad, and tortillas\n\n$5.50 [...] $3.25\n\n### BURRITO BOWLS\n\n$11.95\n\n$14.95\n\n$10.35\n\n### QUESADILLAS\n\nCorn quesadilla with cheese and salsa. Make it super by adding cheese, guacamole, sour cream, lettuce, and tomato - or make it a dinner by adding rice, beans, salad, and tortillas.\n\n$4.25\n\nFlour quesadilla with cheese and salsa. Make it super by adding cheese, guacamole, sour cream, lettuce, and toma",
+          "ms": 4805,
+          "input_tokens": 4716,
+          "output_tokens": 407,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-4163759705",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"price_level\": {\"value\": \"$\", \"basis\": \"median of 15 main-course prices on the menu\"}",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"price_level\": {\"value\": \"$\", \"basis\": \"median of 15 main-course prices on the menu\"}",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3881392635",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price level or enough menu pricing to determine whether the typical main course is within $.",
+                    "source_url": "https://www.lolosf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"mexican\", \"californian\"]",
+                    "source_url": "https://www.lolosf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 16200,
+          "input": "Group: 3 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [budget] typical main course within $ (hard)\n- [cuisine] serves mexican food (hard)\n\nSearch results:\n### https://www.quora.com/What-are-some-of-the-best-places-to-get-cheap-food-in-San-Francisco\nTitle: What are some of the best places to get cheap food in San Francisco? - Quora\n* Chinatown (Grant/ Stockton corridors): wide range of dim sum spots, roast pork/duck rice shops, noodle houses. Order: pork bao, congee, scallion pancake. Peak value for portion size and price.\n* Mission District: Mexican taquerias and Salvadoran pupuserías. Order: al pastor tacos, burritos (mission-style often large), pupusas with curtido.\n* Richmond/Inner Richmond: Burmese and Northern Chinese restaurants with hearty noodle and rice plates at low prices. [...] \n* La Taqueria (Mission) – classic Mission-style tacos/burrito; solid value for quality and size.\n* Good Mong Kok Bakery (Chinatown) – steamed buns and cheap takeout dim sum.\n* Golden Boy Pizza (North Beach) – thick-square slices, budget-friendly late-night option. [...] \n* Early morning Chinatown: steamed pork buns and egg tarts for under $5 total, eaten on the go.\n* Lunch in the Mission: two tacos and agua fresca for ~$10–12, high flavor, quick turnover.\n* Evening at a Richmond Burmese spot: family-style curries with rice feeding two for $18–25.\n### https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco\nTitle: The 21 Best Mexican Restaurants In San Francisco - San Francisco - The Infatuation\n# The Best Mexican Restaurants In SF\n## Chuy's Fiestas\nphoto credit: Erin Ng\n\nquesabirria taco with consomme dipping liquid in small ceramic crock\n\nphoto credit: Erin Ng\n\ninterior of casual restaurant with cactus paintings on wall\n\nphoto credit: Erin Ng\n\n8.2\n\n## La Palma Mexicatessen Molino y Tortilleria\n\n2884 24th St, San Francisco, CA 94110\n\n$$$$\n\nMexican\n\nMission\n\nPerfect For:LunchCheap Eats [...] 8.3\n\n## El Gallo Giro\n\n986 Treat Ave, San Francisco, CA 94110\n\n$$$$\n\nMexican\n\nMission\n\nPerfect For:LunchCheap Eats\n\nWhen we’re craving carnitas and something quick, there’s only one destination we have in mind: El Gallo Giro. This food truck on 23rd Street in the Mission is serving carnitas tacos for which we’d endure 4x Uber surge pricing. [...] \n## La Torta Gorda\nREAD THE REVIEW\n\nLa Torta Gorda image\n\n8.0\n\n## El Rey Taquiza Artesanal\n\n2491 Mission St, San Francisco, California 94110\n\n$$$$\n\nMexican\n\nMission\n\nPerfect For:Late NightsCheap EatsWalk-Ins\n\nEl Rey Taquiza Artesanal is our go-to late-night spot on Mission St. This taqueria is full every weekend as crowds pile in from nearby bars in search of asada tacos and pastor gringas until 1:30am.\n### https://zippicks.com/san-francisco/mission/best-mexican\nTitle: Best Mexican Restaurants in Mission, San Francisco (February 2026) | ZipPicks\n# Best Mexican Restaurants in Mission\n## Notable Picks\nVibes:  Quick Bites Champions   Group Dining Gatherings   Comfort Food Classics   Cheap Eats Budget Brilliance\n\nMission-style stalwart turning out hefty burritos with a sprawling salsa bar and fast counter service. Locals use it for customizable super burritos and dependable late-evening meals since the 1980s.\n\nMust-Try Dishes: Super Burrito al Pastor, Wet Burrito (enchilada style), Grilled Veggie Burrito [...] What Makes it Special: Mission-style burritos with a deep salsa bar and long-running consistency.\n\nView Full Review →\n\n#4  El Gallo Giro Taco Truck\n\n8.5\n\n$ Mission Mexican, Tacos\n\nVibes:  Cheap Eats Budget Brilliance   Quick Bites Champions   Hidden Gems Heaven\n\nA popular taco truck offering authentic, flavorful tacos with a choice of meats, served with fresh salsas and tortillas.\n\nMust-Try Dishes: Al Pastor Taco, Carnitas Taco, Baja Fish Taco [...] Must-Try Dishes: Fried avocado taco, Tuna tostada, Carnitas en cazuela\n\nWhat Makes it Special: Vivid design and Jaliscan-inspired plates with agave-centric cocktails.\n\nView Full Review →\n\n#6  Taqueria El Farolito\n\n8.5\n\n$ Mission Mexican, Burritos\n\nVibes:  Late Night Legends   Quick Bites Champions   Cheap Eats Budget Brilliance\n### https://www.sftourismtips.com/cheap-eats-san-francisco.html\nTitle: Cheap Eats in San Francisco: 25 Top Places to Stretch Your Budget\n# 25 Cheap Eats Around San Francisco\n## Other Cheap Eats Around San Francisco\n### 21. Banh Mi Viet near Alamo Square\nTry the shrimp spring roll for a delicious seafood snack or the beef banh mi (their signature Vietnamese sandwich) for a delightful mixture of tastes and spices. This is a friendly, welcoming, and interesting choice with affordable prices.\n\n>> Tips for visiting the Alamo Square District\n\n### 22. El Farolito in the Mission\n\nAddress: 2779 Mission Street\n\nWho doesn't love Mexican food? In San Francisco, there are plenty of choices. [...] El Farolito is a classic Mexican spot in the Mission District. Burritos of many kinds, quesadillas, Mexican sandwiches, and favorites such as tacos make up the menu, along with many specials and other options at sensible prices.\n\nMexican dishes make great comfort food—but look out for those spices!\n\n### 23. Abu Salim Middle Eastern Grill in the Haight-Ashbury\n\nAddress: 1599 Haight Street [...] \n### 25. La Taqueria in the Mission\nLa Taqueria in the Mission District is a popular food destination offering a menu of authentic Mexican dishes. The burritos are superb, and the chicken taco is also popular.\n\nFriendly and welcoming, La Taqueria is where you'll find a lively and friendly atmosphere, plus great food at sensible prices.\n\nThis one is well worth a visit if you're a fan of Mexican cuisine.\n\nSquare Bio Pic Jill Loeffler\n### https://www.tripadvisor.com/Restaurants-g60713-zfn7222624-zfp16-San_Francisco_California.html\nTitle: The 10  Best Cheap Eats Restaurants in Mission District San Francisco - Tripadvisor\n# 10 Best Cheap Eats Restaurants in Mission District (San Francisco)\n## Cheap Eats Restaurants in Mission District\n### Neighborhood\n4",
+          "ms": 10101,
+          "input_tokens": 5053,
+          "output_tokens": 1709,
+          "output": {
+            "restaurants": [
+              {
+                "name": "La Oaxaqueña",
+                "website": "https://dimhour.com/san-francisco/v/la-oaxaquena",
+                "phone": "(415) 714-9119",
+                "address": "2128 Mission St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://dimhour.com/san-francisco/v/la-oaxaquena",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Price\n\n$",
+                    "source_url": "https://dimhour.com/san-francisco/v/la-oaxaquena",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "A Mexican restaurant at 2128 Mission Street in San Francisco's Mission District",
+                    "source_url": "https://dimhour.com/san-francisco/v/la-oaxaquena",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "El Farolito",
+                "website": "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+                "phone": null,
+                "address": "2779 Mission Street",
+                "in_area": true,
+                "source_url": "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "many specials and other options at sensible prices.",
+                    "source_url": "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "El Farolito is a classic Mexican spot in the Mission District.",
+                    "source_url": "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Taquería El Farolito",
+                "website": "https://restaurantor.com/united-states/california/san-francisco",
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://restaurantor.com/united-states/california/san-francisco",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "El Farolito is a basic and affordable taqueria in the Mission District",
+                    "source_url": "https://restaurantor.com/united-states/california/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "excellent Mexican food.",
+                    "source_url": "https://restaurantor.com/united-states/california/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "El Gallo Giro",
+                "website": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                "phone": null,
+                "address": "986 Treat Ave, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "Perfect For:LunchCheap Eats",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Mexican",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "La Palma Mexicatessen Molino y Tortilleria",
+                "website": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                "phone": null,
+                "address": "2884 24th St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "Perfect For:LunchCheap Eats",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Mexican",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "El Rey Taquiza Artesanal",
+                "website": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                "phone": null,
+                "address": "2491 Mission St, San Francisco, California 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "Perfect For:Late NightsCheap EatsWalk-Ins",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Mexican",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Al Carajo",
+                "website": "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+                "phone": null,
+                "address": "3224 1/2 22nd St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "For $14 for 2 tacos, we felt the burrito was a better value for roughly the same price.",
+                    "source_url": "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Mexican restaurant · Mission ·",
+                    "source_url": "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Chuy's Fiestas",
+                "website": "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+                "judgments": [
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "What is missing: a clearly stated typical main-course price or price range for Chuy's Fiestas on the source snippet.",
+                    "source_url": "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Come to Chuy Fiesta Restaurant and enjoy our delicious Mexican food",
+                    "source_url": "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "La Oaxaqueña",
+          "website_rejected": "https://dimhour.com/san-francisco/v/la-oaxaquena",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "El Farolito",
+          "website_rejected": "https://www.sftourismtips.com/cheap-eats-san-francisco.html",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Taquería El Farolito",
+          "website_rejected": "https://restaurantor.com/united-states/california/san-francisco",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "El Gallo Giro",
+          "website_rejected": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "La Palma Mexicatessen Molino y Tortilleria",
+          "website_rejected": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "El Rey Taquiza Artesanal",
+          "website_rejected": "https://www.theinfatuation.com/san-francisco/guides/best-mexican-restaurants-san-francisco",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Al Carajo",
+          "website_rejected": "https://www.postcard.inc/places/al-carajo-san-francisco--cYxMJOKaAv",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Chuy's Fiestas",
+          "website_rejected": "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+          "why": "domain does not match the restaurant's name"
+        }
+      ],
+      "output": {
+        "Taqueria El Buen Sabor": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Pancho Villa": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Loló": {
+          "budget": "unknown",
+          "cuisine": "match"
+        },
+        "La Oaxaqueña": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "El Farolito": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Taquería El Farolito": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "El Gallo Giro": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "La Palma Mexicatessen Molino y Tortilleria": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "El Rey Taquiza Artesanal": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Al Carajo": {
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Chuy's Fiestas": {
+          "budget": "unknown",
+          "cuisine": "match"
+        }
+      },
+      "ms": 10109
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T11:44:08.257+00:00",
+      "input": {
+        "web_restaurants_with_site": []
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": 11,
+        "dropped": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T11:44:08.258+00:00",
+      "input": {
+        "candidates": 11,
+        "hard_requirements": [
+          "budget",
+          "cuisine"
+        ]
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": [
+          "Taqueria El Buen Sabor",
+          "Pancho Villa",
+          "Loló",
+          "La Oaxaqueña",
+          "El Farolito",
+          "Taquería El Farolito",
+          "El Gallo Giro",
+          "La Palma Mexicatessen Molino y Tortilleria",
+          "El Rey Taquiza Artesanal",
+          "Al Carajo",
+          "Chuy's Fiestas"
+        ],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T11:44:08.259+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 11
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Pancho Villa",
+          "overall": 99,
+          "fit": 99,
+          "trust": 100,
+          "factors": {
+            "requirements": 98,
+            "nearby": 100,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Taqueria El Buen Sabor",
+          "overall": 99,
+          "fit": 99,
+          "trust": 100,
+          "factors": {
+            "requirements": 98,
+            "nearby": 100,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Loló",
+          "overall": 69,
+          "fit": 60,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 85,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 4,
+          "name": "La Oaxaqueña",
+          "overall": 56,
+          "fit": 71,
+          "trust": 0,
+          "factors": {
+            "requirements": 100,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 5,
+          "name": "El Farolito",
+          "overall": 56,
+          "fit": 71,
+          "trust": 0,
+          "factors": {
+            "requirements": 100,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 6,
+          "name": "El Gallo Giro",
+          "overall": 53,
+          "fit": 68,
+          "trust": 0,
+          "factors": {
+            "requirements": 95,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 7,
+          "name": "La Palma Mexicatessen Molino y Tortilleria",
+          "overall": 53,
+          "fit": 68,
+          "trust": 0,
+          "factors": {
+            "requirements": 95,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 8,
+          "name": "El Rey Taquiza Artesanal",
+          "overall": 53,
+          "fit": 68,
+          "trust": 0,
+          "factors": {
+            "requirements": 95,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Taquería El Farolito",
+          "overall": 44,
+          "fit": 57,
+          "trust": 0,
+          "factors": {
+            "requirements": 80,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Al Carajo",
+          "overall": 44,
+          "fit": 57,
+          "trust": 0,
+          "factors": {
+            "requirements": 80,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Chuy's Fiestas",
+          "overall": 28,
+          "fit": 36,
+          "trust": 0,
+          "factors": {
+            "requirements": 50,
+            "nearby": 0,
+            "verified": 0
+          }
+        }
+      ],
+      "ms": 0
+    }
+  ]
+}

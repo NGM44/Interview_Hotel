@@ -1,0 +1,167 @@
+[
+  {
+    "case": "brief_holiday_group",
+    "run": 1,
+    "passed": 12,
+    "total": 12,
+    "failed": {},
+    "top3": [
+      "Prubechu",
+      "Taqueria La Cumbre",
+      "Apna Chulha"
+    ],
+    "seconds": 48.3
+  },
+  {
+    "case": "brief_holiday_group",
+    "run": 2,
+    "passed": 12,
+    "total": 12,
+    "failed": {},
+    "top3": [
+      "Prubechu",
+      "Taqueria La Cumbre",
+      "Apna Chulha"
+    ],
+    "seconds": 22.8
+  },
+  {
+    "case": "big_group_vegan",
+    "run": 1,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Cha-Ya Vegetarian",
+      "Taqueria La Cumbre",
+      "Prubechu"
+    ],
+    "seconds": 21.8
+  },
+  {
+    "case": "big_group_vegan",
+    "run": 2,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Cha-Ya Vegetarian",
+      "Señor Sisig",
+      "Prubechu"
+    ],
+    "seconds": 25.3
+  },
+  {
+    "case": "small_group_vegan",
+    "run": 1,
+    "passed": 9,
+    "total": 9,
+    "failed": {},
+    "top3": [
+      "Cha-Ya Vegetarian",
+      "Taqueria La Cumbre",
+      "Shizen"
+    ],
+    "seconds": 26.8
+  },
+  {
+    "case": "small_group_vegan",
+    "run": 2,
+    "passed": 9,
+    "total": 9,
+    "failed": {},
+    "top3": [
+      "Shizen",
+      "Taqueria La Cumbre",
+      "Curry Up Now"
+    ],
+    "seconds": 25.3
+  },
+  {
+    "case": "gluten_free_korean",
+    "run": 1,
+    "passed": 9,
+    "total": 9,
+    "failed": {},
+    "top3": [
+      "Matko",
+      "BoBop",
+      "NAMU GAJI"
+    ],
+    "seconds": 20.5
+  },
+  {
+    "case": "gluten_free_korean",
+    "run": 2,
+    "passed": 9,
+    "total": 9,
+    "failed": {},
+    "top3": [
+      "Matko",
+      "BoBop"
+    ],
+    "seconds": 17.7
+  },
+  {
+    "case": "cheap_mexican",
+    "run": 1,
+    "passed": 9,
+    "total": 9,
+    "failed": {},
+    "top3": [
+      "Pancho Villa",
+      "Taqueria El Buen Sabor",
+      "Loló"
+    ],
+    "seconds": 26.6
+  },
+  {
+    "case": "cheap_mexican",
+    "run": 2,
+    "passed": 9,
+    "total": 9,
+    "failed": {},
+    "top3": [
+      "Pancho Villa",
+      "Taqueria El Buen Sabor",
+      "Loló"
+    ],
+    "seconds": 24.4
+  },
+  {
+    "case": "closed_day",
+    "run": 1,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [],
+    "seconds": 20.8
+  },
+  {
+    "case": "closed_day",
+    "run": 2,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [],
+    "seconds": 18.3
+  },
+  {
+    "case": "closed_day_early",
+    "run": 1,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [],
+    "seconds": 14.4
+  },
+  {
+    "case": "closed_day_early",
+    "run": 2,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [],
+    "seconds": 10.1
+  }
+]

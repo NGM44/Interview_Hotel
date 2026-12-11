@@ -1,0 +1,3485 @@
+{
+  "run_id": "20261211-020656-613",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 6,
+    "cuisines": [
+      "mexican",
+      "italian",
+      "pizza",
+      "lebanese",
+      "middle_eastern",
+      "german",
+      "nikhil"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "gluten_free",
+      "halal"
+    ],
+    "allergies": [
+      "peanuts",
+      "tree nuts",
+      "shellfish"
+    ],
+    "budget": "$$$$",
+    "style": "upscale",
+    "date": "2026-12-11",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 6 together",
+      "hard": true
+    },
+    {
+      "key": "diet_vegetarian",
+      "text": "has vegetarian options",
+      "hard": true
+    },
+    {
+      "key": "diet_vegan",
+      "text": "has vegan options",
+      "hard": true
+    },
+    {
+      "key": "diet_gluten_free",
+      "text": "has gluten-free options",
+      "hard": true
+    },
+    {
+      "key": "diet_halal",
+      "text": "has halal options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Friday 2026-12-11 at 19:00",
+      "hard": true
+    },
+    {
+      "key": "budget",
+      "text": "typical main course within $$$$",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves mexican or italian or pizza or lebanese or middle_eastern or german or nikhil food",
+      "hard": true
+    },
+    {
+      "key": "style",
+      "text": "upscale atmosphere",
+      "hard": false
+    }
+  ],
+  "plan": {
+    "summary": "Find an upscale Mission restaurant in San Francisco for 6 people that serves one of the requested cuisines, is open Friday 2026-12-11 at 7 PM, and offers vegetarian, vegan, gluten-free, and halal options within $$$$.",
+    "web_queries": [
+      "Mission San Francisco upscale halal vegan gluten-free Mexican",
+      "Mission San Francisco 6 people upscale Italian pizza group",
+      "Mission San Francisco Friday 2026-12-11 open halal dinner"
+    ],
+    "site_terms": "Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours"
+  },
+  "ranked": [
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+        "https://www.tlctaco.com/menu/dinner",
+        "https://www.tlctaco.com/menu/tacos"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burritos & More\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burritos & More Super Vegan Burrito\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Health Note: Tacos are a Gluten-Free Option\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are mentioned.",
+          "source_url": "https://www.tlctaco.com/menu/dinner",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday-Saturday: 11am – 2am\"",
+          "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No atmosphere/style description is given.",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 72,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 80,
+      "trust": 100,
+      "penalties": [],
+      "overall": 84,
+      "rank": 1
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "https://rosamundesausagegrill.com/about",
+        "https://www.rosamundesausagegrill.com",
+        "https://rosamundesausagegrill.com/food-menu"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 96,
+          "evidence": "\"Choose us for your next special occasion or get-together\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"vegan options\"",
+          "source_url": "https://rosamundesausagegrill.com/about",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"vegan options\"",
+          "source_url": "https://rosamundesausagegrill.com/about",
+          "basis": "quoted"
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"Gluten Free Bun +$3.00\"",
+          "source_url": "https://rosamundesausagegrill.com/food-menu",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are mentioned.",
+          "source_url": "https://rosamundesausagegrill.com/about",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Thursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 2 main-course prices on the menu)",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"german\", \"grill\"]",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "mismatch",
+          "score": 0,
+          "evidence": "\"a casual pub-style spot\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 70,
+        "nearby": 60,
+        "verified": 100
+      },
+      "distance_km": 1.49,
+      "fit": 67,
+      "trust": 100,
+      "penalties": [],
+      "overall": 74,
+      "rank": 2
+    },
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://sfpanchovilla.com",
+        "https://www.sfpanchovilla.com/menu.html",
+        "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 92,
+          "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"vegetarian options\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No vegan options are explicitly stated.",
+          "source_url": "https://www.sfpanchovilla.com/menu.html",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No gluten-free options are explicitly stated.",
+          "source_url": "https://www.sfpanchovilla.com/menu.html",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are mentioned.",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Hours: 10:00 AM - 10:00 PM Daily\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No upscale atmosphere description is given.",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegan",
+        "diet_gluten_free",
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 64,
+      "trust": 100,
+      "penalties": [],
+      "overall": 72,
+      "rank": 3
+    },
+    {
+      "key": "taqueriaelbuensabor.com",
+      "origin": "kb",
+      "id": "osm-node-4163759705",
+      "name": "Taqueria El Buen Sabor",
+      "website": "https://www.taqueriaelbuensabor.com",
+      "phone": "+1 415-552-8816",
+      "address": "699 Valencia Street, San Francisco, CA",
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4163759705",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No seating or large-party information is given.",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burrito\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No vegan options are explicitly stated.",
+          "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No gluten-free options are explicitly stated.",
+          "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are mentioned.",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Monday to Sunday 11:00 am - 9:30 pm\"",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No upscale atmosphere description is given.",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "diet_vegan",
+        "diet_gluten_free",
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 42,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.4,
+      "fit": 59,
+      "trust": 100,
+      "penalties": [],
+      "overall": 68,
+      "rank": 4
+    },
+    {
+      "key": "hihatsf.com",
+      "origin": "kb",
+      "id": "osm-node-4069228330",
+      "name": "Hi Hat",
+      "website": "https://hihatsf.com/",
+      "phone": "+1 415-795-1139",
+      "address": "1432 Valencia Street, San Francisco, CA",
+      "lat": 37.7499316,
+      "lon": -122.4206245,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4069228330",
+        "https://hihatsf.com/",
+        "https://hihatsf.com/menu/menu.html",
+        "https://hihatsf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No seating or large-party information is given.",
+          "source_url": "https://hihatsf.com/",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"v = vegan vg=vegetarian g=gluten free\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"v = vegan vg=vegetarian g=gluten free\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"g=gluten free\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are mentioned.",
+          "source_url": "https://hihatsf.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Friday-Friay 4pm to 10pm\"",
+          "source_url": "https://hihatsf.com/",
+          "basis": "inferred"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 30 main-course prices on the menu)",
+          "source_url": "https://hihatsf.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"pizza\"]",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No upscale atmosphere description is given.",
+          "source_url": "https://hihatsf.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 57,
+        "nearby": 53,
+        "verified": 100
+      },
+      "distance_km": 1.68,
+      "fit": 56,
+      "trust": 100,
+      "penalties": [],
+      "overall": 66,
+      "rank": 5
+    },
+    {
+      "key": "oldjerusalem.mobile-webview1.com",
+      "origin": "kb",
+      "id": "osm-node-2059371794",
+      "name": "Old Jerusalem",
+      "website": "http://oldjerusalem.mobile-webview1.com/",
+      "phone": "+1 415-642-5958",
+      "address": "2966 Mission Street, San Francisco, CA 94110",
+      "lat": 37.749513,
+      "lon": -122.4183556,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/2059371794",
+        "http://oldjerusalem.mobile-webview1.com/",
+        "http://oldjerusalem.mobile-webview1.com/print.php",
+        "http://oldjerusalem.mobile-webview1.com",
+        "http://oldjerusalem.mobile-webview1.com/print.php",
+        "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No seating or large-party information is given.",
+          "source_url": "https://oldjerusalem.mobile-webview1.com/",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"Falafel sandwich\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No vegan options are explicitly stated.",
+          "source_url": "https://oldjerusalem.mobile-webview1.com/",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No gluten-free options are explicitly stated.",
+          "source_url": "https://oldjerusalem.mobile-webview1.com/",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Restaurant states it serves halal food.”",
+          "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+          "basis": "quoted",
+          "from": "web"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday 11:00 am - 9:45 pm\"",
+          "source_url": "http://oldjerusalem.mobile-webview1.com",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 31 main-course prices on the menu)",
+          "source_url": "http://oldjerusalem.mobile-webview1.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"middle_eastern\"]",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "match",
+          "score": 60,
+          "evidence": "“Clean place with good ambience.”",
+          "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+          "basis": "quoted",
+          "from": "web"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "diet_vegan",
+        "diet_gluten_free"
+      ],
+      "factors": {
+        "requirements": 56,
+        "nearby": 51,
+        "verified": 100
+      },
+      "distance_km": 1.72,
+      "fit": 55,
+      "trust": 100,
+      "penalties": [],
+      "overall": 65,
+      "rank": 6
+    },
+    {
+      "key": "heirloom-sf.com",
+      "origin": "kb",
+      "id": "osm-node-2131713351",
+      "name": "Heirloom Cafe",
+      "website": "https://www.heirloom-sf.com/",
+      "phone": "+1 415-821-2500",
+      "address": "2500 Folsom Street, San Francisco, CA",
+      "lat": 37.7571569,
+      "lon": -122.4147641,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/2131713351",
+        "https://www.heirloom-sf.com/",
+        "https://www.heirloom-sf.com/dinner",
+        "http://heirloom-sf.com",
+        "https://heirloom-sf.com/about-heirloom",
+        "https://heirloom-sf.com/contact"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No seating or large-party information is given.",
+          "source_url": "https://heirloom-sf.com/",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"roasted delicata squash\"",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No vegan options are explicitly stated.",
+          "source_url": "https://heirloom-sf.com/",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No gluten-free options are explicitly stated.",
+          "source_url": "https://heirloom-sf.com/",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are mentioned.",
+          "source_url": "https://heirloom-sf.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday – Saturday: 5:45 – 10:00 PM\"",
+          "source_url": "https://heirloom-sf.com/",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 14 main-course prices on the menu)",
+          "source_url": "https://www.heirloom-sf.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"italian\"]",
+          "source_url": "null",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No upscale atmosphere description is given.",
+          "source_url": "https://heirloom-sf.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "diet_vegan",
+        "diet_gluten_free",
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 39,
+        "nearby": 81,
+        "verified": 100
+      },
+      "distance_km": 0.96,
+      "fit": 51,
+      "trust": 100,
+      "penalties": [],
+      "overall": 62,
+      "rank": 7
+    },
+    {
+      "key": "name:la cumbre taqueria sf",
+      "origin": "web",
+      "id": null,
+      "name": "La Cumbre Taqueria SF",
+      "website": null,
+      "phone": null,
+      "address": "515 Valencia St, The Mission",
+      "lat": 37.764518174626,
+      "lon": -122.421775281582,
+      "coverage": "web_only",
+      "sources": [
+        "https://vilf.org/cuisines/mexican"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether it can seat a group of 6 together.",
+          "source_url": "https://vilf.org/cuisines/mexican",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 75,
+          "evidence": "“Mexican, Restaurant”",
+          "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+          "basis": "inferred"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 75,
+          "evidence": "“Mexican, Vegan, Vegetarian options”",
+          "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+          "basis": "inferred"
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it has gluten-free options.",
+          "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it has halal options.",
+          "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source shows “$$$$” but does not state typical main-course prices.",
+          "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Mexican”",
+          "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not describe an upscale atmosphere.",
+          "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "diet_gluten_free",
+        "diet_halal",
+        "open",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 27,
+        "nearby": 100,
+        "verified": 0
+      },
+      "distance_km": 0.22,
+      "fit": 48,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 22,
+      "rank": 8
+    },
+    {
+      "key": "name:flour water",
+      "origin": "web",
+      "id": null,
+      "name": "Flour + Water",
+      "website": null,
+      "phone": null,
+      "address": "2401 Harrison St, San Francisco",
+      "lat": 37.758975204247,
+      "lon": -122.412423238346,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 60,
+          "evidence": "“option for private room”",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it has vegetarian options.",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": null
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it has vegan options.",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it has gluten-free options.",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it has halal options.",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state a price band or typical main-course price.",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“italian trattoria”",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“It's upscale without being stuffy”",
+          "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegetarian",
+        "diet_vegan",
+        "diet_gluten_free",
+        "diet_halal",
+        "open",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 27,
+        "nearby": 84,
+        "verified": 0
+      },
+      "distance_km": 0.91,
+      "fit": 43,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 20,
+      "rank": 9
+    },
+    {
+      "key": "name:the bite",
+      "origin": "web",
+      "id": null,
+      "name": "The Bite",
+      "website": null,
+      "phone": null,
+      "address": "996 Mission St, San Francisco",
+      "lat": 37.781073798565,
+      "lon": -122.408681364333,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.corner.inc/place/20049"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether it can seat a group of 6 together.",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.”",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.”",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": "quoted"
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.”",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.”",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Honest, affordable Mediterranean counter-serve”",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“mediterranean counter-serve”",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "mismatch",
+          "score": 0,
+          "evidence": "“Mediterranean counter-serve”",
+          "source_url": "https://www.corner.inc/place/20049",
+          "basis": "quoted"
+        }
+      },
+      "area": "South of Market",
+      "to_confirm": [
+        "party",
+        "open"
+      ],
+      "factors": {
+        "requirements": 60,
+        "nearby": 39,
+        "verified": 0
+      },
+      "distance_km": 2.02,
+      "fit": 54,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "outside Mission (South of Market)",
+          "factor": 0.6
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 15,
+      "rank": 10
+    },
+    {
+      "key": "name:gracias madre",
+      "origin": "web",
+      "id": null,
+      "name": "Gracias Madre",
+      "website": null,
+      "phone": null,
+      "address": "Mission District",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether it can seat a group of 6 together.",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“It's all vegan.”",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“It's all vegan.”",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": "quoted"
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it has gluten-free options.",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it has halal options.",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state a price band or typical main-course price.",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says “Mexican with a twist” but does not clearly list one of the allowed cuisine labels.",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": null
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not describe an upscale atmosphere.",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": null
+        }
+      },
+      "area": null,
+      "to_confirm": [
+        "party",
+        "diet_gluten_free",
+        "diet_halal",
+        "open",
+        "budget",
+        "cuisine"
+      ],
+      "factors": {
+        "requirements": 20,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 14,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "location unknown",
+          "factor": 0.8
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 5,
+      "rank": 11
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Mezze and Mooore",
+      "stage": "checker",
+      "reasons": [
+        "open: \"Mo-Sa 12:00-21:00; Su off\" (closed on Fridays)"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T20:36:27.431+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 6,
+          "cuisines": [
+            "mexican",
+            "italian",
+            "pizza",
+            "lebanese",
+            "middle_eastern",
+            "german",
+            "nikhil"
+          ],
+          "diets": [
+            "vegetarian",
+            "vegan",
+            "gluten_free",
+            "halal"
+          ],
+          "allergies": [
+            "peanuts",
+            "tree nuts",
+            "shellfish"
+          ],
+          "budget": "$$$$",
+          "style": "upscale",
+          "date": "2026-12-11",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 737,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":6,\"cuisines\":[\"mexican\",\"italian\",\"pizza\",\"lebanese\",\"middle_eastern\",\"german\",\"nikhil\"],\"diets\":[\"vegetarian\",\"vegan\",\"gluten_free\",\"halal\"],\"allergies\":[\"peanuts\",\"tree nuts\",\"shellfish\"],\"budget\":\"$$$$\",\"style\":\"upscale\",\"date\":\"2026-12-11\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- can seat a group of 6 together\n- has vegetarian options\n- has vegan options\n- has gluten-free options\n- has halal options\n- open on Friday 2026-12-11 at 19:00\n- typical main course within $$$$\n- serves mexican or italian or pizza or lebanese or middle_eastern or german or nikhil food\n- upscale atmosphere",
+          "ms": 3971,
+          "input_tokens": 469,
+          "output_tokens": 118,
+          "output": {
+            "summary": "Find an upscale Mission restaurant in San Francisco for 6 people that serves one of the requested cuisines, is open Friday 2026-12-11 at 7 PM, and offers vegetarian, vegan, gluten-free, and halal options within $$$$.",
+            "web_queries": [
+              "Mission San Francisco upscale halal vegan gluten-free Mexican",
+              "Mission San Francisco 6 people upscale Italian pizza group",
+              "Mission San Francisco Friday 2026-12-11 open halal dinner"
+            ],
+            "site_terms": "Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 6 together",
+              "hard": true
+            },
+            {
+              "key": "diet_vegetarian",
+              "text": "has vegetarian options",
+              "hard": true
+            },
+            {
+              "key": "diet_vegan",
+              "text": "has vegan options",
+              "hard": true
+            },
+            {
+              "key": "diet_gluten_free",
+              "text": "has gluten-free options",
+              "hard": true
+            },
+            {
+              "key": "diet_halal",
+              "text": "has halal options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Friday 2026-12-11 at 19:00",
+              "hard": true
+            },
+            {
+              "key": "budget",
+              "text": "typical main course within $$$$",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves mexican or italian or pizza or lebanese or middle_eastern or german or nikhil food",
+              "hard": true
+            },
+            {
+              "key": "style",
+              "text": "upscale atmosphere",
+              "hard": false
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find an upscale Mission restaurant in San Francisco for 6 people that serves one of the requested cuisines, is open Friday 2026-12-11 at 7 PM, and offers vegetarian, vegan, gluten-free, and halal options within $$$$.",
+        "web_queries": [
+          "Mission San Francisco upscale halal vegan gluten-free Mexican",
+          "Mission San Francisco 6 people upscale Italian pizza group",
+          "Mission San Francisco Friday 2026-12-11 open halal dinner"
+        ],
+        "site_terms": "Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours"
+      },
+      "ms": 3971
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T20:36:31.405+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "mexican",
+          "italian",
+          "pizza",
+          "lebanese",
+          "middle_eastern",
+          "german",
+          "nikhil"
+        ],
+        "budget": "$$$$",
+        "diets": [
+          "vegetarian",
+          "vegan",
+          "gluten_free",
+          "halal"
+        ],
+        "party_size": 6
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "mexican",
+              "italian",
+              "pizza",
+              "lebanese",
+              "middle_eastern",
+              "german",
+              "nikhil"
+            ],
+            "max_price": "$$$$",
+            "diets": [
+              "vegetarian",
+              "vegan",
+              "gluten_free",
+              "halal"
+            ],
+            "party_size": 6,
+            "text": null
+          },
+          "matched": 12,
+          "fully_verified": 0
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Hi Hat",
+          "Pancho Villa",
+          "Old Jerusalem",
+          "Taqueria El Buen Sabor",
+          "Mezze and Mooore",
+          "Heirloom Cafe"
+        ],
+        "matched": 12,
+        "fully_verified": 0
+      },
+      "ms": 4
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T20:36:31.410+00:00",
+      "input": {
+        "restaurants": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Hi Hat",
+          "Pancho Villa",
+          "Old Jerusalem",
+          "Taqueria El Buen Sabor",
+          "Mezze and Mooore",
+          "Heirloom Cafe"
+        ],
+        "terms": "Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Old Jerusalem Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours",
+          "include_domains": [
+            "oldjerusalem.mobile-webview1.com"
+          ],
+          "ms": 1292,
+          "results": [
+            "http://oldjerusalem.mobile-webview1.com",
+            "http://oldjerusalem.mobile-webview1.com/print.php"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Rosamunde Sausage Grill Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 1700,
+          "results": [
+            "https://rosamundesausagegrill.com/about",
+            "https://www.rosamundesausagegrill.com",
+            "https://rosamundesausagegrill.com/food-menu"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria El Buen Sabor Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 1901,
+          "results": [
+            "https://www.taqueriaelbuensabor.com",
+            "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+            "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Pancho Villa Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 1926,
+          "results": [
+            "https://sfpanchovilla.com",
+            "https://www.sfpanchovilla.com/menu.html",
+            "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria La Cumbre Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 2098,
+          "results": [
+            "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+            "https://www.tlctaco.com/menu/dinner",
+            "https://www.tlctaco.com/menu/tacos"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mezze and Mooore Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours",
+          "include_domains": [
+            "mezzeandmooore.com"
+          ],
+          "ms": 1694,
+          "results": [
+            "https://www.mezzeandmooore.com",
+            "https://www.mezzeandmooore.com/locations",
+            "https://www.mezzeandmooore.com/Contact-Us"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Heirloom Cafe Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours",
+          "include_domains": [
+            "heirloom-sf.com"
+          ],
+          "ms": 1332,
+          "results": [
+            "http://heirloom-sf.com",
+            "https://heirloom-sf.com/about-heirloom",
+            "https://heirloom-sf.com/contact"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Hi Hat Mission San Francisco reservations private dining vegetarian vegan gluten-free halal menu hours",
+          "include_domains": [
+            "hihatsf.com"
+          ],
+          "ms": 3370,
+          "results": [
+            "https://hihatsf.com"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-1168850885": [
+          "https://rosamundesausagegrill.com/about",
+          "https://www.rosamundesausagegrill.com",
+          "https://rosamundesausagegrill.com/food-menu"
+        ],
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "https://www.tlctaco.com/menu/dinner",
+          "https://www.tlctaco.com/menu/tacos"
+        ],
+        "osm-node-4069228330": [
+          "https://hihatsf.com"
+        ],
+        "osm-node-418513730": [
+          "https://sfpanchovilla.com",
+          "https://www.sfpanchovilla.com/menu.html",
+          "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026"
+        ],
+        "osm-node-2059371794": [
+          "http://oldjerusalem.mobile-webview1.com",
+          "http://oldjerusalem.mobile-webview1.com/print.php"
+        ],
+        "osm-node-4163759705": [
+          "https://www.taqueriaelbuensabor.com",
+          "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+        ],
+        "osm-node-302448629": [
+          "https://www.mezzeandmooore.com",
+          "https://www.mezzeandmooore.com/locations",
+          "https://www.mezzeandmooore.com/Contact-Us"
+        ],
+        "osm-node-2131713351": [
+          "http://heirloom-sf.com",
+          "https://heirloom-sf.com/about-heirloom",
+          "https://heirloom-sf.com/contact"
+        ]
+      },
+      "ms": 3372
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T20:36:34.785+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco upscale halal vegan gluten-free Mexican",
+          "Mission San Francisco 6 people upscale Italian pizza group",
+          "Mission San Francisco Friday 2026-12-11 open halal dinner"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco upscale halal vegan gluten-free Mexican",
+          "include_domains": null,
+          "ms": 1025,
+          "results": [
+            "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+            "https://vilf.org/cuisines/mexican",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+            "https://www.corner.inc/place/20049",
+            "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco 6 people upscale Italian pizza group",
+          "include_domains": null,
+          "ms": 1597,
+          "results": [
+            "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+            "https://www.quora.com/Where-is-the-best-pizza-in-the-Mission-San-Francisco",
+            "https://www.machupicchu.org/san-francisco-food-guide-best-restaurants-and-local-cuisine.htm",
+            "https://www.theinfatuation.com/san-francisco/cuisines/pizza?page=4",
+            "https://www.sftravel.com/article/best-pizza-san-francisco-neighborhood"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Friday 2026-12-11 open halal dinner",
+          "include_domains": null,
+          "ms": 944,
+          "results": [
+            "https://gigglegrubs.com/halal-food-san-francisco",
+            "https://usmenuguide.com/places/category/halal-restaurants/united-states/california/san-francisco",
+            "https://americaguides.com/california/san-francisco",
+            "https://www.7x7.com/cajun-food-at-alba-rays-halal-guys-goes-brick-and-mortar-mister-jius-c-2212344333.html",
+            "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+        "https://vilf.org/cuisines/mexican",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+        "https://www.corner.inc/place/20049",
+        "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+        "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+        "https://www.quora.com/Where-is-the-best-pizza-in-the-Mission-San-Francisco",
+        "https://www.machupicchu.org/san-francisco-food-guide-best-restaurants-and-local-cuisine.htm",
+        "https://www.theinfatuation.com/san-francisco/cuisines/pizza?page=4",
+        "https://www.sftravel.com/article/best-pizza-san-francisco-neighborhood",
+        "https://gigglegrubs.com/halal-food-san-francisco",
+        "https://usmenuguide.com/places/category/halal-restaurants/united-states/california/san-francisco",
+        "https://americaguides.com/california/san-francisco",
+        "https://www.7x7.com/cajun-food-at-alba-rays-halal-guys-goes-brick-and-mortar-mister-jius-c-2212344333.html",
+        "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca"
+      ],
+      "ms": 3567
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T20:36:38.354+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 15
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 15547,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegetarian] has vegetarian options (hard)\n- [diet_vegan] has vegan options (hard)\n- [diet_gluten_free] has gluten-free options (hard)\n- [diet_halal] has halal options (hard)\n- [open] open on Friday 2026-12-11 at 19:00 (hard)\n- [budget] typical main course within $$$$ (hard)\n- [cuisine] serves mexican or italian or pizza or lebanese or middle_eastern or german or nikhil food (hard)\n- [style] upscale atmosphere\n\nSearch results:\n### https://restaurantguru.com/vegan-San-Francisco-c234/2\nTitle: Top 7 vegan restaurants in San Francisco, october 2026 - Restaurant Guru page 2\n# Top 7 vegan restaurants in San Francisco\n## 37. Noori Pakistani & Indian Cuisine - SF Restaurant\n$$$$ \n\nOpen until 9:30PM\n\nIndian, Pakistani, Halal, Gluten-free, Vegan, Vegetarian options\n\nLa Cumbre Taqueria SF\n\n## 38. La Cumbre Taqueria SF Mexican, Restaurant\n\n4.8 2906 votes\n\n$$$$ \n\nOpen until 2AM\n\nMexican, Vegan, Vegetarian options\n\n16th Street Mission\n\nWrap & Roll\n\n## 39. Wrap & Roll Restaurant, Vegetarian\n\n4.8 74 votes\n\n$$$$ \n\nOpen until 7PM\n\nDelis, Halal, Vegan, Vegetarian options\n\n16th Street Mission\n\nCasita Vegana SF\n### https://vilf.org/cuisines/mexican\nTitle: Vegan Mexican food in the San Francisco Bay Area — Vegans In Love with Food\nVegans In Love with Food™ \n\nA definitive vegan companion to the Bay Area\n\nBest Latest Cuisines Neighborhoods About Blog\n\n# Vegan Mexican food in the San Francisco Bay Area\n\n## Café de Olla\n\n3388 19th St, The Mission\n\nGood taste. Good value.\n\n## La Oaxaqueña\n\n2128 Mission St, The Mission\n\nGood taste. Good value.\n\n## Tacos Oscar\n\n420 40th St, Temescal\n\nGood taste. Good value.\n\n## Taqueria La Venganza\n\n6419 Telegraph Ave, Rockridge\n\nGood taste. Good value. [...] \n\n## La Cumbre Taqueria SF\n515 Valencia St, The Mission\n\nSGFI taste. Good value.\n\n## Maya Halal Taqueria\n\n346 14th St, Downtown Oakland\n\nSGFI taste. Good value.\n\n## Oakland Street Food Co.\n\n430 13th St, Downtown Oakland\n\nSGFI taste. Good value.\n\n## Poc-Chuc Restaurant\n\n2886 16th St, The Mission\n\nSGFI taste. Good value.\n\n## That's It\n\n2699 Mission St, The Mission\n\nSGFI taste. Good value.\n\n## Xolo Taqueria\n\n1916 Telegraph Ave, Downtown Oakland\n\nSGFI taste. Good value.\n### https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan\nTitle: Gluten-Free Vegan Friendly Places in Mission District, San Francisco - 2026\nSanteria (3) 2251 Market St, San Francisco, CA 94114 $$ • Mexican Restaurant GF Menu GF menu items: Tacos, Quesadillas, Taquitos Featured review snippet \"Got the chicken quesadilla which was gf and actually pretty huge! Yum!\" 37. Wooden Spoon (3) 2172 Market St, San Francisco, CA 94114 $$ • Breakfast & Brunch GF Menu Featured review snippet \"Delicious and an excellent selection of clearly marked gluten free items\" 38.\n### https://www.corner.inc/place/20049\nTitle: The Bite - 996 Mission St, San Francisco | Corner\nThe Bite\n\n🧆mediterranean counter-serve\n\n996 Mission St, San Francisco • South of Market\n\nHonest, affordable Mediterranean counter-serve on a rough-edged SoMa block\n\nUpdated December 5th, 2026\n\nHalal, vegan, and gluten-free options make this a rare find that works for almost everyone. The falafel wraps, fresh hummus, and grilled kebabs hit the spot without hitting your wallet. Great for a quick pre-show dinner or late-night cravings.\n\nSAVED BY\n### https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour\nTitle: Mission San Francisco Food Tour Where To Eat\n# Gracias Madre\nOur third stop is for Mexican-the Mission was historically a Mexican area although our stop involves Mexican with a twist. It's all vegan. Gracias Madre follows the principles of nature's 3 sisters: corn provides the stalk, beans nitrogen and squash shade and they have their own farm called Bee Love where many of the ingredients are grown.\n\nMission District Food Tour where to eat\n### https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission\nTitle: Pasta & Pie: Best Italian Restaurants in Mission\n# Pasta & Pie: Best Italian Restaurants in Mission\n## Flour + Water\nitalian trattoria\n\n2401 Harrison St, San Francisco • Mission\n\nThis Mission institution has built its reputation on handcrafted pasta and wood-fired pizza served in a rustic-chic space. The pasta tasting menu remains a highlight, showcasing seasonal ingredients and expert technique, while the Neapolitan-style pies deliver that perfect char and chewy crust. It's upscale without being stuffy, though expect crowds and a bit of a wait for tables. [...] kyle turman\n\nexcellent excellent pies and pasta. neapolitan. upscale and usually hard to get into. — @turman\n\nmichelle\n\noption for private room, hawaiian pizza is gas — @michelle\n\nPenny Roma\nmkcr\nmaya\n444\n\n## Penny Roma\n\nhandmade pasta\n\n3000 20th St, San Francisco • Mission [...] \n## Pink Onion\n64 14th St, San Francisco • Mission\n\nThis lively spot has cracked the code on value with their famous Wednesday deal: $55 gets you a bottle of wine, appetizer, pizza, pasta, and dessert - easily feeding 3-4 people comfortably. The pesto gnocchi with pistachio is addictive, and the potato garlic pizza delivers on comfort. Beyond Wednesdays, the regular combo deal at $60 (sans wine) remains one of the best bargains in the neighborhood.\n### https://www.quora.com/Where-is-the-best-pizza-in-the-Mission-San-Francisco\nTitle: Where is the best pizza in the Mission (San Francisco)?\nFancy, pricey, trendy and very, very tasty. Probably the closest thing to authentic Italian pizza in San Francisco. They don't do take-out or delivery: This is much more \"classy date night\" then \"let's grab pizza\".\n\nThey're very popular and only take reserv\n\nContinue Reading\n\nI've ranked these by personal preference, but they all have very different styles, so pick the one(s) that look most like what you're looking for. [...] Fancy, pricey, trendy and very, ",
+          "ms": 14977,
+          "input_tokens": 4751,
+          "output_tokens": 3359,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Old Jerusalem",
+                "website": null,
+                "phone": null,
+                "address": "2966 Mission Street, San Francisco, CA",
+                "in_area": true,
+                "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether it can seat a group of 6 together.",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“All specials, entrees, and Mediterranean delights come with pita bread, green olives, pickled turnips, bakdounsia dip and spicy Turkish chili dip.”",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not explicitly say it has vegan options.",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not explicitly say it has gluten-free options.",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Restaurant states it serves halal food.”",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says it is open 7 days a week, but does not give Friday hours.",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or typical main-course price.",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Old Jerusalem” and “Mediterranean delights”",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "“Clean place with good ambience.”",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "The Bite",
+                "website": null,
+                "phone": null,
+                "address": "996 Mission St, San Francisco",
+                "in_area": true,
+                "source_url": "https://www.corner.inc/place/20049",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether it can seat a group of 6 together.",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not provide Friday hours.",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Honest, affordable Mediterranean counter-serve”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“mediterranean counter-serve”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "mismatch",
+                    "score": 90,
+                    "evidence": "“Mediterranean counter-serve”",
+                    "source_url": "https://www.corner.inc/place/20049",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "La Cumbre Taqueria SF",
+                "website": null,
+                "phone": null,
+                "address": "515 Valencia St, The Mission",
+                "in_area": true,
+                "source_url": "https://vilf.org/cuisines/mexican",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether it can seat a group of 6 together.",
+                    "source_url": "https://vilf.org/cuisines/mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Mexican, Restaurant”",
+                    "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Mexican, Vegan, Vegetarian options”",
+                    "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it has gluten-free options.",
+                    "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it has halal options.",
+                    "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “Open until 2AM” but does not give Friday hours.",
+                    "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source shows “$$$$” but does not state typical main-course prices.",
+                    "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Mexican”",
+                    "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not describe an upscale atmosphere.",
+                    "source_url": "https://restaurantguru.com/vegan-San-Francisco-c234/2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Gracias Madre",
+                "website": null,
+                "phone": null,
+                "address": "Mission District",
+                "in_area": true,
+                "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether it can seat a group of 6 together.",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“It's all vegan.”",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“It's all vegan.”",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it has gluten-free options.",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it has halal options.",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not provide Friday hours.",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or typical main-course price.",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “Mexican with a twist” but does not clearly list one of the allowed cuisine labels.",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not describe an upscale atmosphere.",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Flour + Water",
+                "website": null,
+                "phone": null,
+                "address": "2401 Harrison St, San Francisco",
+                "in_area": true,
+                "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "“option for private room”",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it has vegetarian options.",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it has vegan options.",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it has gluten-free options.",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it has halal options.",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not provide Friday hours.",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or typical main-course price.",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“italian trattoria”",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“It's upscale without being stuffy”",
+                    "source_url": "https://www.corner.inc/guides/san-francisco/mission/pasta-pie-best-italian-restaurants-in-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 29780,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegetarian] has vegetarian options (hard)\n- [diet_vegan] has vegan options (hard)\n- [diet_gluten_free] has gluten-free options (hard)\n- [diet_halal] has halal options (hard)\n- [open] open on Friday 2026-12-11 at 19:00 (hard)\n- [budget] typical main course within $$$$ (hard)\n- [cuisine] serves mexican or italian or pizza or lebanese or middle_eastern or german or nikhil food (hard)\n- [style] upscale atmosphere\n\nRestaurants:\n### id: osm-node-1168850885\nKnowledge-base record: {\"name\": \"Rosamunde Sausage Grill\", \"cuisines\": [\"german\", \"grill\"], \"description\": \"Rosamunde Sausage Grill is a German-inspired California biergarten in San Francisco serving sausages, sandwiches, comfort food, and beer and wine. The site describes it as a casual pub-style spot and offers catering, parties, and online ordering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 2 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Our casual, pub-style setting\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Choose us for your next special occasion or get-together\\\"\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Book your party today!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan options\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan options\\\"\"}, \"gluten_free\": {\"level\": \"some_options\", \"evidence\": \"\\\"Gluten Free Bun +$3.00\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Currywurst\", \"Cheeseburger\", \"Grilled Chicken Sandwich\", \"Schnitzel\", \"Smoked Hot Beer Sausage\", \"Cheddar Brat\", \"Knockwurst\", \"Beyond Brat\"], \"hours\": {\"osm\": \"Th-Sa 11:30-24:00; Su-We 11:30-22:00\", \"osm_checked\": \"2026-09-24\", \"website_text\": \"Monday-Sunday 11:30 AM - 10:00 PM (Kitchen closes at 9:30 PM)\\nTuesday-Wednesday 11:30 AM - 10:00 PM (Kitchen closes at 10:00 PM)\\nThursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://rosamundesausagegrill.com/\"}\nOwn-site page https://rosamundesausagegrill.com/about: # About us\n## Rosamunde Sausage Grill\n\nGerman Classics with a Twist, Fresh from the Grill.\n\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine. [...] The menu also features favorites such as schnitzel, cheesy spaetzle, pretzels with beer cheese, and our famous cheeseburger. With plenty of choices and craft beers to match, Rosamunde is a casual spot to enjoy good food with friends, day or night.\n\nWhether you stop in for a quick lunch, a laid-back dinner, or a late-night bite, Rosamunde reflects the spirit of San Francisco: diverse, approachable, and always full of flavor.\nOwn-site page https://www.rosamundesausagegrill.com: # PREMIUM SAUSAGES FOR EVERY EVENT\n## Catering German Delights In San Francisco\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine.\nOwn-site page https://rosamundesausagegrill.com/food-menu: # Our Menu\n## Sausage Menu\n​Includes two free classic toppings. Special toppings +$1.00 | Gluten Free Bun +$3.00• Classic Toppings: Sauerkraut, Grilled Onions, Pickled Onions, Sweet Peppers, Hot Peppers, Jalapeño Slaw, Relish• Special Toppings: House Beer Cheese, Spicy Beef Chili, Crumbled Bacon, Mango Chutney\n\nChoose one or two sausages with sauerkraut, German potato salad + sweet & tangy baked beans\n\nChoice of two grilled sausages, with mustard, pickles, and Jarlsberg cheese [...] Choice of grilled sausage, mixed greens, mustard vinaigrette, lentil salad, sliced beets, Jarlsberg cheese\n\nSliced sausage of your choice atop fries with curry ketchup\n\nKetchup, Curry Ketchup, Dijon Mustard, Honey-Wasabi Dijon, Spicy Brown Mustard, Garlic-Pepper Mayonnaise\n\nAdd a French roll to your meal\n\nAdd or substitute a Gluten Free roll to your meal\n\n## ​Sausage List\n\n​Spicy pork and grass-fed beef with IPA\n\nSavory pork with Wisconsin white cheddar\n\nGrass-fed beef [...] \n## Grilled Sausage Platters\nServes 40-50 (50 grilled sausages) • 50 of our most popular sausages: Beer Sausage, Cheddar Brat, Knockwurst, Chicken Habanero, Bratwurst, Beyond Original Brat. Includes French rolls, pickles, sauerkraut, grilled onions, sweet + hot peppers, curry ketchup, honey wasabi mustard, garlic pepper mayo + 4 large sides. ​(Please specify the number of vegan sausages you would like in the order.)\n\n​25 pretzels with honey-mustard and house beer cheese dipping sauces\n\n### id: osm-node-4818955821\nKnowledge-base record: {\"name\": \"Taqueria La Cumbre\", \"cuisines\": [\"mexican\"], \"description\": \"Taqueria La Cumbre is a Mexican restaurant with locations in San Mateo and San Francisco. The site highlights burritos, tacos, vegetarian and vegan items, dinner plates, quesadillas, and catering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Catering Have our delicious food catered at your next event!\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More Super Vegan Burrito\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"Health Note: Tacos are a Gluten-Free Option\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidenc",
+          "ms": 17185,
+          "input_tokens": 9067,
+          "output_tokens": 3633,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 96,
+                    "evidence": "\"Choose us for your next special occasion or get-together\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"vegan options\"",
+                    "source_url": "https://rosamundesausagegrill.com/about",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"vegan options\"",
+                    "source_url": "https://rosamundesausagegrill.com/about",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Gluten Free Bun +$3.00\"",
+                    "source_url": "https://rosamundesausagegrill.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://rosamundesausagegrill.com/about",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "\"Thursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"german\", \"grill\"]",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "mismatch",
+                    "score": 92,
+                    "evidence": "\"a casual pub-style spot\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Vegetarian Burritos & More\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Vegetarian Burritos & More Super Vegan Burrito\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Health Note: Tacos are a Gluten-Free Option\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://www.tlctaco.com/menu/dinner",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 98,
+                    "evidence": "\"Friday-Saturday: 11am – 2am\"",
+                    "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-26:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No atmosphere/style description is given.",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4069228330",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No seating or large-party information is given.",
+                    "source_url": "https://hihatsf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"v = vegan vg=vegetarian g=gluten free\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"v = vegan vg=vegetarian g=gluten free\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"g=gluten free\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://hihatsf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Friday-Friay 4pm to 10pm\"",
+                    "source_url": "https://hihatsf.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "16:00-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"pizza\"]",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No upscale atmosphere description is given.",
+                    "source_url": "https://hihatsf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 92,
+                    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"vegetarian options\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No vegan options are explicitly stated.",
+                    "source_url": "https://www.sfpanchovilla.com/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No gluten-free options are explicitly stated.",
+                    "source_url": "https://www.sfpanchovilla.com/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 98,
+                    "evidence": "\"Hours: 10:00 AM - 10:00 PM Daily\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "10:00-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"price_level\": {\"value\": \"$\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No upscale atmosphere description is given.",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2059371794",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No seating or large-party information is given.",
+                    "source_url": "https://oldjerusalem.mobile-webview1.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 85,
+                    "evidence": "\"Falafel sandwich\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No vegan options are explicitly stated.",
+                    "source_url": "https://oldjerusalem.mobile-webview1.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No gluten-free options are explicitly stated.",
+                    "source_url": "https://oldjerusalem.mobile-webview1.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://oldjerusalem.mobile-webview1.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 98,
+                    "evidence": "\"Friday 11:00 am - 9:45 pm\"",
+                    "source_url": "http://oldjerusalem.mobile-webview1.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-21:45"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"middle_eastern\"]",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No upscale atmosphere description is given.",
+                    "source_url": "https://oldjerusalem.mobile-webview1.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4163759705",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No seating or large-party information is given.",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Vegetarian Burrito\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No vegan options are explicitly stated.",
+                    "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No gluten-free options are explicitly stated.",
+                    "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 98,
+                    "evidence": "\"Monday to Sunday 11:00 am - 9:30 pm\"",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-21:30"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"price_level\": {\"value\": \"$\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No upscale atmosphere description is given.",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-302448629",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"corporate event, family celebration, or special occasion\"",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 85,
+                    "evidence": "\"Tabouli\"",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No vegan options are explicitly stated.",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No gluten-free options are mentioned.",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "\"Mo-Sa 12:00-21:00; Su off\"",
+                    "source_url": "null",
+                    "day_closed": true,
+                    "hours_on_day": [
+                      "12:00-21:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No price level is given.",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"lebanese\"]",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No upscale atmosphere description is given.",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2131713351",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No seating or large-party information is given.",
+                    "source_url": "https://heirloom-sf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 85,
+                    "evidence": "\"roasted delicata squash\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No vegan options are explicitly stated.",
+                    "source_url": "https://heirloom-sf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No gluten-free options are explicitly stated.",
+                    "source_url": "https://heirloom-sf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://heirloom-sf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 98,
+                    "evidence": "\"Friday – Saturday: 5:45 – 10:00 PM\"",
+                    "source_url": "https://heirloom-sf.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "17:45-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"italian\"]",
+                    "source_url": "null",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No upscale atmosphere description is given.",
+                    "source_url": "https://heirloom-sf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Old Jerusalem",
+          "requirement": "cuisine",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "La Cumbre Taqueria SF",
+          "requirement": "diet_vegetarian",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "La Cumbre Taqueria SF",
+          "requirement": "diet_vegan",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "diet_vegan",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegan",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Hi Hat",
+          "requirement": "open",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Hi Hat",
+          "requirement": "diet_gluten_free",
+          "score": "90 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "requirement": "diet_vegetarian",
+          "score": "90 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Old Jerusalem",
+          "requirement": "diet_vegetarian",
+          "score": "85 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Mezze and Mooore",
+          "requirement": "diet_vegetarian",
+          "score": "85 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Heirloom Cafe",
+          "requirement": "diet_vegetarian",
+          "score": "85 -> 70 (KB level some_options)"
+        }
+      ],
+      "output": {
+        "Rosamunde Sausage Grill": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "diet_gluten_free": "match",
+          "diet_halal": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "mismatch"
+        },
+        "Taqueria La Cumbre": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "diet_gluten_free": "match",
+          "diet_halal": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Hi Hat": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "diet_gluten_free": "match",
+          "diet_halal": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Pancho Villa": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "diet_gluten_free": "unknown",
+          "diet_halal": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Old Jerusalem": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "diet_gluten_free": "unknown",
+          "diet_halal": "match",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "match"
+        },
+        "Taqueria El Buen Sabor": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "diet_gluten_free": "unknown",
+          "diet_halal": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Mezze and Mooore": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "diet_gluten_free": "unknown",
+          "diet_halal": "unknown",
+          "open": "mismatch",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Heirloom Cafe": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "diet_gluten_free": "unknown",
+          "diet_halal": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "The Bite": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "diet_gluten_free": "match",
+          "diet_halal": "match",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "mismatch"
+        },
+        "La Cumbre Taqueria SF": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "diet_gluten_free": "unknown",
+          "diet_halal": "unknown",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Gracias Madre": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "diet_gluten_free": "unknown",
+          "diet_halal": "unknown",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "unknown",
+          "style": "unknown"
+        },
+        "Flour + Water": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "diet_vegan": "unknown",
+          "diet_gluten_free": "unknown",
+          "diet_halal": "unknown",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "match"
+        }
+      },
+      "ms": 17189
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T20:36:55.545+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Old Jerusalem",
+          "The Bite",
+          "La Cumbre Taqueria SF",
+          "Gracias Madre",
+          "Flour + Water"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2401 Harrison St, San Francisco",
+          "results": [
+            "2401 HARRISON ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1022
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "515 Valencia St, The Mission, San Francisco, CA",
+          "results": [
+            "515 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1030
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission District, San Francisco, CA",
+          "results": [],
+          "ms": 1029
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2966 Mission Street, San Francisco, CA",
+          "results": [
+            "2966 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1038
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "996 Mission St, San Francisco",
+          "results": [
+            "996 MISSION ST, SAN FRANCISCO, CA, 94103"
+          ],
+          "ms": 1054
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Old Jerusalem",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "The Bite",
+          "located": "South of Market"
+        },
+        {
+          "restaurant": "La Cumbre Taqueria SF",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Flour + Water",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 13,
+        "dropped": [],
+        "located": {
+          "Old Jerusalem": "Mission",
+          "The Bite": "South of Market",
+          "La Cumbre Taqueria SF": "Mission",
+          "Gracias Madre": null,
+          "Flour + Water": "Mission"
+        }
+      },
+      "ms": 1062
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T20:36:56.610+00:00",
+      "input": {
+        "candidates": 13,
+        "hard_requirements": [
+          "budget",
+          "cuisine",
+          "diet_gluten_free",
+          "diet_halal",
+          "diet_vegan",
+          "diet_vegetarian",
+          "open",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Old Jerusalem",
+          "into": "Old Jerusalem"
+        },
+        {
+          "excluded": "Mezze and Mooore",
+          "reasons": [
+            "open: \"Mo-Sa 12:00-21:00; Su off\" (closed on Fridays)"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Hi Hat",
+          "Pancho Villa",
+          "Old Jerusalem",
+          "Taqueria El Buen Sabor",
+          "Heirloom Cafe",
+          "The Bite",
+          "La Cumbre Taqueria SF",
+          "Gracias Madre",
+          "Flour + Water"
+        ],
+        "excluded": [
+          "Mezze and Mooore"
+        ]
+      },
+      "ms": 1
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T20:36:56.612+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 11
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Taqueria La Cumbre",
+          "overall": 84,
+          "fit": 80,
+          "trust": 100,
+          "factors": {
+            "requirements": 72,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 74,
+          "fit": 67,
+          "trust": 100,
+          "factors": {
+            "requirements": 70,
+            "nearby": 60,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Pancho Villa",
+          "overall": 72,
+          "fit": 64,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Taqueria El Buen Sabor",
+          "overall": 68,
+          "fit": 59,
+          "trust": 100,
+          "factors": {
+            "requirements": 42,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Hi Hat",
+          "overall": 66,
+          "fit": 56,
+          "trust": 100,
+          "factors": {
+            "requirements": 57,
+            "nearby": 53,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Old Jerusalem",
+          "overall": 65,
+          "fit": 55,
+          "trust": 100,
+          "factors": {
+            "requirements": 56,
+            "nearby": 51,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Heirloom Cafe",
+          "overall": 62,
+          "fit": 51,
+          "trust": 100,
+          "factors": {
+            "requirements": 39,
+            "nearby": 81,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "La Cumbre Taqueria SF",
+          "overall": 22,
+          "fit": 48,
+          "trust": 0,
+          "factors": {
+            "requirements": 27,
+            "nearby": 100,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 9,
+          "name": "Flour + Water",
+          "overall": 20,
+          "fit": 43,
+          "trust": 0,
+          "factors": {
+            "requirements": 27,
+            "nearby": 84,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "The Bite",
+          "overall": 15,
+          "fit": 54,
+          "trust": 0,
+          "factors": {
+            "requirements": 60,
+            "nearby": 39,
+            "verified": 0
+          },
+          "penalties": [
+            "outside Mission (South of Market)",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 11,
+          "name": "Gracias Madre",
+          "overall": 5,
+          "fit": 14,
+          "trust": 0,
+          "factors": {
+            "requirements": 20,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": false,
+        "detail": "report problems: ['no report']"
+      },
+      "pipeline_complete": {
+        "pass": false,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[84, 74, 72, 68, 66, 65, 62, 22, 20, 15, 5]"
+      }
+    },
+    "passed": 7,
+    "total": 9,
+    "picks": 11,
+    "from_kb": 7,
+    "from_web": 4,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "web",
+      "web",
+      "web",
+      "web"
+    ],
+    "seconds": 29.2,
+    "model_calls": 3,
+    "tokens": 21397
+  }
+}

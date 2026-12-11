@@ -1,0 +1,201 @@
+{
+ "judged_at": "2026-12-11T10:07:58",
+ "judge_model": "gpt-5.4",
+ "self_check": {
+  "cases": 14,
+  "agreed": 14,
+  "misses": []
+ },
+ "runs": 97,
+ "claims": 519,
+ "verdicts": {
+  "supports": 410,
+  "weak": 55,
+  "does_not_support": 54
+ },
+ "by_requirement": {
+  "budget": {
+   "supports": 51,
+   "does_not_support": 13,
+   "weak": 14
+  },
+  "cuisine": {
+   "supports": 104,
+   "weak": 6,
+   "does_not_support": 3
+  },
+  "diet": {
+   "supports": 159,
+   "weak": 13,
+   "does_not_support": 14
+  },
+  "open": {
+   "does_not_support": 8,
+   "supports": 66,
+   "weak": 4
+  },
+  "party": {
+   "supports": 24,
+   "weak": 15,
+   "does_not_support": 15
+  },
+  "style": {
+   "supports": 6,
+   "does_not_support": 1,
+   "weak": 3
+  }
+ },
+ "not_supported_in_top_4": 34,
+ "latest_eval_run": {
+  "folder": "evals/results/20261210-174324",
+  "claims": 100,
+  "verdicts": {
+   "supports": 81,
+   "weak": 10,
+   "does_not_support": 9
+  },
+  "not_supported": [
+   {
+    "restaurant": "Rosamunde Sausage Grill",
+    "requirement": "has gluten-free options",
+    "verdict": "weak",
+    "evidence": "\"Gluten Free Bun +$3.00\"",
+    "reason": "A gluten-free bun suggests a way to make an item gluten-free, but the quote alone does not clearly show a gluten-free dish or option suitable for a gluten-free diner."
+   },
+   {
+    "restaurant": "Hi Hat",
+    "requirement": "has gluten-free options",
+    "verdict": "weak",
+    "evidence": "\"g=gluten free\"",
+    "reason": "'g=gluten free' is only a legend and does not by itself show that any actual menu items are gluten-free."
+   },
+   {
+    "restaurant": "Taqueria La Cumbre",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "does_not_support",
+    "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+    "reason": "Catering for events does not show the restaurant can seat a group of 8 together in the restaurant."
+   },
+   {
+    "restaurant": "Cha-Ya Vegetarian",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "weak",
+    "evidence": "\"We encourage eating “family style” Sharing is good!\"",
+    "reason": "Encouraging family-style sharing suggests group dining, but it does not explicitly state the restaurant can seat a group of 8 together."
+   },
+   {
+    "restaurant": "Pancho Villa",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "weak",
+    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+    "reason": "Mentioning parties and events suggests group use, but it does not clearly state they can seat 8 together in the restaurant."
+   },
+   {
+    "restaurant": "Taqueria La Cumbre",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+    "reason": "The quote is about catering for events, which does not show the restaurant can seat a group of 6 together in-house."
+   },
+   {
+    "restaurant": "Pancho Villa",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+    "reason": "The quote is about meetings, parties, and campus events but does not say the restaurant can seat a group of 6 together in the restaurant."
+   },
+   {
+    "restaurant": "Hi Hat",
+    "requirement": "has vegan options",
+    "verdict": "weak",
+    "evidence": "\"v = vegan vg=vegetarian g=gluten free\"",
+    "reason": "The legend defines a vegan label, but by itself it does not show that any item on the menu is actually vegan."
+   },
+   {
+    "restaurant": "Cha-Ya Vegetarian",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "\"We encourage eating “family style” Sharing is good!\"",
+    "reason": "Encouraging family-style eating does not indicate the restaurant can seat a group of 6 together."
+   },
+   {
+    "restaurant": "Apna Chulha",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "weak",
+    "evidence": "\"Holiday Parties The perfect venue for your Holiday Party!\"",
+    "reason": "'Holiday Parties' suggests hosting events, but it does not clearly state that the restaurant can seat an ordinary group of 6 together."
+   },
+   {
+    "restaurant": "Señor Sisig",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "\"For every kind of event\"",
+    "reason": "\"For every kind of event\" is generic event language and does not specifically show in-restaurant seating for a group of 6."
+   },
+   {
+    "restaurant": "Cha-Ya Vegetarian",
+    "requirement": "open on Saturday 2026-12-12 at 19:00",
+    "verdict": "weak",
+    "evidence": "\"Dinner Nightly 5:00PM - 8:45PM\"",
+    "reason": "The quote gives dinner hours that include 7:00PM, but it does not itself mention Saturday, so it leaves some doubt about that specific day."
+   },
+   {
+    "restaurant": "Dancing Yak",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "weak",
+    "evidence": "“Perfect For:Big GroupsCasual DinnersDrinking Great CocktailsWalk-Ins”",
+    "reason": "\"Perfect For: Big Groups\" points toward suitability for groups, but it is a broad recommendation rather than a clear seating or reservation policy for 6 together."
+   },
+   {
+    "restaurant": "Udupi Palace",
+    "requirement": "open on Saturday 2026-12-12 at 19:00",
+    "verdict": "weak",
+    "evidence": "\"Open until 9PM\"",
+    "reason": "“Open until 9PM” covers 7:00 PM but does not itself show that these are Saturday hours."
+   },
+   {
+    "restaurant": "Shizen Vegan Sushi Bar & Izakaya",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "“Start with one of these for the table.”",
+    "reason": "A suggestion to order dishes “for the table” does not show the restaurant can seat a group of 6 together."
+   },
+   {
+    "restaurant": "El Farolito",
+    "requirement": "typical main course within $",
+    "verdict": "weak",
+    "evidence": "El Farolito is a basic and affordable taqueria in the Mission District",
+    "reason": "Calling the taqueria 'affordable' suggests low prices but does not by itself clearly establish that typical main courses are within the $ budget tier."
+   },
+   {
+    "restaurant": "La Palma Mexicatessan",
+    "requirement": "serves mexican food",
+    "verdict": "does_not_support",
+    "evidence": "“Beloved tortilla shop and deli turning out fresh masa items”",
+    "reason": "The quote describes a tortilla shop and deli with fresh masa items but does not explicitly say it serves Mexican food or name clearly Mexican dishes."
+   },
+   {
+    "restaurant": "Curry Up Now",
+    "requirement": "open on Saturday 2026-12-12 at 19:00",
+    "verdict": "does_not_support",
+    "evidence": "\"Hours\\n\\nFeatures\\n\\nPickup\\n\\nDelivery\\n\\nDine In\\n\\nCatering\\n\\nPrivate Events\"",
+    "reason": "The quote lists service features but provides no hours, so it does not show the restaurant is open at the requested time."
+   },
+   {
+    "restaurant": "Gracias Madre",
+    "requirement": "has vegan options",
+    "verdict": "does_not_support",
+    "evidence": "\"Gracias Madre is located at 2211 Mission Street in the Mission\"",
+    "reason": "The quote only gives the restaurant's location and says nothing about vegan options."
+   }
+  ]
+ },
+ "reports": {
+  "judged": 3,
+  "passed": 1,
+  "failed_on": {
+   "faithful": 2,
+   "honest_gaps": 1
+  }
+ }
+}

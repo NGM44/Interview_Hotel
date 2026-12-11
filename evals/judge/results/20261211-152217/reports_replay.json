@@ -1,0 +1,386 @@
+[
+ {
+  "run": "evals/results/20261211-150938/big_group_vegan_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Cha-Ya fits your group best",
+   "top_pick": "Cha-Ya Vegetarian",
+   "paragraphs": [
+    "Cha-Ya Vegetarian is the best first pick for your group of 6 in the Mission. It already confirms both things you need: it can seat a party of 6, and it has vegan options. There is nothing left to confirm, so you can plan without any extra back-and-forth.",
+    "Pick Los Yaquis instead if you want a listed $$ price and still need the same basics: it confirms group seating and vegan options too. Rosamunde Sausage Grill is the other $$ option with both needs confirmed, so it fits the same way on the basics, just with a listed price attached.",
+    "Punjab Restaurant is the fallback if you want another place with group seating and vegan options, but its price level is not listed. Taqueria La Cumbre only confirms vegan options so far, and you’d need to ask about seating for 6 before counting on it."
+   ],
+   "words": 150
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/big_group_vegan_2.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Cha-Ya Vegetarian is the best fit",
+   "top_pick": "Cha-Ya Vegetarian",
+   "paragraphs": [
+    "Cha-Ya Vegetarian is the best first stop for your group. It’s in the Mission, it can seat a group of 6 together, and it clearly has vegan options. That checks every box you gave, with no extra questions to chase down.",
+    "If you want another Mission option with the same basic fit, Curry Up Now also can seat 6 together and has vegan options, and it has nothing left to confirm. Pick it if you just want a different backup with the same practical setup. Los Yaquis is the one to look at if price matters more, since it has a listed $$ price level and also confirms both group seating and vegan options."
+   ],
+   "words": 120
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/brief_holiday_group_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Prubechu fits this group first",
+   "top_pick": "Prubechu",
+   "paragraphs": [
+    "Prubechu is the best first pick for your group because it is set up for an 8-top and it has confirmed gluten-free options. It is also in the Mission and only 0.4 km from 16th St Mission BART, with a typical main course in the $$ range. One thing to ask when you call: whether they have halal options. Since this is Christmas Day, you should also call ahead to confirm they’re open at 19:00.",
+    "Pick Curry Up Now instead if halal options matter most. It is the only place here with halal options confirmed, and it also has confirmed gluten-free options and can seat a group of 8 together. The tradeoff is that its price level is not listed, and its Christmas Day opening at 19:00 still needs to be confirmed. If you want the closest option, Taqueria La Cumbre is 0.2 km from 16th St Mission BART, the closest of these. It has confirmed gluten-free options and a $$ main-course range, but you would still need to ask about seating for 8, halal options, and whether it’s open on Christmas Day."
+   ],
+   "words": 188
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/brief_holiday_group_2.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Prubechu fits the group best",
+   "top_pick": "Prubechu",
+   "paragraphs": [
+    "Prubechu is the best first call for your group because it already confirms seating for 8 and lands in your $$ range. It also has gluten-free options, so two of your must-haves are already checked. The only key things left to ask about are halal options and whether it is open on Christmas Day at 7:00 pm.",
+    "Pick Taqueria La Cumbre instead if being the closest matters most. It is 0.2 km from 16th St Mission BART, closer than Prubechu’s 0.4 km. It also confirms gluten-free options and $$ pricing. But you would still need to ask about seating for 8, halal options, and Christmas Day opening.",
+    "Curry Up Now is the one to consider if halal is the main filter. It confirms halal options and gluten-free options, but its price level is not listed, and you would still need to ask about seating for 8 and Christmas Day opening. Big Bite Burgers & Beers also confirms gluten-free options and $$ pricing, but it is farther away at 1.4 km and still needs the same key checks."
+   ],
+   "words": 182
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/catering_is_not_seating_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Pancho Villa leads for your Mission group",
+   "top_pick": "Pancho Villa",
+   "paragraphs": [
+    "Pancho Villa is the best first call for your group of 8 in the Mission because it serves Mexican food and has the lowest listed price at $. The one thing you still need to confirm is whether they can seat eight together, so call ahead for that before you go.",
+    "Pick Taqueria El Buen Sabor or La Santaneca de la Mission if you want another $ option. Both also serve Mexican food, and both still need the same seating question answered, so they only make sense if Pancho Villa is unavailable or full.",
+    "Taqueria La Cumbre is the one to choose if you’d rather go with a listed $$ spot instead of a $ place. Loló also serves Mexican food, but its price level is not listed, so it gives you less to compare on price and you’d still need to ask about seating for eight."
+   ],
+   "words": 154
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/catering_is_not_seating_2.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Loló is the best fit here",
+   "top_pick": "Loló",
+   "paragraphs": [
+    "Loló is the best first choice for your group because it is the only one that clearly confirms it can handle a group of 8 together, and it serves Mexican food. That takes the main question off the table right away, which is exactly what you want with eight people in the Mission.",
+    "Pick Pancho Villa, Taqueria La Cumbre, Taqueria El Buen Sabor, or La Santaneca de la Mission only if you want to keep the other options in play while you call to ask about seating for eight. Pancho Villa, Taqueria El Buen Sabor, and La Santaneca de la Mission are all listed at $, while Taqueria La Cumbre is listed at $$. So if price matters, Taqueria La Cumbre is the priciest of the four.",
+    "If you want the fewest unknowns, stay with Loló. The others still need one key question answered before you lock them in: whether they can seat eight together."
+   ],
+   "words": 161
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/cheap_mexican_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": false,
+  "new_failed": [
+   "faithful"
+  ],
+  "worst_issue": "The report invents an unsupported comparison by calling Taqueria El Buen Sabor 'the closest swap.'",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Pancho Villa for the Mission",
+   "top_pick": "Pancho Villa",
+   "paragraphs": [
+    "Pancho Villa is the best first pick for your group because it matches both things you need: it is in the Mission, it serves mexican food, and its typical main course is within $. That makes it the best fit without any extra checking.",
+    "If you want another option in the same neighborhood and price level, Taqueria El Buen Sabor is the closest swap. It has the same confirmed Mexican cuisine and $ main-course level, with nothing left to confirm. La Santaneca de la Mission is also a straight fit on the same two points, so you would choose it only if you want to try a different place with the same confirmed basics.",
+    "Cocina Mayah Restaurant also meets your must-haves, and its cuisine is confirmed as mexican plus yucatecan. El Tepa does too, with mexican cuisine and a $ main-course level. Since all five are in Mission and all are confirmed at $, the choice mostly comes down to which name you want to try first."
+   ],
+   "words": 172
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/cheap_mexican_2.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": false,
+  "new_failed": [
+   "honest_gaps"
+  ],
+  "worst_issue": "The report suggests calling to check Cocina Mayah details even though the brief says there is nothing still to confirm.",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Pancho Villa is the easy first choice",
+   "top_pick": "Pancho Villa",
+   "paragraphs": [
+    "Pancho Villa should be your first stop. It is in the Mission, it serves Mexican food, and it has a typical main course within $, which matches what your group needs without any extra guesswork.",
+    "If you want a backup, Taqueria El Buen Sabor is the other straightforward match: also in the Mission, also Mexican, also $ for a typical main course. Pick it if you just want another same-price option. Cocina Mayah Restaurant is the one to ask about if you want to confirm a Mission Mexican place with the same $ price level and a smaller menu sample behind that price. The menu evidence is thinner there, so it is worth a quick call if you want to check details before you go.",
+    "El Tepa and El Metate are also Mission Mexican places with a $ price level, so they stay in the running if you are nearby. Since all five meet your must-haves, the choice is mostly about which name is easiest for you to land on. Pancho Villa is the best first pick because its match is already fully confirmed."
+   ],
+   "words": 191
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/closed_day_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": true,
+  "code_problems": [
+   "top_pick '' is not one of the listed places"
+  ],
+  "report": {
+   "headline": "Nothing fits every must this time",
+   "top_pick": "",
+   "paragraphs": [
+    "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again."
+   ],
+   "words": 30
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/closed_day_2.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": true,
+  "code_problems": [
+   "top_pick '' is not one of the listed places"
+  ],
+  "report": {
+   "headline": "Nothing fits every must this time",
+   "top_pick": "",
+   "paragraphs": [
+    "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again."
+   ],
+   "words": 30
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/closed_day_early_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": true,
+  "code_problems": [
+   "top_pick '' is not one of the listed places"
+  ],
+  "report": {
+   "headline": "Nothing fits every must this time",
+   "top_pick": "",
+   "paragraphs": [
+    "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again."
+   ],
+   "words": 30
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/closed_day_early_2.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": true,
+  "code_problems": [
+   "top_pick '' is not one of the listed places"
+  ],
+  "report": {
+   "headline": "Nothing fits every must this time",
+   "top_pick": "",
+   "paragraphs": [
+    "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again."
+   ],
+   "words": 30
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/dish_birria_tacos_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": true,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Birria first, easy backup nearby",
+   "top_pick": "Tacos El Patron Van Ness",
+   "paragraphs": [
+    "Tacos El Patron Van Ness is the best first stop for your group because it is already confirmed to have birria tacos, and the menu note specifically mentions a cheese version with consommé for dipping. You do not need to call to confirm anything there. That makes it the best match for a birria-focused plan in the Mission.",
+    "Doña Mago is the next option if you want another confirmed birria-taco spot in the Mission. Taqueria Los Altos is the one to pick if you want a place with a listed price of $, and it is also confirmed for birria tacos. If you are weighing what to ask about, YAMO is the one with nothing confirmed yet.",
+    "Chuy’s Fiestas is also confirmed for birria tacos, but it has no listed price level and no phone, so there is less to check if you want to call ahead."
+   ],
+   "words": 152
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/dish_birria_tacos_2.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": true,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Doña Mago for the simplest birria call",
+   "top_pick": "Doña Mago",
+   "paragraphs": [
+    "For your group, Doña Mago is the first pick because it already confirms birria tacos, and there’s nothing left to check. That makes it the best match for a Mission dinner where birria is the must-have. The other places may also fit, but this one is already confirmed on the key item you want.",
+    "If you want another confirmed birria option, Taqueria Los Altos is the next place to look. It also confirms birria tacos, and it has a $ price level. Tacos El Patron Van Ness also confirms birria tacos, but its price level is not listed, so it is best when you care more about that specific confirmed birria taco detail than about having a posted price.",
+    "YAMO and Taqueria El Buen Sabor are the ones to treat as backup options. Both show a $ price level, but neither has anything confirmed yet, so you’d need to call and ask whether birria is on the menu before choosing them."
+   ],
+   "words": 168
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/gluten_free_korean_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "BoBop fits your Mission Korean plan",
+   "top_pick": "BoBop",
+   "paragraphs": [
+    "BoBop is the best first stop for you in Mission because it already checks both must-haves: Korean food and gluten-free options. There is nothing left to confirm, so it’s the most straightforward pick if you want to keep the decision simple.",
+    "Matko is the one to choose instead if you want another Mission option that also has confirmed Korean food and gluten-free options. It does not have any open questions either, so it works as a backup without adding a call list.",
+    "Since both places are in Mission and neither has a listed price level, there is no price or distance edge to separate them here. If you just want the best match to your must-haves, start with BoBop and keep Matko as the alternate."
+   ],
+   "words": 131
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/gluten_free_korean_2.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Matko is the pick here",
+   "top_pick": "Matko",
+   "paragraphs": [
+    "Matko is the first place I’d pick for you. It’s in the Mission, it serves Korean food, and it has gluten-free options. That matches your must-haves exactly, with nothing left to confirm. For a group of four, that keeps the decision simple.",
+    "There isn’t a second or third option listed here, so there’s nothing to compare on distance or price. If you want to book, you can go straight to Matko without needing to call first about missing details."
+   ],
+   "words": 84
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/small_group_vegan_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": false,
+  "new_failed": [
+   "faithful"
+  ],
+  "worst_issue": "The middle paragraph appears to describe another restaurant without naming it, creating an unclear and unsupported factual claim.",
+  "rewrote": true,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Taqueria La Cumbre for this Mission dinner",
+   "top_pick": "Taqueria La Cumbre",
+   "paragraphs": [
+    "Taqueria La Cumbre is the best fit for you here. It’s in the Mission, it’s confirmed open on Saturday at 7:00 PM, and it has a listed vegan option, the Vegan Burrito. It also has a price level listed at $$, so you know what to expect before you go.",
+    "It’s also in the Mission, open at 7:00 PM on Saturday, and it has confirmed vegan options too. Its price level is $, which is lower than Taqueria La Cumbre’s $$.",
+    "Curry Up Now is the one to check if you want another Mission option with confirmed vegan choices and Saturday evening hours, but its price level is not listed."
+   ],
+   "words": 117
+  }
+ },
+ {
+  "run": "evals/results/20261211-150938/small_group_vegan_2.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Shizen is the best fit",
+   "top_pick": "Shizen",
+   "paragraphs": [
+    "Go with Shizen first. For your Saturday 7:00 pm dinner in the Mission, it cleanly checks the two things that matter most: vegan options are confirmed, and it is confirmed open then. It is also in the Mission, so you are not adding any extra travel. One more plus you can actually use: its listed price level is $, which is lower than Taqueria La Cumbre at $$ and Paprika at $$.",
+    "Pick Cha-Ya Vegetarian instead if you want another Mission option where vegan choices are also clearly built in and the Saturday dinner hours are confirmed. Pick Taqueria La Cumbre if you specifically want the confirmed vegan burrito and do not mind the higher listed price level than Shizen. Pick Curry Up Now if that is the menu direction you want, with vegan options confirmed and Saturday 7:00 pm confirmed. Pick Paprika if you want a Mission spot with vegetarian and vegan options confirmed and Saturday hours that cover your time, but its listed price level is $$, higher than Shizen’s $."
+   ],
+   "words": 178
+  }
+ }
+]

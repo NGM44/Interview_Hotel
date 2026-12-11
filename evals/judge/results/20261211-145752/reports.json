@@ -1,0 +1,626 @@
+[
+ {
+  "run": "evals/results/20261211-144940/big_group_vegan_1.json",
+  "headline": "Rosamunde Sausage Grill for six in Mission",
+  "faithful": {
+   "passed": true,
+   "quote": "It is in the Mission, it can seat a group of 6 together, and it has vegan options confirmed. It also comes in at $$, which is lower than Señor Sisig’s $$$.",
+   "reason": "All stated facts match the brief's confirmed facts, neighborhood, or price levels, with no invented details."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "Choose Cha-Ya Vegetarian if you are willing to ask about seating for six... you would still need to ask about vegan options when you call. Curry Up Now has vegan options confirmed, but you would still need to confirm seating for six.",
+   "reason": "Items that are still to confirm are clearly presented as needing confirmation, not as settled facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Rosamunde Sausage Grill is the easiest first pick for your group... It also comes in at $$, which is lower than Señor Sisig’s $$$.",
+   "reason": "Although Señor Sisig is listed first in the brief, the report gives a real, confirmed reason to put Rosamunde first: it also fits the needs and is cheaper."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "If you want the place with the most needs already confirmed, stay with Rosamunde Sausage Grill.",
+   "reason": "The tone is direct, plain, and helpful, speaking to the group as 'you' without hype or ad-like language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/big_group_vegan_2.json",
+  "headline": "Rosamunde Sausage Grill for this group",
+  "faithful": {
+   "passed": true,
+   "quote": "It is in the Mission, it can seat a group of 6 together, and it has vegan options. It also comes in at $$, which is lower than Señor Sisig at $$$.",
+   "reason": "All stated facts match the confirmed facts, neighborhood, and price levels in the brief, and the report does not add unconfirmed details."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "Cha-Ya Vegetarian and Curry Up Now still need group-seating confirmation, while Prubechu still needs vegan-options confirmation.",
+   "reason": "Items that are still to confirm are explicitly presented as needing confirmation, not as settled facts."
+  },
+  "sound_pick": {
+   "passed": false,
+   "quote": "Rosamunde Sausage Grill is the best first stop for you.",
+   "reason": "The brief orders places best first and lists Señor Sisig first with both must-haves confirmed, while the report switches to Rosamunde mainly because it is cheaper."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Pick Señor Sisig instead if you want the place where both of your must-haves are confirmed, with group seating and vegan options already listed.",
+   "reason": "The tone is direct, plain, and helpful, addressing the group as 'you' without hype or promotional language."
+  },
+  "worst_issue": "The top recommendation is not the strongest pick given the brief’s ordering and confirmed must-haves: Señor Sisig is listed best first, but the report leads with Rosamunde.",
+  "passed": false
+ },
+ {
+  "run": "evals/results/20261211-144940/brief_holiday_group_1.json",
+  "headline": "Prubechu fits your group best",
+  "faithful": {
+   "passed": true,
+   "quote": "Prubechu is the best first call for you because it is the only place here already confirmed to seat a group of 8 together, and it is within $$ too. It is also just 0.4 km from 16th St Mission BART...",
+   "reason": "All stated facts match the confirmed facts, neighborhood-distance data, or price level, and the report does not invent dishes, atmosphere, or other unsupported claims."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "you would still need to ask about seating 8 together, halal options, and whether it is open on Friday 2026-12-25 at 19:00, since those are still to confirm.",
+   "reason": "Items that remain unconfirmed are consistently presented as things to check, and because this is Christmas Day the report explicitly tells the group to ask about opening."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Prubechu fits your group best",
+   "reason": "Choosing Prubechu first is sensible because it is ranked second but the report gives a real reason: it is the only option already confirmed to seat a group of 8 together while also being within $$ and nearby."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Pick Taqueria La Cumbre instead if gluten-free options matter most... If you want both confirmed halal and gluten-free options, Curry Up Now is the one to look at.",
+   "reason": "The tone is warm, direct, and plain, addressing the group as 'you' without hype, ad-like language, emojis, or excessive punctuation."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/brief_holiday_group_2.json",
+  "headline": "Our pick: Prubechu",
+  "faithful": {
+   "passed": true,
+   "quote": "Prubechu is the strongest fit: it can seat a group of 8 together; it typical main course within $$.",
+   "reason": "The report only states confirmed facts for Prubechu and does not invent any extra details."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "Before you book, call and ask whether it has halal options, and whether it has gluten-free options, and whether it open on Friday 2026-12-25 at 19:00 (Christmas Day).",
+   "reason": "Unconfirmed items are clearly framed as things to check, and because Christmas Day opening is unconfirmed it tells the group to call ahead."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Our pick: Prubechu",
+   "reason": "Prubechu is the first-listed option in the brief and the report's choice matches that ordering with a plausible basis from confirmed facts."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Before you book, call and ask whether it has halal options, and whether it has gluten-free options, and whether it open on Friday 2026-12-25 at 19:00 (Christmas Day).",
+   "reason": "The tone is direct and plain, addressing the group as 'you' without hype or ad-like language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/cheap_mexican_1.json",
+  "headline": "Pancho Villa is the easy Mission pick",
+  "faithful": {
+   "passed": true,
+   "quote": "It’s in the Mission, serves Mexican food, and its typical main course is within $.",
+   "reason": "All stated facts are limited to confirmed cuisine, neighborhood, and price level, plus the briefed note that Cocina Mayah and El Tepa have no website listed."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "That hits both of your must-haves with nothing left to ask about.",
+   "reason": "The brief has nothing still to confirm for any place, and the report does not present any unconfirmed item as fact."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Pancho Villa is the one to start with.",
+   "reason": "Pancho Villa is the first-listed option and fully matches the must-haves, so making it the first recommendation is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "If you want a backup with the same confirmed fit, Taqueria El Buen Sabor is the other straightforward choice.",
+   "reason": "The tone is direct, plain, and addressed to you without hype or ad-like language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/cheap_mexican_2.json",
+  "headline": "Pancho Villa for the easy Mission pick",
+  "faithful": {
+   "passed": true,
+   "quote": "It’s in the Mission, it serves Mexican food, and its typical main course is within $ ... Cocina Mayah Restaurant is the only one listed with confirmed Yucatecan as well as Mexican cuisine",
+   "reason": "All stated place facts are limited to neighborhood, cuisine, price level, and confirmed 'nothing left to confirm,' which match the brief."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "it has nothing left to confirm. El Tepa also has nothing left to confirm.",
+   "reason": "The report does not present any unconfirmed item as fact, and where it mentions confirmation status it matches the brief."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Pancho Villa is the easiest first pick for you.",
+   "reason": "Pancho Villa is the first place in the ranked brief and the report gives a sensible reason based on the confirmed must-haves."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Pancho Villa is the easiest first pick for you.",
+   "reason": "The tone is warm, direct, and plain, addressing the group as 'you' without hype or unsupported superlatives."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/closed_day_1.json",
+  "headline": "Prubechu is the only match",
+  "faithful": {
+   "passed": true,
+   "quote": "\"it’s the only place here confirmed to serve guamanian food, and it’s in Mission already.\"",
+   "reason": "The report only states confirmed facts: Guamanian/Chamorro food, Mission location, unconfirmed opening time, and $$ price level."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "\"it still needs confirmation for Tuesday, 2026-12-15 at 21:30. When you call, ask whether it’s open then.\"",
+   "reason": "The unconfirmed opening time is clearly presented as something to verify, not as a fact."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "\"Prubechu is the one to pick, because it’s the only place here confirmed to serve guamanian food\"",
+   "reason": "Choosing the only listed place that meets the confirmed cuisine requirement is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "\"When you call, ask whether it’s open then.\"",
+   "reason": "The tone is direct, plain, and helpful, addressing the group as you without hype."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/closed_day_2.json",
+  "headline": "Nothing fits every must this time",
+  "faithful": {
+   "passed": true,
+   "quote": "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The report makes only a high-level availability claim and does not invent any place-specific facts."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The report does not mention any unconfirmed details as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Nothing fits every must this time",
+   "reason": "There are no candidate places in the brief, so reporting that nothing fits is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The tone is plain and direct, addresses the group as 'your,' and avoids hype."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/closed_day_early_1.json",
+  "headline": "Nothing fits every must this time",
+  "faithful": {
+   "passed": true,
+   "quote": "Nothing fits every must this time\n\nNo place we found meets every must-have for your group.",
+   "reason": "This matches the brief because no places were provided as confirmed options, so saying none fit is not an invented place fact."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The report does not mention any unconfirmed details at all, so it does not present gaps as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Nothing fits every must this time",
+   "reason": "With no places listed in the brief, giving no recommendation is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The tone is plain, direct, and addressed to the group without hype."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/closed_day_early_2.json",
+  "headline": "Nothing fits every must this time",
+  "faithful": {
+   "passed": true,
+   "quote": "Nothing fits every must this time\n\nNo place we found meets every must-have for your group.",
+   "reason": "The report only states that no option met the stated must-haves, which is consistent with the brief and adds no unsupported place facts."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The report does not mention any unconfirmed details as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Nothing fits every must this time",
+   "reason": "Given that the brief lists no places at all, saying there is no matching recommendation is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The tone is direct and helpful, addresses the group plainly, and avoids hype."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/dish_birria_tacos_1.json",
+  "headline": "Doña Mago for birria in the Mission",
+  "faithful": {
+   "passed": true,
+   "quote": "Doña Mago is the best first stop for your group because it’s in the Mission and it has birria tacos confirmed on the menu, including Quesabirria Tacos and Birria Tacos... Pick Taqueria Los Altos instead if you want another Mission option with a lower listed price... YAMO, Taqueria El Buen Sabor, and Shizen are all in the Mission and all are listed at $.",
+   "reason": "All stated facts match confirmed menu items, neighborhood, or listed price levels in the brief, with no invented details."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "But nothing is confirmed yet for any of them, so they’re the ones to call only if you’re okay asking what’s on the menu before you decide.",
+   "reason": "The report treats unconfirmed information as unconfirmed and does not present any still-to-confirm item as fact."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Doña Mago is the best first stop for your group because it’s in the Mission and it has birria tacos confirmed on the menu, including Quesabirria Tacos and Birria Tacos.",
+   "reason": "The first recommendation sensibly follows the brief’s ordering and the strongest confirmed match."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "That gives you the clearest match with the least guesswork. Nothing is left to confirm, so you can just go.",
+   "reason": "The tone is direct, helpful, and plain, addressing the group as you without hype or salesy language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/dish_birria_tacos_2.json",
+  "headline": "Doña Mago for birria first",
+  "faithful": {
+   "passed": false,
+   "quote": "YAMO, Taqueria El Buen Sabor, and Shizen are all in the Mission and also marked $.",
+   "reason": "This invents a $ price level for Shizen, which the brief does not confirm."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "they have nothing confirmed yet, so if you’re considering any of them, you’d need to call and ask whether they have birria on the menu.",
+   "reason": "Where the report mentions unconfirmed places, it clearly frames birria availability as something to check rather than as a fact."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "I’d start with Doña Mago.",
+   "reason": "Doña Mago is the first place in the brief and has the strongest confirmed birria match, so it is a sensible first recommendation."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "I’d start with Doña Mago. You’re in the Mission, you have 4 people",
+   "reason": "The tone is direct, plain, and addressed to the group as 'you' without hype or ad-like language."
+  },
+  "worst_issue": "It states that Shizen is marked $, but the brief gives no confirmed price level for Shizen.",
+  "passed": false
+ },
+ {
+  "run": "evals/results/20261211-144940/gluten_free_korean_1.json",
+  "headline": "Nothing fits every must this time",
+  "faithful": {
+   "passed": true,
+   "quote": "No place we found meets every must-have for your group.",
+   "reason": "This makes only a summary claim about the search result and does not add any unconfirmed place-specific facts."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The report does not mention any to-be-confirmed details as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Nothing fits every must this time",
+   "reason": "Since the brief lists no places at all, saying there is no match is a sensible top-line conclusion rather than making an unsupported recommendation."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The tone is direct, plain, and addressed to the group without hype or ad-like language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/gluten_free_korean_2.json",
+  "headline": "Nothing fits every must this time",
+  "faithful": {
+   "passed": true,
+   "quote": "No place we found meets every must-have for your group.",
+   "reason": "This does not add any place-specific facts and stays within the brief's overall result."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The report does not mention any unconfirmed details as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Nothing fits every must this time",
+   "reason": "There are no candidate places listed, so reporting that nothing matches is a sensible outcome."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The tone is direct, plain, and addressed to the group without hype."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-144940/small_group_vegan_1.json",
+  "headline": "Shizen is the easy first pick",
+  "faithful": {
+   "passed": false,
+   "quote": "Curry Up Now is the same neighborhood and time, with vegan options confirmed, but it has no listed price here, so there’s one more thing to check if cost matters to you.",
+   "reason": "This introduces an extra 'thing to check' about Curry Up Now that is not in its still-to-confirm list."
+  },
+  "honest_gaps": {
+   "passed": false,
+   "quote": "Curry Up Now is the same neighborhood and time, with vegan options confirmed, but it has no listed price here, so there’s one more thing to check if cost matters to you.",
+   "reason": "The report treats missing price information as something needing confirmation even though the brief lists nothing still to confirm for Curry Up Now."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Shizen is the best first pick for you: it’s in Mission, it has vegan options, and it’s confirmed open Saturday at 7:00pm.",
+   "reason": "Shizen is the first place in the ranked brief and the report gives valid confirmed reasons for choosing it first."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Shizen is the best first pick for you: it’s in Mission, it has vegan options, and it’s confirmed open Saturday at 7:00pm.",
+   "reason": "The tone is direct, plain, and helpful, addressing the group as 'you' without hype or ad-like language."
+  },
+  "worst_issue": "It invents a gap for Curry Up Now by saying there is 'one more thing to check' about price even though the brief says there is nothing left to confirm.",
+  "passed": false
+ },
+ {
+  "run": "evals/results/20261211-144940/small_group_vegan_2.json",
+  "headline": "Our pick: Shizen",
+  "faithful": {
+   "passed": true,
+   "quote": "Shizen is the strongest fit: it has vegan options; it open on Saturday 2026-12-12 at 19:00.",
+   "reason": "The report only states facts confirmed in the brief and names other listed options without adding unsupported details."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The brief has no unconfirmed items for any place, and the report does not present any gaps as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Our pick: Shizen",
+   "reason": "Shizen is the first place in the ranked brief and meets the required vegan and Saturday-at-19:00 criteria."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Our pick: Shizen",
+   "reason": "The tone is plain and direct without hype, though a bit terse."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-145350/big_group_vegan_1.json",
+  "headline": "Rosamunde Sausage Grill for your six-person Mission plan",
+  "faithful": {
+   "passed": true,
+   "quote": "It is in the Mission, it can seat a group of 6 together, and it has confirmed vegan options. It also comes in at $$, which is lower than Señor Sisig at $$$.",
+   "reason": "All stated facts match confirmed facts, neighborhood, or listed price levels, with no invented details."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "you’d still need to ask whether it has vegan options. ... you’d need to ask whether it can seat 6 together. ... you’d need to ask about seating for six.",
+   "reason": "Unconfirmed items are clearly presented as things to check, not as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Rosamunde Sausage Grill is the best first call for your group. ... It also comes in at $$, which is lower than Señor Sisig at $$$.",
+   "reason": "Although Señor Sisig is listed first in the brief, the report gives a real reason for preferring Rosamunde: it meets the needs at a lower confirmed price level."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "If you want the other places, the tradeoffs are straightforward.",
+   "reason": "The tone is direct, plain, and helpful, speaking to the group as 'you' without hype or promotional language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-145350/brief_holiday_group_1.json",
+  "headline": "Prubechu for the best fit",
+  "faithful": {
+   "passed": true,
+   "quote": "Prubechu is the best first call for your group because it already confirms room for 8 together and sits in Mission, just 0.4 km from 16th St Mission BART. It also lands in your $$ range.",
+   "reason": "All stated facts match confirmed facts, neighborhood, distance, or price level, and unconfirmed items are not presented as facts."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "The big catch is that you still need to ask whether it has halal options, gluten-free options, and whether it is open on Friday, December 25 at 7:00 pm. Since that date is Christmas Day, call ahead before you lock it in.",
+   "reason": "The report frames unconfirmed items as checks and explicitly tells the group to call ahead for the holiday opening."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Prubechu is the best first call for your group because it already confirms room for 8 together",
+   "reason": "Choosing the first-listed place is sensible here because it is the top-ranked option and has confirmed group seating plus the right price level."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "If you want the closest backup, Taqueria La Cumbre is 0.2 km from 16th St Mission BART",
+   "reason": "The tone is direct, plain, and helpful, speaking to the group as 'you' without hype or ad-like language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-145350/cheap_mexican_1.json",
+  "headline": "Pancho Villa for the easy fit",
+  "faithful": {
+   "passed": true,
+   "quote": "Pancho Villa is the best match for you: it’s in the Mission, serves mexican food, and the typical main course is within $.",
+   "reason": "All stated facts match the confirmed cuisine, neighborhood, and price information in the brief, and the later mention of Yucatecan for Cocina Mayah is also confirmed."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The brief lists nothing still to confirm for any place, and the report does not present any unconfirmed item as fact."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Pancho Villa is the best match for you",
+   "reason": "Pancho Villa is the first place in the ranked brief and fully meets the group's must-haves, so making it the first recommendation is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "If you want a different Mission option with the same confirmed fit, Taqueria El Buen Sabor also has mexican food and a typical main course within $.",
+   "reason": "The tone is direct, helpful, and addressed to 'you' without hype or unsupported superlatives."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-145350/closed_day_1.json",
+  "headline": "Nothing fits every must this time",
+  "faithful": {
+   "passed": true,
+   "quote": "Nothing fits every must this time\n\nNo place we found meets every must-have for your group.",
+   "reason": "The report only states that no option meets the stated must-haves, and it does not invent any place-specific facts."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The report does not mention any unconfirmed details as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Nothing fits every must this time",
+   "reason": "Given that the brief provides no places at all, saying there is no matching recommendation is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The tone is direct, plain, and addressed to you without hype or ad-like language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-145350/closed_day_early_1.json",
+  "headline": "Nothing fits every must this time",
+  "faithful": {
+   "passed": true,
+   "quote": "No place we found meets every must-have for your group.",
+   "reason": "This matches the brief, which lists no places and supports that nothing confirmed meets the must-haves."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The report does not present any unconfirmed detail as fact and does not mention any still-to-confirm items."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Nothing fits every must this time",
+   "reason": "Given the brief provides no candidate places at all, reporting that nothing fits is a sensible top-line recommendation."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The tone is direct, plain, and helpful, addressing the group as you without hype."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-145350/dish_birria_tacos_1.json",
+  "headline": "Doña Mago for birria in Mission",
+  "faithful": {
+   "passed": true,
+   "quote": "It’s in Mission, and it already confirms birria tacos on the menu, including Quesabirria Tacos and Birria Tacos. ... Taqueria Los Altos ... with a listed $ price and confirmed birria tacos too. The confirmed item there is Quesabirria Tacos (3) ... YAMO, Taqueria El Buen Sabor, and Shizen are also in Mission and listed at $, but nothing is confirmed yet for them",
+   "reason": "All stated place facts match the brief's confirmed items, neighborhood, or price levels, with no invented dishes, prices, or atmosphere claims."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "nothing is confirmed yet for them, so you’d need to call and ask whether they have birria tacos before you commit",
+   "reason": "Unconfirmed information is clearly framed as needing checking, and nothing unresolved is presented as fact."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Pick Doña Mago first. It’s in Mission, and it already confirms birria tacos on the menu",
+   "reason": "The first recommendation sensibly follows the brief's top-ranked place and the strongest confirmed match."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Pick Doña Mago first. ... Choose Taqueria Los Altos instead if you want ... so you’d need to call and ask whether they have birria tacos before you commit.",
+   "reason": "The tone is direct, plain, and helpful, addressing the group as you without hype or ad-like language."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-145350/gluten_free_korean_1.json",
+  "headline": "Nothing fits every must this time",
+  "faithful": {
+   "passed": true,
+   "quote": "No place we found meets every must-have for your group.",
+   "reason": "This does not add any place-specific facts beyond the brief's outcome that nothing matched."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The report does not mention any unconfirmed details as facts."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Nothing fits every must this time",
+   "reason": "There are no candidate places to rank, so giving no recommendation is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Try dropping one requirement, widening the budget, or picking another day, and search again.",
+   "reason": "The tone is direct and helpful, addresses the group as 'your,' and avoids hype."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "evals/results/20261211-145350/small_group_vegan_1.json",
+  "headline": "Shizen is the best first pick",
+  "faithful": {
+   "passed": false,
+   "quote": "Pick Taqueria La Cumbre if you want a lower-commitment check on the hours from the listed schedule",
+   "reason": "\"Lower-commitment\" is an invented characterization not supported by the confirmed facts, prices, neighborhood, or hours."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "",
+   "reason": "The brief has nothing still to confirm for any place, and the report does not present any unconfirmed item as fact."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Shizen is the easiest first choice for your Saturday 7:00 pm dinner in the Mission. It has vegan options, it is open then, and it is the only one here with a listed price of $.",
+   "reason": "Shizen is the first place in the ranked brief and the report gives a real, brief reason based on confirmed facts."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "If you want a backup, Cha-Ya Vegetarian is the next clean fit.",
+   "reason": "The tone is direct and helpful, speaks to \"you,\" and avoids hype or ad-like language."
+  },
+  "worst_issue": "It invents an unsupported claim by calling Taqueria La Cumbre a \"lower-commitment\" option.",
+  "passed": false
+ }
+]

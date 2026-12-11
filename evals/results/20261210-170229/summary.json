@@ -1,0 +1,80 @@
+[
+  {
+    "case": "brief_holiday_group",
+    "run": 1,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Curry Up Now",
+      "Taqueria La Cumbre",
+      "Prubechu"
+    ],
+    "seconds": 31.4
+  },
+  {
+    "case": "big_group_vegan",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "Cha-Ya Vegetarian",
+      "Taqueria La Cumbre",
+      "Señor Sisig"
+    ],
+    "seconds": 19.2
+  },
+  {
+    "case": "small_group_vegan",
+    "run": 1,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [
+      "Taqueria La Cumbre",
+      "Curry Up Now",
+      "Shizen"
+    ],
+    "seconds": 22.4
+  },
+  {
+    "case": "gluten_free_korean",
+    "run": 1,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [
+      "SAN HO WON",
+      "BoBop",
+      "Kitava"
+    ],
+    "seconds": 20.2
+  },
+  {
+    "case": "cheap_mexican",
+    "run": 1,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [
+      "Pancho Villa",
+      "Taqueria El Buen Sabor",
+      "Loló"
+    ],
+    "seconds": 21.8
+  },
+  {
+    "case": "closed_day",
+    "run": 1,
+    "passed": 6,
+    "total": 7,
+    "failed": {
+      "Prubechu open is not match": "Prubechu.open=match (W-Sa 12p-3pm | 5pm-9:30p)"
+    },
+    "top3": [
+      "Prubechu"
+    ],
+    "seconds": 11.3
+  }
+]

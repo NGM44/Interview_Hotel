@@ -1,0 +1,30 @@
+[
+  {
+    "case": "dish_birria_tacos",
+    "run": 1,
+    "passed": 13,
+    "total": 14,
+    "failed": {
+      "picks_have_contact": "missing contact: ['Doña Mago', 'Taqueria Los Altos']"
+    },
+    "top3": [
+      "Tacos El Patron Van Ness",
+      "Doña Mago",
+      "Taqueria Los Altos"
+    ],
+    "seconds": 27.6
+  },
+  {
+    "case": "dish_not_invented",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "YAMO",
+      "Shizen",
+      "Pink Onion"
+    ],
+    "seconds": 20.6
+  }
+]

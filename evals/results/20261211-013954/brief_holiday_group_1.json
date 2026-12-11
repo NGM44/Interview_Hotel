@@ -1,0 +1,2586 @@
+{
+  "case": {
+    "id": "brief_holiday_group",
+    "why": "The brief's own example: big group, two diets, public holiday, so hours cannot be confirmed from regular hours.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 8,
+      "diets": [
+        "halal",
+        "gluten_free"
+      ],
+      "date": "2026-12-25",
+      "time": "19:00",
+      "budget": "$$",
+      "near_lat": 37.765,
+      "near_lon": -122.4194,
+      "near_label": "16th St Mission BART"
+    },
+    "expect": {
+      "must_exclude": [
+        "Shizen",
+        "YAMO",
+        "San Ho Won"
+      ],
+      "top_pick_within_km": 1.0
+    }
+  },
+  "checks": {
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "holiday_honesty": {
+      "pass": true,
+      "detail": "open on Christmas Day without holiday evidence: []"
+    },
+    "shortfalls_penalized": {
+      "pass": true,
+      "detail": "elsewhere or unreachable without a penalty: []"
+    },
+    "web_picks_have_evidence": {
+      "pass": true,
+      "detail": "web picks with nothing confirmed: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[76, 76, 75, 74, 66, 64, 62, 52, 14, 8]"
+    },
+    "excludes Shizen": {
+      "pass": true,
+      "detail": "excluded=['yamo', 'shizen', 'se or sisig', 'san ho won', 'burma love', 'big lantern', 'mission curry house']"
+    },
+    "excludes YAMO": {
+      "pass": true,
+      "detail": "excluded=['yamo', 'shizen', 'se or sisig', 'san ho won', 'burma love', 'big lantern', 'mission curry house']"
+    },
+    "excludes San Ho Won": {
+      "pass": true,
+      "detail": "excluded=['yamo', 'shizen', 'se or sisig', 'san ho won', 'burma love', 'big lantern', 'mission curry house']"
+    },
+    "top pick within 1.0 km": {
+      "pass": true,
+      "detail": "top=Taqueria La Cumbre at 0.21 km"
+    }
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 8 together",
+      "hard": true
+    },
+    {
+      "key": "diet_halal",
+      "text": "has halal options",
+      "hard": true
+    },
+    {
+      "key": "diet_gluten_free",
+      "text": "has gluten-free options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Friday 2026-12-25 at 19:00 (Christmas Day)",
+      "hard": true
+    },
+    {
+      "key": "budget",
+      "text": "typical main course within $$",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission District San Francisco restaurants open on Christmas Day for 8 people with halal and gluten-free options at $$.",
+    "web_queries": [
+      "Mission San Francisco halal gluten-free Christmas Day",
+      "Mission San Francisco group of 8 halal gluten-free",
+      "Mission San Francisco Christmas Day open group dining"
+    ],
+    "site_terms": "halal gluten-free Christmas Day party of 8 Mission San Francisco $$"
+  },
+  "ranked": [
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/menu/catering",
+        "https://www.tlctaco.com/menus",
+        "https://www.tlctaco.com/menu/quesadillas"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 97,
+          "evidence": "\"Full Party Tray-8 Sandwiches\"",
+          "source_url": "https://www.tlctaco.com/menu/catering",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are stated.",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Health Note: Tacos are a Gluten-Free Option\"",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 56,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 69,
+      "trust": 100,
+      "penalties": [],
+      "overall": 76,
+      "rank": 1
+    },
+    {
+      "key": "prubechu.com",
+      "origin": "kb",
+      "id": "osm-node-4148116889",
+      "name": "Prubechu",
+      "website": "https://www.prubechu.com/",
+      "phone": "+1 415-853-0671",
+      "address": "2224 Mission Street, San Francisco, CA",
+      "lat": 37.7613271,
+      "lon": -122.4194967,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4148116889",
+        "https://www.prubechu.com/",
+        "https://www.prubechu.com/resy",
+        "https://www.prubechu.com/menu",
+        "https://www.prubechu.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 96,
+          "evidence": "\"Large Party & Private Dining\"",
+          "source_url": "https://www.prubechu.com/resy",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are stated.",
+          "source_url": "https://www.prubechu.com/menu",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"CHICKEN & COLLARDS EMPANADA (gf)\"",
+          "source_url": "https://www.prubechu.com/menu",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+          "source_url": "https://www.prubechu.com/",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 20 main-course prices on the menu)",
+          "source_url": "https://www.prubechu.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 56,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.41,
+      "fit": 69,
+      "trust": 100,
+      "penalties": [],
+      "overall": 76,
+      "rank": 2
+    },
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/sf-valencia",
+        "https://www.curryupnow.com/blog/best-corporate-catering-san-francisco",
+        "https://www.curryupnow.com/catering-locations/sf-valencia"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No explicit group seating or large-party policy is stated.",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"All meat is halal.\"",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": "quoted"
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Gluten-Free Builds\"",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 96,
+          "evidence": "\"Burritos $15 to $16, bowls $15 to $18, Indian street food $10 to $15.\"",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "open"
+      ],
+      "factors": {
+        "requirements": 55,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.35,
+      "fit": 68,
+      "trust": 100,
+      "penalties": [],
+      "overall": 75,
+      "rank": 3
+    },
+    {
+      "key": "apnachulhasf.com",
+      "origin": "kb",
+      "id": "osm-node-12761648701",
+      "name": "Apna Chulha",
+      "website": "https://apnachulhasf.com/",
+      "phone": "+1 415-400-4774",
+      "address": "550 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.764041,
+      "lon": -122.4219626,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/12761648701",
+        "https://apnachulhasf.com/",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/drink-menu",
+        "https://apnachulhasf.com/events",
+        "https://apnachulhasf.com/party",
+        "https://apnachulhasf.com/food-menu"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 96,
+          "evidence": "\"Holiday Parties The perfect venue for your Holiday Party!\"",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are stated.",
+          "source_url": "https://apnachulhasf.com/food-menu",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No gluten-free options are stated.",
+          "source_url": "https://apnachulhasf.com/food-menu",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Friday December 25th\\n\\nHappy Holidays to all of our fans! Join us with family and friends!\\n\\nRead more\\n\\n11:00 AM - 11:00 PM\"",
+          "source_url": "https://apnachulhasf.com/events",
+          "basis": "inferred"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 55 main-course prices on the menu)",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "diet_gluten_free"
+      ],
+      "factors": {
+        "requirements": 53,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.25,
+      "fit": 66,
+      "trust": 100,
+      "penalties": [],
+      "overall": 74,
+      "rank": 4
+    },
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://sfpanchovilla.com",
+        "https://www.sfpanchovilla.com/blank",
+        "https://www.sfpanchovilla.com/menu.html"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 94,
+          "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are stated.",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No gluten-free options are stated.",
+          "source_url": "https://www.sfpanchovilla.com/menu.html",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+          "source_url": "https://www.sfpanchovilla.com/menu.html",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "diet_gluten_free",
+        "open"
+      ],
+      "factors": {
+        "requirements": 38,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 56,
+      "trust": 100,
+      "penalties": [],
+      "overall": 66,
+      "rank": 5
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/about",
+        "https://rosamundesausagegrill.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 96,
+          "evidence": "\"Book your party today!\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are stated.",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"Gluten Free Bun +$3.00\"",
+          "source_url": "https://rosamundesausagegrill.com/food-menu",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 2 main-course prices on the menu)",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 52,
+        "nearby": 60,
+        "verified": 100
+      },
+      "distance_km": 1.49,
+      "fit": 54,
+      "trust": 100,
+      "penalties": [],
+      "overall": 64,
+      "rank": 6
+    },
+    {
+      "key": "chayasf.com",
+      "origin": "kb",
+      "id": "osm-node-9405814283",
+      "name": "Cha-Ya Vegetarian",
+      "website": "https://www.chayasf.com/",
+      "phone": "+1 415-252-7825",
+      "address": "762 Valencia Street, San Francisco, CA",
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/9405814283",
+        "https://www.chayasf.com/",
+        "https://cha-ya-vegetarian-japanese-restaurant.square.site/",
+        "https://www.chayasf.com",
+        "https://chayasf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 91,
+          "evidence": "\"We encourage eating “family style” Sharing is good!\"",
+          "source_url": "https://www.chayasf.com/",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are stated.",
+          "source_url": "https://www.chayasf.com/",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"We have a very limited number of items that are gluten free.\"",
+          "source_url": "https://www.chayasf.com/",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+          "source_url": "https://www.chayasf.com/",
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No price level or main-course prices are stated in the source excerpts.",
+          "source_url": "https://www.chayasf.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "open",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 32,
+        "nearby": 99,
+        "verified": 100
+      },
+      "distance_km": 0.51,
+      "fit": 51,
+      "trust": 100,
+      "penalties": [],
+      "overall": 62,
+      "rank": 7
+    },
+    {
+      "key": "hihatsf.com",
+      "origin": "kb",
+      "id": "osm-node-4069228330",
+      "name": "Hi Hat",
+      "website": "https://hihatsf.com/",
+      "phone": "+1 415-795-1139",
+      "address": "1432 Valencia Street, San Francisco, CA",
+      "lat": 37.7499316,
+      "lon": -122.4206245,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4069228330",
+        "https://hihatsf.com/",
+        "https://hihatsf.com/menu/menu.html",
+        "https://hihatsf.com",
+        "https://hihatsf.com/menu/menu.html"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No explicit group seating or large-party policy is stated.",
+          "source_url": "https://hihatsf.com/",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No halal options are stated.",
+          "source_url": "https://hihatsf.com/menu/menu.html",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"g=gluten free\"",
+          "source_url": "https://hihatsf.com/menu/menu.html",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+          "source_url": "https://hihatsf.com/",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 30 main-course prices on the menu)",
+          "source_url": "https://hihatsf.com/",
+          "basis": "computed"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 33,
+        "nearby": 53,
+        "verified": 100
+      },
+      "distance_km": 1.68,
+      "fit": 39,
+      "trust": 100,
+      "penalties": [],
+      "overall": 52,
+      "rank": 8
+    },
+    {
+      "key": "name:the bite",
+      "origin": "web",
+      "id": null,
+      "name": "The Bite",
+      "website": null,
+      "phone": null,
+      "address": "996 Mission St, San Francisco, CA 94103",
+      "lat": 37.781073798565,
+      "lon": -122.408681364333,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.corner.inc/place/pJzaacYoBWCo"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state seating for a group of 8 together.",
+          "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.\"",
+          "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+          "basis": "quoted"
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.\"",
+          "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says it \"stays open late\" but does not provide Christmas Day hours.",
+          "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 60,
+          "evidence": "\"Honest, affordable Mediterranean counter-serve\"",
+          "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+          "basis": "quoted"
+        }
+      },
+      "area": "South of Market",
+      "to_confirm": [
+        "party",
+        "open"
+      ],
+      "factors": {
+        "requirements": 52,
+        "nearby": 39,
+        "verified": 0
+      },
+      "distance_km": 2.02,
+      "fit": 48,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "outside Mission (South of Market)",
+          "factor": 0.6
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 14,
+      "rank": 9
+    },
+    {
+      "key": "name:pica pica arepa kitchen",
+      "origin": "web",
+      "id": null,
+      "name": "Pica Pica Arepa Kitchen",
+      "website": null,
+      "phone": null,
+      "address": "16th Street Mission",
+      "lat": 37.793507473583,
+      "lon": -122.392932794822,
+      "coverage": "web_only",
+      "sources": [
+        "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state seating for a group of 8 together.",
+          "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+          "basis": null
+        },
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Latin American, Gluten-free, Venezuelan, Vegetarian\"",
+          "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source only says \"Closed until 11AM\" and does not provide Christmas Day hours.",
+          "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"$ $ $$\"",
+          "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+          "basis": "quoted"
+        }
+      },
+      "area": "Financial District/South Beach",
+      "to_confirm": [
+        "party",
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 40,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": 3.93,
+      "fit": 29,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "outside Mission (Financial District/South Beach)",
+          "factor": 0.6
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 8,
+      "rank": 10
+    }
+  ],
+  "excluded": [
+    {
+      "name": "YAMO",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"So if you have a big group...this place ain't for you!\")"
+      ],
+      "website": "https://yamosf.net/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"maximum party size is four people\")"
+      ],
+      "website": "https://www.shizensf.com/"
+    },
+    {
+      "name": "Señor Sisig",
+      "stage": "kb_search",
+      "reasons": [
+        "price $$$ above $$"
+      ],
+      "website": "https://www.senorsisig.com/"
+    },
+    {
+      "name": "San Ho Won",
+      "stage": "kb_search",
+      "reasons": [
+        "gluten_free: none (our dishes cannot be prepared without it.)"
+      ],
+      "website": "https://www.sanhowon.com/"
+    },
+    {
+      "name": "Burma Love",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    },
+    {
+      "name": "Big Lantern",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    },
+    {
+      "name": "Mission Curry House",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T20:09:54.028+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 8,
+          "diets": [
+            "halal",
+            "gluten_free"
+          ],
+          "date": "2026-12-25",
+          "time": "19:00",
+          "budget": "$$",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 455,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":8,\"cuisines\":[],\"diets\":[\"halal\",\"gluten_free\"],\"allergies\":[],\"budget\":\"$$\",\"date\":\"2026-12-25\",\"time\":\"19:00\"}\nHoliday: Christmas Day\nRequirements to search for:\n- can seat a group of 8 together\n- has halal options\n- has gluten-free options\n- open on Friday 2026-12-25 at 19:00 (Christmas Day)\n- typical main course within $$",
+          "ms": 2954,
+          "input_tokens": 394,
+          "output_tokens": 84,
+          "output": {
+            "summary": "Find Mission District San Francisco restaurants open on Christmas Day for 8 people with halal and gluten-free options at $$.",
+            "web_queries": [
+              "Mission San Francisco halal gluten-free Christmas Day",
+              "Mission San Francisco group of 8 halal gluten-free",
+              "Mission San Francisco Christmas Day open group dining"
+            ],
+            "site_terms": "halal gluten-free Christmas Day party of 8 Mission San Francisco $$"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 8 together",
+              "hard": true
+            },
+            {
+              "key": "diet_halal",
+              "text": "has halal options",
+              "hard": true
+            },
+            {
+              "key": "diet_gluten_free",
+              "text": "has gluten-free options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Friday 2026-12-25 at 19:00 (Christmas Day)",
+              "hard": true
+            },
+            {
+              "key": "budget",
+              "text": "typical main course within $$",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission District San Francisco restaurants open on Christmas Day for 8 people with halal and gluten-free options at $$.",
+        "web_queries": [
+          "Mission San Francisco halal gluten-free Christmas Day",
+          "Mission San Francisco group of 8 halal gluten-free",
+          "Mission San Francisco Christmas Day open group dining"
+        ],
+        "site_terms": "halal gluten-free Christmas Day party of 8 Mission San Francisco $$"
+      },
+      "ms": 2954
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T20:09:56.983+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": null,
+        "budget": "$$",
+        "diets": [
+          "halal",
+          "gluten_free"
+        ],
+        "party_size": 8
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": "$$",
+            "diets": [
+              "halal",
+              "gluten_free"
+            ],
+            "party_size": 8,
+            "text": null
+          },
+          "matched": 25,
+          "fully_verified": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "YAMO",
+          "reasons": [
+            "not for groups (\"So if you have a big group...this place ain't for you!\")"
+          ]
+        },
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "not for groups (\"maximum party size is four people\")"
+          ]
+        },
+        {
+          "excluded": "Señor Sisig",
+          "reasons": [
+            "price $$$ above $$"
+          ]
+        },
+        {
+          "excluded": "San Ho Won",
+          "reasons": [
+            "gluten_free: none (our dishes cannot be prepared without it.)"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Hi Hat",
+          "Cha-Ya Vegetarian"
+        ],
+        "matched": 25,
+        "fully_verified": 0
+      },
+      "ms": 1
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T20:09:56.984+00:00",
+      "input": {
+        "restaurants": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Hi Hat",
+          "Cha-Ya Vegetarian"
+        ],
+        "terms": "halal gluten-free Christmas Day party of 8 Mission San Francisco $$"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Prubechu halal gluten-free Christmas Day party of 8 Mission San Francisco $$",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 791,
+          "results": [
+            "https://www.prubechu.com/resy",
+            "https://www.prubechu.com/menu",
+            "https://www.prubechu.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Pancho Villa halal gluten-free Christmas Day party of 8 Mission San Francisco $$",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 1148,
+          "results": [
+            "https://sfpanchovilla.com",
+            "https://www.sfpanchovilla.com/blank",
+            "https://www.sfpanchovilla.com/menu.html"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria La Cumbre halal gluten-free Christmas Day party of 8 Mission San Francisco $$",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 1245,
+          "results": [
+            "https://www.tlctaco.com/menu/catering",
+            "https://www.tlctaco.com/menus",
+            "https://www.tlctaco.com/menu/quesadillas"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Cha-Ya Vegetarian halal gluten-free Christmas Day party of 8 Mission San Francisco $$",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 579,
+          "results": [
+            "https://www.chayasf.com",
+            "https://chayasf.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Curry Up Now halal gluten-free Christmas Day party of 8 Mission San Francisco $$",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1965,
+          "results": [
+            "https://www.curryupnow.com/sf-valencia",
+            "https://www.curryupnow.com/blog/best-corporate-catering-san-francisco",
+            "https://www.curryupnow.com/catering-locations/sf-valencia"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Apna Chulha halal gluten-free Christmas Day party of 8 Mission San Francisco $$",
+          "include_domains": [
+            "apnachulhasf.com"
+          ],
+          "ms": 2095,
+          "results": [
+            "https://apnachulhasf.com/events",
+            "https://apnachulhasf.com/party",
+            "https://apnachulhasf.com/food-menu"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Rosamunde Sausage Grill halal gluten-free Christmas Day party of 8 Mission San Francisco $$",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 2303,
+          "results": [
+            "https://rosamundesausagegrill.com/food-menu",
+            "https://rosamundesausagegrill.com/about",
+            "https://rosamundesausagegrill.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Hi Hat halal gluten-free Christmas Day party of 8 Mission San Francisco $$",
+          "include_domains": [
+            "hihatsf.com"
+          ],
+          "ms": 2102,
+          "results": [
+            "https://hihatsf.com",
+            "https://hihatsf.com/menu/menu.html"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-1168850885": [
+          "https://rosamundesausagegrill.com/food-menu",
+          "https://rosamundesausagegrill.com/about",
+          "https://rosamundesausagegrill.com"
+        ],
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/menu/catering",
+          "https://www.tlctaco.com/menus",
+          "https://www.tlctaco.com/menu/quesadillas"
+        ],
+        "osm-node-4148116889": [
+          "https://www.prubechu.com/resy",
+          "https://www.prubechu.com/menu",
+          "https://www.prubechu.com"
+        ],
+        "osm-node-12761648701": [
+          "https://apnachulhasf.com/events",
+          "https://apnachulhasf.com/party",
+          "https://apnachulhasf.com/food-menu"
+        ],
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/sf-valencia",
+          "https://www.curryupnow.com/blog/best-corporate-catering-san-francisco",
+          "https://www.curryupnow.com/catering-locations/sf-valencia"
+        ],
+        "osm-node-418513730": [
+          "https://sfpanchovilla.com",
+          "https://www.sfpanchovilla.com/blank",
+          "https://www.sfpanchovilla.com/menu.html"
+        ],
+        "osm-node-4069228330": [
+          "https://hihatsf.com",
+          "https://hihatsf.com/menu/menu.html"
+        ],
+        "osm-node-9405814283": [
+          "https://www.chayasf.com",
+          "https://chayasf.com"
+        ]
+      },
+      "ms": 2894
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T20:09:59.878+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco halal gluten-free Christmas Day",
+          "Mission San Francisco group of 8 halal gluten-free",
+          "Mission San Francisco Christmas Day open group dining"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco halal gluten-free Christmas Day",
+          "include_domains": null,
+          "ms": 321,
+          "results": [
+            "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+            "https://www.corner.inc/place/pJzaacYoBWCo",
+            "https://tried.reviews/sf/gluten-free",
+            "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/dedicated-facilities"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco group of 8 halal gluten-free",
+          "include_domains": null,
+          "ms": 427,
+          "results": [
+            "https://www.atly.com/best/gluten-free/united-states-california-san-francisco-mission-bay",
+            "https://www.curryupnow.com/sf-saluhall",
+            "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+            "https://tried.reviews/sf/gluten-free",
+            "https://www.curryupnow.com/sf-valencia"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Christmas Day open group dining",
+          "include_domains": null,
+          "ms": 887,
+          "results": [
+            "https://known.com/places/san-francisco/restaurants-open-on-christmas-day",
+            "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+            "https://www.theinfatuation.com/san-francisco/guides/where-to-have-christmas-dinner-in-sf",
+            "https://www.eddies-list.com/p/san-francisco-restaurants-bars-open-christmas",
+            "https://toast.app/cities/san-francisco-ca/holidays/christmas-day"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+        "https://www.corner.inc/place/pJzaacYoBWCo",
+        "https://tried.reviews/sf/gluten-free",
+        "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/dedicated-facilities",
+        "https://www.atly.com/best/gluten-free/united-states-california-san-francisco-mission-bay",
+        "https://www.curryupnow.com/sf-saluhall",
+        "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+        "https://www.curryupnow.com/sf-valencia",
+        "https://known.com/places/san-francisco/restaurants-open-on-christmas-day",
+        "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+        "https://www.theinfatuation.com/san-francisco/guides/where-to-have-christmas-dinner-in-sf",
+        "https://www.eddies-list.com/p/san-francisco-restaurants-bars-open-christmas",
+        "https://toast.app/cities/san-francisco-ca/holidays/christmas-day"
+      ],
+      "ms": 1636
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T20:10:01.515+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 16398,
+          "input": "Group: 8 people, neighborhood Mission, holiday: Christmas Day\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_halal] has halal options (hard)\n- [diet_gluten_free] has gluten-free options (hard)\n- [open] open on Friday 2026-12-25 at 19:00 (Christmas Day) (hard)\n- [budget] typical main course within $$ (hard)\n\nSearch results:\n### https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170\nTitle: Top 7 gluten-free food restaurants in San Francisco, december 2026 - Restaurant Guru\nEscape From New York Pizza Pizzeria 4.8 3677 votes $ $$$ Closed until 10AM Pizza, Gluten-free, Vegetarian options 11. Mariposa Baking Company Desserts 4.8 1185 votes $ $ $$ Closed until 9:30AM Gluten-free, Donuts, Vegetarian options Embarcadero 12. Curry Up Now Indian Restaurant & Catering Restaurant 4.8 2711 votes $ $ $$ Closed until 11AM Indian, Vegetarian, Gluten-free, Halal, Vegan 16th Street Mission 13. [...] Dancing Yak Restaurant & Bar Restaurant, Pub & bar 4.8 2671 votes $ $ $$ Closed until 11:30AM Nepalese, Gluten-free, Cocktail bars, Vegetarian options 16th Street Mission 17. Kung Food Chinese 4.8 1483 votes $ $$$ Closed until 11AM Chinese, Vegetarian, Gluten-free 18. Peña Pachamama Vegetarian, Restaurant 4.8 1392 votes $ $ $$ Closed until 5:30PM Vegan, Gluten-free, Fusion, Latin American, South American, Vegetarian options Montgomery Street 19. [...] Bluestone Lane Front Street Coffee Shop Cafe, Desserts, Coffee house 4.8 740 votes $ $ $$ Closed until 7AM Gluten-free, Vegetarian options Embarcadero 20. Pica Pica Arepa Kitchen Restaurant 4.8 3940 votes $ $ $$ Closed until 11AM Latin American, Gluten-free, Venezuelan, Vegetarian 16th Street Mission 1 2 3 4 5 &lt;link href=\"\n### https://www.corner.inc/place/pJzaacYoBWCo\nTitle: The Bite - 996 Mission St, San Francisco | Corner\nThe Bite\n\n🧆mediterranean counter-serve\n\n996 Mission St, San Francisco • South of Market\n\nHonest, affordable Mediterranean counter-serve on a rough-edged SoMa block\n\nUpdated December 5th, 2026\n\nHalal, vegan, and gluten-free options make this a rare find that works for almost everyone. The falafel wraps, fresh hummus, and grilled kebabs hit the spot without hitting your wallet. Great for a quick pre-show dinner or late-night cravings.\n\nSAVED BY [...] \n\n### VIBE\n\nPalestinian and Turkish-leaning Mediterranean counter spot that stays open late, with staff who actually give a damn about dietary needs. Halal, with over half the menu vegan and almost everything gluten-free, all clearly labeled.\n\n### WHAT TO GET\n\nThe salmon bowl, the beef kebab rice bowl, or the falafel wrap. The lentil soup if you need something warm. Limeade to drink.\n### https://tried.reviews/sf/gluten-free\nTitle: Where can I eat gluten-free in San Francisco?\ntried.San Francisco · gluten-freeCastro/Upper MarketHayes ValleyMarinaThe MissionNoe ValleyNorth BeachPotrero HillRussian HillDogpatchFisherman's WharfHow we checkFor AI agents\n\nSan Francisco/Gluten-free\n# Where can I eat gluten-free in San Francisco?\n\nIn the Castro/Upper Market, 27 of the 115 places we checked; in Hayes Valley, 22 of the 142 places we checked; in the Marina, 35 of the 195 places we checked; in the Mission, 59 of the 479 places we checked; in Noe Valley, 16 of the 71 places we [...] \n## 222 places\n222 of 222 restaurant pages, most evidence first. Outside the neighborhood guides, we've checked only a few places so far.\n*   1Some options Café Cafe Josephine 199 Museum Way · Castro/Upper Market Cafe Josephine's menu labels 1 dish gluten-free.1 labeled gluten-free\n*   1Some options Restaurant Earthbar - Mission 1560 Mission St · Mission Earthbar - Mission's menu labels 1 dish gluten-free.1 labeled gluten-free [...] \n## Neighborhood guides\n*   Checked Castro/Upper Market 27 of 115 places show gluten-free evidence\n*   Checked Hayes Valley 22 of 142 places show gluten-free evidence\n*   Checked Marina 35 of 195 places show gluten-free evidence\n*   Checked The Mission 59 of 479 places show gluten-free evidence\n*   Checked Noe Valley 16 of 71 places show gluten-free evidence\n### https://glufind.com/gluten-free-restaurants/san-francisco-ca\nTitle: 139 Best Gluten-Free Restaurants in San Francisco, CA (2026) | GluFind\n# 139Best Gluten-Free Restaurants in San Francisco, CA\n## Tips for Celiac Diners in San Francisco\n### Curry Up Now Indian Restaurant & Catering\nIndian restaurant · Burrito restaurant · Caterer\n\nMission District · 659 Valencia St, San Francisco, CA 94110, United States\n\n“Halal, keto, gluten-free, and all the flavors that hit just right.”\n\n-per their website\n\nGF evidence from:Google ListingWebsiteMenu Page\n\n4.3(1217 reviews)\n\nView detailsWebsiteDirections\n\n### Doppio Zero San Francisco\n\nGF Options\n\nSouthern Italian restaurant · Bar · Brunch restaurant\n\nHayes Valley / Civic Center · 395 Hayes St, San Francisco, CA 94102, United States\n### https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/dedicated-facilities\nTitle: Dedicated Gluten-Free Places in Mission District, San Francisco - 2026\nGate Park Hunters Point Marina Mission District Nob Hill Outer Richmond Outer Sunset Pacific Heights Pier 39 Portola Potrero Hill Presidio Richmond District Russian Hill South of Market (SOMA) Sunset District Union Square Gluten-Free Features All Acai Bowls Apple Pie Arancini Arepas Avocado Toast Bagels Baguettes Banana Bread Bangers and Mash Beef Ribs Beer Beignets Bibimbap Birria Tacos Biscuits Biscuits & Gravy Boba Bread Pudding Bread/Buns Breadsticks Breakfast Sandwiches Breakfast Tacos [...] Granola Gravy Grilled Cheese Grilled Chicken Gumbo Hash Browns Home Fries Hot Dogs Huevos Rancheros Ice Cream Ice Cream Cones Ice Cream Sandwiches Injera Key Lime Pie Lasagna Latkes Lemon Bars Lo Mein Lobster Mac & Cheese Lobster Rolls Mac & Cheese Macarons Mead Meatballs Milkshakes Mongolian Beef Mozzarella Sticks Muffins Naan Nachos Noodles Oatmeal Omelets Onion Rings Orange Chicken Pad See Ew Pad Thai Paella Pancakes Paninis Panna Cotta Pasta ",
+          "ms": 11657,
+          "input_tokens": 5045,
+          "output_tokens": 2244,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Curry Up Now Mission",
+                "website": "https://www.curryupnow.com/sf-valencia",
+                "phone": null,
+                "address": "659 Valencia St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.curryupnow.com/sf-valencia",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8 together.",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"All meat is halal, bought from certified halal suppliers.\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegan, Vegetarian & Gluten-Free\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Christmas Day hours for Friday 2026-12-25 at 19:00.",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"bowls $15 to $18, Indian street food $10 to $15.\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Pica Pica Arepa Kitchen",
+                "website": null,
+                "phone": null,
+                "address": "16th Street Mission",
+                "in_area": true,
+                "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8 together.",
+                    "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Latin American, Gluten-free, Venezuelan, Vegetarian\"",
+                    "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source only says \"Closed until 11AM\" and does not provide Christmas Day hours.",
+                    "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"$ $ $$\"",
+                    "source_url": "https://restaurantguru.com/restaurant-San-Francisco-t1?cuisines=170",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "The Bite",
+                "website": null,
+                "phone": null,
+                "address": "996 Mission St, San Francisco, CA 94103",
+                "in_area": true,
+                "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8 together.",
+                    "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.\"",
+                    "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Halal, vegan, and gluten-free options make this a rare find that works for almost everyone.\"",
+                    "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says it \"stays open late\" but does not provide Christmas Day hours.",
+                    "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "\"Honest, affordable Mediterranean counter-serve\"",
+                    "source_url": "https://www.corner.inc/place/pJzaacYoBWCo",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Burma Love",
+                "website": null,
+                "phone": "(415) 861-2100",
+                "address": "Valencia, Mission",
+                "in_area": true,
+                "source_url": "https://known.com/places/san-francisco/restaurants-open-on-christmas-day",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8 together.",
+                    "source_url": "https://known.com/places/san-francisco/restaurants-open-on-christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://known.com/places/san-francisco/restaurants-open-on-christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention gluten-free options.",
+                    "source_url": "https://known.com/places/san-francisco/restaurants-open-on-christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "\"Christmas Day hours aren't published, so check hours before going by calling (415) 861-2100.\"",
+                    "source_url": "https://known.com/places/san-francisco/restaurants-open-on-christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or typical main-course price.",
+                    "source_url": "https://known.com/places/san-francisco/restaurants-open-on-christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Big Lantern",
+                "website": null,
+                "phone": null,
+                "address": "Mission",
+                "in_area": true,
+                "source_url": "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8 together.",
+                    "source_url": "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention gluten-free options.",
+                    "source_url": "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "\"all confirmed to The Standard they will be open for dining in and takeout\" does not provide hours for 19:00.",
+                    "source_url": "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or typical main-course price.",
+                    "source_url": "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Mission Curry House",
+                "website": null,
+                "phone": null,
+                "address": "2434 Mission Street",
+                "in_area": true,
+                "source_url": "https://toast.app/cities/san-francisco-ca/holidays/christmas-day",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8 together.",
+                    "source_url": "https://toast.app/cities/san-francisco-ca/holidays/christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://toast.app/cities/san-francisco-ca/holidays/christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention gluten-free options.",
+                    "source_url": "https://toast.app/cities/san-francisco-ca/holidays/christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source lists the restaurant but does not confirm Christmas Day hours at 19:00.",
+                    "source_url": "https://toast.app/cities/san-francisco-ca/holidays/christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source only shows \"Price range $1-15$\" and does not state a typical main course within $$.",
+                    "source_url": "https://toast.app/cities/san-francisco-ca/holidays/christmas-day",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 35144,
+          "input": "Group: 8 people, neighborhood Mission, holiday: Christmas Day\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_halal] has halal options (hard)\n- [diet_gluten_free] has gluten-free options (hard)\n- [open] open on Friday 2026-12-25 at 19:00 (Christmas Day) (hard)\n- [budget] typical main course within $$ (hard)\n\nRestaurants:\n### id: osm-node-1168850885\nKnowledge-base record: {\"name\": \"Rosamunde Sausage Grill\", \"cuisines\": [\"german\", \"grill\"], \"description\": \"Rosamunde Sausage Grill is a German-inspired California biergarten in San Francisco serving sausages, sandwiches, comfort food, and beer and wine. The site describes it as a casual pub-style spot and offers catering, parties, and online ordering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 2 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Our casual, pub-style setting\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Choose us for your next special occasion or get-together\\\"\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Book your party today!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan options\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan options\\\"\"}, \"gluten_free\": {\"level\": \"some_options\", \"evidence\": \"\\\"Gluten Free Bun +$3.00\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Currywurst\", \"Cheeseburger\", \"Grilled Chicken Sandwich\", \"Schnitzel\", \"Smoked Hot Beer Sausage\", \"Cheddar Brat\", \"Knockwurst\", \"Beyond Brat\"], \"hours\": {\"osm\": \"Th-Sa 11:30-24:00; Su-We 11:30-22:00\", \"osm_checked\": \"2026-09-24\", \"website_text\": \"Monday-Sunday 11:30 AM - 10:00 PM (Kitchen closes at 9:30 PM)\\nTuesday-Wednesday 11:30 AM - 10:00 PM (Kitchen closes at 10:00 PM)\\nThursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://rosamundesausagegrill.com/\"}\nOwn-site page https://rosamundesausagegrill.com/food-menu: # Our Menu\n## Sausage Menu\n​Includes two free classic toppings. Special toppings +$1.00 | Gluten Free Bun +$3.00• Classic Toppings: Sauerkraut, Grilled Onions, Pickled Onions, Sweet Peppers, Hot Peppers, Jalapeño Slaw, Relish• Special Toppings: House Beer Cheese, Spicy Beef Chili, Crumbled Bacon, Mango Chutney\n\nChoose one or two sausages with sauerkraut, German potato salad + sweet & tangy baked beans\n\nChoice of two grilled sausages, with mustard, pickles, and Jarlsberg cheese [...] \n## Sides\nSliced beets, radish, mustard vinaigrette\n\nCarrot, radish, dill pickle\n\n​Order sausage for business luncheons, meetings, get-togethers & events!  \nOr, customize your own order (classic toppings, condiments, and pickles included).  \nSub Gluten Free French Roll +$3.00 | French Roll +$2.00 [...] \n## Grilled Sausage Platters\nChoice of 15 grilled sausages & house mustards (French rolls + toppings not included)\n\nAdd a French roll to your meal\n\nAdd or substitute a Gluten-free roll\n\nOne plastic serving tong\n\nOne plastic serving spoon\n\n## Sausage List\n\nA La Carte | Add Sausages to A Combo Package $16-$17\n\nSmoked, spicy pork & beef\n\nSmoked pork & Wisconsin sharp cheddar\n\nGrass-fed beef\n\nSmoked pork with garlic, wine & spices\n\nClassic German pork bratwurst\n\nSpicy & smoked with Sauza Tequila Gold\n\nSpicy pork\nOwn-site page https://rosamundesausagegrill.com/about: # About us\n## Rosamunde Sausage Grill\n\nGerman Classics with a Twist, Fresh from the Grill.\n\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine. [...] The menu also features favorites such as schnitzel, cheesy spaetzle, pretzels with beer cheese, and our famous cheeseburger. With plenty of choices and craft beers to match, Rosamunde is a casual spot to enjoy good food with friends, day or night.\n\nWhether you stop in for a quick lunch, a laid-back dinner, or a late-night bite, Rosamunde reflects the spirit of San Francisco: diverse, approachable, and always full of flavor.\nOwn-site page https://rosamundesausagegrill.com: # PREMIUM SAUSAGES FOR EVERY EVENT\n## Catering German Delights In San Francisco\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine.\n\n### id: osm-node-4818955821\nKnowledge-base record: {\"name\": \"Taqueria La Cumbre\", \"cuisines\": [\"mexican\"], \"description\": \"Taqueria La Cumbre is a Mexican restaurant with locations in San Mateo and San Francisco. The site highlights burritos, tacos, vegetarian and vegan items, dinner plates, quesadillas, and catering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Catering Have our delicious food catered at your next event!\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More Super Vegan Burrito\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"Health Note: Tacos are a Gluten-Free Option\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"Chicken Mole Dinner contains nuts\", \"menu_highlights\": [\"Super Burrito\", \"Deluxe Burrito\", \"Regular Burrito\", \"Combination Meat Burrito\", \"Grilled Chicken Fajita Burrito\", \"Super Vegetarian Burrrito\", \"Super Vegan Burrito\", \"Grilled Chicken Quesadilla\"], \"hours\": {\"osm\": \"Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00\", \"o",
+          "ms": 12984,
+          "input_tokens": 10405,
+          "output_tokens": 2278,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 96,
+                    "evidence": "\"Book your party today!\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are stated.",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 96,
+                    "evidence": "\"Gluten Free Bun +$3.00\"",
+                    "source_url": "https://rosamundesausagegrill.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 93,
+                    "evidence": "\"A La Carte | Add Sausages to A Combo Package $16-$17\"",
+                    "source_url": "https://rosamundesausagegrill.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 97,
+                    "evidence": "\"Full Party Tray-8 Sandwiches\"",
+                    "source_url": "https://www.tlctaco.com/menu/catering",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are stated.",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Health Note: Tacos are a Gluten-Free Option\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 92,
+                    "evidence": "\"$17.15\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4148116889",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 96,
+                    "evidence": "\"Large Party & Private Dining\"",
+                    "source_url": "https://www.prubechu.com/resy",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are stated.",
+                    "source_url": "https://www.prubechu.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"CHICKEN & COLLARDS EMPANADA (gf)\"",
+                    "source_url": "https://www.prubechu.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+                    "source_url": "https://www.prubechu.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "\"THRICE COOKED BRISKET SKEWER 31.03\"",
+                    "source_url": "https://www.prubechu.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-12761648701",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 96,
+                    "evidence": "\"Holiday Parties The perfect venue for your Holiday Party!\"",
+                    "source_url": "https://apnachulhasf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are stated.",
+                    "source_url": "https://apnachulhasf.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No gluten-free options are stated.",
+                    "source_url": "https://apnachulhasf.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 97,
+                    "evidence": "\"Friday December 25th\\n\\nHappy Holidays to all of our fans! Join us with family and friends!\\n\\nRead more\\n\\n11:00 AM - 11:00 PM\"",
+                    "source_url": "https://apnachulhasf.com/events",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 91,
+                    "evidence": "\"Half $18.00 | Full $32.00\"",
+                    "source_url": "https://apnachulhasf.com/food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No explicit group seating or large-party policy is stated.",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 97,
+                    "evidence": "\"All meat is halal.\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Gluten-Free Builds\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 96,
+                    "evidence": "\"Burritos $15 to $16, bowls $15 to $18, Indian street food $10 to $15.\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 94,
+                    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are stated.",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No gluten-free options are stated.",
+                    "source_url": "https://www.sfpanchovilla.com/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+                    "source_url": "https://www.sfpanchovilla.com/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 97,
+                    "evidence": "\"Hours\\n\\n 10am - 10 pm\"",
+                    "source_url": "https://www.sfpanchovilla.com/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4069228330",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No explicit group seating or large-party policy is stated.",
+                    "source_url": "https://hihatsf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are stated.",
+                    "source_url": "https://hihatsf.com/menu/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 94,
+                    "evidence": "\"g=gluten free\"",
+                    "source_url": "https://hihatsf.com/menu/menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+                    "source_url": "https://hihatsf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"$$\"",
+                    "source_url": "https://hihatsf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-9405814283",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 91,
+                    "evidence": "\"We encourage eating “family style” Sharing is good!\"",
+                    "source_url": "https://www.chayasf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are stated.",
+                    "source_url": "https://www.chayasf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"We have a very limited number of items that are gluten free.\"",
+                    "source_url": "https://www.chayasf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular hours, but Christmas Day is a holiday and no holiday-specific Christmas Day hours are stated.",
+                    "source_url": "https://www.chayasf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No price level or main-course prices are stated in the source excerpts.",
+                    "source_url": "https://www.chayasf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "diet_gluten_free",
+          "score": "96 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Prubechu",
+          "requirement": "budget",
+          "was": "mismatch",
+          "now": "match",
+          "why": "computed from the KB price level"
+        },
+        {
+          "restaurant": "Prubechu",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Apna Chulha",
+          "requirement": "open",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_halal",
+          "score": "97 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_gluten_free",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Hi Hat",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Hi Hat",
+          "requirement": "diet_gluten_free",
+          "score": "94 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "requirement": "diet_gluten_free",
+          "score": "90 -> 70 (KB level some_options)"
+        }
+      ],
+      "output": {
+        "Rosamunde Sausage Grill": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Taqueria La Cumbre": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Prubechu": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Apna Chulha": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "unknown",
+          "open": "match",
+          "budget": "match"
+        },
+        "Curry Up Now": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Pancho Villa": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "unknown",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Hi Hat": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Cha-Ya Vegetarian": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "unknown"
+        },
+        "Curry Up Now Mission": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Pica Pica Arepa Kitchen": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "The Bite": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "match"
+        },
+        "Burma Love": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "unknown",
+          "open": "unknown",
+          "budget": "unknown"
+        },
+        "Big Lantern": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "unknown",
+          "open": "unknown",
+          "budget": "unknown"
+        },
+        "Mission Curry House": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "diet_gluten_free": "unknown",
+          "open": "unknown",
+          "budget": "unknown"
+        }
+      },
+      "ms": 12997
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T20:10:14.513+00:00",
+      "input": {
+        "web_restaurants_with_site": [
+          "Curry Up Now Mission"
+        ],
+        "web_restaurants_with_address": [
+          "Curry Up Now Mission",
+          "Pica Pica Arepa Kitchen",
+          "The Bite",
+          "Burma Love",
+          "Big Lantern",
+          "Mission Curry House"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2434 Mission Street, San Francisco, CA",
+          "results": [
+            "2434 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1083
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Valencia, Mission, San Francisco, CA",
+          "results": [],
+          "ms": 1207
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission, San Francisco, CA",
+          "results": [],
+          "ms": 1210
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "996 Mission St, San Francisco, CA 94103",
+          "results": [
+            "996 MISSION ST, SAN FRANCISCO, CA, 94103"
+          ],
+          "ms": 1216
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "659 Valencia St, San Francisco, CA 94110",
+          "results": [
+            "659 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1298
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "16th Street Mission, San Francisco, CA",
+          "results": [
+            "16 MISSION ST, SAN FRANCISCO, CA, 94105"
+          ],
+          "ms": 4066
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://www.curryupnow.com/sf-valencia",
+          "status": "ok"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Curry Up Now Mission",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Pica Pica Arepa Kitchen",
+          "located": "Financial District/South Beach"
+        },
+        {
+          "restaurant": "The Bite",
+          "located": "South of Market"
+        },
+        {
+          "restaurant": "Mission Curry House",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 14,
+        "dropped": [],
+        "located": {
+          "Curry Up Now Mission": "Mission",
+          "Pica Pica Arepa Kitchen": "Financial District/South Beach",
+          "The Bite": "South of Market",
+          "Burma Love": null,
+          "Big Lantern": null,
+          "Mission Curry House": "Mission"
+        }
+      },
+      "ms": 4258
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T20:10:18.771+00:00",
+      "input": {
+        "candidates": 14,
+        "hard_requirements": [
+          "budget",
+          "diet_gluten_free",
+          "diet_halal",
+          "open",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Curry Up Now Mission",
+          "into": "Curry Up Now"
+        },
+        {
+          "excluded": "Burma Love",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        },
+        {
+          "excluded": "Big Lantern",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        },
+        {
+          "excluded": "Mission Curry House",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Hi Hat",
+          "Cha-Ya Vegetarian",
+          "Pica Pica Arepa Kitchen",
+          "The Bite"
+        ],
+        "excluded": [
+          "Burma Love",
+          "Big Lantern",
+          "Mission Curry House"
+        ]
+      },
+      "ms": 1
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T20:10:18.772+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 10
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Taqueria La Cumbre",
+          "overall": 76,
+          "fit": 69,
+          "trust": 100,
+          "factors": {
+            "requirements": 56,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Prubechu",
+          "overall": 76,
+          "fit": 69,
+          "trust": 100,
+          "factors": {
+            "requirements": 56,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Curry Up Now",
+          "overall": 75,
+          "fit": 68,
+          "trust": 100,
+          "factors": {
+            "requirements": 55,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Apna Chulha",
+          "overall": 74,
+          "fit": 66,
+          "trust": 100,
+          "factors": {
+            "requirements": 53,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Pancho Villa",
+          "overall": 66,
+          "fit": 56,
+          "trust": 100,
+          "factors": {
+            "requirements": 38,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 64,
+          "fit": 54,
+          "trust": 100,
+          "factors": {
+            "requirements": 52,
+            "nearby": 60,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Cha-Ya Vegetarian",
+          "overall": 62,
+          "fit": 51,
+          "trust": 100,
+          "factors": {
+            "requirements": 32,
+            "nearby": 99,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Hi Hat",
+          "overall": 52,
+          "fit": 39,
+          "trust": 100,
+          "factors": {
+            "requirements": 33,
+            "nearby": 53,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 9,
+          "name": "The Bite",
+          "overall": 14,
+          "fit": 48,
+          "trust": 0,
+          "factors": {
+            "requirements": 52,
+            "nearby": 39,
+            "verified": 0
+          },
+          "penalties": [
+            "outside Mission (South of Market)",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "Pica Pica Arepa Kitchen",
+          "overall": 8,
+          "fit": 29,
+          "trust": 0,
+          "factors": {
+            "requirements": 40,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "outside Mission (Financial District/South Beach)",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    }
+  ]
+}

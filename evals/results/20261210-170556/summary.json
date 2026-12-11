@@ -1,0 +1,154 @@
+[
+  {
+    "case": "brief_holiday_group",
+    "run": 1,
+    "passed": 10,
+    "total": 11,
+    "failed": {
+      "holiday_honesty": "open on Christmas Day without holiday evidence: ['Apna Chulha']"
+    },
+    "top3": [
+      "Curry Up Now",
+      "Prubechu",
+      "Apna Chulha"
+    ],
+    "seconds": 26.5
+  },
+  {
+    "case": "brief_holiday_group",
+    "run": 2,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Prubechu",
+      "Taqueria La Cumbre",
+      "Apna Chulha"
+    ],
+    "seconds": 23.5
+  },
+  {
+    "case": "big_group_vegan",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "Taqueria La Cumbre",
+      "Prubechu",
+      "Cha-Ya Vegetarian"
+    ],
+    "seconds": 15.8
+  },
+  {
+    "case": "big_group_vegan",
+    "run": 2,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "Taqueria La Cumbre",
+      "Prubechu",
+      "Cha-Ya Vegetarian"
+    ],
+    "seconds": 20.4
+  },
+  {
+    "case": "small_group_vegan",
+    "run": 1,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [
+      "Shizen",
+      "Taqueria La Cumbre",
+      "Señor Sisig"
+    ],
+    "seconds": 19.5
+  },
+  {
+    "case": "small_group_vegan",
+    "run": 2,
+    "passed": 7,
+    "total": 8,
+    "failed": {
+      "one of ['Shizen', 'Cha-Ya Vegetarian'] in top 3": "top 3=['Taqueria La Cumbre', 'Curry Up Now', 'Prubechu']"
+    },
+    "top3": [
+      "Taqueria La Cumbre",
+      "Curry Up Now",
+      "Prubechu"
+    ],
+    "seconds": 20.1
+  },
+  {
+    "case": "gluten_free_korean",
+    "run": 1,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [
+      "Matko",
+      "Kitava"
+    ],
+    "seconds": 15.4
+  },
+  {
+    "case": "gluten_free_korean",
+    "run": 2,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [
+      "Matko",
+      "Namu Gaji"
+    ],
+    "seconds": 14.9
+  },
+  {
+    "case": "cheap_mexican",
+    "run": 1,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [
+      "Pancho Villa",
+      "Taqueria El Buen Sabor",
+      "El Farolito"
+    ],
+    "seconds": 26.9
+  },
+  {
+    "case": "cheap_mexican",
+    "run": 2,
+    "passed": 8,
+    "total": 8,
+    "failed": {},
+    "top3": [
+      "Pancho Villa",
+      "Taqueria El Buen Sabor",
+      "Loló"
+    ],
+    "seconds": 24.7
+  },
+  {
+    "case": "closed_day",
+    "run": 1,
+    "passed": 7,
+    "total": 7,
+    "failed": {},
+    "top3": [],
+    "seconds": 12.0
+  },
+  {
+    "case": "closed_day",
+    "run": 2,
+    "passed": 7,
+    "total": 7,
+    "failed": {},
+    "top3": [
+      "Mission Chinese Food"
+    ],
+    "seconds": 17.9
+  }
+]

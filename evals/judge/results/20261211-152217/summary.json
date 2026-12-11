@@ -1,0 +1,76 @@
+{
+ "judged_at": "2026-12-11T15:21:43",
+ "judge_model": "gpt-5.4",
+ "self_check": {
+  "cases": 14,
+  "agreed": 14,
+  "misses": []
+ },
+ "runs": 18,
+ "claims": 74,
+ "verdicts": {
+  "supports": 71,
+  "weak": 2,
+  "does_not_support": 1
+ },
+ "by_requirement": {
+  "cuisine": {
+   "supports": 21,
+   "does_not_support": 1
+  },
+  "diet": {
+   "supports": 25
+  },
+  "dish": {
+   "supports": 3,
+   "weak": 1
+  },
+  "open": {
+   "supports": 10
+  },
+  "party": {
+   "supports": 12,
+   "weak": 1
+  }
+ },
+ "not_supported_in_top_4": 3,
+ "latest_eval_run": {
+  "folder": "evals/results/20261211-150938",
+  "claims": 74,
+  "verdicts": {
+   "supports": 71,
+   "weak": 2,
+   "does_not_support": 1
+  },
+  "not_supported": [
+   {
+    "restaurant": "Los Yaquis",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "weak",
+    "evidence": "\"Groups and Parties\"",
+    "reason": "\"Groups and Parties\" suggests group accommodation but does not clearly state they can seat a group of 6 together."
+   },
+   {
+    "restaurant": "Pancho Villa",
+    "requirement": "serves mexican food",
+    "verdict": "does_not_support",
+    "evidence": "\"REAL MISSION FLAVOR\"",
+    "reason": "“REAL MISSION FLAVOR” does not say the restaurant serves Mexican food."
+   },
+   {
+    "restaurant": "Chuy’s Fiestas",
+    "requirement": "has birria tacos on the menu",
+    "verdict": "weak",
+    "evidence": "“Their incredible birria tacos are also worth a visit”",
+    "reason": "The quote says their birria tacos are worth a visit, which suggests they have them, but it is not a direct menu listing or restaurant statement."
+   }
+  ]
+ },
+ "reports": {
+  "judged": 18,
+  "passed": 16,
+  "failed_on": {
+   "faithful": 2
+  }
+ }
+}

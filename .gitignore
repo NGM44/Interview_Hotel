@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+kb/data/pages/
+kb/data/kb.sqlite
+# staged by a knowledge base refresh; the decisions (rejected.json, history.jsonl) are kept
+kb/data/review/pending.json
+kb/data/review/osm_*.json

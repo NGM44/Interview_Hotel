@@ -1,0 +1,1029 @@
+{
+  "case": {
+    "id": "dish_birria_tacos",
+    "why": "Added 2026-12-11 with dish search. A craving written in the special-requirements note must become a dish, and the menus that list it must lead: Doña Mago and Taqueria Los Altos list birria tacos. Loló has 'Beef Birria Quesadillas' and other tacos but no birria taco, so its dish must never be a match.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 4,
+      "note": "We're all craving birria tacos tonight",
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "dishes_include": [
+        "birria tacos"
+      ],
+      "must_not_exclude": [
+        "Doña Mago",
+        "Taqueria Los Altos"
+      ],
+      "any_in_top": {
+        "names": [
+          "Doña Mago",
+          "Taqueria Los Altos"
+        ],
+        "k": 3
+      },
+      "never_status": {
+        "Loló": {
+          "dish_birria_tacos": "match"
+        }
+      }
+    }
+  },
+  "checks": {
+    "report_checked": {
+      "pass": true,
+      "detail": "report problems: []"
+    },
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": false,
+      "detail": "missing contact: ['Doña Mago', 'Taqueria Los Altos']"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "shortfalls_penalized": {
+      "pass": true,
+      "detail": "elsewhere or unreachable without a penalty: []"
+    },
+    "web_picks_have_evidence": {
+      "pass": true,
+      "detail": "web picks with nothing confirmed: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[67, 61, 44, 44, 44]"
+    },
+    "keeps Doña Mago": {
+      "pass": true,
+      "detail": "excluded=[]"
+    },
+    "keeps Taqueria Los Altos": {
+      "pass": true,
+      "detail": "excluded=[]"
+    },
+    "one of ['Doña Mago', 'Taqueria Los Altos'] in top 3": {
+      "pass": true,
+      "detail": "top 3=['Doña Mago', 'Taqueria Los Altos', 'YAMO']"
+    },
+    "picks dish birria tacos": {
+      "pass": true,
+      "detail": "dishes=['birria tacos']"
+    },
+    "Loló dish_birria_tacos is not match": {
+      "pass": true,
+      "detail": "Loló.dish_birria_tacos=not ranked"
+    }
+  },
+  "requirements": [
+    {
+      "key": "dish_birria_tacos",
+      "text": "has birria tacos on the menu",
+      "hard": false
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco restaurants for 4 people serving birria tacos tonight.",
+    "web_queries": [
+      "birria tacos Mission San Francisco",
+      "Mission San Francisco birria tacos group of 4",
+      "Mission San Francisco birria tacos"
+    ],
+    "site_terms": "birria tacos Mission San Francisco",
+    "dishes": [
+      "birria tacos"
+    ]
+  },
+  "ranked": [
+    {
+      "key": "name:do a mago",
+      "origin": "kb",
+      "id": "osm-node-4307902891",
+      "name": "Doña Mago",
+      "website": null,
+      "phone": "+1 415-573-8586",
+      "address": "301 South Van Ness Avenue, San Francisco, CA",
+      "lat": 37.768305,
+      "lon": -122.417625,
+      "coverage": "web",
+      "sources": [
+        "https://www.openstreetmap.org/node/4307902891",
+        "https://www.fantuanorder.com/dianping/zh-CN/store/doa-mago-2409578690-us",
+        "https://doa-mago.wheree.com",
+        "https://www.mapquest.com/us/california/dona-mago-365661633",
+        "https://donamagomexicanrestaurant.weebly.com/news.html"
+      ],
+      "judgments": {
+        "dish_birria_tacos": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Birria Tacos\"",
+          "source_url": null,
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 100,
+        "nearby": 100,
+        "verified": 80
+      },
+      "distance_km": 0.4,
+      "fit": 100,
+      "trust": 80,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        }
+      ],
+      "overall": 67,
+      "rank": 1
+    },
+    {
+      "key": "name:taqueria los altos",
+      "origin": "kb",
+      "id": "osm-node-2626607881",
+      "name": "Taqueria Los Altos",
+      "website": null,
+      "phone": "+1 628-867-7162",
+      "address": "2830 Mission Street, San Francisco, CA",
+      "lat": 37.751742,
+      "lon": -122.4185844,
+      "coverage": "web",
+      "sources": [
+        "https://www.openstreetmap.org/node/2626607881",
+        "https://www.mapquest.com/us/california/taqueria-los-altos-24146738",
+        "https://www.corner.inc/place/pmZT8A7GP4LC",
+        "https://www.grubhub.com/restaurant/taqueria-los-altos-2830-mission-st-san-francisco/14027464",
+        "https://postmates.com/store/taqueria-los-altos-2830-mission-st/ToPVYrZzVvesLy6NFSXg4Q?mod=quickView&modctx=%7B%22storeUuid%22%3A%224e83d562-b673-56f7-ac2f-2e8d1525e0e1%22%2C%22sectionUuid%22%3A%22e3680f4c-80f7-58ee-9b81-e442c03b40a5%22%2C%22subsectionUuid%22%3A%22ff55416c-1c1f-4b2b-8f85-2fea2c9fa806%22%2C%22itemUuid%22%3A%22945d6bac-5a23-4e0f-88d5-19cc8ce03984%22%2C%22showSeeDetailsCTA%22%3Atrue%7D&ps=1"
+      ],
+      "judgments": {
+        "dish_birria_tacos": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Quesabirria Tacos (3)\"",
+          "source_url": null,
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 100,
+        "nearby": 61,
+        "verified": 80
+      },
+      "distance_km": 1.48,
+      "fit": 89,
+      "trust": 80,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        }
+      ],
+      "overall": 61,
+      "rank": 2
+    },
+    {
+      "key": "yamosf.net",
+      "origin": "kb",
+      "id": "osm-node-4151902171",
+      "name": "YAMO",
+      "website": "https://yamosf.net/",
+      "phone": "+1 415-553-8911",
+      "address": "3406 18th Street, San Francisco, CA 94110",
+      "lat": 37.7619237,
+      "lon": -122.4197,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4151902171",
+        "https://yamosf.net/",
+        "https://yamosf.net/menu"
+      ],
+      "judgments": {
+        "dish_birria_tacos": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No birria tacos are mentioned in the menu highlights or menu matches.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 0,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.34,
+      "fit": 29,
+      "trust": 100,
+      "penalties": [],
+      "overall": 44,
+      "rank": 3
+    },
+    {
+      "key": "taqueriaelbuensabor.com",
+      "origin": "kb",
+      "id": "osm-node-4163759705",
+      "name": "Taqueria El Buen Sabor",
+      "website": "https://www.taqueriaelbuensabor.com",
+      "phone": "+1 415-552-8816",
+      "address": "699 Valencia Street, San Francisco, CA",
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4163759705",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens"
+      ],
+      "judgments": {
+        "dish_birria_tacos": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No birria tacos are mentioned in the menu highlights or menu matches.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 0,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.4,
+      "fit": 29,
+      "trust": 100,
+      "penalties": [],
+      "overall": 44,
+      "rank": 4
+    },
+    {
+      "key": "shizensf.com",
+      "origin": "kb",
+      "id": "osm-node-4624481516",
+      "name": "Shizen",
+      "website": "https://www.shizensf.com/",
+      "phone": "+1 415-678-5767",
+      "address": "370 14th Street, San Francisco, CA 94103",
+      "lat": 37.7682823,
+      "lon": -122.4216684,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4624481516",
+        "https://www.shizensf.com/",
+        "https://www.shizensf.com/menu"
+      ],
+      "judgments": {
+        "dish_birria_tacos": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No birria tacos are mentioned in the menu highlights or menu matches.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 0,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.42,
+      "fit": 29,
+      "trust": 100,
+      "penalties": [],
+      "overall": 44,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Birria first, with two easy backups",
+    "top_pick": "Doña Mago",
+    "paragraphs": [
+      "Doña Mago is the cleanest first pick for your group. It’s in the Mission, and the one thing you need is confirmed: birria tacos are on the menu. That makes it the safest bet if you want a straightforward dinner with no guessing and no extra planning.",
+      "If you want the same idea but a different style, go to Taqueria Los Altos instead. It’s also in the Mission and confirmed to have quesabirria tacos, so it’s the best backup when you want to compare one birria spot against another. I’d treat YAMO, Taqueria El Buen Sabor, and Shizen as the “call first” options, since nothing is confirmed yet for them and you’d want to ask what they’re actually serving before you head out.",
+      "For four people, the Mission makes any of these pretty easy logistically, so the choice really comes down to certainty. Pick Doña Mago if you want the most direct match. Pick Taqueria Los Altos if you want a second birria lane to try. The others are only worth it if you’re in the mood to do a little more homework!"
+    ],
+    "words": 189
+  },
+  "excluded": [],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T07:14:36.899+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 4,
+          "note": "We're all craving birria tacos tonight",
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 225,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":4,\"cuisines\":[],\"diets\":[],\"allergies\":[],\"note\":\"We're all craving birria tacos tonight\"}\nHoliday: none\nRequirements to search for:\n",
+          "ms": 2664,
+          "input_tokens": 482,
+          "output_tokens": 73,
+          "output": {
+            "summary": "Find Mission, San Francisco restaurants for 4 people serving birria tacos tonight.",
+            "web_queries": [
+              "birria tacos Mission San Francisco",
+              "Mission San Francisco birria tacos group of 4",
+              "Mission San Francisco birria tacos"
+            ],
+            "site_terms": "birria tacos Mission San Francisco",
+            "dishes": [
+              "birria tacos"
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": []
+        },
+        {
+          "dish_requirements": [
+            {
+              "key": "dish_birria_tacos",
+              "text": "has birria tacos on the menu",
+              "hard": false
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco restaurants for 4 people serving birria tacos tonight.",
+        "web_queries": [
+          "birria tacos Mission San Francisco",
+          "Mission San Francisco birria tacos group of 4",
+          "Mission San Francisco birria tacos"
+        ],
+        "site_terms": "birria tacos Mission San Francisco",
+        "dishes": [
+          "birria tacos"
+        ]
+      },
+      "ms": 2664
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T07:14:39.563+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": null,
+        "budget": null,
+        "diets": null,
+        "party_size": 4,
+        "dishes": [
+          "birria tacos"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": null,
+            "diets": [],
+            "party_size": 4,
+            "text": null,
+            "dishes": [
+              "birria tacos"
+            ]
+          },
+          "matched": 157,
+          "fully_verified": 81,
+          "with_dish": 2
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Doña Mago",
+          "dishes_on_menu": {
+            "birria tacos": [
+              "Quesabirria Tacos",
+              "Birria Tacos"
+            ]
+          }
+        },
+        {
+          "restaurant": "Taqueria Los Altos",
+          "dishes_on_menu": {
+            "birria tacos": [
+              "Quesabirria Tacos (3)"
+            ]
+          }
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Doña Mago",
+          "Taqueria Los Altos",
+          "YAMO",
+          "Rosamunde Sausage Grill",
+          "Shizen",
+          "Old Jerusalem",
+          "Loló",
+          "Taqueria El Buen Sabor"
+        ],
+        "matched": 157,
+        "fully_verified": 81
+      },
+      "ms": 6
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T07:14:39.570+00:00",
+      "input": {
+        "restaurants": [
+          "Doña Mago",
+          "Taqueria Los Altos",
+          "YAMO",
+          "Rosamunde Sausage Grill",
+          "Shizen",
+          "Old Jerusalem",
+          "Loló",
+          "Taqueria El Buen Sabor"
+        ],
+        "terms": "birria tacos Mission San Francisco"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Loló birria tacos Mission San Francisco",
+          "include_domains": [
+            "lolosf.com"
+          ],
+          "ms": 304,
+          "error": "HTTPError: HTTP Error 432: "
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "YAMO birria tacos Mission San Francisco",
+          "include_domains": [
+            "yamosf.net"
+          ],
+          "ms": 306,
+          "error": "HTTPError: HTTP Error 432: "
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria El Buen Sabor birria tacos Mission San Francisco",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 307,
+          "error": "HTTPError: HTTP Error 432: "
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Shizen birria tacos Mission San Francisco",
+          "include_domains": [
+            "shizensf.com"
+          ],
+          "ms": 308,
+          "error": "HTTPError: HTTP Error 432: "
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Rosamunde Sausage Grill birria tacos Mission San Francisco",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 320,
+          "error": "HTTPError: HTTP Error 432: "
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Old Jerusalem birria tacos Mission San Francisco",
+          "include_domains": [
+            "oldjerusalem.mobile-webview1.com"
+          ],
+          "ms": 320,
+          "error": "HTTPError: HTTP Error 432: "
+        }
+      ],
+      "decisions": [
+        {
+          "failed": "Loló",
+          "error": "HTTP Error 432: "
+        },
+        {
+          "failed": "YAMO",
+          "error": "HTTP Error 432: "
+        },
+        {
+          "failed": "Taqueria El Buen Sabor",
+          "error": "HTTP Error 432: "
+        },
+        {
+          "failed": "Shizen",
+          "error": "HTTP Error 432: "
+        },
+        {
+          "failed": "Rosamunde Sausage Grill",
+          "error": "HTTP Error 432: "
+        },
+        {
+          "failed": "Old Jerusalem",
+          "error": "HTTP Error 432: "
+        }
+      ],
+      "output": {
+        "osm-node-4151902171": [],
+        "osm-node-1168850885": [],
+        "osm-node-4624481516": [],
+        "osm-node-2059371794": [],
+        "osm-node-3881392635": [],
+        "osm-node-4163759705": []
+      },
+      "ms": 321
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T07:14:39.893+00:00",
+      "input": {
+        "queries": [
+          "birria tacos Mission San Francisco",
+          "Mission San Francisco birria tacos group of 4",
+          "Mission San Francisco birria tacos"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "birria tacos Mission San Francisco",
+          "include_domains": null,
+          "ms": 497,
+          "error": "HTTPError: HTTP Error 432: "
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco birria tacos group of 4",
+          "include_domains": null,
+          "ms": 302,
+          "error": "HTTPError: HTTP Error 432: "
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco birria tacos",
+          "include_domains": null,
+          "ms": 294,
+          "error": "HTTPError: HTTP Error 432: "
+        }
+      ],
+      "decisions": [
+        {
+          "failed_query": "birria tacos Mission San Francisco",
+          "error": "HTTP Error 432: "
+        },
+        {
+          "failed_query": "Mission San Francisco birria tacos group of 4",
+          "error": "HTTP Error 432: "
+        },
+        {
+          "failed_query": "Mission San Francisco birria tacos",
+          "error": "HTTP Error 432: "
+        }
+      ],
+      "output": [],
+      "ms": 1094
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T07:14:40.989+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 0
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 11211,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [dish_birria_tacos] has birria tacos on the menu\n\nRestaurants:\n### id: osm-node-4307902891\nKnowledge-base record: {\"name\": \"Doña Mago\", \"cuisines\": [\"mexican\"], \"description\": \"A small, locally recognized Mexican restaurant at 301 S Van Ness Ave in San Francisco.\", \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"unknown\", \"evidence\": null}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Quesabirria Tacos\", \"Birria Tacos\"], \"hours\": {\"osm\": null, \"osm_checked\": \"2023-01-13\", \"website_text\": \"Open 09:00 A.M - 06:00 P.M\", \"website_checked\": \"2026-12-11\"}, \"website\": null, \"menu_matches\": {\"birria tacos\": [\"Quesabirria Tacos\", \"Birria Tacos\"]}}\n\n### id: osm-node-2626607881\nKnowledge-base record: {\"name\": \"Taqueria Los Altos\", \"cuisines\": [\"mexican\"], \"description\": \"Taqueria in the Mission District of San Francisco serving Mexican food, including tacos, burritos, seafood, and catering. The page describes it as a casual spot with takeout, delivery, group orders, and party reservations.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 29 main-course prices on the menu\"}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"Counter service\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"Good for groups\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"party reservations\"}, \"dietary\": {\"vegetarian\": {\"level\": \"some_options\", \"evidence\": \"Veggie Taco\"}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Super Burrito\", \"Super Nachos\", \"Quesabirria Tacos (3)\", \"Vampiro\", \"Fish Taco\", \"Regular Taco\", \"Birria Mexican Pizza\", \"Torta\"], \"hours\": {\"osm\": \"Nov-Feb: Su-Th 11:00-22:00; Fr,Sa 11:00-23:00\", \"osm_checked\": \"2025-02-27\", \"website_text\": \"Open until 10 pm\\nSun 9:30 am - 10 pm\\nMon 9:30 am - 10 pm\\nTue 9:30 am - 10 pm\\nWed 9:30 am - 10 pm\\nThu 9:30 am - 10 pm\\nFri 9:30 am - 12 am\\nSat 9:30 am - 12 am\", \"website_checked\": \"2026-12-11\"}, \"website\": null, \"menu_matches\": {\"birria tacos\": [\"Quesabirria Tacos (3)\"]}}\n\n### id: osm-node-4151902171\nKnowledge-base record: {\"name\": \"YAMO\", \"cuisines\": [\"burmese\", \"noodle\", \"curry\"], \"description\": \"Yamo is a small Burmese restaurant in San Francisco’s Mission district with counter seating and affordable, no-frills cooking. The site emphasizes quick counter-service style dining and takeout.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 13 main-course prices on the menu\"}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"small space with counter seating\\\"\"}, \"good_for_groups\": {\"value\": \"no\", \"evidence\": \"\\\"if you have a big group...this place ain't for you!\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Style With Tofu Instead Of Shrimp\\\"\"}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Samusas wraps\", \"Mango Chicken\", \"Black Bean Tofu\", \"Mushroom Tofu\", \"Yamo House Noodles\", \"Curry Beef\", \"Curry Chicken\", \"Curry Fish\"], \"hours\": {\"osm\": \"Mo-Fr 17:30-21:00\", \"osm_checked\": \"2026-10-03\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://yamosf.net/\"}\n\n### id: osm-node-1168850885\nKnowledge-base record: {\"name\": \"Rosamunde Sausage Grill\", \"cuisines\": [\"german\", \"grill\"], \"description\": \"Rosamunde Sausage Grill is a German-inspired California biergarten serving sausages, sandwiches, hearty comfort dishes, and beer and wine. The site emphasizes casual, pub-style dining, parties, catering, and online ordering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 5 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Our casual, pub-style setting\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"great option for your gathering\\\"\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Book your party today!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"some_options\", \"evidence\": \"\\\"Sweet & Tangy Baked Beans (V)\\\"\"}, \"vegan\": {\"level\": \"some_options\", \"evidence\": \"\\\"Beyond Brat Plant-based sausage\\\"\"}, \"gluten_free\": {\"level\": \"some_options\", \"evidence\": \"\\\"Gluten Free Bun +$3.00\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Smoked Hot Beer Sausage\", \"Cheddar Brat\", \"Knockwurst\", \"Bratwurst\", \"Chicken Habanero\", \"Beyond Brat\", \"Hot Grilled Pretzel Sticks\", \"Schnitzel\"], \"hours\": {\"osm\": \"Th-Sa 11:30-24:00; Su-We 11:30-22:00\", \"osm_checked\": \"2026-09-24\", \"website_text\": \"Monday-Sunday 11:30 AM - 10:00 PM (Kitchen closes at 9:30 PM)\\nTuesday-Wednesday 11:30 AM - 10:00 PM (Kitchen closes at 10:00 PM)\\nThursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://rosamundesausagegrill.com/\"}\n\n### id: osm-node-4624481516\nKnowledge-base record: {\"name\": \"Shizen\", \"cuisines\": [\"sushi\", \"japanese\", \"ramen\"], \"description\": \"Shizen is a fully vegan sushi bar and izakaya in San Francisco. The site describes it as serving plant-based Japanese dishes and sushi.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 33 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Reservations are required for the dining room\\\"\"}, \"good_for_groups\": {\"value\": \"no\", \"evi",
+          "ms": 4623,
+          "input_tokens": 4197,
+          "output_tokens": 514,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-4307902891",
+                "judgments": [
+                  {
+                    "key": "dish_birria_tacos",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Birria Tacos\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2626607881",
+                "judgments": [
+                  {
+                    "key": "dish_birria_tacos",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Quesabirria Tacos (3)\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4151902171",
+                "judgments": [
+                  {
+                    "key": "dish_birria_tacos",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No birria tacos are mentioned in the menu highlights or menu matches.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "dish_birria_tacos",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No birria tacos are mentioned in the menu highlights or menu matches.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4624481516",
+                "judgments": [
+                  {
+                    "key": "dish_birria_tacos",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No birria tacos are mentioned in the menu highlights or menu matches.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2059371794",
+                "judgments": [
+                  {
+                    "key": "dish_birria_tacos",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No birria tacos are mentioned in the menu highlights or menu matches.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3881392635",
+                "judgments": [
+                  {
+                    "key": "dish_birria_tacos",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Beef Birria Quesadillas\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4163759705",
+                "judgments": [
+                  {
+                    "key": "dish_birria_tacos",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No birria tacos are mentioned in the menu highlights or menu matches.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Loló",
+          "requirement": "dish_birria_tacos",
+          "was": "match",
+          "now": "unknown",
+          "why": "dish match whose quote is another dish"
+        }
+      ],
+      "output": {
+        "Doña Mago": {
+          "dish_birria_tacos": "match"
+        },
+        "Taqueria Los Altos": {
+          "dish_birria_tacos": "match"
+        },
+        "YAMO": {
+          "dish_birria_tacos": "unknown"
+        },
+        "Rosamunde Sausage Grill": {
+          "dish_birria_tacos": "unknown"
+        },
+        "Shizen": {
+          "dish_birria_tacos": "unknown"
+        },
+        "Old Jerusalem": {
+          "dish_birria_tacos": "unknown"
+        },
+        "Loló": {
+          "dish_birria_tacos": "unknown"
+        },
+        "Taqueria El Buen Sabor": {
+          "dish_birria_tacos": "unknown"
+        }
+      },
+      "ms": 4627
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T07:14:45.617+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": []
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": 8,
+        "dropped": [],
+        "located": {}
+      },
+      "ms": 0
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T07:14:45.618+00:00",
+      "input": {
+        "candidates": 8,
+        "hard_requirements": []
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": [
+          "Doña Mago",
+          "Taqueria Los Altos",
+          "YAMO",
+          "Rosamunde Sausage Grill",
+          "Shizen",
+          "Old Jerusalem",
+          "Loló",
+          "Taqueria El Buen Sabor"
+        ],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T07:14:45.619+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 8
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "Loló",
+            "Rosamunde Sausage Grill",
+            "Old Jerusalem"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Doña Mago",
+          "overall": 67,
+          "fit": 100,
+          "trust": 80,
+          "factors": {
+            "requirements": 100,
+            "nearby": 100,
+            "verified": 80
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "Taqueria Los Altos",
+          "overall": 61,
+          "fit": 89,
+          "trust": 80,
+          "factors": {
+            "requirements": 100,
+            "nearby": 61,
+            "verified": 80
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 3,
+          "name": "YAMO",
+          "overall": 44,
+          "fit": 29,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Taqueria El Buen Sabor",
+          "overall": 44,
+          "fit": 29,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Shizen",
+          "overall": 44,
+          "fit": 29,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Loló",
+          "overall": 41,
+          "fit": 24,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": 85,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 36,
+          "fit": 17,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": 60,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Old Jerusalem",
+          "overall": 34,
+          "fit": 15,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": 51,
+            "verified": 100
+          },
+          "penalties": []
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T07:14:45.620+00:00",
+      "input": {
+        "top": [
+          "Doña Mago",
+          "Taqueria Los Altos",
+          "YAMO",
+          "Taqueria El Buen Sabor",
+          "Shizen"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 660,
+          "input": "Group: 4 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: \n\nThe places, best first:\n\n1. Doña Mago — in Mission\n   confirmed: has birria tacos on the menu (\"Birria Tacos\")\n   still to confirm: nothing\n   note: no website\n\n2. Taqueria Los Altos — in Mission\n   confirmed: has birria tacos on the menu (\"Quesabirria Tacos (3)\")\n   still to confirm: nothing\n   note: no website\n\n3. YAMO — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n\n4. Taqueria El Buen Sabor — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n\n5. Shizen — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing",
+          "ms": 3833,
+          "input_tokens": 571,
+          "output_tokens": 267,
+          "output": {
+            "headline": "Birria first, with two easy backups",
+            "top_pick": "Doña Mago",
+            "paragraphs": [
+              "Doña Mago is the cleanest first pick for your group. It’s in the Mission, and the one thing you need is confirmed: birria tacos are on the menu. That makes it the safest bet if you want a straightforward dinner with no guessing and no extra planning.",
+              "If you want the same idea but a different style, go to Taqueria Los Altos instead. It’s also in the Mission and confirmed to have quesabirria tacos, so it’s the best backup when you want to compare one birria spot against another. I’d treat YAMO, Taqueria El Buen Sabor, and Shizen as the “call first” options, since nothing is confirmed yet for them and you’d want to ask what they’re actually serving before you head out.",
+              "For four people, the Mission makes any of these pretty easy logistically, so the choice really comes down to certainty. Pick Doña Mago if you want the most direct match. Pick Taqueria Los Altos if you want a second birria lane to try. The others are only worth it if you’re in the mood to do a little more homework!"
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Birria first, with two easy backups",
+        "top_pick": "Doña Mago",
+        "paragraphs": [
+          "Doña Mago is the cleanest first pick for your group. It’s in the Mission, and the one thing you need is confirmed: birria tacos are on the menu. That makes it the safest bet if you want a straightforward dinner with no guessing and no extra planning.",
+          "If you want the same idea but a different style, go to Taqueria Los Altos instead. It’s also in the Mission and confirmed to have quesabirria tacos, so it’s the best backup when you want to compare one birria spot against another. I’d treat YAMO, Taqueria El Buen Sabor, and Shizen as the “call first” options, since nothing is confirmed yet for them and you’d want to ask what they’re actually serving before you head out.",
+          "For four people, the Mission makes any of these pretty easy logistically, so the choice really comes down to certainty. Pick Doña Mago if you want the most direct match. Pick Taqueria Los Altos if you want a second birria lane to try. The others are only worth it if you’re in the mood to do a little more homework!"
+        ],
+        "words": 189
+      },
+      "ms": 3835
+    }
+  ]
+}

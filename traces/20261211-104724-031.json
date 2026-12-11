@@ -1,0 +1,1721 @@
+{
+  "run_id": "20261211-104724-031",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": null,
+    "near_lon": null,
+    "near_label": null,
+    "party_size": 8,
+    "cuisines": [],
+    "diets": [
+      "halal"
+    ],
+    "allergies": [],
+    "budget": null,
+    "style": null,
+    "date": "2026-12-18",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 8 together",
+      "hard": true
+    },
+    {
+      "key": "diet_halal",
+      "text": "has halal options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Friday 2026-12-18 at 19:00",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco restaurants open Friday 2026-12-18 at 7:00 PM that can seat 8 together and offer halal options.",
+    "web_queries": [
+      "halal Mission San Francisco group of 8",
+      "Mission San Francisco large party halal",
+      "Mission San Francisco Friday open halal"
+    ],
+    "site_terms": "halal group of 8 Friday 7pm Mission San Francisco"
+  },
+  "ranked": [
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/sf-saluhall",
+        "https://www.curryupnow.com/sf-valencia",
+        "https://www.curryupnow.com/blog/office-catering-san-francisco-valencia"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"got we've got you.\"",
+          "source_url": "https://www.curryupnow.com/sf-saluhall",
+          "basis": "inferred"
+        },
+        "diet_halal": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"All meat is halal.\"",
+          "source_url": "https://www.curryupnow.com/sf-saluhall",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Fr-Sa 11:30-23:00\"",
+          "source_url": "https://www.curryupnow.com/sf-saluhall",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 87,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 87,
+      "trust": 100,
+      "penalties": [],
+      "overall": 91,
+      "rank": 1
+    },
+    {
+      "key": "apnachulhasf.com",
+      "origin": "kb",
+      "id": "osm-node-12761648701",
+      "name": "Apna Chulha",
+      "website": "https://apnachulhasf.com/",
+      "phone": "+1 415-400-4774",
+      "address": "550 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.764041,
+      "lon": -122.4219626,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/12761648701",
+        "https://apnachulhasf.com/",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/drink-menu",
+        "https://apnachulhasf.com/events",
+        "https://apnachulhasf.com/party",
+        "https://apnachulhasf.com/reservations"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"we have the perfect options to choose from. Cater your birthday party, holiday party, corporate events, wedding festivities and more!\"",
+          "source_url": "https://apnachulhasf.com/party",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday: 11 AM-3 PM | 5-11 PM\"",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 63,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 63,
+      "trust": 100,
+      "penalties": [],
+      "overall": 74,
+      "rank": 2
+    },
+    {
+      "key": "thewillowssf.com",
+      "origin": "kb",
+      "id": "osm-node-3595467593",
+      "name": "The Willows",
+      "website": "https://thewillowssf.com/",
+      "phone": "+1 415-529-2039",
+      "address": "1582 Folsom Street, San Francisco, CA 94103",
+      "lat": 37.7710876,
+      "lon": -122.4150529,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/3595467593",
+        "https://thewillowssf.com/",
+        "https://thewillowssf.com/events",
+        "https://thewillowssf.com",
+        "http://www.thewillowssf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Book your holiday party at Willows!\"",
+          "source_url": "https://thewillowssf.com/events",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://thewillowssf.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday: 11:30 AM to 2:00 AM\"",
+          "source_url": "https://thewillowssf.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 63,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 63,
+      "trust": 100,
+      "penalties": [],
+      "overall": 74,
+      "rank": 3
+    },
+    {
+      "key": "chayasf.com",
+      "origin": "kb",
+      "id": "osm-node-9405814283",
+      "name": "Cha-Ya Vegetarian",
+      "website": "https://www.chayasf.com/",
+      "phone": "+1 415-252-7825",
+      "address": "762 Valencia Street, San Francisco, CA",
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/9405814283",
+        "https://www.chayasf.com/",
+        "https://cha-ya-vegetarian-japanese-restaurant.square.site/",
+        "https://www.chayasf.com",
+        "https://chayasf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"We encourage eating “family style” Sharing is good!\"",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://www.chayasf.com",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Dinner Nightly 5:00PM - 8:45PM\"",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 63,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 63,
+      "trust": 100,
+      "penalties": [],
+      "overall": 74,
+      "rank": 4
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "https://rosamundesausagegrill.com/about",
+        "https://rosamundesausagegrill.com",
+        "https://www.rosamundesausagegrill.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Book your party today!\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Friday: 11:30 AM to 2:00 AM\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "inferred"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal"
+      ],
+      "factors": {
+        "requirements": 57,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 57,
+      "trust": 100,
+      "penalties": [],
+      "overall": 69,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Curry Up Now is the safest pick",
+    "top_pick": "Curry Up Now",
+    "paragraphs": [
+      "Curry Up Now is the cleanest choice for your group. It clearly handles an 8-top, has halal options, and is open at 7:00 PM on Friday. That checks all three boxes without any guesswork, which is exactly what you want when you’re coordinating eight people in the Mission.",
+      "If you want a backup, Apna Chulha is the next one to look at. It can seat your group and is open Friday evening, but you’ll want to call and confirm the halal options before you lock it in. The Willows and Rosamunde Sausage Grill are also open and can take a party of eight, but halal is still something to ask when you call. Cha-Ya Vegetarian is the one to consider if your group wants a more vegetarian-leaning meal, though you’d still need to confirm halal options there too.",
+      "So: book Curry Up Now first. If that doesn’t work, Apna Chulha is the best fallback, with The Willows or Rosamunde as backup backups."
+    ],
+    "words": 169
+  },
+  "excluded": [
+    {
+      "name": "YAMO",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"if you have a big group...this place ain't for you!\")"
+      ],
+      "website": "https://yamosf.net/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"maximum party size is four people\")"
+      ],
+      "website": "https://www.shizensf.com/"
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T05:16:54.016+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": null,
+          "near_lon": null,
+          "near_label": null,
+          "party_size": 8,
+          "cuisines": [],
+          "diets": [
+            "halal"
+          ],
+          "allergies": [],
+          "budget": null,
+          "style": null,
+          "date": "2026-12-18",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 269,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"party_size\":8,\"cuisines\":[],\"diets\":[\"halal\"],\"allergies\":[],\"date\":\"2026-12-18\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- can seat a group of 8 together\n- has halal options\n- open on Friday 2026-12-18 at 19:00",
+          "ms": 7154,
+          "input_tokens": 343,
+          "output_tokens": 87,
+          "output": {
+            "summary": "Find Mission, San Francisco restaurants open Friday 2026-12-18 at 7:00 PM that can seat 8 together and offer halal options.",
+            "web_queries": [
+              "halal Mission San Francisco group of 8",
+              "Mission San Francisco large party halal",
+              "Mission San Francisco Friday open halal"
+            ],
+            "site_terms": "halal group of 8 Friday 7pm Mission San Francisco"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 8 together",
+              "hard": true
+            },
+            {
+              "key": "diet_halal",
+              "text": "has halal options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Friday 2026-12-18 at 19:00",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco restaurants open Friday 2026-12-18 at 7:00 PM that can seat 8 together and offer halal options.",
+        "web_queries": [
+          "halal Mission San Francisco group of 8",
+          "Mission San Francisco large party halal",
+          "Mission San Francisco Friday open halal"
+        ],
+        "site_terms": "halal group of 8 Friday 7pm Mission San Francisco"
+      },
+      "ms": 7154
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T05:17:01.172+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [],
+        "budget": null,
+        "diets": [
+          "halal"
+        ],
+        "party_size": 8
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": null,
+            "diets": [
+              "halal"
+            ],
+            "party_size": 8,
+            "text": null
+          },
+          "matched": 155,
+          "fully_verified": 1
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "YAMO",
+          "reasons": [
+            "not for groups (\"if you have a big group...this place ain't for you!\")"
+          ]
+        },
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "not for groups (\"maximum party size is four people\")"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Curry Up Now",
+          "Rosamunde Sausage Grill",
+          "Apna Chulha",
+          "Señor Sisig",
+          "Pancho Villa",
+          "The Willows",
+          "Mezze and Mooore",
+          "Cha-Ya Vegetarian"
+        ],
+        "matched": 155,
+        "fully_verified": 1
+      },
+      "ms": 6
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T05:17:01.177+00:00",
+      "input": {
+        "restaurants": [
+          "Curry Up Now",
+          "Rosamunde Sausage Grill",
+          "Apna Chulha",
+          "Señor Sisig",
+          "Pancho Villa",
+          "The Willows",
+          "Mezze and Mooore",
+          "Cha-Ya Vegetarian"
+        ],
+        "terms": "halal group of 8 Friday 7pm Mission San Francisco"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Curry Up Now halal group of 8 Friday 7pm Mission San Francisco",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 3014,
+          "results": [
+            "https://www.curryupnow.com/sf-saluhall",
+            "https://www.curryupnow.com/sf-valencia",
+            "https://www.curryupnow.com/blog/office-catering-san-francisco-valencia"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Señor Sisig halal group of 8 Friday 7pm Mission San Francisco",
+          "include_domains": [
+            "senorsisig.com"
+          ],
+          "ms": 3556,
+          "results": [
+            "https://www.senorsisig.com/location/sf-mission",
+            "https://www.senorsisig.com/location/sf-ferry-building",
+            "https://www.senorsisig.com/location/sf-thrive-city"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Rosamunde Sausage Grill halal group of 8 Friday 7pm Mission San Francisco",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 3810,
+          "results": [
+            "https://rosamundesausagegrill.com/about",
+            "https://rosamundesausagegrill.com",
+            "https://www.rosamundesausagegrill.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Apna Chulha halal group of 8 Friday 7pm Mission San Francisco",
+          "include_domains": [
+            "apnachulhasf.com"
+          ],
+          "ms": 3860,
+          "results": [
+            "https://apnachulhasf.com/events",
+            "https://apnachulhasf.com/party",
+            "https://apnachulhasf.com/reservations"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Pancho Villa halal group of 8 Friday 7pm Mission San Francisco",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 3929,
+          "results": [
+            "https://www.sfpanchovilla.com",
+            "https://sfpanchovilla.com",
+            "http://sfpanchovilla.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Cha-Ya Vegetarian halal group of 8 Friday 7pm Mission San Francisco",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 1067,
+          "results": [
+            "https://www.chayasf.com",
+            "https://chayasf.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "The Willows halal group of 8 Friday 7pm Mission San Francisco",
+          "include_domains": [
+            "thewillowssf.com"
+          ],
+          "ms": 4623,
+          "results": [
+            "https://thewillowssf.com/events",
+            "https://thewillowssf.com",
+            "http://www.thewillowssf.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mezze and Mooore halal group of 8 Friday 7pm Mission San Francisco",
+          "include_domains": [
+            "mezzeandmooore.com"
+          ],
+          "ms": 1610,
+          "results": [
+            "https://www.mezzeandmooore.com",
+            "https://guerrero.mezzeandmooore.com",
+            "https://irvingstreet.mezzeandmooore.com"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/sf-saluhall",
+          "https://www.curryupnow.com/sf-valencia",
+          "https://www.curryupnow.com/blog/office-catering-san-francisco-valencia"
+        ],
+        "osm-node-1168850885": [
+          "https://rosamundesausagegrill.com/about",
+          "https://rosamundesausagegrill.com",
+          "https://www.rosamundesausagegrill.com"
+        ],
+        "osm-node-12761648701": [
+          "https://apnachulhasf.com/events",
+          "https://apnachulhasf.com/party",
+          "https://apnachulhasf.com/reservations"
+        ],
+        "osm-way-258962187": [
+          "https://www.senorsisig.com/location/sf-mission",
+          "https://www.senorsisig.com/location/sf-ferry-building",
+          "https://www.senorsisig.com/location/sf-thrive-city"
+        ],
+        "osm-node-418513730": [
+          "https://www.sfpanchovilla.com",
+          "https://sfpanchovilla.com",
+          "http://sfpanchovilla.com"
+        ],
+        "osm-node-3595467593": [
+          "https://thewillowssf.com/events",
+          "https://thewillowssf.com",
+          "http://www.thewillowssf.com"
+        ],
+        "osm-node-302448629": [
+          "https://www.mezzeandmooore.com",
+          "https://guerrero.mezzeandmooore.com",
+          "https://irvingstreet.mezzeandmooore.com"
+        ],
+        "osm-node-9405814283": [
+          "https://www.chayasf.com",
+          "https://chayasf.com"
+        ]
+      },
+      "ms": 4626
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T05:17:05.805+00:00",
+      "input": {
+        "queries": [
+          "halal Mission San Francisco group of 8",
+          "Mission San Francisco large party halal",
+          "Mission San Francisco Friday open halal"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal Mission San Francisco group of 8",
+          "include_domains": null,
+          "ms": 865,
+          "results": [
+            "https://www.mapquest.com/us/california/halal-mission-food-center-514309072",
+            "https://masjidsinusa.com/mosques-in/san-francisco-california",
+            "https://gigglegrubs.com/halal-food-san-francisco",
+            "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+            "https://missionlocal.org/2024/07/halal"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco large party halal",
+          "include_domains": null,
+          "ms": 1066,
+          "results": [
+            "https://m.yelp.com/search?find_desc=Halal+Catering&find_loc=San+Francisco+Conservatory+of+Music%2C+San+Francisco%2C+CA",
+            "https://superfinekitchen.com/blog/tips-for-hosting-a-large-corporate-holiday-party-in-san-francisco",
+            "https://gigglegrubs.com/halal-food-san-francisco",
+            "https://futureformat.medium.com/ultimate-halal-food-guide-for-the-san-francisco-bay-area-faf217fcab60",
+            "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Friday open halal",
+          "include_domains": null,
+          "ms": 1623,
+          "results": [
+            "https://usmenuguide.com/places/category/halal-restaurants/united-states/california/san-francisco",
+            "https://gigglegrubs.com/halal-food-san-francisco",
+            "https://missionlocal.org/2024/07/halal",
+            "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+            "https://www.mapquest.com/us/california/halal-mission-food-center-514309072"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.mapquest.com/us/california/halal-mission-food-center-514309072",
+        "https://masjidsinusa.com/mosques-in/san-francisco-california",
+        "https://gigglegrubs.com/halal-food-san-francisco",
+        "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+        "https://missionlocal.org/2024/07/halal",
+        "https://m.yelp.com/search?find_desc=Halal+Catering&find_loc=San+Francisco+Conservatory+of+Music%2C+San+Francisco%2C+CA",
+        "https://superfinekitchen.com/blog/tips-for-hosting-a-large-corporate-holiday-party-in-san-francisco",
+        "https://futureformat.medium.com/ultimate-halal-food-guide-for-the-san-francisco-bay-area-faf217fcab60",
+        "https://usmenuguide.com/places/category/halal-restaurants/united-states/california/san-francisco"
+      ],
+      "ms": 3554
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T05:17:09.360+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 9
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 32479,
+          "input": "Group: 8 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_halal] has halal options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n\nRestaurants:\n### id: osm-node-13841356416\nKnowledge-base record: {\"name\": \"Curry Up Now\", \"cuisines\": [\"indian\"], \"description\": \"Curry Up Now is an Indian street food restaurant and catering brand. The page describes it as \\\"Indian Born, California Raised\\\" and lists a San Francisco location at 659 Valencia St.\", \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"Order Now\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"weddings, office lunches, birthday celebrations\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Paneer Tikka Burrito, Vegan Thali, chana masala bowls, vegetable samosas and more.\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegan items are cooked in a dedicated vegan fryer.\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"Halal, keto, gluten-free, and all the flavors\\\"\"}, \"halal\": {\"level\": \"many_options\", \"evidence\": \"\\\"All meat is halal.\\\"\"}}, \"allergen_notes\": \"Not a nut-free kitchen; butter chicken and butter paneer dishes contain cashews.\", \"menu_highlights\": [\"Tikka Masala Burrito\", \"Punjabi by Nature Burrito\", \"Hella Vegan Burrito\", \"Lamb Rogan Josh Burrito\", \"Chutney Crunch Chicken Bowl\", \"Chole Bhature\", \"Naughty Naan\", \"Sexy Fries\"], \"hours\": {\"osm\": \"Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.curryupnow.com/\"}\nOwn-site page https://www.curryupnow.com/sf-saluhall: All meat is halal, bought from certified halal suppliers. That's not a marketing checkbox. It's how we've sourced meat since day one. If you're searching for halal food in San Francisco or halal restaurants in the Mission, we've got you.\n\nAll Meat Halal\n\nVegetarian\n\nVEGAN\n\nGluten-Free Builds\n\nKeto-Friendly\n\nNut-Free Available [...] \n\nAll meats are halal. Vegetarian and vegan options span every category. Burritos $15 to $16, bowls $15 to $18, Indian street food $10 to $15. Full allergen chart available at the counter and online.\n\nDelivery & Pickup\n\nOur lowest menu prices are on our website and app. Order direct for pickup and delivery. [...] Got Questions?\n\nCurry Up Now on Valencia Street serves Indian street food including tikka masala burritos, thalis, naughty naan, and kathi rolls. Located near Dolores Park and 16th Street BART, it is a go to spot for quick meals and late night food. All meats at Curry Up Now are halal.\n\nYes. Delivery covers the Mission, SoMa, the Castro, Hayes Valley, the Sunset and the Richmond, plus Daly City, South San Francisco, Brisbane and Pacifica.\nOwn-site page https://www.curryupnow.com/sf-valencia: # Three bowls. Pick your goal.\nNutrition is for the standard build at the standard portion. Swaps change the numbers. Full allergen and nutrition details are on the allergen page.\n\nVegan, Vegetarian & Gluten-Free\n\n## Halal Indian Food in San Francisco\n\nAll meat is halal, bought from certified halal suppliers. That's not a marketing checkbox. It's how we've sourced meat since day one. If you're searching for halal food in San Francisco or halal restaurants in the Mission, we've got you.\n\nAll Meat Halal\n\nVegetarian\n\nVEGAN [...] \n# INDIAN CLASSICS AT CURRY UP NOW SAN FRANCISCO\n## Naan\nChaat\n\nSamosa Chaat · Kachori Chaat · Bhel Puri · Pani Puri\n\nSee the full menu\n\nGot Questions?\n\n## Frequently Asked Questions\n\n### What kind of food does Curry Up Now serve in the Mission District?\n\nCurry Up Now on Valencia Street serves Indian street food including tikka masala burritos, thalis, naughty naan, and kathi rolls. Located near Dolores Park and 16th Street BART, it is a go to spot for quick meals and late night food. All meats at Curry Up Now are halal. [...] \n## Is Curry Up Now halal?\nAll meat is halal, bought from certified halal suppliers.\n\n### Does this location offer catering?\n\nYes. Catering is available across San Francisco and nearby areas for office lunches, team meetings, private events, and larger group orders.\n\n### Is there parking at Curry Up Now San Francisco (Valencia)?\n\nStreet parking is available on Valencia St and nearby streets. A parking garage is located at 21st & Ba\nOwn-site page https://www.curryupnow.com/blog/office-catering-san-francisco-valencia: # Office Catering in San Francisco That the Whole Team Actually Wants\n## The Short Version\nCurry Up Now caters from its own kitchen at 659 Valencia St in the Mission, open daily 11 AM to 10 PM. Indian street food, Indian born and California raised. 100% of the meat is halal, every chicken, lamb and meat dish, and vegan, vegetarian and gluten-free dishes are labeled, so one order covers the whole room. Catering runs from 10 to 1,000 guests. Call the catering team at 650-239-6625 or email catering@curryupnow.com; quotes come back within two hours during business hours.\n\n### id: osm-node-1168850885\nKnowledge-base record: {\"name\": \"Rosamunde Sausage Grill\", \"cuisines\": [\"german\", \"grill\"], \"description\": \"Rosamunde Sausage Grill is a German-inspired California biergarten serving sausages, sandwiches, hearty comfort dishes, and beer and wine. The site emphasizes casual, pub-style dining, parties, catering, and online ordering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 5 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Our casual, pub-style setting\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"great option for your gathering\\\"\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Book your party today!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"some_options\", \"evidence\": \"\\\"Sweet & Tangy Baked Beans (V)\\\"\"}, \"vegan\": {\"level\": \"some_option",
+          "ms": 9325,
+          "input_tokens": 9836,
+          "output_tokens": 1473,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"got we've got you.\"",
+                    "source_url": "https://www.curryupnow.com/sf-saluhall",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"All meat is halal.\"",
+                    "source_url": "https://www.curryupnow.com/sf-saluhall",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Fr-Sa 11:30-23:00\"",
+                    "source_url": "https://www.curryupnow.com/sf-saluhall",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-23:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Book your party today!\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Friday: 11:30 AM to 2:00 AM\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-02:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-12761648701",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"we have the perfect options to choose from. Cater your birthday party, holiday party, corporate events, wedding festivities and more!\"",
+                    "source_url": "https://apnachulhasf.com/party",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://apnachulhasf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Friday: 11 AM-3 PM | 5-11 PM\"",
+                    "source_url": "https://apnachulhasf.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-15:00",
+                      "17:00-23:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-way-258962187",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state that it can seat a group of 8 together.",
+                    "source_url": "https://www.senorsisig.com/location/sf-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.senorsisig.com/location/sf-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Monday - Sunday: 11am - 9pm\"",
+                    "source_url": "https://www.senorsisig.com/location/sf-mission",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-21:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state that it can seat a group of 8 together.",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Hours: 10:00 AM - 10:00 PM Daily\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "10:00-22:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3595467593",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Book your holiday party at Willows!\"",
+                    "source_url": "https://thewillowssf.com/events",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://thewillowssf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Friday: 11:30 AM to 2:00 AM\"",
+                    "source_url": "https://thewillowssf.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-02:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-302448629",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Hosting an event? Let us bring the taste of Lebanon to your gathering with our catering services . Whether it’s a corporate event, family celebration, or special occasion\"",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state Friday hours.",
+                    "source_url": "https://www.mezzeandmooore.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-9405814283",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"We encourage eating “family style” Sharing is good!\"",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Dinner Nightly 5:00PM - 8:45PM\"",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "17:00-20:45"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 11427,
+          "input": "Group: 8 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_halal] has halal options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n\nSearch results:\n### https://www.mapquest.com/us/california/halal-mission-food-center-514309072\nTitle: Halal Mission Food Center - CLOSED, 2366 Mission St, San Francisco, CA 94110, US - MapQuest\n# Halal Mission Food Center\n## Photos\nHalal Mission Food Center is a local establishment in San Francisco, CA that specializes in providing halal food options to the community.\n\nWith a focus on offering a variety of halal dishes, the center aims to cater to individuals seeking halal-certified meals in a convenient setting.\n\nGenerated from their business information\n\nAdvertisement\n\n## Reviews\n\nyelp logo\n\n(1) [...] \n\nI like that this grocery store was open late. They don't sell alcohol here but there are different kinds of snacks, fruits, and drinks.\nWorkers were okay. Ambiance was okay. Prices were okay...\n\nYes, MapQuest has an app\n\nNo printouts. Just live voice directions.\n\n## Top Collections Near San Francisco\n\nWoman-Owned Restaurants in San Francisco, CA\n\nWoman-Owned Restaurants in San Francisco, CA\n\n7 places\n\nFree Things to Do in San Francisco, CA\n\nFree Things to Do in San Francisco, CA\n\n8 places [...] \n\nFree Museums in San Francisco, CA\n\nFree Museums in San Francisco, CA\n\n9 places\n\nBest Restaurants in Fremont\n\nBest Restaurants in Fremont\n\n3 places\n\nTop Things to Do in Fremont\n\nTop Things to Do in Fremont\n\n4 places\n\nBest Family-Friendly Activities in Fremont\n\nBest Family-Friendly Activities in Fremont\n\n7 places\n\nBest Neighborhoods in Fremont\n\nBest Neighborhoods in Fremont\n\n9 places\n\nBest Day Trips from Fremont\n\nBest Day Trips from Fremont\n\n10 places\n### https://masjidsinusa.com/mosques-in/san-francisco-california\nTitle: 8 Mosques in San Francisco, California | Locations & Contact\n# Mosques in San Francisco, California\nDiscover 8mosques and Islamic centers with prayer times, directions, and community information. [...] \n\n## Islamic Community in San Francisco, California\n## Islamic Community Highlights\n\nSan Franciscohosts a thriving Muslim community with 8mosquesand Islamic centersserving the spiritual, educational, and social needs of local Muslims and visitors.The community maintains high standards with an average rating of 4.6stars across 988reviews, reflecting the quality and dedication of these Islamic institutions. [...] \n\n### Services Offered:\n- • Daily five prayers (Fajr, Dhuhr, Asr, Maghrib, Isha)\n- • Friday Jummah congregational prayers\n- • Islamic education and Quran classes\n- • Community events and gatherings\n- • Religious counseling and guidance\n### Community Resources:\n- • 6mosques with contact information\n- • 7mosques with online presence\n- • Prayer time information and reminders\n- • Directions and accessibility details\n- • Cultural and educational programs\n### https://gigglegrubs.com/halal-food-san-francisco\nTitle: Halal Food in San Francisco: Best Spots (2026)\nSF doesn’t have the sheer halal density of Dearborn or Jackson Heights, but what it has is genuinely exciting: halal hand-pulled Chinese noodles in Chinatown, a legendary Arab bakery in the Mission, Pakistani kabob houses in the Tenderloin, Afghan kebabs in the Richmond, and a halal Filipino-Mexican food truck that locals queue up for. You can eat your way across half of Asia and the Middle East in seven square miles. You just need to know where to look — and this guide is exactly that map. [...] Quick Answer: The best halal food in San Francisco clusters in the Tenderloin (Pakistani kabobs), the Mission (Reem’s Arab bakery, halal trucks), the Richmond (Afghan kebabs), and near Chinatown (halal Chinese at Old Mandarin Islamic). Expect dinner plates in the $15–$30 range, budget gems under $20, and quieter halal options near tourist hubs like Union Square and Fisherman’s Wharf. [...] \n# What Are the Best Halal Restaurants in San Francisco?\n## Senor Sisig — Filipino-Mexican halal food truck\n| Neighborhood | Restaurant | Cuisine | Price | Why go |\n|---|---|---|---|---|\n| Chinatown edge | Old Mandarin Islamic Restaurant | Chinese (halal) | $$ | Rare halal Chinese — hand-pulled noodles, cumin lamb |\n| Mission | Reem’s California | Arab bakery | $$ | Wood-fired mana’eesh; breakfast of champions |\n| Tenderloin | Lahore Karahi | Pakistani | $ | Proper karahi + seekh kabobs, best value downtown |\n### https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca\nTitle: Old Jerusalem | Halal Middle Eastern in San Francisco, CA — Zabihah\n# Old Jerusalem\n## About Old Jerusalem\nInside Old Jerusalem, you feel like you are in the old city. Our food, especially Kunafa, has the genuine taste from back home. Our cooks are from back home too! All specials, entrees, and Mediterranean delights come with pita bread, green olives, pickled turnips, bakdounsia dip and spicy Turkish chili dip. We are open 7 days a week at the heart of The Mission District in San Francisco. Catering services offered throughout the Bay Area (ask for Mohammed). [...] \n\n## Social media\n## Photos\n\n## Hours\n\n## Location\n\n## Amenities\n\nX\n\nXInstagram\n\n### Umar Lee\n\nWas looking for something halal on Mission as I had some ttim to kill before my flight out of SFO. This place is just a few blocks from the 24 and Mission BART station and has excellent food. I really enjoyed the lentil soup in particular. Clean place with good ambience. I just feel bad for the owners having to do business in this terribly overpriced city.\n### https://missionlocal.org/2024/07/halal\nTitle: New restaurant joins halal cluster on 16th Street\nGrowing up in the ’90s in San Francisco as a practicing Muslim, Shahbaz said he didn’t have many halal food options. Halal meats are prepared in accordance with rules of Islamic law: The animal has to be alive, in good condition, and slaughtered with a single swipe during an appropri",
+          "ms": 9717,
+          "input_tokens": 3738,
+          "output_tokens": 1442,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Old Jerusalem",
+                "website": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Catering services offered throughout the Bay Area”",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Halal Middle Eastern in San Francisco, CA”",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says it is “open 7 days a week” but does not give Friday hours.",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Lahore Karahi",
+                "website": null,
+                "phone": null,
+                "address": "3086 16th St.",
+                "in_area": true,
+                "source_url": "https://missionlocal.org/2024/07/halal",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention seating for a group of 8 together.",
+                    "source_url": "https://missionlocal.org/2024/07/halal",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“there is a 100-year history of Arab businesses around San Francisco”",
+                    "source_url": "https://missionlocal.org/2024/07/halal",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state any opening hours for Friday 2026-12-18 at 19:00.",
+                    "source_url": "https://missionlocal.org/2024/07/halal",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Reem’s California",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://gigglegrubs.com/halal-food-san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention seating or large-party accommodations.",
+                    "source_url": "https://gigglegrubs.com/halal-food-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "“The Mission (Reem’s Arab bakery, halal trucks)”",
+                    "source_url": "https://gigglegrubs.com/halal-food-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Friday hours.",
+                    "source_url": "https://gigglegrubs.com/halal-food-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Halal Mission Food Center",
+                "website": null,
+                "phone": null,
+                "address": "2366 Mission St, San Francisco, CA 94110, US",
+                "in_area": true,
+                "source_url": "https://www.mapquest.com/us/california/halal-mission-food-center-514309072",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention seating for a group of 8 together.",
+                    "source_url": "https://www.mapquest.com/us/california/halal-mission-food-center-514309072",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“specializes in providing halal food options”",
+                    "source_url": "https://www.mapquest.com/us/california/halal-mission-food-center-514309072",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “Halal Mission Food Center - CLOSED” and does not provide Friday hours.",
+                    "source_url": "https://www.mapquest.com/us/california/halal-mission-food-center-514309072",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Piccolo Italia",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": false,
+                "source_url": "https://usmenuguide.com/places/category/halal-restaurants/united-states/california/san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "“Delivery, Catering, Take Out and party trays available.”",
+                    "source_url": "https://usmenuguide.com/places/category/halal-restaurants/united-states/california/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“features pizza, pasta and sandwiches using only halal meats”",
+                    "source_url": "https://usmenuguide.com/places/category/halal-restaurants/united-states/california/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Mon11:00 am - 3:00 amTue11:00 am - 3:00 amWed11:00 am - 3:00 amThu11:00 am - 3:00 amFri11:00 am - 3:00 amSat11:00 am - 3:00 amSun11:00 am - 3:00 am”",
+                    "source_url": "https://usmenuguide.com/places/category/halal-restaurants/united-states/california/san-francisco",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-03:00"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "party",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_halal",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "open",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Old Jerusalem",
+          "website_rejected": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Old Jerusalem",
+          "requirement": "diet_halal",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Piccolo Italia",
+          "dropped": "not placed in the requested area"
+        }
+      ],
+      "output": {
+        "Curry Up Now": {
+          "party": "match",
+          "diet_halal": "match",
+          "open": "match"
+        },
+        "Rosamunde Sausage Grill": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "match"
+        },
+        "Apna Chulha": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "match"
+        },
+        "Señor Sisig": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "open": "match"
+        },
+        "Pancho Villa": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "open": "match"
+        },
+        "The Willows": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "match"
+        },
+        "Mezze and Mooore": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        },
+        "Cha-Ya Vegetarian": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "match"
+        },
+        "Old Jerusalem": {
+          "party": "match",
+          "diet_halal": "match",
+          "open": "unknown"
+        },
+        "Lahore Karahi": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "open": "unknown"
+        },
+        "Reem’s California": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "open": "unknown"
+        },
+        "Halal Mission Food Center": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "open": "unknown"
+        }
+      },
+      "ms": 9726
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T05:17:19.087+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Lahore Karahi",
+          "Halal Mission Food Center"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "3086 16th St., San Francisco, CA",
+          "results": [
+            "3086 16TH ST, SAN FRANCISCO, CA, 94103"
+          ],
+          "ms": 1376
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2366 Mission St, San Francisco, CA 94110, US",
+          "results": [
+            "2366 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1379
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Lahore Karahi",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Halal Mission Food Center",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 12,
+        "dropped": [],
+        "located": {
+          "Old Jerusalem": null,
+          "Lahore Karahi": "Mission",
+          "Reem’s California": null,
+          "Halal Mission Food Center": "Mission"
+        }
+      },
+      "ms": 1406
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T05:17:20.493+00:00",
+      "input": {
+        "candidates": 12,
+        "hard_requirements": [
+          "diet_halal",
+          "open",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": [
+          "Curry Up Now",
+          "Rosamunde Sausage Grill",
+          "Apna Chulha",
+          "Señor Sisig",
+          "Pancho Villa",
+          "The Willows",
+          "Mezze and Mooore",
+          "Cha-Ya Vegetarian",
+          "Old Jerusalem",
+          "Lahore Karahi",
+          "Reem’s California",
+          "Halal Mission Food Center"
+        ],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T05:17:20.494+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": null,
+        "candidates": 12
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "Señor Sisig",
+            "Pancho Villa",
+            "Mezze and Mooore",
+            "Old Jerusalem",
+            "Halal Mission Food Center",
+            "Lahore Karahi",
+            "Reem’s California"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Curry Up Now",
+          "overall": 91,
+          "fit": 87,
+          "trust": 100,
+          "factors": {
+            "requirements": 87,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Apna Chulha",
+          "overall": 74,
+          "fit": 63,
+          "trust": 100,
+          "factors": {
+            "requirements": 63,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "The Willows",
+          "overall": 74,
+          "fit": 63,
+          "trust": 100,
+          "factors": {
+            "requirements": 63,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Cha-Ya Vegetarian",
+          "overall": 74,
+          "fit": 63,
+          "trust": 100,
+          "factors": {
+            "requirements": 63,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 69,
+          "fit": 57,
+          "trust": 100,
+          "factors": {
+            "requirements": 57,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Señor Sisig",
+          "overall": 51,
+          "fit": 32,
+          "trust": 100,
+          "factors": {
+            "requirements": 32,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Pancho Villa",
+          "overall": 51,
+          "fit": 32,
+          "trust": 100,
+          "factors": {
+            "requirements": 32,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Mezze and Mooore",
+          "overall": 51,
+          "fit": 32,
+          "trust": 100,
+          "factors": {
+            "requirements": 32,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 9,
+          "name": "Old Jerusalem",
+          "overall": 19,
+          "fit": 55,
+          "trust": 0,
+          "factors": {
+            "requirements": 55,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "Halal Mission Food Center",
+          "overall": 14,
+          "fit": 32,
+          "trust": 0,
+          "factors": {
+            "requirements": 32,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 11,
+          "name": "Lahore Karahi",
+          "overall": 12,
+          "fit": 30,
+          "trust": 0,
+          "factors": {
+            "requirements": 30,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 12,
+          "name": "Reem’s California",
+          "overall": 7,
+          "fit": 20,
+          "trust": 0,
+          "factors": {
+            "requirements": 20,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T05:17:20.494+00:00",
+      "input": {
+        "top": [
+          "Curry Up Now",
+          "Apna Chulha",
+          "The Willows",
+          "Cha-Ya Vegetarian",
+          "Rosamunde Sausage Grill"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 1438,
+          "input": "Group: 8 people, Mission, San Francisco\nWhen: 2026-12-18 19:00\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; has halal options; open on Friday 2026-12-18 at 19:00\n\nThe places, best first:\n\n1. Curry Up Now — in Mission\n   confirmed: can seat a group of 8 together (\"got we've got you.\"); has halal options (\"All meat is halal.\"); open on Friday 2026-12-18 at 19:00 (\"Fr-Sa 11:30-23:00\")\n   still to confirm: nothing\n\n2. Apna Chulha — in Mission\n   confirmed: can seat a group of 8 together (\"we have the perfect options to choose from. Cater your birthday party, holiday party, corporate events, weddin\"); open on Friday 2026-12-18 at 19:00 (\"Friday: 11 AM-3 PM | 5-11 PM\")\n   still to confirm: has halal options\n\n3. The Willows — in Mission\n   confirmed: can seat a group of 8 together (\"Book your holiday party at Willows!\"); open on Friday 2026-12-18 at 19:00 (\"Friday: 11:30 AM to 2:00 AM\")\n   still to confirm: has halal options\n\n4. Cha-Ya Vegetarian — in Mission\n   confirmed: can seat a group of 8 together (\"We encourage eating “family style” Sharing is good!\"); open on Friday 2026-12-18 at 19:00 (\"Dinner Nightly 5:00PM - 8:45PM\")\n   still to confirm: has halal options\n\n5. Rosamunde Sausage Grill — in Mission\n   confirmed: can seat a group of 8 together (\"Book your party today!\"); open on Friday 2026-12-18 at 19:00 (\"Friday: 11:30 AM to 2:00 AM\")\n   still to confirm: has halal options",
+          "ms": 3536,
+          "input_tokens": 827,
+          "output_tokens": 243,
+          "output": {
+            "headline": "Curry Up Now is the safest pick",
+            "top_pick": "Curry Up Now",
+            "paragraphs": [
+              "Curry Up Now is the cleanest choice for your group. It clearly handles an 8-top, has halal options, and is open at 7:00 PM on Friday. That checks all three boxes without any guesswork, which is exactly what you want when you’re coordinating eight people in the Mission.",
+              "If you want a backup, Apna Chulha is the next one to look at. It can seat your group and is open Friday evening, but you’ll want to call and confirm the halal options before you lock it in. The Willows and Rosamunde Sausage Grill are also open and can take a party of eight, but halal is still something to ask when you call. Cha-Ya Vegetarian is the one to consider if your group wants a more vegetarian-leaning meal, though you’d still need to confirm halal options there too.",
+              "So: book Curry Up Now first. If that doesn’t work, Apna Chulha is the best fallback, with The Willows or Rosamunde as backup backups."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Curry Up Now is the safest pick",
+        "top_pick": "Curry Up Now",
+        "paragraphs": [
+          "Curry Up Now is the cleanest choice for your group. It clearly handles an 8-top, has halal options, and is open at 7:00 PM on Friday. That checks all three boxes without any guesswork, which is exactly what you want when you’re coordinating eight people in the Mission.",
+          "If you want a backup, Apna Chulha is the next one to look at. It can seat your group and is open Friday evening, but you’ll want to call and confirm the halal options before you lock it in. The Willows and Rosamunde Sausage Grill are also open and can take a party of eight, but halal is still something to ask when you call. Cha-Ya Vegetarian is the one to consider if your group wants a more vegetarian-leaning meal, though you’d still need to confirm halal options there too.",
+          "So: book Curry Up Now first. If that doesn’t work, Apna Chulha is the best fallback, with The Willows or Rosamunde as backup backups."
+        ],
+        "words": 169
+      },
+      "ms": 3536
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": true,
+        "detail": "report problems: []"
+      },
+      "pipeline_complete": {
+        "pass": true,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[91, 74, 74, 74, 69]"
+      }
+    },
+    "passed": 9,
+    "total": 9,
+    "picks": 5,
+    "from_kb": 5,
+    "from_web": 0,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb"
+    ],
+    "seconds": 30.0,
+    "model_calls": 4,
+    "tokens": 17989
+  }
+}

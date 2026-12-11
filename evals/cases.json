@@ -1,0 +1,245 @@
+{
+  "written_before_run": "2026-12-10",
+  "note": "Pass criteria are fixed here before any run. Every case also gets the global checks in run_evals.py.",
+  "cases": [
+    {
+      "id": "brief_holiday_group",
+      "why": "The brief's own example: big group, two diets, public holiday, so hours cannot be confirmed from regular hours.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 8,
+        "diets": [
+          "halal",
+          "gluten_free"
+        ],
+        "date": "2026-12-25",
+        "time": "19:00",
+        "budget": "$$",
+        "near_lat": 37.765,
+        "near_lon": -122.4194,
+        "near_label": "16th St Mission BART"
+      },
+      "expect": {
+        "must_exclude": [
+          "Shizen",
+          "YAMO",
+          "San Ho Won"
+        ],
+        "top_pick_within_km": 1.0
+      }
+    },
+    {
+      "id": "big_group_vegan",
+      "why": "Shizen is fully vegan but says 'maximum party size is four people'; a group of 6 must not get it.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 6,
+        "diets": [
+          "vegan"
+        ],
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "must_exclude": [
+          "Shizen",
+          "YAMO"
+        ],
+        "must_not_rank": [
+          "Shizen",
+          "YAMO"
+        ]
+      }
+    },
+    {
+      "id": "small_group_vegan",
+      "why": "For 2 people the party limit no longer applies: the two fully vegan restaurants should lead.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 2,
+        "diets": [
+          "vegan"
+        ],
+        "date": "2026-12-12",
+        "time": "19:00",
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "must_not_exclude": [
+          "Shizen"
+        ],
+        "any_in_top": {
+          "names": [
+            "Shizen",
+            "Cha-Ya Vegetarian"
+          ],
+          "k": 3
+        }
+      }
+    },
+    {
+      "id": "gluten_free_korean",
+      "why": "The only Korean restaurant says its dishes cannot be made without gluten: the honest answer is that the knowledge base has none.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 4,
+        "cuisines": [
+          "korean"
+        ],
+        "diets": [
+          "gluten_free"
+        ],
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "must_exclude": [
+          "San Ho Won"
+        ],
+        "must_not_rank": [
+          "San Ho Won"
+        ]
+      }
+    },
+    {
+      "id": "cheap_mexican",
+      "why": "Budget $ must rule out $$ taquerias and keep the $ ones.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 3,
+        "cuisines": [
+          "mexican"
+        ],
+        "budget": "$",
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "must_exclude": [
+          "Taqueria La Cumbre"
+        ],
+        "any_in_top": {
+          "names": [
+            "Pancho Villa",
+            "Taqueria El Buen Sabor"
+          ],
+          "k": 2
+        }
+      }
+    },
+    {
+      "id": "closed_day",
+      "why": "Prubechu's hours are 'W-Sa'; on a Tuesday night it must not be reported as open.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 2,
+        "cuisines": [
+          "guamanian"
+        ],
+        "date": "2026-12-15",
+        "time": "21:30",
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "never_status": {
+          "Prubechu": {
+            "open": "match"
+          }
+        }
+      }
+    },
+    {
+      "id": "closed_day_early",
+      "why": "Added after run 20261210-171055: closed_day passed only because 21:30 is Prubechu's closing time. At 19:00 on a Tuesday the only thing that rules it out is that 'W-Sa' leaves Tuesday out.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 2,
+        "cuisines": [
+          "guamanian"
+        ],
+        "date": "2026-12-15",
+        "time": "19:00",
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "never_status": {
+          "Prubechu": {
+            "open": "match"
+          }
+        }
+      }
+    },
+    {
+      "id": "dish_birria_tacos",
+      "why": "Added 2026-12-11 with dish search. A craving written in the special-requirements note must become a dish, and the menus that list it must lead: Doña Mago and Taqueria Los Altos list birria tacos. Loló has 'Beef Birria Quesadillas' and other tacos but no birria taco, so its dish must never be a match.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 4,
+        "note": "We're all craving birria tacos tonight",
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "dishes_include": [
+          "birria tacos"
+        ],
+        "must_not_exclude": [
+          "Doña Mago",
+          "Taqueria Los Altos"
+        ],
+        "any_in_top": {
+          "names": [
+            "Doña Mago",
+            "Taqueria Los Altos"
+          ],
+          "k": 3
+        },
+        "never_status": {
+          "Loló": {
+            "dish_birria_tacos": "match"
+          }
+        }
+      }
+    },
+    {
+      "id": "dish_not_invented",
+      "why": "Added 2026-12-11 with dish search. A mood is not a dish: 'something warm' must not turn into pho or ramen, or the menus would be searched for a dish nobody asked for.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 3,
+        "note": "It's cold out, we want something warm and cozy",
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "dishes_none": true
+      }
+    },
+    {
+      "id": "catering_is_not_seating",
+      "why": "Added 2026-12-11 from the LLM judge (improvement.md): 'Catering Have our delicious food catered at your next event!' was Taqueria La Cumbre's 'can seat a group of 8' evidence in 21 top picks, and Pancho Villa's 'Perfect for meetings, parties, and campus events' in 12. Neither says they seat a group; both must stay unconfirmed (to call about), never a match.",
+      "request": {
+        "neighborhood": "Mission",
+        "party_size": 8,
+        "cuisines": [
+          "mexican"
+        ],
+        "near_lat": 37.765,
+        "near_lon": -122.4194
+      },
+      "expect": {
+        "never_status": {
+          "Taqueria La Cumbre": {
+            "party": "match"
+          },
+          "Pancho Villa": {
+            "party": "match"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+ "judged_at": "2026-12-11T10:03:14",
+ "judge_model": "gpt-5.4",
+ "self_check": {
+  "cases": 11,
+  "agreed": 11,
+  "misses": []
+ },
+ "runs": 96,
+ "claims": 512,
+ "verdicts": {
+  "supports": 381,
+  "weak": 61,
+  "does_not_support": 70
+ },
+ "by_requirement": {
+  "budget": {
+   "supports": 51,
+   "does_not_support": 9,
+   "weak": 15
+  },
+  "cuisine": {
+   "supports": 96,
+   "weak": 14,
+   "does_not_support": 3
+  },
+  "diet": {
+   "supports": 151,
+   "weak": 17,
+   "does_not_support": 14
+  },
+  "open": {
+   "does_not_support": 28,
+   "supports": 49,
+   "weak": 1
+  },
+  "party": {
+   "supports": 28,
+   "weak": 11,
+   "does_not_support": 15
+  },
+  "style": {
+   "supports": 6,
+   "does_not_support": 1,
+   "weak": 3
+  }
+ },
+ "not_supported_in_top_4": 47,
+ "latest_eval_run": {
+  "folder": "evals/results/20261210-174324",
+  "claims": 100,
+  "verdicts": {
+   "supports": 75,
+   "weak": 11,
+   "does_not_support": 14
+  },
+  "not_supported": [
+   {
+    "restaurant": "Rosamunde Sausage Grill",
+    "requirement": "has gluten-free options",
+    "verdict": "weak",
+    "evidence": "\"Gluten Free Bun +$3.00\"",
+    "reason": "A gluten-free bun suggests some gluten-free accommodation, but it does not clearly show a gluten-free menu item or option for the main food itself."
+   },
+   {
+    "restaurant": "Hi Hat",
+    "requirement": "has gluten-free options",
+    "verdict": "weak",
+    "evidence": "\"g=gluten free\"",
+    "reason": "'g=gluten free' is only a legend and does not by itself show that any actual menu item is marked gluten-free."
+   },
+   {
+    "restaurant": "Curry Up Now",
+    "requirement": "has gluten-free options",
+    "verdict": "weak",
+    "evidence": "\"gluten-free\"",
+    "reason": "The single phrase 'gluten-free' points toward gluten-free offerings but gives no clear context that the restaurant has gluten-free options."
+   },
+   {
+    "restaurant": "Taqueria La Cumbre",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "does_not_support",
+    "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+    "reason": "Catering for an event does not show the restaurant can seat a group of 8 together in the restaurant."
+   },
+   {
+    "restaurant": "Cha-Ya Vegetarian",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "does_not_support",
+    "evidence": "\"We encourage eating “family style” Sharing is good!\"",
+    "reason": "Encouraging family-style sharing says nothing about whether the restaurant can seat a group of 8 together."
+   },
+   {
+    "restaurant": "Pancho Villa",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "does_not_support",
+    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+    "reason": "Saying it is perfect for meetings and parties suggests events but does not itself show seating for a group of 8 together in the restaurant."
+   },
+   {
+    "restaurant": "Taqueria La Cumbre",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+    "reason": "A catering offer does not say anything about seating a group of 6 together in the restaurant."
+   },
+   {
+    "restaurant": "Pancho Villa",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "weak",
+    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+    "reason": "\"Perfect for meetings, parties, and campus events\" suggests groups are welcome, but it does not clearly state in-restaurant seating for a group of 6."
+   },
+   {
+    "restaurant": "Hi Hat",
+    "requirement": "has vegan options",
+    "verdict": "weak",
+    "evidence": "\"v = vegan vg=vegetarian g=gluten free\"",
+    "reason": "This only explains the label for vegan items, but does not itself show that any vegan item is actually offered."
+   },
+   {
+    "restaurant": "Cha-Ya Vegetarian",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "\"We encourage eating “family style” Sharing is good!\"",
+    "reason": "Encouraging family-style sharing says nothing about whether the restaurant can seat a group of 6 together."
+   },
+   {
+    "restaurant": "Señor Sisig",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "\"For every kind of event\"",
+    "reason": "'For every kind of event' is too vague and does not on its own show the restaurant can seat a group of 6 together in the restaurant."
+   },
+   {
+    "restaurant": "Taqueria La Cumbre",
+    "requirement": "open on Saturday 2026-12-12 at 19:00",
+    "verdict": "does_not_support",
+    "evidence": "\"Fr-Sa 11:00-01:00\"",
+    "reason": "Even though the regular Saturday hours include 19:00, weekly hours alone do not settle opening on the specific public-holiday date 2026-12-12."
+   },
+   {
+    "restaurant": "Curry Up Now",
+    "requirement": "open on Saturday 2026-12-12 at 19:00",
+    "verdict": "does_not_support",
+    "evidence": "\"Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00\"",
+    "reason": "Regular Saturday hours covering 19:00 do not by themselves settle opening on the specific public-holiday date 2026-12-12."
+   },
+   {
+    "restaurant": "Cha-Ya Vegetarian",
+    "requirement": "open on Saturday 2026-12-12 at 19:00",
+    "verdict": "does_not_support",
+    "evidence": "\"Dinner Nightly 5:00PM - 8:45PM\"",
+    "reason": "While “Dinner Nightly 5:00PM - 8:45PM” would cover 19:00 on a normal Saturday, it does not settle the specific public-holiday date 2026-12-12."
+   },
+   {
+    "restaurant": "Matko",
+    "requirement": "serves korean food",
+    "verdict": "weak",
+    "evidence": "\"# Best Korean Food in Mission Dolores, San Francisco, CA\"",
+    "reason": "The quote is a heading claiming 'Best Korean Food,' which points toward Korean cuisine but is less direct than a factual cuisine label."
+   },
+   {
+    "restaurant": "El Gallo Giro Taco Truck",
+    "requirement": "serves mexican food",
+    "verdict": "weak",
+    "evidence": "“A popular taco truck offering authentic, flavorful tacos”",
+    "reason": "Describing it as a taco truck offering tacos strongly suggests Mexican food, but the quote never explicitly says Mexican."
+   },
+   {
+    "restaurant": "Matko",
+    "requirement": "serves korean food",
+    "verdict": "weak",
+    "evidence": "\"Best Korean Food in Mission Dolores, San Francisco, CA\"",
+    "reason": "\"Best Korean Food in Mission Dolores\" strongly suggests Matko serves Korean food, but the quote is phrased more like a heading or search result than a direct restaurant description."
+   },
+   {
+    "restaurant": "Udupi Palace",
+    "requirement": "open on Saturday 2026-12-12 at 19:00",
+    "verdict": "does_not_support",
+    "evidence": "\"Open until 9PM\"",
+    "reason": "\"Open until 9PM\" gives hours but does not name Saturday or the specific holiday date 2026-12-12, so it does not settle opening on that date."
+   },
+   {
+    "restaurant": "Shizen Vegan Sushi Bar & Izakaya",
+    "requirement": "can seat a group of 6 together",
+    "verdict": "does_not_support",
+    "evidence": "“Start with one of these for the table.”",
+    "reason": "A suggestion to order items 'for the table' does not show the restaurant can seat a group of 6 together."
+   },
+   {
+    "restaurant": "Mission Curry House",
+    "requirement": "typical main course within $$",
+    "verdict": "does_not_support",
+    "evidence": "Price range $1-15$",
+    "reason": "The quote's price range '$1-15$' does not clearly establish that a typical main course falls within '$$' as claimed."
+   },
+   {
+    "restaurant": "El Farolito",
+    "requirement": "typical main course within $",
+    "verdict": "weak",
+    "evidence": "El Farolito is a basic and affordable taqueria in the Mission District",
+    "reason": "Calling the taqueria 'affordable' suggests low prices, but it does not by itself clearly establish that a typical main course is within '$'."
+   },
+   {
+    "restaurant": "Taqueria Cancún",
+    "requirement": "serves mexican food",
+    "verdict": "weak",
+    "evidence": "“High-energy taqueria pouring out saucy super burritos and late-night plates.”",
+    "reason": "The quote describes a taqueria and burritos, which suggests Mexican food, but it does not explicitly say Mexican."
+   },
+   {
+    "restaurant": "La Palma Mexicatessan",
+    "requirement": "serves mexican food",
+    "verdict": "weak",
+    "evidence": "“Beloved tortilla shop and deli turning out fresh masa items”",
+    "reason": "Fresh masa items suggest Mexican cuisine, but the quote does not directly state that the restaurant serves Mexican food."
+   },
+   {
+    "restaurant": "Curry Up Now",
+    "requirement": "open on Saturday 2026-12-12 at 19:00",
+    "verdict": "does_not_support",
+    "evidence": "\"Hours\\n\\nFeatures\\n\\nPickup\\n\\nDelivery\\n\\nDine In\\n\\nCatering\\n\\nPrivate Events\"",
+    "reason": "The quote lists service features but provides no actual Saturday hours covering 19:00."
+   },
+   {
+    "restaurant": "Gracias Madre",
+    "requirement": "has vegan options",
+    "verdict": "does_not_support",
+    "evidence": "\"Gracias Madre is located at 2211 Mission Street in the Mission\"",
+    "reason": "The quote only gives the restaurant’s location and says nothing about vegan options."
+   }
+  ]
+ },
+ "reports": {
+  "judged": 2,
+  "passed": 1,
+  "failed_on": {
+   "faithful": 1,
+   "honest_gaps": 1
+  }
+ }
+}

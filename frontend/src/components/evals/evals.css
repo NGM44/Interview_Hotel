@@ -1,0 +1,64 @@
+/* The Evals page (components/evals). Builds on the cards, tiles and tables in oe/oe.css. */
+.evp { display: flex; flex-direction: column; }
+.evp-layers {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+  max-width: 1100px; width: 100%; margin: 0 auto; padding: 20px 24px 0;
+}
+.evp-layer {
+  display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: var(--radius);
+  border: 1px solid var(--rule); background: var(--panel); color: var(--ink); text-decoration: none;
+}
+.evp-layer:hover { border-color: #b9b3a7; }
+.evp-layer.on { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.evp-layer b { font-size: 15px; }
+.evp-layer small { color: var(--soft); font-size: 12.5px; line-height: 1.4; }
+.evp-kind { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+@media (max-width: 800px) { .evp-layers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.evp-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 10px 0; }
+.evp-row .primary { padding: 9px 14px; }
+.evp-row .primary:disabled { opacity: .55; cursor: default; filter: none; }
+.evp-inline { display: inline-flex; flex-direction: row; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+.evp-inline select { width: auto; padding: 6px 8px; }
+.evp-check { display: inline-flex; flex-direction: row; align-items: center; font-weight: 400; gap: 6px; font-size: 14px; }
+.evp-check input { width: auto; }
+.evp-cases { margin: 8px 0 4px; }
+.evp-toggle { display: inline-flex; }
+.evp-toggle .tab { border: 0; background: none; }
+.evp-toggle .tab.on { background: var(--panel); }
+
+.evp-pass { display: inline-block; min-width: 44px; text-align: center; font-size: 12.5px; font-weight: 700;
+  padding: 1px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.evp-pass.ok { background: var(--match-bg); color: var(--match); }
+.evp-pass.bad { background: var(--mismatch-bg); color: var(--mismatch); }
+.evp-verdict { font-size: 12.5px; font-weight: 700; white-space: nowrap; }
+.evp-verdict.supports { color: var(--match); }
+.evp-verdict.weak { color: var(--unknown); }
+.evp-verdict.does_not_support { color: var(--mismatch); }
+.evp-flip { font-style: normal; font-size: 11.5px; font-weight: 700; color: #5c4100; background: var(--unknown-bg); padding: 0 6px; border-radius: 4px; }
+
+.evp-fails { margin: 4px 0 0; padding-left: 18px; font-size: 13px; }
+.evp-rules { margin: 0; padding-left: 16px; font-size: 13px; }
+.evp-caseruns { display: grid; gap: 6px; }
+.evp-caserun { border: 1px solid var(--rule); border-radius: 8px; padding: 8px 12px; }
+.evp-caserun summary { cursor: pointer; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.evp-caserun[open] summary { margin-bottom: 8px; }
+.evp-headline { margin: 0 0 8px; font-size: 14px; }
+.evp-quote { font-size: 13.5px; max-width: 36ch; }
+.evp-log { background: #1d1c1a; color: #ece8df; padding: 12px 14px; border-radius: 8px; font-size: 12.5px;
+  max-height: 320px; overflow: auto; white-space: pre-wrap; margin: 8px 0 0; }
+.oe-table tr.evp-sel td { background: #f6f1e7; }
+.oe-table tr.evp-disagree td { background: var(--unknown-bg); }
+.evp-save { justify-content: flex-end; }
+.oe-card .chips .chip { font-size: 12.5px; padding: 3px 9px; }
+
+.evp-bars { display: grid; gap: 4px; margin-bottom: 8px; }
+.evp-bars .rank-row { grid-template-columns: 120px 1fr 44px; }
+.evp-bar-label { font-size: 14px; }
+.evp-bar-pct { font-size: 13px; color: var(--soft); text-align: right; font-variant-numeric: tabular-nums; }
+.seg.evp-s, .sw.evp-s { background: var(--match); color: #fff; }
+.seg.evp-w, .sw.evp-w { background: #d9a400; color: #1d1c1a; }
+.seg.evp-n, .sw.evp-n { background: var(--mismatch); color: #fff; }
+/* oe.css colours every direct span of a passed check green and bold; keep the explanation plain. */
+.evp .oe-checks li > .muted { color: var(--soft); font-weight: 400; margin-left: 6px; }
+.evp .oe-checks li > q { margin-right: 4px; }

@@ -1,0 +1,30 @@
+[
+  {
+    "case": "brief_holiday_group",
+    "run": 1,
+    "passed": 18,
+    "total": 18,
+    "failed": {},
+    "top3": [
+      "Prubechu",
+      "Curry Up Now",
+      "Pancho Villa"
+    ],
+    "seconds": 32.9
+  },
+  {
+    "case": "dish_birria_tacos",
+    "run": 1,
+    "passed": 17,
+    "total": 18,
+    "failed": {
+      "picks_have_contact": "missing contact: ['Doña Mago', 'Taqueria Los Altos']"
+    },
+    "top3": [
+      "Doña Mago",
+      "Taqueria Los Altos",
+      "YAMO"
+    ],
+    "seconds": 23.7
+  }
+]

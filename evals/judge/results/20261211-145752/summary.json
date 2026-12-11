@@ -1,0 +1,61 @@
+{
+ "judged_at": "2026-12-11T14:57:10",
+ "judge_model": "gpt-5.4",
+ "self_check": {
+  "cases": 14,
+  "agreed": 14,
+  "misses": []
+ },
+ "runs": 24,
+ "claims": 36,
+ "verdicts": {
+  "supports": 34,
+  "weak": 2
+ },
+ "by_requirement": {
+  "cuisine": {
+   "supports": 7
+  },
+  "diet": {
+   "supports": 12,
+   "weak": 1
+  },
+  "dish": {
+   "supports": 2
+  },
+  "open": {
+   "supports": 8,
+   "weak": 1
+  },
+  "party": {
+   "supports": 5
+  }
+ },
+ "not_supported_in_top_4": 2,
+ "latest_eval_run": {
+  "folder": "evals/results/20261211-145350",
+  "claims": 29,
+  "verdicts": {
+   "supports": 28,
+   "weak": 1
+  },
+  "not_supported": [
+   {
+    "restaurant": "Rosamunde Sausage Grill",
+    "requirement": "has gluten-free options",
+    "verdict": "weak",
+    "evidence": "\"Gluten Free Bun +$3.00\"",
+    "reason": "A gluten-free bun suggests a way to make an item gluten-free, but the quote alone does not clearly show a gluten-free dish or option suitable for a gluten-free diner."
+   }
+  ]
+ },
+ "reports": {
+  "judged": 24,
+  "passed": 20,
+  "failed_on": {
+   "sound_pick": 1,
+   "faithful": 3,
+   "honest_gaps": 1
+  }
+ }
+}

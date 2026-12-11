@@ -1,0 +1,511 @@
+[
+ {
+  "run": "traces/20261211-095608-985.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Prubechu for the best match",
+   "top_pick": "Prubechu",
+   "paragraphs": [
+    "Prubechu is the best first call for your group. It is in the Mission, 0.4 km from 16th St Mission BART, can seat a group of 8 together, has gluten-free options, and sits in the $$ range. The two things you still need to ask about are halal options and whether it is open on Christmas Day at 7:00 pm, so call ahead before you lock it in.",
+    "Pick Curry Up Now instead if halal options matter most. It is in the Mission, 0.3 km from 16th St Mission BART, and it already confirms halal options plus gluten-free options, with a typical main course in the $$ range. You would still need to ask whether it can seat 8 together and whether it is open on Friday at 7:00 pm.",
+    "Choose Apna Chulha if your main priority is confirmed holiday opening. It is in the Mission, 0.2 km from 16th St Mission BART, can seat a group of 8 together, is confirmed open on Christmas Day at 7:00 pm, and is in the $$ range. You would still need to ask about halal and gluten-free options."
+   ],
+   "words": 191
+  }
+ },
+ {
+  "run": "traces/20261211-095742-685.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful",
+   "honest_gaps"
+  ],
+  "new_passed": false,
+  "new_failed": [
+   "sound_pick"
+  ],
+  "worst_issue": "The first recommendation is not a sensible pick because it leads with Pancho Villa even though two required dietary needs are still unconfirmed there.",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Closest is Pancho Villa",
+   "top_pick": "Pancho Villa",
+   "paragraphs": [
+    "Pancho Villa is the best first call for your group because it is the closest option in the Mission and it is listed at a lower typical price, with main courses in $. It is also confirmed to seat a group of 8 together. The catch is that halal options and gluten-free options still need to be confirmed, and Christmas Day opening is also something to check when you call.",
+    "Pick Curry Up Now instead if the halal and gluten-free boxes matter most, because those are both confirmed there. It is still in the Mission and also within $$, but it does not yet confirm seating for 8 or opening at 7:00 PM on Christmas Day, so you would need to ask about that.",
+    "Choose Prubechu, Taqueria La Cumbre, or Apna Chulha if you want other Mission options that are confirmed to seat 8 and stay within $$, but each still has at least one thing to confirm for your needs. Prubechu and Taqueria La Cumbre both also need halal to be checked, while Apna Chulha still needs both halal and gluten-free confirmed. All three also need Christmas Day opening confirmed."
+   ],
+   "words": 195
+  }
+ },
+ {
+  "run": "traces/20261211-100521-310.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": true,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Prubechu is the best first call",
+   "top_pick": "Prubechu",
+   "paragraphs": [
+    "Prubechu is your best first call because it already confirms two of your biggest needs: it can seat a group of 8 together and it has gluten-free options. It is in Mission, 0.4 km from 16th St Mission BART, and its typical main course is within $$. You still need to call and ask about halal options and whether it is open on Friday, 2026-12-25 at 19:00, since Christmas Day hours are not confirmed.",
+    "If you want the closest backup, pick Taqueria La Cumbre instead. It is 0.2 km from 16th St Mission BART, and it also confirms seating for 8, gluten-free options, and $$ pricing. Like Prubechu, you still need to ask about halal options and Christmas Day opening when you call.",
+    "Curry Up Now is the one to check first if halal is the key need, because it confirms that all meat is halal and it has gluten-free options plus $$ pricing. The tradeoff is that 8-person seating and Christmas Day opening still need to be confirmed. Apna Chulha also confirms seating for 8 and is 0.2 km away, but halal and gluten-free options still need to be asked about."
+   ],
+   "words": 198
+  }
+ },
+ {
+  "run": "traces/20261211-101324-207.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": false,
+  "new_failed": [
+   "faithful"
+  ],
+  "worst_issue": "The report slips beyond the brief by adding 'when you call or book' for the peanut allergy, which is not supported by the confirmed facts.",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Apna Chulha is the easiest fit",
+   "top_pick": "Apna Chulha",
+   "paragraphs": [
+    "You should start with Apna Chulha. It is in Mission, closest to 16th St Mission BART, it can seat a group of 10 together, it is open Friday at 7:00 PM, and its typical main course sits within $$! It also serves Indian food, so it matches your must-have. Since you listed a peanut allergy, tell the restaurant when you call or book.",
+    "Pick San Ho Won instead if you want a place that is also confirmed for a group of 10 and open at your time, but it is 1.0 km from 16th St Mission BART and its $$ price is still to confirm. Pick Curry Up Now if you want another Mission option that is closer than San Ho Won at 0.3 km and is open Friday at 7:00 PM, but its $$ price is still to confirm.",
+    "Udupi Palace is worth a look only if you are comfortable asking first whether it can seat 10 together; it is open Friday at 7:00 PM and has a confirmed $$ main course. Tadka Indian Restaurant is farther at 1.5 km, and you would need to call to confirm seating for 10, Friday 7:00 PM opening, and $$ pricing."
+   ],
+   "words": 205
+  }
+ },
+ {
+  "run": "traces/20261211-101501-226.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Taqueria La Cumbre for your six",
+   "top_pick": "Taqueria La Cumbre",
+   "paragraphs": [
+    "Taqueria La Cumbre is the easiest match for your group. It checks every box you gave: it can seat six together, has vegetarian options, sits at $$, and serves Mexican food. It’s also close in the Mission, just 0.2 km from 16th St Mission BART.",
+    "Pick Pancho Villa instead if price is the main decider. It’s even closer at 0.1 km from 16th St Mission BART, and it also can seat six together, has vegetarian options, and serves Mexican food. The difference is the listed price: it’s $ rather than $$.",
+    "Taqueria El Buen Sabor is the one to ask about only if you want a lower listed price and don’t mind confirming seating for six when you call. It’s at $ and has vegetarian options plus Mexican food confirmed, but group seating is still to confirm. Loló is the backup if you want a further Mission option, but you’d still need to confirm seating for six and the price. Gracias Madre also works for six, with vegetarian options, Mexican food, and $$ confirmed; it’s 0.4 km from 16th St Mission BART."
+   ],
+   "words": 188
+  }
+ },
+ {
+  "run": "traces/20261211-102601-868.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Apna Chulha fits best tonight",
+   "top_pick": "Apna Chulha",
+   "paragraphs": [
+    "Apna Chulha is the best fit for your group: it’s in Mission, 0.2 km from 16th St Mission BART, it has vegetarian options, it’s open Friday at 7:00 PM, and its typical main course is within $$, which matches what you want. It also serves indian food, so it checks every box without any extra uncertainty.",
+    "Pick Aaha Indian Cuisine instead if you want the closest option by a hair, also 0.2 km from 16th St Mission BART. It’s open Friday at 7:00 PM and has vegetarian options too, and one listed main is $16.00. That makes it the one to look at if you want the nearest choice with a clearly listed dish price.",
+    "Curry Up Now is a backup if you don’t need a confirmed $$ main-course price, since that part still needs to be checked. It is 0.3 km from 16th St Mission BART, open Friday at 7:00 PM, and has vegetarian options. Udupi Palace is farther at 0.9 km but still open Friday at 7:00 PM and has vegetarian options; Aditi Indian Cuisine is 1.1 km away, has vegetarian options, and its Friday 7:00 PM opening still needs to be confirmed."
+   ],
+   "words": 200
+  }
+ },
+ {
+  "run": "traces/20261211-104724-031.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Curry Up Now for the easiest fit",
+   "top_pick": "Curry Up Now",
+   "paragraphs": [
+    "Curry Up Now is the one to pick first. It checks all three things you care about: it can seat 8 together, it has halal options, and it’s open Friday at 7:00 PM. No extra calls needed.",
+    "If you want a backup, Apna Chulha is the next closest match on the facts you can verify now. It can seat 8 together and is open Friday evening, but you’d still need to call and ask about halal options. The Willows and Rosamunde Sausage Grill are also open Friday at 7:00 PM and can seat 8 together, but halal options are still unconfirmed there too.",
+    "Cha-Ya Vegetarian is the one to consider only if you’re willing to ask about halal options before booking. It can seat 8 together and is open Friday evening, but that one detail is still to confirm, so it is less ready for your group than Curry Up Now."
+   ],
+   "words": 158
+  }
+ },
+ {
+  "run": "evals/results/20261211-124039/dish_birria_tacos_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": false,
+  "new_failed": [
+   "faithful",
+   "honest_gaps"
+  ],
+  "worst_issue": "The report invents uncertainty for YAMO and Taqueria El Buen Sabor by telling the group to call or message even though the brief shows nothing still to confirm.",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Tacos El Patron Van Ness first",
+   "top_pick": "Tacos El Patron Van Ness",
+   "paragraphs": [
+    "Tacos El Patron Van Ness is the clear first pick for your group. It’s in the Mission, and it has birria tacos confirmed, with no follow-up questions to ask. For four people, that gives you the most direct match to your must-have with the fewest loose ends.",
+    "If you want another birria option, Doña Mago is also in the Mission and has birria tacos confirmed. Taqueria Los Altos is the other confirmed backup, with Quesabirria Tacos (3) listed. The difference is simple: all three are in the same area, but Tacos El Patron Van Ness is the one with the most specific birria confirmation.",
+    "Pick YAMO or Taqueria El Buen Sabor only if you’re willing to ask what they actually have before you go. Both are in the Mission, but nothing is confirmed yet for either one, so they need a call or message before you make them the plan!"
+   ],
+   "words": 156
+  }
+ },
+ {
+  "run": "evals/results/20261211-124149/big_group_vegan_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Cha-Ya Vegetarian for six in the Mission",
+   "top_pick": "Cha-Ya Vegetarian",
+   "paragraphs": [
+    "Cha-Ya Vegetarian is the best first pick for your group. It’s in the Mission, it can seat a group of 6 together, and it has vegan options. Best part: there’s nothing left to confirm, so you can just book and go.",
+    "Pick Prubechu instead if you want another Mission option that also fits 6 together and has vegan options. Curry Up Now is the one to choose if you want the same basics plus the note about a dedicated vegan fryer. That extra detail may matter if you want fewer questions when you call.",
+    "Señor Sisig and Los Yaquis also meet your two must-haves in the Mission. They both can seat a group of 6 together and both have vegan options. Since nothing is left to confirm for any of these five, this is mostly about which name and exact location you want on the reservation."
+   ],
+   "words": 153
+  }
+ },
+ {
+  "run": "evals/results/20261211-124149/brief_holiday_group_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Curry Up Now fits your group best",
+   "top_pick": "Curry Up Now",
+   "paragraphs": [
+    "Curry Up Now is the best fit for you because it is confirmed for a group of 8, has halal options, has gluten-free options, and its typical main course sits within $$. It is also only 0.3 km from 16th St Mission BART, so it is easy to reach in the Mission.",
+    "Pick Prubechu instead if you want another $$ option and can live with fewer confirmed details. It is confirmed for large parties and gluten-free options, but halal options are still to confirm. Apna Chulha is another $$ choice, and Pancho Villa is cheaper at $; however, both still have halal and gluten-free options to confirm, and Pancho Villa is also the closest at 0.1 km from 16th St Mission BART.",
+    "If you want the shortest walk and are willing to ask about the missing details, Pancho Villa is the one to look at first. For any of these on Christmas Day, call ahead to confirm they are open at 7:00 pm."
+   ],
+   "words": 170
+  }
+ },
+ {
+  "run": "evals/results/20261211-124149/cheap_mexican_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Pancho Villa for the simplest fit",
+   "top_pick": "Pancho Villa",
+   "paragraphs": [
+    "Pancho Villa is the easiest pick for your group. It is in the Mission, serves Mexican food, and its typical main course is within $—which matches both of your must-haves with no extra calling needed.",
+    "If you want another option in the same neighborhood, Taqueria El Buen Sabor is the best backup. It also has Mexican food and a typical main course within $. La Santaneca de la Mission and Cocina Mayah Restaurant fit the same basic ask too, but both have fewer confirmed main-course prices on the menu than Pancho Villa, so there is a little less menu depth to go on.",
+    "El Tepa also meets the price and Mexican-food requirements, and it is in the Mission too. If you prefer a place with a website, skip it and Cocina Mayah Restaurant, since both are noted as having no website."
+   ],
+   "words": 147
+  }
+ },
+ {
+  "run": "evals/results/20261211-124149/closed_day_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Prubechu is the clear first call",
+   "top_pick": "Prubechu",
+   "paragraphs": [
+    "Prubechu is the one to start with. It matches your must-have for Guamanian food, and it is the only place on your list, so you do not have a real second or third option to split hairs over. Since your date is Tuesday, 2026-12-15 at 9:30 pm, you should call ahead to confirm it is open then.",
+    "There is no backup on this list with a confirmed match for Guamanian food. If you want to keep shopping, you would need more places to compare. For this one, the key thing to ask when you call is whether it is open at your exact Tuesday 9:30 pm time."
+   ],
+   "words": 113
+  }
+ },
+ {
+  "run": "evals/results/20261211-124149/closed_day_early_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": true,
+  "code_problems": [
+   "top_pick '' is not one of the listed places"
+  ],
+  "report": {
+   "headline": "Nothing fits every must this time",
+   "top_pick": "",
+   "paragraphs": [
+    "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again."
+   ],
+   "words": 30
+  }
+ },
+ {
+  "run": "evals/results/20261211-124149/dish_birria_tacos_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": false,
+  "new_failed": [
+   "faithful"
+  ],
+  "worst_issue": "The report invents a benefit not supported by the brief by saying the three-piece format at Taqueria Los Altos 'may be useful'.",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Loló for the easiest yes",
+   "top_pick": "Loló",
+   "paragraphs": [
+    "Pick Loló first. It is in the Mission, and it already has birria covered with Beef Birria Quesadillas, so you do not need to wonder whether it fits your must-have. It also has nothing left to confirm, which makes it the best choice for a group of four that wants to keep things simple.",
+    "If you want to compare the others, Doña Mago is the next most direct match because it is also in the Mission and lists Birria Tacos. Taqueria Los Altos is another option in the Mission with Quesabirria Tacos (3), which may be useful if you want that specific three-piece format. Between those three, the choice is mainly which menu wording you want to ask about, since none has anything left to confirm.",
+    "YAMO and Taqueria El Buen Sabor are the ones to set aside for now. They are both in the Mission, but neither has anything confirmed yet, so you would need to call and ask what birria items they actually have before planning around them."
+   ],
+   "words": 175
+  }
+ },
+ {
+  "run": "evals/results/20261211-124149/gluten_free_korean_1.json",
+  "old_passed": true,
+  "old_failed": [],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": true,
+  "code_problems": [
+   "top_pick '' is not one of the listed places"
+  ],
+  "report": {
+   "headline": "Nothing fits every must this time",
+   "top_pick": "",
+   "paragraphs": [
+    "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again."
+   ],
+   "words": 30
+  }
+ },
+ {
+  "run": "evals/results/20261211-124149/small_group_vegan_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful",
+   "honest_gaps"
+  ],
+  "new_passed": false,
+  "new_failed": [
+   "faithful"
+  ],
+  "worst_issue": "It invents that Cha-Ya is not open at 7:00 PM based on partial hours, which breaks faithfulness.",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Shizen is the easiest yes",
+   "top_pick": "Shizen",
+   "paragraphs": [
+    "Shizen is the easiest pick for you. It has confirmed vegan options, and it is open on Saturday at 7:00 PM. You do not need to call to check anything else, which keeps this one simple.",
+    "Pick Curry Up Now instead if you want another Mission option that is also open at 7:00 PM on Saturday and has confirmed vegan options. Taqueria La Cumbre is also open then, and it has a confirmed vegan burrito. Prubechu has confirmed vegan options too, but on Saturday it opens at 5:00 PM, so it is less flexible for your time.",
+    "Cha-Ya Vegetarian only fits if you are changing the plan. Its listed Saturday hours are lunch only, so it is not open at 7:00 PM. That makes Shizen the best match for your date and time."
+   ],
+   "words": 138
+  }
+ },
+ {
+  "run": "evals/results/20261211-124436/dish_birria_tacos_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Doña Mago for the birria pick",
+   "top_pick": "Doña Mago",
+   "paragraphs": [
+    "Start with Doña Mago. It’s in Mission, and it’s the best fit for your group because birria tacos are confirmed there, with no loose ends to check. Taqueria Los Altos is the other confirmed birria option, but the listing there is for Quesabirria Tacos (3), so if your group wants the plainest match to a birria tacos plan, Doña Mago is the easier call.",
+    "Pick Taqueria Los Altos instead if you want the other confirmed birria listing. It’s also in Mission, and it gives you a second verified option without needing to ask about menu basics. The other three places — YAMO, Taqueria El Buen Sabor, and Shizen — still have nothing confirmed yet, so if you want fewer unknowns, they are the ones to call and ask about before you go."
+   ],
+   "words": 138
+  }
+ },
+ {
+  "run": "evals/results/20261211-124436/dish_birria_tacos_2.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Doña Mago for the birria call",
+   "top_pick": "Doña Mago",
+   "paragraphs": [
+    "Go with Doña Mago first. It’s in the Mission, it has Birria Tacos confirmed, and there’s nothing left to check. For your group, that makes it the clearest yes without extra homework.",
+    "If you want a backup with the same confirmed dish, Taqueria Los Altos is the other straightforward pick. It’s also in the Mission and has Quesabirria Tacos (3) confirmed. Pick it instead if you want that exact menu item."
+   ],
+   "words": 77
+  }
+ },
+ {
+  "run": "evals/results/20261211-124436/dish_birria_tacos_3.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Doña Mago for birria in the Mission",
+   "top_pick": "Doña Mago",
+   "paragraphs": [
+    "Start with Doña Mago. It is in the Mission, and it has Birria Tacos confirmed, with nothing left to check. For your group of four, that makes the choice simple if birria is the main ask.",
+    "If you want another confirmed birria option, go to Taqueria Los Altos instead. It is also in the Mission, and it lists Quesabirria Tacos (3), so that is the one to choose when you want a second named birria order on the table. The tradeoff is not distance or price here, since those details are not listed.",
+    "YAMO, Taqueria El Buen Sabor, and Shizen are all in the Mission too, but nothing is confirmed for them yet. If you are considering any of those, call ahead and ask what is actually on the menu before you lock it in."
+   ],
+   "words": 142
+  }
+ },
+ {
+  "run": "evals/results/20261211-140554/brief_holiday_group_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Curry Up Now for the full fit",
+   "top_pick": "Curry Up Now",
+   "paragraphs": [
+    "Curry Up Now is the best first call for your group. It already confirms seating for a group of 8, has halal options, and has gluten-free options. It is also in Mission, just 0.3 km from 16th St Mission BART. You still need to ask if it’s open on Friday, December 25 at 7:00 pm, and to confirm the typical main course stays within $$.",
+    "Pick Prubechu instead if you want a place that already confirms a group of 8 and gluten-free options, and its typical main course is within $$. But halal is still to confirm there, and so is Christmas Day opening. Pancho Villa is the closest at 0.1 km and its typical main course is within $, but halal, gluten-free, and holiday opening are still to confirm. Apna Chulha also confirms seating for 8 and sits at $$, while Taqueria La Cumbre is at 0.2 km and confirms gluten-free plus $$, but it does not yet confirm group seating or halal."
+   ],
+   "words": 171
+  }
+ },
+ {
+  "run": "evals/results/20261211-140554/dish_birria_tacos_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": false,
+  "new_failed": [
+   "faithful"
+  ],
+  "worst_issue": "The report invents that Taqueria Los Altos is the 'closest alternative,' a fact not supported by the brief.",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Doña Mago for the birria fix",
+   "top_pick": "Doña Mago",
+   "paragraphs": [
+    "Go with Doña Mago first. It’s in the Mission, and the one thing you need is already confirmed: Birria Tacos. There’s nothing left to check, so you can skip the call and just make plans.",
+    "If you want the closest alternative on the same menu cue, Taqueria Los Altos is the other confirmed birria option in the Mission, with Quesabirria Tacos (3). Pick it instead if you want that specific dish name. The other three places, YAMO, Taqueria El Buen Sabor, and Shizen, still have nothing confirmed, so they’re better as backup choices only if you’re willing to ask what’s actually on offer.",
+    "For this group, the best decision is simple: choose the place with the confirmed dish you already want, then only switch to the other birria spot if you prefer its listed tacos."
+   ],
+   "words": 141
+  }
+ },
+ {
+  "run": "evals/results/20261211-140729/brief_holiday_group_1.json",
+  "old_passed": false,
+  "old_failed": [
+   "faithful"
+  ],
+  "new_passed": true,
+  "new_failed": [],
+  "worst_issue": "none",
+  "rewrote": false,
+  "template": false,
+  "code_problems": [],
+  "report": {
+   "headline": "Curry Up Now for the best fit",
+   "top_pick": "Curry Up Now",
+   "paragraphs": [
+    "Curry Up Now is the best first call for your group because it already confirms both halal options and gluten-free options, and it can seat a group of 8 together. It is also very close in the Mission, just 0.3 km from 16th St Mission BART. You still need to ask whether it is open on Friday 2026-12-25 at 19:00, and whether its typical main course stays within your $$ target.",
+    "Pick Prubechu instead if you want a place that already confirms seating for 8 and gluten-free options, plus a listed $$ price. It is 0.4 km from 16th St Mission BART. But halal options and Christmas Day opening are still things to ask when you call. Pancho Villa is the closest at 0.1 km, and it does confirm seating for 8, but its listed price is $ and halal plus gluten-free are still unconfirmed.",
+    "If being a touch closer matters more than the others, Apna Chulha is 0.2 km away and confirms seating for 8 plus a $$ price. Taqueria La Cumbre is also 0.2 km away and confirms gluten-free options with a $$ price, but it does not yet confirm seating for 8, halal options, or Christmas Day opening."
+   ],
+   "words": 208
+  }
+ }
+]

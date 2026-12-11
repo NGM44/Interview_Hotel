@@ -1,0 +1,3187 @@
+{
+  "run_id": "20261211-014913-827",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 4,
+    "cuisines": [
+      "indian",
+      "mexican",
+      "american"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergies": [
+      "peanuts"
+    ],
+    "budget": "$$",
+    "style": "romantic",
+    "date": "2026-12-22",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "diet_vegetarian",
+      "text": "has vegetarian options",
+      "hard": true
+    },
+    {
+      "key": "diet_vegan",
+      "text": "has vegan options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Tuesday 2026-12-22 at 19:00",
+      "hard": true
+    },
+    {
+      "key": "budget",
+      "text": "typical main course within $$",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves indian or mexican or american food",
+      "hard": true
+    },
+    {
+      "key": "style",
+      "text": "romantic atmosphere",
+      "hard": false
+    }
+  ],
+  "plan": {
+    "summary": "Find a romantic Mission San Francisco restaurant for 4, open Tuesday 2026-12-22 at 19:00, with vegetarian and vegan options, $$/moderate mains, and Indian, Mexican, or American food.",
+    "web_queries": [
+      "Mission San Francisco vegetarian vegan Indian Mexican American romantic",
+      "Mission San Francisco 4 people vegetarian vegan romantic",
+      "Mission San Francisco Tuesday 2026-12-22 open 7pm romantic"
+    ],
+    "site_terms": "vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco"
+  },
+  "ranked": [
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+        "https://www.tlctaco.com/menu/vegan",
+        "https://www.tlctaco.com/menu/tacos"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burritos & More\"",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burritos & More Super Vegan Burrito\"",
+          "source_url": "https://www.tlctaco.com/menu/vegan",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Monday-Thursday: 11am – 9pm",
+          "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 78,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 84,
+      "trust": 100,
+      "penalties": [],
+      "overall": 88,
+      "rank": 1
+    },
+    {
+      "key": "apnachulhasf.com",
+      "origin": "kb",
+      "id": "osm-node-12761648701",
+      "name": "Apna Chulha",
+      "website": "https://apnachulhasf.com/",
+      "phone": "+1 415-400-4774",
+      "address": "550 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.764041,
+      "lon": -122.4219626,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/12761648701",
+        "https://apnachulhasf.com/",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/drink-menu",
+        "https://apnachulhasf.com/specials",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/about"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Lots of vegetarian options.\"",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not state that vegan options are available.",
+          "source_url": null,
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Tuesday: 12-3 PM | 5-11 PM\"",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 55 main-course prices on the menu)",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"indian\"]",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"At Apna Chulha, we blend modern elegance\"",
+          "source_url": "https://apnachulhasf.com/about",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegan"
+      ],
+      "factors": {
+        "requirements": 75,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.25,
+      "fit": 82,
+      "trust": 100,
+      "penalties": [],
+      "overall": 86,
+      "rank": 2
+    },
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/blog/office-catering-san-francisco-valencia",
+        "https://www.curryupnow.com/sf-valencia",
+        "https://www.curryupnow.com/sf-saluhall",
+        "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"vegetarian\"",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"vegan\"",
+          "source_url": "https://www.curryupnow.com/sf-valencia",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00\"",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not give a single clear price level for typical main courses.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"indian\"]",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "budget"
+      ],
+      "factors": {
+        "requirements": 62,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.35,
+      "fit": 73,
+      "trust": 100,
+      "penalties": [],
+      "overall": 79,
+      "rank": 3
+    },
+    {
+      "key": "taqueriaelbuensabor.com",
+      "origin": "kb",
+      "id": "osm-node-4163759705",
+      "name": "Taqueria El Buen Sabor",
+      "website": "https://www.taqueriaelbuensabor.com",
+      "phone": "+1 415-552-8816",
+      "address": "699 Valencia Street, San Francisco, CA",
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4163759705",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burrito\"",
+          "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not state that vegan options are available.",
+          "source_url": null,
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Monday to Sunday 11:00 am - 9:30 pm",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegan"
+      ],
+      "factors": {
+        "requirements": 63,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.4,
+      "fit": 74,
+      "trust": 100,
+      "penalties": [],
+      "overall": 79,
+      "rank": 4
+    },
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://www.sfpanchovilla.com",
+        "https://sfpanchovilla.com",
+        "http://sfpanchovilla.com"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"vegetarian options\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not state that vegan options are available.",
+          "source_url": null,
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Hours: 10:00 AM - 10:00 PM Daily\"",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegan"
+      ],
+      "factors": {
+        "requirements": 60,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 71,
+      "trust": 100,
+      "penalties": [],
+      "overall": 78,
+      "rank": 5
+    },
+    {
+      "key": "lolosf.com",
+      "origin": "kb",
+      "id": "osm-node-3881392635",
+      "name": "Loló",
+      "website": "https://www.lolosf.com/",
+      "phone": "+1 415-643-5656",
+      "address": "974 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.757371,
+      "lon": -122.4213131,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/3881392635",
+        "https://www.lolosf.com/",
+        "https://www.lolosf.com/dine-in",
+        "http://www.lolosf.com/about",
+        "http://lolosf.com/about",
+        "https://www.lolosf.com/about"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not explicitly state vegetarian options, only general menu items.",
+          "source_url": null,
+          "basis": null
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not state that vegan options are available.",
+          "source_url": null,
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"OPEN FOR indoor & OUTDOOR SEATING: Monday - THURSDAY | 5:30-10:00 PM FRIDAY & SATURDAY | 5:30-11:00 PM\"",
+          "source_url": "https://www.lolosf.com/",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not give a typical main-course price level.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"mexican\", \"californian\"]",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "match",
+          "score": 60,
+          "evidence": "\"an intimate neighborhood restaurant\"",
+          "source_url": "http://www.lolosf.com/about",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegetarian",
+        "diet_vegan",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 42,
+        "nearby": 85,
+        "verified": 100
+      },
+      "distance_km": 0.86,
+      "fit": 54,
+      "trust": 100,
+      "penalties": [],
+      "overall": 64,
+      "rank": 6
+    },
+    {
+      "key": "thewillowssf.com",
+      "origin": "kb",
+      "id": "osm-node-3595467593",
+      "name": "The Willows",
+      "website": "https://thewillowssf.com/",
+      "phone": "+1 415-529-2039",
+      "address": "1582 Folsom Street, San Francisco, CA 94103",
+      "lat": 37.7710876,
+      "lon": -122.4150529,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/3595467593",
+        "https://thewillowssf.com/",
+        "http://www.thewillowssf.com",
+        "https://thewillowssf.com",
+        "https://thewillowssf.com/events"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not mention vegetarian options.",
+          "source_url": null,
+          "basis": null
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not mention vegan options.",
+          "source_url": null,
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Monday-Thursday: 11:30 AM to midnight\"",
+          "source_url": "https://thewillowssf.com/",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not give a typical main-course price level.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"american\"]",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegetarian",
+        "diet_vegan",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 32,
+        "nearby": 89,
+        "verified": 100
+      },
+      "distance_km": 0.78,
+      "fit": 48,
+      "trust": 100,
+      "penalties": [],
+      "overall": 60,
+      "rank": 7
+    },
+    {
+      "key": "udupipalacesanfranciscoca.com",
+      "origin": "kb",
+      "id": "osm-node-10691775450",
+      "name": "Udupi Palace",
+      "website": "https://udupipalacesanfranciscoca.com/",
+      "phone": "+1 415-970-8000",
+      "address": "1007 Valencia Street, San Francisco, CA",
+      "lat": 37.7567276,
+      "lon": -122.4209442,
+      "coverage": "osm_only",
+      "sources": [
+        "https://www.openstreetmap.org/node/10691775450",
+        "https://udupipalacesanfranciscoca.com",
+        "https://udupipalacesanfranciscoca.com/17208"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not state that vegetarian options are available.",
+          "source_url": null,
+          "basis": null
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not state that vegan options are available.",
+          "source_url": null,
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Su-We 09:00-21:10; Th 09:00-21:20; Fr-Sa 09:00-21:50\"",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not give a typical main-course price level.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"indian\"]",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegetarian",
+        "diet_vegan",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 32,
+        "nearby": 83,
+        "verified": 60
+      },
+      "distance_km": 0.93,
+      "fit": 47,
+      "trust": 60,
+      "penalties": [],
+      "overall": 50,
+      "rank": 8
+    },
+    {
+      "key": "name:gracias madre",
+      "origin": "web",
+      "id": null,
+      "name": "Gracias Madre",
+      "website": null,
+      "phone": "415.285.0205",
+      "address": "2211 Mission Street San Francisco CA 94110",
+      "lat": 37.761631469155,
+      "lon": -122.419266737861,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Delicious Mexican food. Hard to believe that it's vegan.\"",
+          "source_url": "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"it's all vegan. Gracias Madre\"",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": "inferred"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": null,
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not state a typical main-course price band.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Delicious Mexican food.\"",
+          "source_url": "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "open",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 44,
+        "nearby": 100,
+        "verified": 0
+      },
+      "distance_km": 0.37,
+      "fit": 60,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        }
+      ],
+      "overall": 33,
+      "rank": 9
+    },
+    {
+      "key": "name:cha ya vegetarian japanese restaurant",
+      "origin": "web",
+      "id": null,
+      "name": "Cha-Ya Vegetarian Japanese Restaurant",
+      "website": null,
+      "phone": null,
+      "address": "762 Valencia St, San Francisco, CA 94110",
+      "lat": 37.760699583234,
+      "lon": -122.42155492599,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"head to Cha-Ya in the Mission. Perfect For:Vegetarians\"",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": "inferred"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says vegetarian, but does not explicitly mention vegan options.",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": null,
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source lists \"$$$$\" but does not give a current typical main-course price band in the required format.",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says \"Japanese,\" which is not one of the requested cuisines (indian, mexican, or american).",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": null
+        },
+        "style": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"If you’re in search of a peaceful meal full of vegetarian Japanese food\"",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegan",
+        "open",
+        "budget",
+        "cuisine"
+      ],
+      "factors": {
+        "requirements": 24,
+        "nearby": 99,
+        "verified": 0
+      },
+      "distance_km": 0.51,
+      "fit": 45,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 21,
+      "rank": 10
+    },
+    {
+      "key": "name:mission picnic",
+      "origin": "web",
+      "id": null,
+      "name": "Mission Picnic",
+      "website": null,
+      "phone": null,
+      "address": "983 Valencia St, San Francisco, CA 94110",
+      "lat": 37.757191663406,
+      "lon": -122.421072874009,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 80,
+          "evidence": "\"GF menu items: Sandwiches, Baguettes, Bread/Buns, Salad, Wraps\"",
+          "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says \"Vegan Friendly Places\" for the directory, but does not explicitly state Mission Picnic has vegan options.",
+          "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": null,
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 80,
+          "evidence": "\"$ • Sandwich Shop\"",
+          "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says \"Sandwich Shop,\" which is not one of the requested cuisines (indian, mexican, or american).",
+          "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+          "basis": null
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegan",
+        "open",
+        "cuisine"
+      ],
+      "factors": {
+        "requirements": 27,
+        "nearby": 85,
+        "verified": 0
+      },
+      "distance_km": 0.88,
+      "fit": 44,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 20,
+      "rank": 11
+    },
+    {
+      "key": "name:the mission district restaurant result yelp listing",
+      "origin": "web",
+      "id": null,
+      "name": "The Mission District restaurant result (Yelp listing)",
+      "website": null,
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 80,
+          "evidence": "\"Vegetarian-friendly\"",
+          "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The listing only says \"Vegetarian-friendly\" and does not explicitly mention vegan options.",
+          "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": null,
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 80,
+          "evidence": "\"Mission$$$$\"",
+          "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The listing snippet does not state the cuisine.",
+          "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+          "basis": null
+        },
+        "style": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Romantic, Vegetarian-friendly\"",
+          "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+          "basis": "quoted"
+        }
+      },
+      "area": null,
+      "to_confirm": [
+        "diet_vegan",
+        "open",
+        "cuisine"
+      ],
+      "factors": {
+        "requirements": 42,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 30,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "location unknown",
+          "factor": 0.8
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 11,
+      "rank": 12
+    },
+    {
+      "key": "name:shizen vegan sushi bar izakaya",
+      "origin": "web",
+      "id": null,
+      "name": "Shizen Vegan Sushi Bar & Izakaya",
+      "website": null,
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Shizen is an entirely-vegan Japanese restaurant in the Mission.\"",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Shizen is an entirely-vegan Japanese restaurant in the Mission.\"",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": null,
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not state a typical main-course price band.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says \"Japanese,\" which is not one of the requested cuisines (indian, mexican, or american).",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": null
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": null,
+      "to_confirm": [
+        "open",
+        "budget",
+        "cuisine"
+      ],
+      "factors": {
+        "requirements": 32,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 23,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "location unknown",
+          "factor": 0.8
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 9,
+      "rank": 13
+    },
+    {
+      "key": "name:dancing yak",
+      "origin": "web",
+      "id": null,
+      "name": "Dancing Yak",
+      "website": null,
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"they have so many meatless and vegan options\"",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"they have so many meatless and vegan options\"",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": null,
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not state a typical main-course price band.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says \"Nepali,\" which is not one of the requested cuisines (indian, mexican, or american).",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": null
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not describe a romantic atmosphere.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "area": null,
+      "to_confirm": [
+        "open",
+        "budget",
+        "cuisine"
+      ],
+      "factors": {
+        "requirements": 30,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 21,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "location unknown",
+          "factor": 0.8
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 8,
+      "rank": 14
+    }
+  ],
+  "excluded": [],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T20:18:45.189+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 4,
+          "cuisines": [
+            "indian",
+            "mexican",
+            "american"
+          ],
+          "diets": [
+            "vegetarian",
+            "vegan"
+          ],
+          "allergies": [
+            "peanuts"
+          ],
+          "budget": "$$",
+          "style": "romantic",
+          "date": "2026-12-22",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 519,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":4,\"cuisines\":[\"indian\",\"mexican\",\"american\"],\"diets\":[\"vegetarian\",\"vegan\"],\"allergies\":[\"peanuts\"],\"budget\":\"$$\",\"style\":\"romantic\",\"date\":\"2026-12-22\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- has vegetarian options\n- has vegan options\n- open on Tuesday 2026-12-22 at 19:00\n- typical main course within $$\n- serves indian or mexican or american food\n- romantic atmosphere",
+          "ms": 2767,
+          "input_tokens": 407,
+          "output_tokens": 114,
+          "output": {
+            "summary": "Find a romantic Mission San Francisco restaurant for 4, open Tuesday 2026-12-22 at 19:00, with vegetarian and vegan options, $$/moderate mains, and Indian, Mexican, or American food.",
+            "web_queries": [
+              "Mission San Francisco vegetarian vegan Indian Mexican American romantic",
+              "Mission San Francisco 4 people vegetarian vegan romantic",
+              "Mission San Francisco Tuesday 2026-12-22 open 7pm romantic"
+            ],
+            "site_terms": "vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "diet_vegetarian",
+              "text": "has vegetarian options",
+              "hard": true
+            },
+            {
+              "key": "diet_vegan",
+              "text": "has vegan options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Tuesday 2026-12-22 at 19:00",
+              "hard": true
+            },
+            {
+              "key": "budget",
+              "text": "typical main course within $$",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves indian or mexican or american food",
+              "hard": true
+            },
+            {
+              "key": "style",
+              "text": "romantic atmosphere",
+              "hard": false
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find a romantic Mission San Francisco restaurant for 4, open Tuesday 2026-12-22 at 19:00, with vegetarian and vegan options, $$/moderate mains, and Indian, Mexican, or American food.",
+        "web_queries": [
+          "Mission San Francisco vegetarian vegan Indian Mexican American romantic",
+          "Mission San Francisco 4 people vegetarian vegan romantic",
+          "Mission San Francisco Tuesday 2026-12-22 open 7pm romantic"
+        ],
+        "site_terms": "vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco"
+      },
+      "ms": 2768
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T20:18:47.959+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "indian",
+          "mexican",
+          "american"
+        ],
+        "budget": "$$",
+        "diets": [
+          "vegetarian",
+          "vegan"
+        ],
+        "party_size": 4
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "indian",
+              "mexican",
+              "american"
+            ],
+            "max_price": "$$",
+            "diets": [
+              "vegetarian",
+              "vegan"
+            ],
+            "party_size": 4,
+            "text": null
+          },
+          "matched": 9,
+          "fully_verified": 1
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "Taqueria La Cumbre",
+          "Taqueria El Buen Sabor",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Loló",
+          "The Willows",
+          "Udupi Palace"
+        ],
+        "matched": 9,
+        "fully_verified": 1
+      },
+      "ms": 4
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T20:18:47.965+00:00",
+      "input": {
+        "restaurants": [
+          "Taqueria La Cumbre",
+          "Taqueria El Buen Sabor",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Loló",
+          "The Willows",
+          "Udupi Palace"
+        ],
+        "terms": "vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Apna Chulha vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco",
+          "include_domains": [
+            "apnachulhasf.com"
+          ],
+          "ms": 1017,
+          "results": [
+            "https://apnachulhasf.com/specials",
+            "https://apnachulhasf.com/food-menu",
+            "https://apnachulhasf.com/about"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Curry Up Now vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1310,
+          "results": [
+            "https://www.curryupnow.com/blog/office-catering-san-francisco-valencia",
+            "https://www.curryupnow.com/sf-valencia",
+            "https://www.curryupnow.com/sf-saluhall"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Pancho Villa vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 1779,
+          "results": [
+            "https://www.sfpanchovilla.com",
+            "https://sfpanchovilla.com",
+            "http://sfpanchovilla.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Udupi Palace vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco",
+          "include_domains": [
+            "udupipalacesanfranciscoca.com"
+          ],
+          "ms": 576,
+          "results": [
+            "https://udupipalacesanfranciscoca.com",
+            "https://udupipalacesanfranciscoca.com/17208"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Loló vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco",
+          "include_domains": [
+            "lolosf.com"
+          ],
+          "ms": 2191,
+          "results": [
+            "http://www.lolosf.com/about",
+            "http://lolosf.com/about",
+            "https://www.lolosf.com/about"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "The Willows vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco",
+          "include_domains": [
+            "thewillowssf.com"
+          ],
+          "ms": 1545,
+          "results": [
+            "http://www.thewillowssf.com",
+            "https://thewillowssf.com",
+            "https://thewillowssf.com/events"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria La Cumbre vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 3072,
+          "results": [
+            "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+            "https://www.tlctaco.com/menu/vegan",
+            "https://www.tlctaco.com/menu/tacos"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria El Buen Sabor vegetarian vegan menu hours romantic Indian Mexican American Mission San Francisco",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 3103,
+          "results": [
+            "https://www.taqueriaelbuensabor.com",
+            "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+            "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "https://www.tlctaco.com/menu/vegan",
+          "https://www.tlctaco.com/menu/tacos"
+        ],
+        "osm-node-4163759705": [
+          "https://www.taqueriaelbuensabor.com",
+          "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+        ],
+        "osm-node-12761648701": [
+          "https://apnachulhasf.com/specials",
+          "https://apnachulhasf.com/food-menu",
+          "https://apnachulhasf.com/about"
+        ],
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/blog/office-catering-san-francisco-valencia",
+          "https://www.curryupnow.com/sf-valencia",
+          "https://www.curryupnow.com/sf-saluhall"
+        ],
+        "osm-node-418513730": [
+          "https://www.sfpanchovilla.com",
+          "https://sfpanchovilla.com",
+          "http://sfpanchovilla.com"
+        ],
+        "osm-node-3881392635": [
+          "http://www.lolosf.com/about",
+          "http://lolosf.com/about",
+          "https://www.lolosf.com/about"
+        ],
+        "osm-node-3595467593": [
+          "http://www.thewillowssf.com",
+          "https://thewillowssf.com",
+          "https://thewillowssf.com/events"
+        ],
+        "osm-node-10691775450": [
+          "https://udupipalacesanfranciscoca.com",
+          "https://udupipalacesanfranciscoca.com/17208"
+        ]
+      },
+      "ms": 3105
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T20:18:51.072+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco vegetarian vegan Indian Mexican American romantic",
+          "Mission San Francisco 4 people vegetarian vegan romantic",
+          "Mission San Francisco Tuesday 2026-12-22 open 7pm romantic"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco vegetarian vegan Indian Mexican American romantic",
+          "include_domains": null,
+          "ms": 1941,
+          "results": [
+            "https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats",
+            "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+            "https://www.planetware.com/california/best-vegetarian-vegan-restaurants-in-san-francisco-us-ca-520.htm",
+            "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+            "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco 4 people vegetarian vegan romantic",
+          "include_domains": null,
+          "ms": 1806,
+          "results": [
+            "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+            "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+            "https://www.planetware.com/california/best-vegetarian-vegan-restaurants-in-san-francisco-us-ca-520.htm",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+            "https://www.quora.com/What-are-the-best-places-for-a-vegetarian-in-san-francisco-to-eat"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Tuesday 2026-12-22 open 7pm romantic",
+          "include_domains": null,
+          "ms": 1995,
+          "results": [
+            "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+            "https://www.yelp.com/search?find_desc=Mission+Restaurants&find_loc=San+Francisco%2C+CA",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+            "https://www.yelp.com/biz/mission-dolores-basilica-san-francisco-de-as%C3%ADs-san-francisco",
+            "https://www.yelp.com/search?find_desc=Romantic+Coffee+House&find_loc=San+Francisco%2C+CA"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats",
+        "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+        "https://www.planetware.com/california/best-vegetarian-vegan-restaurants-in-san-francisco-us-ca-520.htm",
+        "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+        "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+        "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+        "https://www.quora.com/What-are-the-best-places-for-a-vegetarian-in-san-francisco-to-eat",
+        "https://www.yelp.com/search?find_desc=Mission+Restaurants&find_loc=San+Francisco%2C+CA",
+        "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+        "https://www.yelp.com/biz/mission-dolores-basilica-san-francisco-de-as%C3%ADs-san-francisco",
+        "https://www.yelp.com/search?find_desc=Romantic+Coffee+House&find_loc=San+Francisco%2C+CA"
+      ],
+      "ms": 5743
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T20:18:56.817+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 13
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 32463,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_vegetarian] has vegetarian options (hard)\n- [diet_vegan] has vegan options (hard)\n- [open] open on Tuesday 2026-12-22 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves indian or mexican or american food (hard)\n- [style] romantic atmosphere\n\nRestaurants:\n### id: osm-node-4818955821\nKnowledge-base record: {\"name\": \"Taqueria La Cumbre\", \"cuisines\": [\"mexican\"], \"description\": \"Taqueria La Cumbre is a Mexican restaurant with locations in San Mateo and San Francisco. The site highlights burritos, tacos, vegetarian and vegan items, dinner plates, quesadillas, and catering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Catering Have our delicious food catered at your next event!\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More Super Vegan Burrito\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"Health Note: Tacos are a Gluten-Free Option\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"Chicken Mole Dinner contains nuts\", \"menu_highlights\": [\"Super Burrito\", \"Deluxe Burrito\", \"Regular Burrito\", \"Combination Meat Burrito\", \"Grilled Chicken Fajita Burrito\", \"Super Vegetarian Burrrito\", \"Super Vegan Burrito\", \"Grilled Chicken Quesadilla\"], \"hours\": {\"osm\": \"Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.tlctaco.com/\"}\nOwn-site page https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco: 515 Valencia Street, San Francisco, CA 94110 415-863-8205\n\nMonday-Thursday: 11am – 9pmFriday-Saturday: 11am – 2amSunday: 11am – 9pm\nOwn-site page https://www.tlctaco.com/menu/vegan: # Vegetarian Burritos & More.\n## Vegetarian Burritos & More\n- Super Vegan Burrito\nWhole beans, black beans, rice, salsa, avocado slices, lettuce and tomatoes. The Cold Beverage and Salsa & Chips are optional. (extra).\n  \n  $15.75\n- Deluxe Vegan Burrito\nRefried beans, whole beans, black beans, rice, salsa, avocado slices\n  \n  $14.75\n- Regular Vegan Burrito\nRefried beans, whole beans, black beans, rice and salsa\n  \n  $10.99\n- Super Fajita Vegan Burrito [...] \nSautéed Vegetables, Refried beans, whole beans, black beans, rice, salsa, avocado slices, lettuce and tomatoes. The refreshment and salsa and chips are optional (extra).\n  \n  $16.99\n- Deluxe Fajita Vegan Burrito\nSautéed Vegetables, refried beans, whole beans, black beans, rice, salsa, avocado slices\n  \n  $15.99\n- Regular Fajita Vegan Burrito\nFajitas wrapped with whole beans, black beans, rice and salsa\n  \n  $13.99\n- Petite Vegan Burrito [...] \nA smaller version of our famous regular burrito: served with black beans, refried beans, rice, salsa & avocado slices.\n  \n  $8.99\n- Vegan Fajita Plate\nFarm fresh vegetables sautéed in garlic & olive oil, served with salad, rice, black beans, salsa, avocado slices and tortillas\n  \n  $17.95\n- Vegan Torta\nSweet French bread loaded with whole beans, black beans, lettuce, avocado & salsa.\n  \n  $12.25\nOwn-site page https://www.tlctaco.com/menu/tacos: # Tacos\n## Meat Tacos\n- Super Taco\nGrilled Chicken, beans, rice, salsa, cheese, guacamole, sour cream, lettuce and tomatoes. The tacos shown are only regulars. One taco per order.\n  \n  $6.75\n- Deluxe Taco\nGrilled Chicken, beans, rice, salsa, cheese, guacamole and sour cream. The tacos shown are only regulars. One taco per order.\n  \n  $5.75\n- Regular Taco\nGrilled Chicken, beans, rice and salsa. One taco per order.\n  \n  $4.50\n## Vegetarian Tacos\n- Super Vegetarian Taco [...] \nCheese, rice, beans, salsa, sour cream, guacamole, lettuce & tomatoes\n  \n  $6\n- Deluxe Vegetarian Taco\nCheese, rice, beans, salsa, sour cream & guacamole. Shown are two Super Vegetarian Tacos.\n  \n  $3.95\n- Regular Vegetarian (Vegan) Taco\nBeans, rice & salsa. This gluten-free corn tortilla is also fat free. webmaster error-the tacos shown are regular meat tacos, apologies to our vegetarian amigos.\n  \n  $3.35\n- Super Fajita Vegetable Taco [...] \nWith fresh sauteed fajita vegetables and beans, rice and salsa.\n  \n  $4.30\n\n### id: osm-node-4163759705\nKnowledge-base record: {\"name\": \"Taqueria El Buen Sabor\", \"cuisines\": [\"mexican\"], \"description\": \"A family-owned and operated authentic Mexican taqueria and restaurant in San Francisco’s Mission District.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"Call to Order\\\"\"}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burrito\\\"\"}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"“Consuming raw or undercooked meats, POULTRY, seafood, shellfish, or EGGs may increase your risk of foodborne illness, especially if you have certain medical conditions.”\", \"menu_highlights\": [\"Burrito Regular\", \"Burrito Special\", \"Burrito Super\", \"Shrimp Burrito\", \"Vegetarian Burrito\", \"Super Vegetarian Burrito\", \"Carne Asada\", \"Camarones A La Diabla\"], \"hours\": {\"osm\": \"Su-Th 10:00-21:30; Fr-Sa 10:00-22:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": \"Monday to Sunday 11:00 am - 9:30 pm\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.taqueriaelbuensabor.com\"}\nOwn-site page https://www.taqueriaelbuensabor.com: # Celebrating 30Years!\nWelcome to Taqueria El Buen Sabor — a family-owned and ope",
+          "ms": 13523,
+          "input_tokens": 9440,
+          "output_tokens": 2433,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegetarian Burritos & More\"",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegetarian Burritos & More Super Vegan Burrito\"",
+                    "source_url": "https://www.tlctaco.com/menu/vegan",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Monday-Thursday: 11am – 9pm",
+                    "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-21:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4163759705",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegetarian Burrito\"",
+                    "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not state that vegan options are available.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Monday to Sunday 11:00 am - 9:30 pm",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-21:30"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"price_level\": {\"value\": \"$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-12761648701",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Lots of vegetarian options.\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not state that vegan options are available.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Tuesday: 12-3 PM | 5-11 PM\"",
+                    "source_url": null,
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "12:00-15:00",
+                      "17:00-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"price_level\": {\"value\": \"$$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"indian\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 70,
+                    "evidence": "\"At Apna Chulha, we blend modern elegance\"",
+                    "source_url": "https://apnachulhasf.com/about",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"vegetarian\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"vegan\"",
+                    "source_url": "https://www.curryupnow.com/sf-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00\"",
+                    "source_url": null,
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not give a single clear price level for typical main courses.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"indian\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "\"vegetarian options\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not state that vegan options are available.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Hours: 10:00 AM - 10:00 PM Daily\"",
+                    "source_url": null,
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "10:00-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"price_level\": {\"value\": \"$\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3881392635",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not explicitly state vegetarian options, only general menu items.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not state that vegan options are available.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"OPEN FOR indoor & OUTDOOR SEATING: Monday - THURSDAY | 5:30-10:00 PM FRIDAY & SATURDAY | 5:30-11:00 PM\"",
+                    "source_url": "https://www.lolosf.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "17:30-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not give a typical main-course price level.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"mexican\", \"californian\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "\"an intimate neighborhood restaurant\"",
+                    "source_url": "http://www.lolosf.com/about",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3595467593",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not mention vegetarian options.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not mention vegan options.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "mismatch",
+                    "score": 100,
+                    "evidence": "\"Monday-Thursday: 11:30 AM to midnight\"",
+                    "source_url": "https://thewillowssf.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-24:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not give a typical main-course price level.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"american\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-10691775450",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not state that vegetarian options are available.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not state that vegan options are available.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Su-We 09:00-21:10; Th 09:00-21:20; Fr-Sa 09:00-21:50\"",
+                    "source_url": null,
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "09:00-21:20"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not give a typical main-course price level.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"indian\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-unknown",
+                "judgments": []
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 14004,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_vegetarian] has vegetarian options (hard)\n- [diet_vegan] has vegan options (hard)\n- [open] open on Tuesday 2026-12-22 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves indian or mexican or american food (hard)\n- [style] romantic atmosphere\n\nSearch results:\n### https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats\nTitle: The Mission in San Francisco with UberEATS\n# The Mission in San Francisco with UberEATS\nCurry Up Now\n\nLooking to spice up your night? Curry Up Now specializes in vegetarian and vegan Indian dishes while also paying homage to the neighborhood’s cultural history. For example, their tikka masala burrito bridges the gap between a traditional Mexican dish and a modern interpretation of Indian street food. Similarly, The Naughty Naan resembles a pizza, with toppings like cheese, caramelized onions, shaved jalapeño, and side salad.\n### https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour\nTitle: Mission San Francisco Food Tour Where To Eat\n# Gracias Madre\nOur third stop is for Mexican-the Mission was historically a Mexican area although our stop involves Mexican with a twist. It's all vegan. Gracias Madre follows the principles of nature's 3 sisters: corn provides the stalk, beans nitrogen and squash shade and they have their own farm called Bee Love where many of the ingredients are grown.\n\nMission District Food Tour where to eat\n### https://www.planetware.com/california/best-vegetarian-vegan-restaurants-in-san-francisco-us-ca-520.htm\nTitle: https://www.planetware.com/california/best-vegetarian-vegan-restaurants-in-san-francisco-us-ca-520.htm\nRustic wall sconces and a few candles illuminate the dining room with soft, gentle lighting. However, the overall ambience is more convivial than romantic, because of the shared tables and bustling atmosphere. On Friday and Saturday evenings, the restaurant is often completely full. Reservations are recommended.\n\nGracias Madre is found on a busy commercial street in the Mission district, San Francisco's historically Latino neighborhood.\n### https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco\nTitle: Gracias Madre Vegan Mexican Dining in The Mission, San Francisco - by Waz Wu\nGracias Madre, San Francisco\n\nOn our last day in San Francisco, we visited Gracias Madre for dinner with Grace. Gracias Madre is the sister restaurant of Cafe Gratitude and offers organic, vegan Mexican food. I’m surprised we’ve never been here before as we love Mexican food. I wanted to order everything on the menu! If you love Mexican food, you should give this place a try even if you’re a meat eater. [...] All three of us ordered the Tamal as an entree. I think it was our waiter’s description of “make it mojado” that won us over. The standard tamale ($14) is a stoneground heirloom masa steamed in the husk and filled with zucchini, onions, and garlic. If you “make it mojada” (extra $3), they’ll add a generous drizzle of vegan mole sauce and cashew cheese on top.\n\nTamales, Gracias Madre [...] If you’re going to get the tamales, you must get it mojado as the tamales might be a bit dry without the yummy mole sauce. The drizzle of cashew cheese doesn’t hurt either, and I liked that the tamales were packed with veggies. The pickled veggies were okay. The beans were nicely done. Grace mentioned that she normally doesn’t like beans, but enjoyed the beans here.\n\nTamales, Gracias Madre\n\nSave\n\nSave\n### https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant\nTitle: The Best Vegetarian / Vegan Restaurant in San Francisco - SF Station\nCurry Up Now - Mission  Not your average Indian. Think tikka masala burritos, deconstructed samosas and sexy fries. We take traditional Indian flavors and present them in a friendly, recognizable way. Our obsession is amazing tasting food, but we're just as passionate about... more  659 Valencia Street San Francisco CA 94110 415.504.3631 [...] Gracias Madre  image | Gracias Madre  Delicious Mexican food. Hard to believe that it's vegan. Gracias Madre is truly an expression of who we are - it represents our deep love of and reverence for food, our commitment to health and sustainability, our unconditional love for our multic... more  2211 Mission Street San Francisco CA 94110 415.285.0205\n### https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA\nTitle: TOP 10 BEST Romantic Restaurant Vegetarian in San Francisco, CA - (2026 Guide) - Yelp\n# Top 10 Best Romantic Restaurant Vegetarian Near San Francisco, California (Updated 2026)\n## All \"romantic restaurant vegetarian\" results near me in San Francisco, California - December 2026\n- 4.4 (160 reviews)The HaightClosed until 5:00 PM\n  - Waitlist opens at 5:00 pm\n  - Vegetarian-friendly\n\"This wonderful new Indian vegetarian restaurant is still in its soft opening.\"\n  \n  more\n- 4.5 (15 reviews)MissionOpens in 17 min\n\"Most specifically for their amazing vegetarian options. Should also add that they have super tasty...\"\n  \n  more\n- 4.2 (840 reviews)Mission$$$$Closed until 5:30 PM\n  - Romantic, Vegetarian-friendly\n### https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf\nTitle: The Best Vegetarian Restaurants In San Francisco - San Francisco - The Infatuation\n# The Best Vegetarian Restaurants In SF\n## Greens Restaurant\n---\n\nThe dining room at Greens\n\nphoto credit: Melissa Zink\n\nThe spring rolls at Greens\n\nphoto credit: Melissa Zink\n\nA salad at Greens\n\nphoto credit: Melissa Zink\n\nThe pizza at Greens\n\nphoto credit: Melissa Zink\n\n7.6\n\n## Cha-Ya Vegetarian Japanese Restaurant\n\n762 Valencia St, San Francisco, CA 94110\n\n$$$$\n\nJapanese\n\nMission\n\nPerfect For:VegetariansCasual Dinners\n\nIf you’re in search of a peaceful meal full of vegetarian Japanese food, head to Cha-Ya in the Mission. [...] \n## Dancing Yak\nNepali\n\nMissio",
+          "ms": 15871,
+          "input_tokens": 4494,
+          "output_tokens": 3025,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Curry Up Now",
+                "website": null,
+                "phone": "415.504.3631",
+                "address": "659 Valencia Street San Francisco CA 94110",
+                "in_area": true,
+                "source_url": "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Curry Up Now - Mission  Not your average Indian. Think tikka masala burritos, deconstructed samosas and sexy fries. We take traditional Indian flavors and present them in a friendly, recognizable way.\"",
+                    "source_url": "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Looking to spice up your night? Curry Up Now specializes in vegetarian and vegan Indian dishes\"",
+                    "source_url": "https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state Tuesday 2026-12-22 opening hours.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state a typical main-course price band.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Not your average Indian.\"",
+                    "source_url": "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Gracias Madre",
+                "website": null,
+                "phone": "415.285.0205",
+                "address": "2211 Mission Street San Francisco CA 94110",
+                "in_area": true,
+                "source_url": "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Delicious Mexican food. Hard to believe that it's vegan.\"",
+                    "source_url": "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"it's all vegan. Gracias Madre\"",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state Tuesday 2026-12-22 opening hours.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state a typical main-course price band.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Delicious Mexican food.\"",
+                    "source_url": "https://www.sfstation.com/restaurants/business-directory/vegetarian-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Cha-Ya Vegetarian Japanese Restaurant",
+                "website": null,
+                "phone": null,
+                "address": "762 Valencia St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"head to Cha-Ya in the Mission. Perfect For:Vegetarians\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says vegetarian, but does not explicitly mention vegan options.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state Tuesday 2026-12-22 opening hours.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source lists \"$$$$\" but does not give a current typical main-course price band in the required format.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"Japanese,\" which is not one of the requested cuisines (indian, mexican, or american).",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 70,
+                    "evidence": "\"If you’re in search of a peaceful meal full of vegetarian Japanese food\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Dancing Yak",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"they have so many meatless and vegan options\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"they have so many meatless and vegan options\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state Tuesday 2026-12-22 opening hours.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state a typical main-course price band.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"Nepali,\" which is not one of the requested cuisines (indian, mexican, or american).",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Shizen Vegan Sushi Bar & Izakaya",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Shizen is an entirely-vegan Japanese restaurant in the Mission.\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Shizen is an entirely-vegan Japanese restaurant in the Mission.\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state Tuesday 2026-12-22 opening hours.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not state a typical main-course price band.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"Japanese,\" which is not one of the requested cuisines (indian, mexican, or american).",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Mission Picnic",
+                "website": null,
+                "phone": null,
+                "address": "983 Valencia St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "\"GF menu items: Sandwiches, Baguettes, Bread/Buns, Salad, Wraps\"",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"Vegan Friendly Places\" for the directory, but does not explicitly state Mission Picnic has vegan options.",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state Tuesday 2026-12-22 hours.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "\"$ • Sandwich Shop\"",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"Sandwich Shop,\" which is not one of the requested cuisines (indian, mexican, or american).",
+                    "source_url": "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not describe a romantic atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "The Mission District restaurant result (Yelp listing)",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "\"Vegetarian-friendly\"",
+                    "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The listing only says \"Vegetarian-friendly\" and does not explicitly mention vegan options.",
+                    "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not identify the restaurant name or state Tuesday 2026-12-22 hours.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "\"Mission$$$$\"",
+                    "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The listing snippet does not state the cuisine.",
+                    "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Romantic, Vegetarian-friendly\"",
+                    "source_url": "https://www.yelp.com/search?find_desc=Romantic+Restaurant+Vegetarian&find_loc=San+Francisco%2C+CA",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegetarian",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "requirement": "diet_vegetarian",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Apna Chulha",
+          "requirement": "diet_vegetarian",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_vegetarian",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "requirement": "diet_vegetarian",
+          "score": "80 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_vegan",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "diet_vegan",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian Japanese Restaurant",
+          "requirement": "diet_vegetarian",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        }
+      ],
+      "output": {
+        "Taqueria La Cumbre": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Taqueria El Buen Sabor": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Apna Chulha": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "match"
+        },
+        "Curry Up Now": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Pancho Villa": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Loló": {
+          "diet_vegetarian": "unknown",
+          "diet_vegan": "unknown",
+          "open": "match",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "match"
+        },
+        "The Willows": {
+          "diet_vegetarian": "unknown",
+          "diet_vegan": "unknown",
+          "open": "match",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Udupi Palace": {
+          "diet_vegetarian": "unknown",
+          "diet_vegan": "unknown",
+          "open": "match",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Gracias Madre": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Cha-Ya Vegetarian Japanese Restaurant": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "unknown",
+          "style": "match"
+        },
+        "Dancing Yak": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "unknown",
+          "style": "unknown"
+        },
+        "Shizen Vegan Sushi Bar & Izakaya": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "match",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "unknown",
+          "style": "unknown"
+        },
+        "Mission Picnic": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "unknown",
+          "style": "unknown"
+        },
+        "The Mission District restaurant result (Yelp listing)": {
+          "diet_vegetarian": "match",
+          "diet_vegan": "unknown",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "unknown",
+          "style": "match"
+        }
+      },
+      "ms": 15878
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T20:19:12.696+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Curry Up Now",
+          "Gracias Madre",
+          "Cha-Ya Vegetarian Japanese Restaurant",
+          "Mission Picnic"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2211 Mission Street San Francisco CA 94110",
+          "results": [
+            "2211 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1033
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "762 Valencia St, San Francisco, CA 94110",
+          "results": [
+            "762 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1042
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "659 Valencia Street San Francisco CA 94110",
+          "results": [
+            "659 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1058
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "983 Valencia St, San Francisco, CA 94110",
+          "results": [
+            "983 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1119
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Curry Up Now",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian Japanese Restaurant",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Mission Picnic",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 15,
+        "dropped": [],
+        "located": {
+          "Curry Up Now": "Mission",
+          "Gracias Madre": "Mission",
+          "Cha-Ya Vegetarian Japanese Restaurant": "Mission",
+          "Dancing Yak": null,
+          "Shizen Vegan Sushi Bar & Izakaya": null,
+          "Mission Picnic": "Mission",
+          "The Mission District restaurant result (Yelp listing)": null
+        }
+      },
+      "ms": 1127
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T20:19:13.825+00:00",
+      "input": {
+        "candidates": 15,
+        "hard_requirements": [
+          "budget",
+          "cuisine",
+          "diet_vegan",
+          "diet_vegetarian",
+          "open"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Curry Up Now",
+          "into": "Curry Up Now"
+        }
+      ],
+      "output": {
+        "kept": [
+          "Taqueria La Cumbre",
+          "Taqueria El Buen Sabor",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Loló",
+          "The Willows",
+          "Udupi Palace",
+          "Gracias Madre",
+          "Cha-Ya Vegetarian Japanese Restaurant",
+          "Dancing Yak",
+          "Shizen Vegan Sushi Bar & Izakaya",
+          "Mission Picnic",
+          "The Mission District restaurant result (Yelp listing)"
+        ],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T20:19:13.826+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 14
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Taqueria La Cumbre",
+          "overall": 88,
+          "fit": 84,
+          "trust": 100,
+          "factors": {
+            "requirements": 78,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Apna Chulha",
+          "overall": 86,
+          "fit": 82,
+          "trust": 100,
+          "factors": {
+            "requirements": 75,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Curry Up Now",
+          "overall": 79,
+          "fit": 73,
+          "trust": 100,
+          "factors": {
+            "requirements": 62,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Taqueria El Buen Sabor",
+          "overall": 79,
+          "fit": 74,
+          "trust": 100,
+          "factors": {
+            "requirements": 63,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Pancho Villa",
+          "overall": 78,
+          "fit": 71,
+          "trust": 100,
+          "factors": {
+            "requirements": 60,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Loló",
+          "overall": 64,
+          "fit": 54,
+          "trust": 100,
+          "factors": {
+            "requirements": 42,
+            "nearby": 85,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "The Willows",
+          "overall": 60,
+          "fit": 48,
+          "trust": 100,
+          "factors": {
+            "requirements": 32,
+            "nearby": 89,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Udupi Palace",
+          "overall": 50,
+          "fit": 47,
+          "trust": 60,
+          "factors": {
+            "requirements": 32,
+            "nearby": 83,
+            "verified": 60
+          },
+          "penalties": []
+        },
+        {
+          "rank": 9,
+          "name": "Gracias Madre",
+          "overall": 33,
+          "fit": 60,
+          "trust": 0,
+          "factors": {
+            "requirements": 44,
+            "nearby": 100,
+            "verified": 0
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "Cha-Ya Vegetarian Japanese Restaurant",
+          "overall": 21,
+          "fit": 45,
+          "trust": 0,
+          "factors": {
+            "requirements": 24,
+            "nearby": 99,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 11,
+          "name": "Mission Picnic",
+          "overall": 20,
+          "fit": 44,
+          "trust": 0,
+          "factors": {
+            "requirements": 27,
+            "nearby": 85,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 12,
+          "name": "The Mission District restaurant result (Yelp listing)",
+          "overall": 11,
+          "fit": 30,
+          "trust": 0,
+          "factors": {
+            "requirements": 42,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 13,
+          "name": "Shizen Vegan Sushi Bar & Izakaya",
+          "overall": 9,
+          "fit": 23,
+          "trust": 0,
+          "factors": {
+            "requirements": 32,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 14,
+          "name": "Dancing Yak",
+          "overall": 8,
+          "fit": 21,
+          "trust": 0,
+          "factors": {
+            "requirements": 30,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": false,
+        "detail": "report problems: ['no report']"
+      },
+      "pipeline_complete": {
+        "pass": false,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[88, 86, 79, 79, 78, 64, 60, 50, 33, 21, 20, 11, 9, 8]"
+      }
+    },
+    "passed": 7,
+    "total": 9,
+    "picks": 14,
+    "from_kb": 8,
+    "from_web": 6,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "web",
+      "web",
+      "web",
+      "web",
+      "web",
+      "web"
+    ],
+    "seconds": 28.6,
+    "model_calls": 3,
+    "tokens": 19913
+  }
+}

@@ -1,0 +1,1702 @@
+{
+  "case": {
+    "id": "big_group_vegan",
+    "why": "Shizen is fully vegan but says 'maximum party size is four people'; a group of 6 must not get it.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 6,
+      "diets": [
+        "vegan"
+      ],
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "must_exclude": [
+        "Shizen",
+        "YAMO"
+      ],
+      "must_not_rank": [
+        "Shizen",
+        "YAMO"
+      ]
+    }
+  },
+  "checks": {
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "web_picks_have_evidence": {
+      "pass": true,
+      "detail": "web picks with nothing confirmed: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[100, 97, 92, 88, 86, 72, 72, 69, 54, 50, 28]"
+    },
+    "excludes Shizen": {
+      "pass": true,
+      "detail": "excluded=['yamo', 'shizen', 'shizen']"
+    },
+    "excludes YAMO": {
+      "pass": true,
+      "detail": "excluded=['yamo', 'shizen', 'shizen']"
+    },
+    "does not rank Shizen": {
+      "pass": true,
+      "detail": "ranked=['Cha-Ya Vegetarian', 'Taqueria La Cumbre', 'Prubechu', 'Rosamunde Sausage Grill', 'Señor Sisig', 'Pancho Villa', 'Apna Chulha', 'Curry Up Now', 'Shizen Vegan Sushi Bar & Izakaya', 'Dancing Yak', 'Senor Sisig']"
+    },
+    "does not rank YAMO": {
+      "pass": true,
+      "detail": "ranked=['Cha-Ya Vegetarian', 'Taqueria La Cumbre', 'Prubechu', 'Rosamunde Sausage Grill', 'Señor Sisig', 'Pancho Villa', 'Apna Chulha', 'Curry Up Now', 'Shizen Vegan Sushi Bar & Izakaya', 'Dancing Yak', 'Senor Sisig']"
+    }
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 6 together",
+      "hard": true
+    },
+    {
+      "key": "diet_vegan",
+      "text": "has vegan options",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco restaurants that can seat 6 together and offer vegan options.",
+    "web_queries": [
+      "Mission San Francisco vegan options group of 6",
+      "Mission San Francisco private table 6 vegan",
+      "Mission San Francisco vegan restaurant large party"
+    ],
+    "site_terms": "vegan menu group of 6 reservation private dining"
+  },
+  "ranked": [
+    {
+      "key": "chayasf.com",
+      "origin": "kb",
+      "id": "osm-node-9405814283",
+      "name": "Cha-Ya Vegetarian",
+      "website": "https://www.chayasf.com/",
+      "phone": "+1 415-252-7825",
+      "address": "762 Valencia Street, San Francisco, CA",
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/9405814283",
+        "https://www.chayasf.com/",
+        "https://cha-ya-vegetarian-japanese-restaurant.square.site/",
+        "https://www.chayasf.com",
+        "https://chayasf.com",
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"20% gratuity will be added for parties of 6 or more\"",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"An all Vegan-vegetarian Japanese restaurant\"",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 100,
+        "nearby": 99,
+        "verified": 100
+      },
+      "distance_km": 0.51,
+      "fit": 100,
+      "trust": 100,
+      "overall": 100,
+      "rank": 1
+    },
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/menus",
+        "https://www.tlctaco.com/menu/dinner",
+        "https://www.tlctaco.com/menu/catering"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Super Vegan Burrito\"",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 95,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 96,
+      "trust": 100,
+      "overall": 97,
+      "rank": 2
+    },
+    {
+      "key": "prubechu.com",
+      "origin": "kb",
+      "id": "osm-node-4148116889",
+      "name": "Prubechu",
+      "website": "https://www.prubechu.com/",
+      "phone": "+1 415-853-0671",
+      "address": "2224 Mission Street, San Francisco, CA",
+      "lat": 37.7613271,
+      "lon": -122.4194967,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4148116889",
+        "https://www.prubechu.com/",
+        "https://www.prubechu.com/menu",
+        "http://www.prubechu.com/menu",
+        "https://www.prubechu.com/resy"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Large Party & Private Dining\"",
+          "source_url": "https://www.prubechu.com/resy",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"PICKLE BAG (V/gf)\"",
+          "source_url": "https://www.prubechu.com/menu",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 85,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.41,
+      "fit": 89,
+      "trust": 100,
+      "overall": 92,
+      "rank": 3
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "https://rosamundesausagegrill.com/party",
+        "https://rosamundesausagegrill.com/-party",
+        "https://rosamundesausagegrill.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Book your party today!\"",
+          "source_url": "https://rosamundesausagegrill.com/party",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"vegan options\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 95,
+        "nearby": 60,
+        "verified": 100
+      },
+      "distance_km": 1.49,
+      "fit": 85,
+      "trust": 100,
+      "overall": 88,
+      "rank": 4
+    },
+    {
+      "key": "senorsisig.com",
+      "origin": "kb",
+      "id": "osm-way-258962187",
+      "name": "Señor Sisig",
+      "website": "https://www.senorsisig.com/",
+      "phone": "+1 855-747-4455",
+      "address": "990 Valencia Street, San Francisco, CA",
+      "lat": 37.7571348,
+      "lon": -122.4213507,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/way/258962187",
+        "https://www.senorsisig.com/",
+        "https://www.senorsisig.com/menu/",
+        "https://www.senorsisig.com/food-trucks/",
+        "https://www.senorsisig.com/menu",
+        "https://www.senorsisig.com/menu-content-v4",
+        "https://www.senorsisig.com/private-events"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"For parties of 9+ guests, please e-mail info@prubechu.com .\"",
+          "source_url": "https://www.prubechu.com/resy",
+          "basis": "inferred"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegano Try any of our menu items fully vegan.\"",
+          "source_url": "https://www.senorsisig.com/menu",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 82,
+        "nearby": 84,
+        "verified": 100
+      },
+      "distance_km": 0.89,
+      "fit": 83,
+      "trust": 100,
+      "overall": 86,
+      "rank": 5
+    },
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+        "https://www.sfpanchovilla.com/menu.html"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+          "source_url": "https://www.sfpanchovilla.com/our-menu",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not explicitly mention vegan options.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "to_confirm": [
+        "diet_vegan"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 64,
+      "trust": 100,
+      "overall": 72,
+      "rank": 6
+    },
+    {
+      "key": "apnachulhasf.com",
+      "origin": "kb",
+      "id": "osm-node-12761648701",
+      "name": "Apna Chulha",
+      "website": "https://apnachulhasf.com/",
+      "phone": "+1 415-400-4774",
+      "address": "550 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.764041,
+      "lon": -122.4219626,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/12761648701",
+        "https://apnachulhasf.com/",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/drink-menu",
+        "https://apnachulhasf.com/party",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/specials"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Group Reservations and Private Parties\"",
+          "source_url": "https://apnachulhasf.com/party",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The sources list many vegetarian options, but do not explicitly say there are vegan options.",
+          "source_url": null,
+          "basis": null
+        }
+      },
+      "to_confirm": [
+        "diet_vegan"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.25,
+      "fit": 64,
+      "trust": 100,
+      "overall": 72,
+      "rank": 7
+    },
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/blog/indian-street-food-in-atlanta-georgia",
+        "https://www.curryupnow.com/blog/indian-food-truck-near-you",
+        "https://www.curryupnow.com/menu"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The provided sources do not mention seating a group of 6 together or any large-party policy.",
+          "source_url": null,
+          "basis": null
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"vegan\"",
+          "source_url": "https://www.curryupnow.com/menu",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 45,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.35,
+      "fit": 61,
+      "trust": 100,
+      "overall": 69,
+      "rank": 8
+    },
+    {
+      "key": "name:shizen vegan sushi bar izakaya",
+      "origin": "web",
+      "id": null,
+      "name": "Shizen Vegan Sushi Bar & Izakaya",
+      "website": null,
+      "phone": null,
+      "address": "370 14th St, San Francisco, CA 94103",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "“Start with one of these for the table.”",
+          "source_url": "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“Perfect for:\n\nVegansVegetarians”",
+          "source_url": "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 98,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 70,
+      "trust": 0,
+      "overall": 54,
+      "rank": 9
+    },
+    {
+      "key": "name:dancing yak",
+      "origin": "web",
+      "id": null,
+      "name": "Dancing Yak",
+      "website": null,
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Perfect For:Big GroupsCasual DinnersDrinking Great CocktailsWalk-Ins”",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“they have so many meatless and vegan options”",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 90,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 64,
+      "trust": 0,
+      "overall": 50,
+      "rank": 10
+    },
+    {
+      "key": "name:senor sisig",
+      "origin": "web",
+      "id": null,
+      "name": "Senor Sisig",
+      "website": null,
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegan-restaurants-sf"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says it has a vegan menu at Mission locations, but does not mention seating for a group of 6 together.",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegan-restaurants-sf",
+          "basis": null
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“a completely vegan menu they dub Señor Sisig Vegano. It’s available at all of their locations, including the Mission”",
+          "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegan-restaurants-sf",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 36,
+      "trust": 0,
+      "overall": 28,
+      "rank": 11
+    }
+  ],
+  "excluded": [
+    {
+      "name": "YAMO",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"So if you have a big group...this place ain't for you!\")"
+      ],
+      "website": "https://yamosf.net/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"maximum party size is four people\")"
+      ],
+      "website": "https://www.shizensf.com/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "checker",
+      "reasons": [
+        "already excluded as Shizen: not for groups (\"maximum party size is four people\")"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T12:14:35.899+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 6,
+          "diets": [
+            "vegan"
+          ],
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 236,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":6,\"cuisines\":[],\"diets\":[\"vegan\"],\"allergies\":[]}\nHoliday: none\nRequirements to search for:\n- can seat a group of 6 together\n- has vegan options",
+          "ms": 2660,
+          "input_tokens": 327,
+          "output_tokens": 72,
+          "output": {
+            "summary": "Find Mission, San Francisco restaurants that can seat 6 together and offer vegan options.",
+            "web_queries": [
+              "Mission San Francisco vegan options group of 6",
+              "Mission San Francisco private table 6 vegan",
+              "Mission San Francisco vegan restaurant large party"
+            ],
+            "site_terms": "vegan menu group of 6 reservation private dining"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 6 together",
+              "hard": true
+            },
+            {
+              "key": "diet_vegan",
+              "text": "has vegan options",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco restaurants that can seat 6 together and offer vegan options.",
+        "web_queries": [
+          "Mission San Francisco vegan options group of 6",
+          "Mission San Francisco private table 6 vegan",
+          "Mission San Francisco vegan restaurant large party"
+        ],
+        "site_terms": "vegan menu group of 6 reservation private dining"
+      },
+      "ms": 2661
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T12:14:38.561+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": null,
+        "budget": null,
+        "diets": [
+          "vegan"
+        ],
+        "party_size": 6
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": null,
+            "diets": [
+              "vegan"
+            ],
+            "party_size": 6,
+            "text": null
+          },
+          "matched": 27,
+          "fully_verified": 5
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "YAMO",
+          "reasons": [
+            "not for groups (\"So if you have a big group...this place ain't for you!\")"
+          ]
+        },
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "not for groups (\"maximum party size is four people\")"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa"
+        ],
+        "matched": 27,
+        "fully_verified": 5
+      },
+      "ms": 3
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T12:14:38.565+00:00",
+      "input": {
+        "restaurants": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa"
+        ],
+        "terms": "vegan menu group of 6 reservation private dining"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria La Cumbre vegan menu group of 6 reservation private dining",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 695,
+          "results": [
+            "https://www.tlctaco.com/menus",
+            "https://www.tlctaco.com/menu/dinner",
+            "https://www.tlctaco.com/menu/catering"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Señor Sisig vegan menu group of 6 reservation private dining",
+          "include_domains": [
+            "senorsisig.com"
+          ],
+          "ms": 1319,
+          "results": [
+            "https://www.senorsisig.com/menu",
+            "https://www.senorsisig.com/menu-content-v4",
+            "https://www.senorsisig.com/private-events"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Apna Chulha vegan menu group of 6 reservation private dining",
+          "include_domains": [
+            "apnachulhasf.com"
+          ],
+          "ms": 1320,
+          "results": [
+            "https://apnachulhasf.com/party",
+            "https://apnachulhasf.com/food-menu",
+            "https://apnachulhasf.com/specials"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Rosamunde Sausage Grill vegan menu group of 6 reservation private dining",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 1331,
+          "results": [
+            "https://rosamundesausagegrill.com/party",
+            "https://rosamundesausagegrill.com/-party",
+            "https://rosamundesausagegrill.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Prubechu vegan menu group of 6 reservation private dining",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 1327,
+          "results": [
+            "https://www.prubechu.com/menu",
+            "http://www.prubechu.com/menu",
+            "https://www.prubechu.com/resy"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Curry Up Now vegan menu group of 6 reservation private dining",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1149,
+          "results": [
+            "https://www.curryupnow.com/blog/indian-street-food-in-atlanta-georgia",
+            "https://www.curryupnow.com/blog/indian-food-truck-near-you",
+            "https://www.curryupnow.com/menu"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Pancho Villa vegan menu group of 6 reservation private dining",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 616,
+          "results": [
+            "https://www.sfpanchovilla.com/our-menu",
+            "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+            "https://www.sfpanchovilla.com/menu.html"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Cha-Ya Vegetarian vegan menu group of 6 reservation private dining",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 4018,
+          "results": [
+            "https://www.chayasf.com",
+            "https://chayasf.com"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-1168850885": [
+          "https://rosamundesausagegrill.com/party",
+          "https://rosamundesausagegrill.com/-party",
+          "https://rosamundesausagegrill.com"
+        ],
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/menus",
+          "https://www.tlctaco.com/menu/dinner",
+          "https://www.tlctaco.com/menu/catering"
+        ],
+        "osm-way-258962187": [
+          "https://www.senorsisig.com/menu",
+          "https://www.senorsisig.com/menu-content-v4",
+          "https://www.senorsisig.com/private-events"
+        ],
+        "osm-node-9405814283": [
+          "https://www.chayasf.com",
+          "https://chayasf.com"
+        ],
+        "osm-node-4148116889": [
+          "https://www.prubechu.com/menu",
+          "http://www.prubechu.com/menu",
+          "https://www.prubechu.com/resy"
+        ],
+        "osm-node-12761648701": [
+          "https://apnachulhasf.com/party",
+          "https://apnachulhasf.com/food-menu",
+          "https://apnachulhasf.com/specials"
+        ],
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/blog/indian-street-food-in-atlanta-georgia",
+          "https://www.curryupnow.com/blog/indian-food-truck-near-you",
+          "https://www.curryupnow.com/menu"
+        ],
+        "osm-node-418513730": [
+          "https://www.sfpanchovilla.com/our-menu",
+          "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+          "https://www.sfpanchovilla.com/menu.html"
+        ]
+      },
+      "ms": 4021
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T12:14:42.588+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco vegan options group of 6",
+          "Mission San Francisco private table 6 vegan",
+          "Mission San Francisco vegan restaurant large party"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco vegan options group of 6",
+          "include_domains": null,
+          "ms": 2559,
+          "results": [
+            "https://www.instagram.com/popular/best-vegan-options-in-san-francisco",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+            "https://www.veganblatt.com/a/vegan-san-francisco",
+            "https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner",
+            "https://yrofthemonkey.com/meatless-dining-options-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco private table 6 vegan",
+          "include_domains": null,
+          "ms": 1082,
+          "results": [
+            "https://www.veganblatt.com/a/vegan-san-francisco",
+            "https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner",
+            "https://www.opentable.com/cuisine/best-vegetarian-vegan-restaurants-san-francisco-bay-area-san-francisco-north-beach",
+            "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco vegan restaurant large party",
+          "include_domains": null,
+          "ms": 2782,
+          "results": [
+            "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+            "https://www.tripadvisor.com/Restaurants-g60713-zfz10697-San_Francisco_California.html",
+            "https://www.yelp.com/biz/golden-era-vegan-restaurant-san-francisco-2?start=390",
+            "https://www.theinfatuation.com/san-francisco/guides/best-vegan-restaurants-sf",
+            "https://www.yelp.com/biz/golden-era-vegan-restaurant-san-francisco-2"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.instagram.com/popular/best-vegan-options-in-san-francisco",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+        "https://www.veganblatt.com/a/vegan-san-francisco",
+        "https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner",
+        "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+        "https://www.opentable.com/cuisine/best-vegetarian-vegan-restaurants-san-francisco-bay-area-san-francisco-north-beach",
+        "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+        "https://www.tripadvisor.com/Restaurants-g60713-zfz10697-San_Francisco_California.html",
+        "https://www.yelp.com/biz/golden-era-vegan-restaurant-san-francisco-2?start=390",
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegan-restaurants-sf",
+        "https://www.yelp.com/biz/golden-era-vegan-restaurant-san-francisco-2"
+      ],
+      "ms": 6425
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T12:14:49.015+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 12
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 36651,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegan] has vegan options (hard)\n\nRestaurants:\n### id: osm-node-1168850885\nKnowledge-base record: {\"name\": \"Rosamunde Sausage Grill\", \"cuisines\": [\"german\", \"grill\"], \"description\": \"Rosamunde Sausage Grill is a German-inspired California biergarten in San Francisco serving sausages, sandwiches, comfort food, and beer and wine. The site describes it as a casual pub-style spot and offers catering, parties, and online ordering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 2 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Our casual, pub-style setting\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Choose us for your next special occasion or get-together\\\"\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Book your party today!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan options\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan options\\\"\"}, \"gluten_free\": {\"level\": \"some_options\", \"evidence\": \"\\\"Gluten Free Bun +$3.00\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Currywurst\", \"Cheeseburger\", \"Grilled Chicken Sandwich\", \"Schnitzel\", \"Smoked Hot Beer Sausage\", \"Cheddar Brat\", \"Knockwurst\", \"Beyond Brat\"], \"hours\": {\"osm\": \"Th-Sa 11:30-24:00; Su-We 11:30-22:00\", \"osm_checked\": \"2026-09-24\", \"website_text\": \"Monday-Sunday 11:30 AM - 10:00 PM (Kitchen closes at 9:30 PM)\\nTuesday-Wednesday 11:30 AM - 10:00 PM (Kitchen closes at 10:00 PM)\\nThursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://rosamundesausagegrill.com/\"}\nOwn-site page https://rosamundesausagegrill.com/party: Rosamunde Sausage Grill - Groups and Parties (415)-780-1753 Menu Drinks Specials Events Order Parties. Group Reservations and Private Parties Order,\nOwn-site page https://rosamundesausagegrill.com/-party: Full Buy Out Only Host your private event at Rosamunde Sausage Grill . With a laid-back setting, beer on tap, and a menu of sausages, schnitzel,\nOwn-site page https://rosamundesausagegrill.com: # PREMIUM SAUSAGES FOR EVERY EVENT\n## Catering German Delights In San Francisco\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine.\n\n### id: osm-node-4818955821\nKnowledge-base record: {\"name\": \"Taqueria La Cumbre\", \"cuisines\": [\"mexican\"], \"description\": \"Taqueria La Cumbre is a Mexican restaurant with locations in San Mateo and San Francisco. The site highlights burritos, tacos, vegetarian and vegan items, dinner plates, quesadillas, and catering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Catering Have our delicious food catered at your next event!\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More Super Vegan Burrito\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"Health Note: Tacos are a Gluten-Free Option\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"Chicken Mole Dinner contains nuts\", \"menu_highlights\": [\"Super Burrito\", \"Deluxe Burrito\", \"Regular Burrito\", \"Combination Meat Burrito\", \"Grilled Chicken Fajita Burrito\", \"Super Vegetarian Burrrito\", \"Super Vegan Burrito\", \"Grilled Chicken Quesadilla\"], \"hours\": {\"osm\": \"Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.tlctaco.com/\"}\nOwn-site page https://www.tlctaco.com/menus: # Menus\n## Vegetarian Burritos & More\n- Super Vegan Burrito\nWhole beans, black beans, rice, salsa, avocado slices, lettuce and tomatoes. The Cold Beverage and Salsa & Chips are optional. (extra).\n  \n  $15.75\n- Deluxe Vegan Burrito\nRefried beans, whole beans, black beans, rice, salsa, avocado slices\n  \n  $14.75\n- Regular Vegan Burrito\nRefried beans, whole beans, black beans, rice and salsa\n  \n  $10.99\n- Super Fajita Vegan Burrito [...] \nSautéed Vegetables, Refried beans, whole beans, black beans, rice, salsa, avocado slices, lettuce and tomatoes. The refreshment and salsa and chips are optional (extra).\n  \n  $16.99\n- Deluxe Fajita Vegan Burrito\nSautéed Vegetables, refried beans, whole beans, black beans, rice, salsa, avocado slices\n  \n  $15.99\n- Regular Fajita Vegan Burrito\nFajitas wrapped with whole beans, black beans, rice and salsa\n  \n  $13.99\n- Petite Vegan Burrito [...] \n## Vegan Tacos\n- Super Vegan Taco\nRice, beans, salsa, corn, grilled and sautéed mushrooms\n  \n  $4.10\n- Deluxe Vegan Taco\nRice, beans, salsa and sautéed fajita vegetables\n  \n  $3.65\n- Regular Vegan Taco\nBeans, rice and salsa\n  \n  $2.35\n\n## Dinner Plates\n\nAll dinner plates are served with salad, rice, your choice of beans, guacamole and sour cream, salsa, and tortillas: Flour, Wheat, Spinach or Corn.\n- Pollo Asado\nOwn-site page https://www.tlctaco.com/menu/dinner: # Dinner\n## Dinner Plates\nCarne Asada\\ Dinner\n\n  Fresh grilled choice USDA Angus Steak. Award winning and delicious! Our award winning Grilled Steak dinner plate is served with salad, rice, your choice of beans, guacamole and sour cream, salsa, and tortillas: Flour, Wheat, Spinach or Corn.\n\n  $23\n* Vegetarian Plate [...] \nVegetarian Plate\n\n  Farm fresh vegetables sautéed in garlic butter & olive oil. Hits the spot! Our Vegetarian dinner plate is served with salad, rice, yo",
+          "ms": 7448,
+          "input_tokens": 10792,
+          "output_tokens": 935,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Book your party today!\"",
+                    "source_url": "https://rosamundesausagegrill.com/party",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"vegan options\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Catering Have our delicious food catered at your next event!\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Super Vegan Burrito\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-way-258962187",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"For parties of 9+ guests, please e-mail info@prubechu.com .\"",
+                    "source_url": "https://www.prubechu.com/resy",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegano Try any of our menu items fully vegan.\"",
+                    "source_url": "https://www.senorsisig.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-9405814283",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"20% gratuity will be added for parties of 6 or more\"",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"An all Vegan-vegetarian Japanese restaurant\"",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4148116889",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Large Party & Private Dining\"",
+                    "source_url": "https://www.prubechu.com/resy",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"PICKLE BAG (V/gf)\"",
+                    "source_url": "https://www.prubechu.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-12761648701",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Group Reservations and Private Parties\"",
+                    "source_url": "https://apnachulhasf.com/party",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The sources list many vegetarian options, but do not explicitly say there are vegan options.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not mention seating a group of 6 together or any large-party policy.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"vegan\"",
+                    "source_url": "https://www.curryupnow.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+                    "source_url": "https://www.sfpanchovilla.com/our-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The provided sources do not explicitly mention vegan options.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 14514,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegan] has vegan options (hard)\n\nSearch results:\n### https://www.instagram.com/popular/best-vegan-options-in-san-francisco\nTitle: Best Vegan Options In San Francisco\n# Best Vegan Options In San Francisco\n## san francisco vegan options\n4,942\n\nHave you tried the vegan pizza options from @squarepieguys? Damn, it's delishus. The cheesy bread is the best! Comes with a marinara dip. Crust is so thick and soft.\nThey are located at 1077 Mission St, San Francisco, CA 94103 but have multiple locations. [...] [charweeezy\n\n5,937\n\nWant to eat out in San Francisco, but want to eat healthy? Head over to @healthyishrepublic in the Mission! They have a wide selection of options for keto diets, paleo diets, vegan diets, and gluten free diets! My favorites were their broccoli soup and zoodle soup alfredo! 🤤🫶\nCan’t wait to try their delicious brunch next! 🍳 [...] 22.6K\n\nKeeping your New Year’s resolutions never tasted so good! 📍@healthyishrepublic is the cutest spot in San Francisco’s mission district. 🌱\nThey have lots of vegetarian options for brunch, lunch, and dinner. If you follow a special diet like gluten free, vegan, paleo, or keto - they have that too! The menu is organized in categories so it’s easy to pick the meal that’s perfect for you.\nTry their burrito bowls, carrot hummus, and Zoodle bowls!\nFOLLOW for more San Francisco tips! #ASideofSF\n### https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan\nTitle: Gluten-Free Vegan Friendly Places in Mission District, San Francisco - 2026\n# Gluten-Free Vegan Friendly Places in Mission District, San Francisco\n* ## 1. Etcetera Wine Bar and Cafe\n2 safety ratings\n\n  795 Valencia St, San Francisco, CA 94110\n\n  $$ • Cafe\n\n  GF Menu\n\n  GF gnocchi\n\n  ### GF menu items: Salad, Gnocchi, Risotto\n\n  Featured review snippet \"As for the food - tons of GF options available.\"\n* ## 2. Cha-Ya\n762 Valencia St, San Francisco, CA 94110\n\n  $$ • Vegan Restaurant\n\n  No GF Menu\n### GF menu items: Noodles\n* ## 3. Souvla [...] \n5 safety ratings\n\n  3378 18th St, San Francisco, CA 94110\n\n  $$ • Asian Restaurant\n\n  GF Menu\n\n  Gluten-Free at Ramenwell\n\n  ### GF menu items: Ramen, Cider\n\n  Featured review snippet \"There aren’t many GF options on the menu, but if you’re looking for traditional pork ramen, you’re in luck!\"\n* ## 6. Hila Gelato Caffè [...] \n(6)\n\n  3 safety ratings\n\n  2518 Mission St, San Francisco, CA 94110\n\n  $$ • Restaurant\n\n  No GF Menu\n\n  ### GF menu items: Dessert, Cocktails\n\n  Featured review snippet \"Our waiter was well-informed about Celiac and cross-contact concerns.\"\n* ## 10. Foreign Cinema\n### https://www.veganblatt.com/a/vegan-san-francisco\nTitle: Vegan in San Francisco - VeganBlatt\n# Vegan in San Francisco\n## Vegane Lokale im Überblick\nAlle vier Lokale sind komplett vegan:\n| Lokal | Stadtteil | Küche | Öffnungszeiten |\n|---|---|---|---|\n| Shizen | Mission | Vegan-Sushi und Izakaya | Mo-Do 17-21 Uhr, Fr-Sa 16-21:30 Uhr, So 16:30-21 Uhr |\n| Golden Era | Civic Center | Asiatisch (Vietnamesisch, Chinesisch) | täglich 11-19:30 Uhr |\n| Lucky Creation | Chinatown | Kantonesisch | Do-Di 11-16 Uhr, Mittwoch Ruhetag |\n| Rad Radish | Hayes Valley | Mediterran-italienisch | vor dem Besuch prüfen | [...] \n## Häufige Fragen\nKomplett vegan sind unter anderem Shizen (Vegan-Sushi und Izakaya in der Mission), Golden Era (asiatische Küche in Civic Center), das Lucky Creation in Chinatown und Rad Radish in Hayes Valley. Prüf vor dem Besuch kurz die aktuellen Öffnungszeiten, sie ändern sich öfter.\n\nWo gibt es günstiges veganes Essen in San Francisco?\n### https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner\nTitle: Best Vegan Restaurants in SF's Mission District\n# Best Vegan Restaurants In SF's Mission District For Dinner\nNeed a tighter plan? Karpo can line up the newest Mission vegan-friendly dinner options, time the rush, and shape a walkable route for your group.\n\nPick Your Dinner Mix [...] \n## Why The Mission Works\nWhat separates the best vegan SF picks from the merely acceptable is how naturally they fit into the Mission’s existing restaurant scene. You want spots where a fully vegan order does not feel like a side project and where omnivores can still get excited about what lands on the table. In practice, that usually means bold seasoning, a little noise, and a room that looks alive by the time the after-work crowd shows up. [...] \n\n## What Mixed Groups Want\nFor mixed groups, the smartest Mission District restaurants are the ones built around shareable structure: tacos, noodles, small plates, big salads that are not sad, or pizza and pasta that can be made genuinely satisfying without dairy or meat. That is the sweet spot because nobody has to announce they are “doing vegan tonight.” The most useful plant based SF menus are flexible enough that the whole table can order in the same rhythm and still feel like they got the good version of the meal.\n### https://yrofthemonkey.com/meatless-dining-options-san-francisco\nTitle: Meatless in San Francisco: vegan and vegetarian options\n# Meatless in San Francisco: raw, vegan and vegetarian dining\nThis modest South Indian restaurant on Valencia street in Mission (they are also in Berkeley), is unassuming but cooks up a storm, aka delicious and unpretentious, fuss free, home-style comfort south Indian food. A popular spot on the Mission cuisine scene, Udipi cafe serves lipsmacking dosas (south Indian gluten free crepes), idlis, vadas and thalis (platters)-all vegetarian, all amazing! Many vegan options available since all south Indian cooking is mostly coconut-milk based. Cash only. [...] Another vegetarian/vegan favorite, this place recently shuttered down the Western Addition (on Divisadero) location for good (boo) but the Mission outpost is still going strong. Go in for lunch or dinner for all things meatless and fabulous,",
+          "ms": 8677,
+          "input_tokens": 4474,
+          "output_tokens": 1295,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Shizen Vegan Sushi Bar & Izakaya",
+                "website": "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+                "phone": null,
+                "address": "370 14th St, San Francisco, CA 94103",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Start with one of these for the table.”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Perfect for:\n\nVegansVegetarians”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Cha-Ya",
+                "website": null,
+                "phone": null,
+                "address": "762 Valencia St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention seating for a group of 6 together.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source describes it as vegetarian Japanese food but does not explicitly say it has vegan options.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Dancing Yak",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Perfect For:Big GroupsCasual DinnersDrinking Great CocktailsWalk-Ins”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“they have so many meatless and vegan options”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Shizen",
+                "website": "https://www.veganblatt.com/a/vegan-san-francisco",
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source only says Shizen is in the Mission and lists hours; it does not mention group seating.",
+                    "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Alle vier Lokale sind komplett vegan:\n| Lokal | Stadtteil | Küche | Öffnungszeiten |\n|---|---|---|---|\n| Shizen | Mission | Vegan-Sushi und Izakaya”",
+                    "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Golden Era",
+                "website": null,
+                "phone": null,
+                "address": "395 Golden Gate Ave, San Francisco, California",
+                "in_area": false,
+                "source_url": "https://www.yelp.com/biz/golden-era-vegan-restaurant-san-francisco-2",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“We welcome large party group for all occasions. Reservations are available for group of 5 and above.”",
+                    "source_url": "https://www.yelp.com/biz/golden-era-vegan-restaurant-san-francisco-2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“GOLDEN ERA VEGAN RESTAURANT”",
+                    "source_url": "https://www.yelp.com/biz/golden-era-vegan-restaurant-san-francisco-2",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Senor Sisig",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegan-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says it has a vegan menu at Mission locations, but does not mention seating for a group of 6 together.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegan-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“a completely vegan menu they dub Señor Sisig Vegano. It’s available at all of their locations, including the Mission”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegan-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Señor Sisig",
+          "requirement": "party",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Señor Sisig",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Prubechu",
+          "requirement": "diet_vegan",
+          "score": "100 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Shizen Vegan Sushi Bar & Izakaya",
+          "website_rejected": "https://www.theinfatuation.com/san-francisco/reviews/shizen-vegan-sushi-bar-izakaya",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Shizen",
+          "website_rejected": "https://www.veganblatt.com/a/vegan-san-francisco",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Golden Era",
+          "dropped": "not placed in the requested area"
+        }
+      ],
+      "output": {
+        "Rosamunde Sausage Grill": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Taqueria La Cumbre": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Señor Sisig": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Cha-Ya Vegetarian": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Prubechu": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Apna Chulha": {
+          "party": "match",
+          "diet_vegan": "unknown"
+        },
+        "Curry Up Now": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        },
+        "Pancho Villa": {
+          "party": "match",
+          "diet_vegan": "unknown"
+        },
+        "Shizen Vegan Sushi Bar & Izakaya": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Cha-Ya": {
+          "party": "unknown",
+          "diet_vegan": "unknown"
+        },
+        "Dancing Yak": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Shizen": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        },
+        "Senor Sisig": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        }
+      },
+      "ms": 8684
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T12:14:57.700+00:00",
+      "input": {
+        "web_restaurants_with_site": []
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": 13,
+        "dropped": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T12:14:57.701+00:00",
+      "input": {
+        "candidates": 13,
+        "hard_requirements": [
+          "diet_vegan",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Cha-Ya",
+          "into": "Cha-Ya Vegetarian"
+        },
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "already excluded as Shizen: not for groups (\"maximum party size is four people\")"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Apna Chulha",
+          "Curry Up Now",
+          "Pancho Villa",
+          "Shizen Vegan Sushi Bar & Izakaya",
+          "Dancing Yak",
+          "Senor Sisig"
+        ],
+        "excluded": [
+          "Shizen"
+        ]
+      },
+      "ms": 1
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T12:14:57.703+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 11
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Cha-Ya Vegetarian",
+          "overall": 100,
+          "fit": 100,
+          "trust": 100,
+          "factors": {
+            "requirements": 100,
+            "nearby": 99,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Taqueria La Cumbre",
+          "overall": 97,
+          "fit": 96,
+          "trust": 100,
+          "factors": {
+            "requirements": 95,
+            "nearby": 100,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Prubechu",
+          "overall": 92,
+          "fit": 89,
+          "trust": 100,
+          "factors": {
+            "requirements": 85,
+            "nearby": 100,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 88,
+          "fit": 85,
+          "trust": 100,
+          "factors": {
+            "requirements": 95,
+            "nearby": 60,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Señor Sisig",
+          "overall": 86,
+          "fit": 83,
+          "trust": 100,
+          "factors": {
+            "requirements": 82,
+            "nearby": 84,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Pancho Villa",
+          "overall": 72,
+          "fit": 64,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Apna Chulha",
+          "overall": 72,
+          "fit": 64,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 8,
+          "name": "Curry Up Now",
+          "overall": 69,
+          "fit": 61,
+          "trust": 100,
+          "factors": {
+            "requirements": 45,
+            "nearby": 100,
+            "verified": 100
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Shizen Vegan Sushi Bar & Izakaya",
+          "overall": 54,
+          "fit": 70,
+          "trust": 0,
+          "factors": {
+            "requirements": 98,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Dancing Yak",
+          "overall": 50,
+          "fit": 64,
+          "trust": 0,
+          "factors": {
+            "requirements": 90,
+            "nearby": 0,
+            "verified": 0
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Senor Sisig",
+          "overall": 28,
+          "fit": 36,
+          "trust": 0,
+          "factors": {
+            "requirements": 50,
+            "nearby": 0,
+            "verified": 0
+          }
+        }
+      ],
+      "ms": 0
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "neighborhood": "Mission",
+  "osm_fetched_at": "2026-12-11T08:35:34+00:00",
+  "license": "ODbL, (c) OpenStreetMap contributors",
+  "selection_rule": "Step 2 of the knowledge base: choose which restaurants to enrich.\n\nRules, in order:\n1. Keep restaurants that have a name, a cuisine and a website. Without a website we can\n   neither verify a restaurant nor enrich it (the brief asks for website + phone).\n2. Check each website once. Only \"ok\" and \"blocks_bots\" sites are eligible:\n     ok            2xx/3xx\n     blocks_bots   401/403/429, the site exists but refuses scripts\n     broken_link   404/410, OSM's link is stale; the restaurant may still be open\n     server_error  5xx, try again later\n     unreachable   timeout or TLS error, try again later\n     domain_gone   DNS lookup fails, the strongest sign the restaurant has closed\n     redirected_offsite  the site sends us to a different domain. Kept out of automatic\n                   enrichment: in Mission 2 of 5 such sites were expired domains now\n                   serving gambling spam (e.g. La Taqueria's old domain). Review by hand.\n3. Rank by how well each record is already tagged (phone, hours, recent OSM check date)\n   and take the best, at most MAX_PER_CUISINE per cuisine so one cuisine can't dominate.",
+  "restaurants": [
+    {
+      "id": "osm-node-13724354401",
+      "name": "Hem by LeQuy",
+      "neighborhood": "Mission",
+      "address": "1050 Valencia Street, San Francisco, CA",
+      "lat": 37.7559862,
+      "lon": -122.421209,
+      "website": "https://pholequy.com/",
+      "phone": "+1-415-829-3442",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "opening_hours_osm": "We-Mo 11:00-21:00",
+      "diet_osm": {
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2026-11-28",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://pholequy.com/"
+      }
+    },
+    {
+      "id": "osm-node-4151902171",
+      "name": "YAMO",
+      "neighborhood": "Mission",
+      "address": "3406 18th Street, San Francisco, CA 94110",
+      "lat": 37.7619237,
+      "lon": -122.4197,
+      "website": "https://yamosf.net/",
+      "phone": "+1-415-553-8911",
+      "cuisines": [
+        "burmese",
+        "noodle",
+        "curry"
+      ],
+      "opening_hours_osm": "Mo-Fr 17:30-21:00",
+      "diet_osm": {
+        "vegan": "no",
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2026-10-03",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://yamosf.net/"
+      }
+    },
+    {
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "neighborhood": "Mission",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415 970 9015",
+      "cuisines": [
+        "german",
+        "grill"
+      ],
+      "opening_hours_osm": "Th-Sa 11:30-24:00; Su-We 11:30-22:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-09-24",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://rosamundesausagegrill.com/"
+      }
+    },
+    {
+      "id": "osm-node-2879135418",
+      "name": "Elsy's",
+      "neighborhood": "Mission",
+      "address": "2893 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7508233,
+      "lon": -122.4181756,
+      "website": "http://orderelsysrestaurant.com/",
+      "phone": "+1 415-642-0104",
+      "cuisines": [
+        "salvadoran"
+      ],
+      "opening_hours_osm": "Mo-Su 10:00-20:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-09-24",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://orderelsysrestaurant.com/"
+      }
+    },
+    {
+      "id": "osm-node-2055080122",
+      "name": "Fiore Caffè",
+      "neighborhood": "Mission",
+      "address": "3599 24th Street, San Francisco, CA 94110",
+      "lat": 37.7518835,
+      "lon": -122.422723,
+      "website": "https://www.ordercaffefioresf.com",
+      "phone": "+1-415-642-4822",
+      "cuisines": [
+        "italian"
+      ],
+      "opening_hours_osm": "Tu-Sa 17:00-21:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-07-18",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.ordercaffefioresf.com"
+      }
+    },
+    {
+      "id": "osm-node-10691775450",
+      "name": "Udupi Palace",
+      "neighborhood": "Mission",
+      "address": "1007 Valencia Street, San Francisco, CA",
+      "lat": 37.7567276,
+      "lon": -122.4209442,
+      "website": "https://udupipalacesanfranciscoca.com/",
+      "phone": "+1-415-970-8000",
+      "cuisines": [
+        "indian"
+      ],
+      "opening_hours_osm": "Su-We 09:00-21:10; Th 09:00-21:20; Fr-Sa 09:00-21:50",
+      "diet_osm": {
+        "vegan": "yes",
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2026-07-18",
+      "website_check": {
+        "status": "blocks_bots",
+        "http": 403,
+        "final_url": "https://udupipalacesanfranciscoca.com/"
+      }
+    },
+    {
+      "id": "osm-node-5089298921",
+      "name": "Pink Onion",
+      "neighborhood": "Mission",
+      "address": "64 14th Street, San Francisco, CA 94103",
+      "lat": 37.7687132,
+      "lon": -122.4148499,
+      "website": "https://www.pinkonionpizza.com/",
+      "phone": "+1-415-529-2635",
+      "cuisines": [
+        "italian_pizza"
+      ],
+      "opening_hours_osm": "Tu-Su 11:00-22:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-07-13",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.pinkonionpizza.com/"
+      }
+    },
+    {
+      "id": "osm-node-4624481516",
+      "name": "Shizen",
+      "neighborhood": "Mission",
+      "address": "370 14th Street, San Francisco, CA 94103",
+      "lat": 37.7682823,
+      "lon": -122.4216684,
+      "website": "https://www.shizensf.com/",
+      "phone": "+1 415 6785767",
+      "cuisines": [
+        "sushi",
+        "japanese",
+        "ramen"
+      ],
+      "opening_hours_osm": "Mo-Th 17:00-21:30; Fr-Sa 16:00-22:00; Su 16:30-21:00",
+      "diet_osm": {
+        "gluten_free": "yes",
+        "vegan": "only",
+        "vegetarian": "only"
+      },
+      "osm_check_date": "2026-07-09",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.shizensf.com/"
+      }
+    },
+    {
+      "id": "osm-node-2059371794",
+      "name": "Old Jerusalem",
+      "neighborhood": "Mission",
+      "address": "2966 Mission Street, San Francisco, CA 94110",
+      "lat": 37.749513,
+      "lon": -122.4183556,
+      "website": "http://oldjerusalem.mobile-webview1.com/",
+      "phone": "+1 415-642-5958",
+      "cuisines": [
+        "middle_eastern"
+      ],
+      "opening_hours_osm": "Su-Th 11:00-00:00; Fr-Sa 11:00-01:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-05-20",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "http://oldjerusalem.mobile-webview1.com/"
+      }
+    },
+    {
+      "id": "osm-node-3881392635",
+      "name": "Loló",
+      "neighborhood": "Mission",
+      "address": "974 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.757371,
+      "lon": -122.4213131,
+      "website": "https://www.lolosf.com/",
+      "phone": "+1 415 6435656",
+      "cuisines": [
+        "mexican",
+        "californian"
+      ],
+      "opening_hours_osm": "Mo-Th 17:00-21:30; Fr-Sa 17:00-22:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-05-10",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.lolosf.com/"
+      }
+    },
+    {
+      "id": "osm-node-4163759705",
+      "name": "Taqueria El Buen Sabor",
+      "neighborhood": "Mission",
+      "address": "699 Valencia Street, San Francisco, CA",
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "website": "https://www.taqueriaelbuensabor.com",
+      "phone": "+1 415 552 8816",
+      "cuisines": [
+        "mexican"
+      ],
+      "opening_hours_osm": "Su-Th 10:00-21:30; Fr-Sa 10:00-22:00",
+      "diet_osm": {
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2026-05-10",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.taqueriaelbuensabor.com"
+      }
+    },
+    {
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "neighborhood": "Mission",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1-415-863-8205",
+      "cuisines": [
+        "mexican"
+      ],
+      "opening_hours_osm": "Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00",
+      "diet_osm": {
+        "non-vegetarian": "yes",
+        "vegan": "yes",
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2026-05-10",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.tlctaco.com/"
+      }
+    },
+    {
+      "id": "osm-node-12761648701",
+      "name": "Apna Chulha",
+      "neighborhood": "Mission",
+      "address": "550 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.764041,
+      "lon": -122.4219626,
+      "website": "https://www.apnachulhasf.com/",
+      "phone": "+1-415-400-4774",
+      "cuisines": [
+        "indian"
+      ],
+      "opening_hours_osm": "Mo-Su 11:00-23:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-05-10",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://apnachulhasf.com/"
+      }
+    },
+    {
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "neighborhood": "Mission",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1-800-536-0000",
+      "cuisines": [
+        "indian"
+      ],
+      "opening_hours_osm": "Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-05-10",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.curryupnow.com/"
+      }
+    },
+    {
+      "id": "osm-way-258962187",
+      "name": "Señor Sisig",
+      "neighborhood": "Mission",
+      "address": "990 Valencia Street, San Francisco, CA",
+      "lat": 37.7571348,
+      "lon": -122.4213507,
+      "website": "https://www.senorsisig.com/",
+      "phone": "+1 855 7474455",
+      "cuisines": [
+        "filipino"
+      ],
+      "opening_hours_osm": "Su,Mo-Th 11:00-20:00; Fr,Sa 11:00-21:00",
+      "diet_osm": {
+        "vegan": "yes"
+      },
+      "osm_check_date": "2026-05-10",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.senorsisig.com/"
+      }
+    },
+    {
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "neighborhood": "Mission",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "website": "https://sfpanchovilla.com/",
+      "phone": "+1-415-864-8840",
+      "cuisines": [
+        "mexican"
+      ],
+      "opening_hours_osm": "Mo-Su 10:00-22:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-05-02",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.sfpanchovilla.com/"
+      }
+    },
+    {
+      "id": "osm-node-3595467593",
+      "name": "The Willows",
+      "neighborhood": "Mission",
+      "address": "1582 Folsom Street, San Francisco, CA 94103",
+      "lat": 37.7710876,
+      "lon": -122.4150529,
+      "website": "http://www.TheWillowsSF.com/",
+      "phone": "+1-415-529-2039",
+      "cuisines": [
+        "american"
+      ],
+      "opening_hours_osm": "Su 11:00-24:00; Sa 11:00-02:00; Mo-Th 11:30-24:00; Fr 11:30-02:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-04-17",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://thewillowssf.com/"
+      }
+    },
+    {
+      "id": "osm-node-4069228330",
+      "name": "Hi Hat",
+      "neighborhood": "Mission",
+      "address": "1432 Valencia Street, San Francisco, CA",
+      "lat": 37.7499316,
+      "lon": -122.4206245,
+      "website": "https://hihatsf.com/",
+      "phone": "+1-415-795-1139",
+      "cuisines": [
+        "pizza"
+      ],
+      "opening_hours_osm": "Mo-Fr 16:00-22:00; Sa-Su 15:00-22:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-03-27",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://hihatsf.com/"
+      }
+    },
+    {
+      "id": "osm-node-302448629",
+      "name": "Mezze and Mooore",
+      "neighborhood": "Mission",
+      "address": "198 Guerrero Street, San Francisco, CA 94103",
+      "lat": 37.7680917,
+      "lon": -122.4245857,
+      "website": "https://www.mezzeandmooore.com/",
+      "phone": "+1 415 6545089",
+      "cuisines": [
+        "lebanese"
+      ],
+      "opening_hours_osm": "Mo-Sa 12:00-21:00; Su off",
+      "diet_osm": {},
+      "osm_check_date": "2026-01-24",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.mezzeandmooore.com/"
+      }
+    },
+    {
+      "id": "osm-node-5440825343",
+      "name": "Supreme Pizza",
+      "neighborhood": "Mission",
+      "address": "2246 18th Street, San Francisco, CA 94110",
+      "lat": 37.7620368,
+      "lon": -122.4181639,
+      "website": "https://www.supremepizzasf.com/",
+      "phone": "+1 415-437-9400",
+      "cuisines": [
+        "pizza"
+      ],
+      "opening_hours_osm": "Mo-Th 11:00-21:00; Fr-Su 11:00-22:00",
+      "diet_osm": {},
+      "osm_check_date": "2026-01-24",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.supremepizzasf.com/"
+      }
+    },
+    {
+      "id": "osm-node-2026996074",
+      "name": "Aaha Indian Cuisine",
+      "neighborhood": "Mission",
+      "address": "3316 17th Street, San Francisco, CA 94110",
+      "lat": 37.7635113,
+      "lon": -122.4199873,
+      "website": "https://www.aahasfo.com/",
+      "phone": "+1-415-814-2049",
+      "cuisines": [
+        "indian"
+      ],
+      "opening_hours_osm": "Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00",
+      "diet_osm": {
+        "chicken": "yes",
+        "fish": "yes",
+        "meat": "yes",
+        "non-vegetarian": "yes",
+        "seafood": "yes",
+        "vegan": "yes",
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2025-12-30",
+      "website_check": {
+        "status": "blocks_bots",
+        "http": 403,
+        "final_url": "https://www.aahasfo.com/"
+      }
+    },
+    {
+      "id": "osm-node-13256223401",
+      "name": "Bageletto",
+      "neighborhood": "Mission",
+      "address": "76 14th Street, San Francisco, CA 94103",
+      "lat": 37.7688248,
+      "lon": -122.4150413,
+      "website": "https://bageletto.com",
+      "phone": "+1-415-869-8811",
+      "cuisines": [
+        "bagel"
+      ],
+      "opening_hours_osm": "Sa-Su 08:00-15:00; Mo-Fr 07:00-14:00",
+      "diet_osm": {},
+      "osm_check_date": "2025-10-29",
+      "website_check": {
+        "status": "blocks_bots",
+        "http": 403,
+        "final_url": "https://bageletto.com"
+      }
+    },
+    {
+      "id": "osm-node-2627594114",
+      "name": "Mr. Pickle's Sandwich Shop",
+      "neighborhood": "Mission",
+      "address": "3380 20th Street, San Francisco, CA 94110",
+      "lat": 37.7588872,
+      "lon": -122.4167358,
+      "website": "http://www.sfmrpickles.com/",
+      "phone": "+1-415-826-0143",
+      "cuisines": [
+        "sandwich"
+      ],
+      "opening_hours_osm": "Mo-Fr 09:00-19:00; Sa 10:00-17:00; Su 11:00-17:00",
+      "diet_osm": {},
+      "osm_check_date": "2025-10-09",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "http://www.sfmrpickles.com/"
+      }
+    },
+    {
+      "id": "osm-node-13062606921",
+      "name": "Bao",
+      "neighborhood": "Mission",
+      "address": "590 Valencia Street, San Francisco, CA",
+      "lat": 37.7635152,
+      "lon": -122.4219306,
+      "website": "https://www.baovalencia.com/",
+      "phone": "+1-415-658-7453",
+      "cuisines": [
+        "chinese"
+      ],
+      "opening_hours_osm": "11:30-14:30,17:30-21:30",
+      "diet_osm": {
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2025-08-10",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.baovalencia.com/"
+      }
+    },
+    {
+      "id": "osm-node-3881440383",
+      "name": "Mission Street Oyster Bar",
+      "neighborhood": "Mission",
+      "address": "2282 Mission Street, San Francisco, CA",
+      "lat": 37.7605744,
+      "lon": -122.4194295,
+      "website": "https://missionstreetoysterbarsf.com/",
+      "phone": "+1-415-621-6987",
+      "cuisines": [
+        "seafood"
+      ],
+      "opening_hours_osm": "10:00-22:30",
+      "diet_osm": {},
+      "osm_check_date": "2025-05-25",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://missionstreetoysterbarsf.com/"
+      }
+    },
+    {
+      "id": "osm-node-9405814283",
+      "name": "Cha-Ya Vegetarian",
+      "neighborhood": "Mission",
+      "address": "762 Valencia Street, San Francisco, CA",
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "website": "https://www.chayasf.com/",
+      "phone": "+1 415 2527825",
+      "cuisines": [
+        "japanese"
+      ],
+      "opening_hours_osm": "Mo,We-Fr 17:00-21:00; Tu off; Sa-Su 12:00-15:00,17:00-21:00",
+      "diet_osm": {
+        "vegan": "only",
+        "vegetarian": "only"
+      },
+      "osm_check_date": "2025-05-25",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.chayasf.com/"
+      }
+    },
+    {
+      "id": "osm-node-4148116889",
+      "name": "Prubechu",
+      "neighborhood": "Mission",
+      "address": "2224 Mission Street, San Francisco, CA",
+      "lat": 37.7613271,
+      "lon": -122.4194967,
+      "website": "https://www.prubechu.com/",
+      "phone": "+1 415-853-0671",
+      "cuisines": [
+        "guamanian"
+      ],
+      "opening_hours_osm": "Mo-Tu off; We-Sa 12:00-15:00,17:00-21:30; Su 11:00-15:00",
+      "diet_osm": {},
+      "osm_check_date": "2025-02-01",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.prubechu.com/"
+      }
+    },
+    {
+      "id": "osm-node-9719772830",
+      "name": "Maruya",
+      "neighborhood": "Mission",
+      "address": "2931 16th Street, San Francisco, CA 94103",
+      "lat": 37.7650372,
+      "lon": -122.4182812,
+      "website": "https://www.maruyasf.org/",
+      "phone": "+1 415 5030702",
+      "cuisines": [
+        "sushi"
+      ],
+      "opening_hours_osm": "Mo,Tu off; We,Th 17:30-19:00; Fr,Sa 17:30-20:00; Su 17:30-19:00",
+      "diet_osm": {
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2024-04-06",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.maruyasf.org/"
+      }
+    },
+    {
+      "id": "osm-way-505189954",
+      "name": "San Ho Won",
+      "neighborhood": "Mission",
+      "address": "2170 Bryant Street, San Francisco, CA 94110",
+      "lat": 37.7595859,
+      "lon": -122.4102109,
+      "website": "https://www.sanhowon.com/",
+      "phone": "+1 415-868-4479",
+      "cuisines": [
+        "korean"
+      ],
+      "opening_hours_osm": "Mo-Tu off; We-Th,Su 17:00-21:30; Fr-Sa 17:00-22:00",
+      "diet_osm": {},
+      "osm_check_date": "2023-02-22",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.sanhowon.com/"
+      }
+    },
+    {
+      "id": "osm-node-2131713351",
+      "name": "Heirloom Cafe",
+      "neighborhood": "Mission",
+      "address": "2500 Folsom Street, San Francisco, CA",
+      "lat": 37.7571569,
+      "lon": -122.4147641,
+      "website": "https://heirloom-sf.com/",
+      "phone": "+1 415-821-2500",
+      "cuisines": [
+        "italian"
+      ],
+      "opening_hours_osm": "Mo,Su off; Tu-Sa 17:45-21:30",
+      "diet_osm": {},
+      "osm_check_date": "2023-02-18",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.heirloom-sf.com/"
+      }
+    },
+    {
+      "id": "osm-node-3881392634",
+      "name": "The Spice Jar",
+      "neighborhood": "Mission",
+      "address": "2500 Bryant Street, San Francisco, CA 94110",
+      "lat": 37.7542989,
+      "lon": -122.4094514,
+      "website": "http://www.thespicejarsf.com",
+      "phone": "+1 415-829-3668",
+      "cuisines": [
+        "asian"
+      ],
+      "opening_hours_osm": "Tu-Sa 11:30-14:30,17:00-22:00; Su 17:00-22:00",
+      "diet_osm": {
+        "vegan": "yes",
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2023-02-05",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "http://www.thespicejarsf.com"
+      }
+    },
+    {
+      "id": "osm-node-2053166642",
+      "name": "Paprika",
+      "neighborhood": "Mission",
+      "address": "3324 24th Street, San Francisco, CA 94110",
+      "lat": 37.7523088,
+      "lon": -122.4190911,
+      "website": "https://www.paprikasf.com/",
+      "phone": "+1-415-375-1477",
+      "cuisines": [
+        "czech",
+        "hungarian"
+      ],
+      "opening_hours_osm": "Mo-Fr 16:30-21:00; Sa 12:00-21:30; Su 15:00-21:00",
+      "diet_osm": {},
+      "osm_check_date": null,
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.paprikasf.com/"
+      }
+    },
+    {
+      "id": "osm-node-3903390511",
+      "name": "Curio",
+      "neighborhood": "Mission",
+      "address": "775 Valencia Street, San Francisco, CA",
+      "lat": 37.7606026,
+      "lon": -122.4213179,
+      "website": "https://www.curiobarsf.com/",
+      "phone": "+1 415-551-7306",
+      "cuisines": [
+        "bar_and_grill"
+      ],
+      "opening_hours_osm": "Th-Sa 17:00-22:00 open, Su 11:00-16:00 open, Fr-Sa 22:00-02:00 open \"only bar\"",
+      "diet_osm": {},
+      "osm_check_date": null,
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.curiobarsf.com/"
+      }
+    },
+    {
+      "id": "osm-node-3999212622",
+      "name": "Farmhouse Kitchen",
+      "neighborhood": "Mission",
+      "address": "710 Florida Street, San Francisco, CA 94110",
+      "lat": 37.7601585,
+      "lon": -122.4110872,
+      "website": "http://farmhousesf.com",
+      "phone": "+1 415-814-2920",
+      "cuisines": [
+        "thai"
+      ],
+      "opening_hours_osm": "Mo-Fr 11:00-14:30,17:00-22:00; Sa-Su 11:00-22:00",
+      "diet_osm": {},
+      "osm_check_date": null,
+      "website_check": {
+        "status": "blocks_bots",
+        "http": 403,
+        "final_url": "http://farmhousesf.com"
+      }
+    },
+    {
+      "id": "osm-node-13762384812",
+      "name": "Zhengxin Chicken Steak",
+      "neighborhood": "Mission",
+      "address": "3234 22nd Street, San Francisco, CA 94110",
+      "lat": 37.755485,
+      "lon": -122.4195707,
+      "website": "https://zhengxinca.com/",
+      "phone": "+1-415-829-3294",
+      "cuisines": [
+        "chicken"
+      ],
+      "opening_hours_osm": null,
+      "diet_osm": {},
+      "osm_check_date": null,
+      "website_check": {
+        "status": "blocks_bots",
+        "http": 403,
+        "final_url": "https://zhengxinca.com/"
+      }
+    },
+    {
+      "id": "osm-node-1224107297",
+      "name": "Reem’s California - Mission",
+      "neighborhood": "Mission",
+      "address": "2901 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7505445,
+      "lon": -122.418138,
+      "website": "https://www.reemscalifornia.com/",
+      "phone": null,
+      "cuisines": [
+        "arab",
+        "coffee_shop"
+      ],
+      "opening_hours_osm": "Tu-Sa 11:00-21:00; Su,Mo 11:00-15:00",
+      "diet_osm": {
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2026-02-26",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.reemscalifornia.com/"
+      }
+    },
+    {
+      "id": "osm-node-4906748330",
+      "name": "El Aji",
+      "neighborhood": "Mission",
+      "address": "3015 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7488274,
+      "lon": -122.4179805,
+      "website": "https://www.orderelajica.com",
+      "phone": null,
+      "cuisines": [
+        "peruvian"
+      ],
+      "opening_hours_osm": "Tu-Th 10:00-17:00; Fr-Su 10:00-19:00",
+      "diet_osm": {},
+      "osm_check_date": "2025-06-17",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.orderelajica.com"
+      }
+    },
+    {
+      "id": "osm-node-2657930588",
+      "name": "Good Good Culture Club",
+      "neighborhood": "Mission",
+      "address": "3560 18th Street, San Francisco, CA 94110",
+      "lat": 37.7617297,
+      "lon": -122.422948,
+      "website": "https://goodgoodcultureclub.com/",
+      "phone": null,
+      "cuisines": [
+        "hawaiian",
+        "asian",
+        "american"
+      ],
+      "opening_hours_osm": "Tu-Sa 17:30-21:30",
+      "diet_osm": {
+        "gluten_free": "yes",
+        "meat": "yes",
+        "organic": "yes",
+        "pescetarian": "yes",
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2025-05-25",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://goodgoodcultureclub.com/"
+      }
+    },
+    {
+      "id": "osm-node-7044895254",
+      "name": "Souvla",
+      "neighborhood": "Mission",
+      "address": "758 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7608194,
+      "lon": -122.4216435,
+      "website": "https://www.souvla.com/",
+      "phone": null,
+      "cuisines": [
+        "greek"
+      ],
+      "opening_hours_osm": "11:00-22:00",
+      "diet_osm": {
+        "vegetarian": "yes"
+      },
+      "osm_check_date": "2025-04-24",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.souvla.com/"
+      }
+    },
+    {
+      "id": "osm-node-3666754521",
+      "name": "Picaro",
+      "neighborhood": "Mission",
+      "address": "3120 16th Street, San Francisco, CA 94103",
+      "lat": 37.7650124,
+      "lon": -122.4224952,
+      "website": "https://picarocafe.com/",
+      "phone": null,
+      "cuisines": [
+        "spanish",
+        "tapas"
+      ],
+      "opening_hours_osm": "11:30-22:00",
+      "diet_osm": {
+        "vegetarian": "yes"
+      },
+      "osm_check_date": null,
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://picarocafe.com/"
+      }
+    }
+  ]
+}

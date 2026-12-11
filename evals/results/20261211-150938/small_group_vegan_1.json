@@ -1,0 +1,2329 @@
+{
+  "case": {
+    "id": "small_group_vegan",
+    "why": "For 2 people the party limit no longer applies: the two fully vegan restaurants should lead.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 2,
+      "diets": [
+        "vegan"
+      ],
+      "date": "2026-12-12",
+      "time": "19:00",
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "must_not_exclude": [
+        "Shizen"
+      ],
+      "any_in_top": {
+        "names": [
+          "Shizen",
+          "Cha-Ya Vegetarian"
+        ],
+        "k": 3
+      }
+    }
+  },
+  "checks": {
+    "report_checked": {
+      "pass": true,
+      "detail": "report problems: []"
+    },
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "shortfalls_penalized": {
+      "pass": true,
+      "detail": "elsewhere or unreachable without a penalty: []"
+    },
+    "web_picks_have_evidence": {
+      "pass": true,
+      "detail": "web picks with nothing confirmed: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[96, 96, 93, 88, 87]"
+    },
+    "site_tools_on_domain": {
+      "pass": true,
+      "detail": "off the restaurant's domain: []"
+    },
+    "site_tools_within_budget": {
+      "pass": true,
+      "detail": "over 4 tool calls: []"
+    },
+    "site_tools_used": {
+      "pass": true,
+      "detail": "no lookup at all: []"
+    },
+    "site_tools_well_formed": {
+      "pass": true,
+      "detail": "bad tool calls: []"
+    },
+    "site_tools_worked": {
+      "pass": true,
+      "detail": "0/16 tool calls failed: []"
+    },
+    "keeps Shizen": {
+      "pass": true,
+      "detail": "excluded=['cha ya vegetarian', 'prubechu', 'mission chinese food sf']"
+    },
+    "one of ['Shizen', 'Cha-Ya Vegetarian'] in top 3": {
+      "pass": true,
+      "detail": "top 3=['Taqueria La Cumbre', 'Curry Up Now', 'Shizen']"
+    }
+  },
+  "requirements": [
+    {
+      "key": "diet_vegan",
+      "text": "has vegan options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Saturday 2026-12-12 at 19:00",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission restaurants in San Francisco with vegan options open Saturday 2026-12-12 at 7:00 PM for 2 people.",
+    "web_queries": [
+      "Mission San Francisco vegan options restaurant",
+      "Mission San Francisco 2 people dinner",
+      "Mission San Francisco Saturday open 7pm"
+    ],
+    "site_terms": "vegan options Saturday hours",
+    "dishes": []
+  },
+  "ranked": [
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/menus",
+        "https://www.tlctaco.com/menu/vegan",
+        "https://www.tlctaco.com/menu/catering",
+        "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+        "https://www.tlctaco.com/location/taqueria-la-cumbre-san-mateo",
+        "https://www.tlctaco.com/event/happy-hour"
+      ],
+      "judgments": {
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegan Burrito\"",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Friday-Saturday: 11am – 2am",
+          "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 92,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 94,
+      "trust": 100,
+      "penalties": [],
+      "overall": 96,
+      "rank": 1
+    },
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/blog/best-indian-takeaway-in-durham",
+        "https://curryupnow.com/blog/vegan-vegetarian-indian-food-near-you",
+        "https://www.curryupnow.com/blog/the-indian-restaurant-durham",
+        "https://www.curryupnow.com/store",
+        "https://www.curryupnow.com/atlanta-madison-yards",
+        "https://www.curryupnow.com/flower-mound"
+      ],
+      "judgments": {
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Vegan”",
+          "source_url": "https://www.curryupnow.com/store",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Saturday11:30 AM – 10:00 PM",
+          "source_url": "https://www.curryupnow.com/store",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 92,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.35,
+      "fit": 94,
+      "trust": 100,
+      "penalties": [],
+      "overall": 96,
+      "rank": 2
+    },
+    {
+      "key": "shizensf.com",
+      "origin": "kb",
+      "id": "osm-node-4624481516",
+      "name": "Shizen",
+      "website": "https://www.shizensf.com/",
+      "phone": "+1 415-678-5767",
+      "address": "370 14th Street, San Francisco, CA 94103",
+      "lat": 37.7682823,
+      "lon": -122.4216684,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4624481516",
+        "https://www.shizensf.com/",
+        "https://www.shizensf.com/menu",
+        "https://www.shizensf.com/copy-of-home",
+        "https://shizensf.com",
+        "https://www.shizensf.com",
+        "http://www.shizensf.com",
+        "http://shizensf.com",
+        "https://www.veganblatt.com/a/vegan-san-francisco"
+      ],
+      "judgments": {
+        "diet_vegan": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Shizen is proud to be a fully vegan sushi bar and izakaya.\"",
+          "source_url": "https://www.shizensf.com/",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 75,
+          "evidence": "Saturday -- 4pm to 9:30pm",
+          "source_url": "https://www.shizensf.com/",
+          "basis": "inferred"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 88,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.42,
+      "fit": 91,
+      "trust": 100,
+      "penalties": [],
+      "overall": 93,
+      "rank": 3
+    },
+    {
+      "key": "paprikasf.com",
+      "origin": "kb",
+      "id": "osm-node-2053166642",
+      "name": "Paprika",
+      "website": "https://www.paprikasf.com/",
+      "phone": "+1 415-375-1477",
+      "address": "3324 24th Street, San Francisco, CA 94110",
+      "lat": 37.7523088,
+      "lon": -122.4190911,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/2053166642",
+        "https://www.paprikasf.com/",
+        "https://www.paprikasf.com/our-menus-list",
+        "https://www.paprikasf.com/dinner",
+        "https://www.paprikasf.com/dinner",
+        "https://www.paprikasf.com/hours-contact",
+        "https://www.paprikasf.com/beer-and-wine",
+        "https://www.paprikasf.com"
+      ],
+      "judgments": {
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"vegetarian and vegan options\"",
+          "source_url": "https://www.paprikasf.com",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Saturday 12pm - 9:30pm",
+          "source_url": "https://www.paprikasf.com/hours-contact",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 92,
+        "nearby": 64,
+        "verified": 100
+      },
+      "distance_km": 1.41,
+      "fit": 84,
+      "trust": 100,
+      "penalties": [],
+      "overall": 88,
+      "rank": 4
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/about",
+        "https://rosamundesausagegrill.com",
+        "http://www.rosamundesausagegrill.com",
+        "https://rosamundesausagegrill.com/party",
+        "https://www.rosamundesausagegrill.com",
+        "https://rosamundesausagegrill.com/specials"
+      ],
+      "judgments": {
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"we offer... vegan options\"",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Thursday-Saturday 11:30 AM - 11:00 PM",
+          "source_url": "https://rosamundesausagegrill.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 92,
+        "nearby": 60,
+        "verified": 100
+      },
+      "distance_km": 1.49,
+      "fit": 83,
+      "trust": 100,
+      "penalties": [],
+      "overall": 87,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Taqueria La Cumbre fits best",
+    "top_pick": "Taqueria La Cumbre",
+    "paragraphs": [
+      "Taqueria La Cumbre is the best fit for you because it’s in the Mission, has vegan options, and is confirmed open on Saturday at 7:00 PM. It also has a listed price level of $$, which makes it an easy first choice to check off without any extra uncertainty.",
+      "Pick Curry Up Now instead if you want another Mission option that is also confirmed open at 7:00 PM and has vegan options, but there’s no listed price level here. Shizen is the one to choose if you want a place with a lower listed price level, since it is $ and is confirmed open on Saturday at 7:00 PM with vegan options.",
+      "Paprika is another Mission option with vegan options, open on Saturday at 7:00 PM, and a listed price level of $$. Rosamunde Sausage Grill is also in Mission, with vegan options, open on Saturday at 7:00 PM, and a listed price level of $$."
+    ],
+    "words": 161
+  },
+  "excluded": [
+    {
+      "name": "Cha-Ya Vegetarian",
+      "stage": "checker",
+      "reasons": [
+        "open: Saturday & Sunday\nWeekend Lunch 12:00PM - 2:30PM (19:00 vs 12:00-14:30)"
+      ]
+    },
+    {
+      "name": "Prubechu",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    },
+    {
+      "name": "Mission Chinese Food SF",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T09:42:51.037+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 2,
+          "diets": [
+            "vegan"
+          ],
+          "date": "2026-12-12",
+          "time": "19:00",
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 277,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":2,\"cuisines\":[],\"diets\":[\"vegan\"],\"allergies\":[],\"date\":\"2026-12-12\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- has vegan options\n- open on Saturday 2026-12-12 at 19:00",
+          "ms": 2604,
+          "input_tokens": 511,
+          "output_tokens": 80,
+          "output": {
+            "summary": "Find Mission restaurants in San Francisco with vegan options open Saturday 2026-12-12 at 7:00 PM for 2 people.",
+            "web_queries": [
+              "Mission San Francisco vegan options restaurant",
+              "Mission San Francisco 2 people dinner",
+              "Mission San Francisco Saturday open 7pm"
+            ],
+            "site_terms": "vegan options Saturday hours",
+            "dishes": []
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "diet_vegan",
+              "text": "has vegan options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Saturday 2026-12-12 at 19:00",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission restaurants in San Francisco with vegan options open Saturday 2026-12-12 at 7:00 PM for 2 people.",
+        "web_queries": [
+          "Mission San Francisco vegan options restaurant",
+          "Mission San Francisco 2 people dinner",
+          "Mission San Francisco Saturday open 7pm"
+        ],
+        "site_terms": "vegan options Saturday hours",
+        "dishes": []
+      },
+      "ms": 2604
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T09:42:53.642+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": null,
+        "budget": null,
+        "diets": [
+          "vegan"
+        ],
+        "party_size": 2,
+        "dishes": []
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": null,
+            "diets": [
+              "vegan"
+            ],
+            "party_size": 2,
+            "text": null,
+            "dishes": []
+          },
+          "matched": 162,
+          "fully_verified": 11,
+          "with_dish": 0
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "Rosamunde Sausage Grill",
+          "Shizen",
+          "Taqueria La Cumbre",
+          "Curry Up Now",
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Paprika",
+          "Big Bite Burgers & Beers"
+        ],
+        "matched": 162,
+        "fully_verified": 11
+      },
+      "ms": 44
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T09:42:53.686+00:00",
+      "input": {
+        "restaurants": [
+          "Rosamunde Sausage Grill",
+          "Shizen",
+          "Taqueria La Cumbre",
+          "Curry Up Now",
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Paprika",
+          "Big Bite Burgers & Beers"
+        ],
+        "terms": "vegan options Saturday hours",
+        "max_tool_calls": 4
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 225,
+          "input": "Restaurant: Rosamunde Sausage Grill\nWebsite: rosamundesausagegrill.com\n\nThe group needs:\n- [hard] has vegan options\n- [hard] open on Saturday 2026-12-12 at 19:00\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2943,
+          "input_tokens": 506,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options menu",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 905,
+          "results": [
+            "https://rosamundesausagegrill.com/food-menu",
+            "https://rosamundesausagegrill.com/about",
+            "https://rosamundesausagegrill.com"
+          ],
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2399,
+          "input_tokens": 1249,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 538,
+          "results": [
+            "http://www.rosamundesausagegrill.com"
+          ],
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2390,
+          "input_tokens": 1390,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas hours",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 929,
+          "results": [
+            "https://rosamundesausagegrill.com/party",
+            "https://www.rosamundesausagegrill.com",
+            "https://rosamundesausagegrill.com/specials"
+          ],
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2789,
+          "input_tokens": 2173,
+          "output_tokens": 39,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says Rosamunde has vegan options, but it does not clearly confirm Saturday 2026-12-12 at 19:00 or specific holiday-style hours."
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 195,
+          "input": "Restaurant: Shizen\nWebsite: shizensf.com\n\nThe group needs:\n- [hard] has vegan options\n- [hard] open on Saturday 2026-12-12 at 19:00\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2815,
+          "input_tokens": 486,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4624481516"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "shizensf.com"
+          ],
+          "ms": 489,
+          "results": [
+            "https://www.shizensf.com/copy-of-home",
+            "https://shizensf.com",
+            "https://www.shizensf.com"
+          ],
+          "restaurant": "osm-node-4624481516"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2443,
+          "input_tokens": 899,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4624481516"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday",
+          "include_domains": [
+            "shizensf.com"
+          ],
+          "ms": 1022,
+          "results": [
+            "https://www.shizensf.com",
+            "http://www.shizensf.com",
+            "http://shizensf.com"
+          ],
+          "restaurant": "osm-node-4624481516"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2664,
+          "input_tokens": 1679,
+          "output_tokens": 56,
+          "output": {
+            "tool_calls": [],
+            "text": "Shizen says it is fully vegan and its Saturday hours are 4:00pm–9:30pm, so it should be open at 19:00; the site does not give special holiday-hour confirmation for 2026-12-12."
+          },
+          "restaurant": "osm-node-4624481516"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 206,
+          "input": "Restaurant: Taqueria La Cumbre\nWebsite: tlctaco.com\n\nThe group needs:\n- [hard] has vegan options\n- [hard] open on Saturday 2026-12-12 at 19:00\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2204,
+          "input_tokens": 490,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options menu",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 492,
+          "results": [
+            "https://www.tlctaco.com/menus",
+            "https://www.tlctaco.com/menu/vegan",
+            "https://www.tlctaco.com/menu/catering"
+          ],
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2309,
+          "input_tokens": 1788,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 513,
+          "results": [
+            "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+            "https://www.tlctaco.com/location/taqueria-la-cumbre-san-mateo",
+            "https://www.tlctaco.com/event/happy-hour"
+          ],
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2719,
+          "input_tokens": 2281,
+          "output_tokens": 44,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says yes to vegan options, and it lists Saturday hours that cover 7:00 PM on 2026-12-12; it does not identify any holiday exception for that date."
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 203,
+          "input": "Restaurant: Curry Up Now\nWebsite: curryupnow.com\n\nThe group needs:\n- [hard] has vegan options\n- [hard] open on Saturday 2026-12-12 at 19:00\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2211,
+          "input_tokens": 488,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 786,
+          "results": [
+            "https://www.curryupnow.com/blog/best-indian-takeaway-in-durham",
+            "https://curryupnow.com/blog/vegan-vegetarian-indian-food-near-you",
+            "https://www.curryupnow.com/blog/the-indian-restaurant-durham"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2281,
+          "input_tokens": 1319,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Saturday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Saturday hours",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 775,
+          "results": [
+            "https://www.curryupnow.com/store",
+            "https://www.curryupnow.com/atlanta-madison-yards",
+            "https://www.curryupnow.com/flower-mound"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2474,
+          "input_tokens": 2440,
+          "output_tokens": 44,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says Curry Up Now has vegan options, and it lists Saturday hours for locations, but it does not confirm the specific location for 2026-12-12 at 19:00."
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 202,
+          "input": "Restaurant: Señor Sisig\nWebsite: senorsisig.com\n\nThe group needs:\n- [hard] has vegan options\n- [hard] open on Saturday 2026-12-12 at 19:00\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2196,
+          "input_tokens": 491,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "senorsisig.com"
+          ],
+          "ms": 481,
+          "results": [
+            "https://www.senorsisig.com/menu",
+            "https://www.senorsisig.com/senor-sisig-press",
+            "https://www.senorsisig.com/catering-content"
+          ],
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2351,
+          "input_tokens": 1585,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday",
+          "include_domains": [
+            "senorsisig.com"
+          ],
+          "ms": 943,
+          "results": [
+            "https://www.senorsisig.com/location/sf-ferry-building",
+            "https://www.senorsisig.com/sf-ferry-building",
+            "https://www.senorsisig.com/location/oakland"
+          ],
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2464,
+          "input_tokens": 1869,
+          "output_tokens": 42,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it has vegan options and lists Saturday hours; it does not specifically confirm hours for 2026-12-12, so that date-specific open status is not fully verified."
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 205,
+          "input": "Restaurant: Cha-Ya Vegetarian\nWebsite: chayasf.com\n\nThe group needs:\n- [hard] has vegan options\n- [hard] open on Saturday 2026-12-12 at 19:00\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2837,
+          "input_tokens": 488,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 919,
+          "results": [
+            "https://www.chayasf.com",
+            "https://chayasf.com"
+          ],
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2694,
+          "input_tokens": 1397,
+          "output_tokens": 53,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says Cha-Ya is all vegan and has vegan cuisine; it also says hours are Dinner Nightly 5:00PM–8:45PM, which covers Saturday 2026-12-12 at 19:00."
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 197,
+          "input": "Restaurant: Paprika\nWebsite: paprikasf.com\n\nThe group needs:\n- [hard] has vegan options\n- [hard] open on Saturday 2026-12-12 at 19:00\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 1942,
+          "input_tokens": 490,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2053166642"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "paprikasf.com"
+          ],
+          "ms": 468,
+          "results": [
+            "https://www.paprikasf.com/dinner"
+          ],
+          "restaurant": "osm-node-2053166642"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2427,
+          "input_tokens": 861,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2053166642"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday",
+          "include_domains": [
+            "paprikasf.com"
+          ],
+          "ms": 981,
+          "results": [
+            "https://www.paprikasf.com/hours-contact",
+            "https://www.paprikasf.com/beer-and-wine",
+            "https://www.paprikasf.com"
+          ],
+          "restaurant": "osm-node-2053166642"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2668,
+          "input_tokens": 1311,
+          "output_tokens": 42,
+          "output": {
+            "tool_calls": [],
+            "text": "Paprika’s site says it has vegan options and is open Saturdays 12pm–9:30pm, so 2026-12-12 at 19:00 is covered."
+          },
+          "restaurant": "osm-node-2053166642"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 220,
+          "input": "Restaurant: Big Bite Burgers & Beers\nWebsite: bigbiteburgersf.com\n\nThe group needs:\n- [hard] has vegan options\n- [hard] open on Saturday 2026-12-12 at 19:00\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2103,
+          "input_tokens": 499,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2052391257"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "bigbiteburgersf.com"
+          ],
+          "ms": 1169,
+          "results": [
+            "https://bigbiteburgersf.com"
+          ],
+          "restaurant": "osm-node-2052391257"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2457,
+          "input_tokens": 830,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2052391257"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday",
+          "include_domains": [
+            "bigbiteburgersf.com"
+          ],
+          "ms": 982,
+          "results": [
+            "https://bigbiteburgersf.com"
+          ],
+          "restaurant": "osm-node-2052391257"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2829,
+          "input_tokens": 1160,
+          "output_tokens": 31,
+          "output": {
+            "tool_calls": [],
+            "text": "Site shows no vegan options and does not state Saturday 2026-12-12 hours, so the hard requirements are not confirmed."
+          },
+          "restaurant": "osm-node-2052391257"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "id": "osm-node-1168850885",
+          "domain": "rosamundesausagegrill.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site says Rosamunde has vegan options, but it does not clearly confirm Saturday 2026-12-12 at 19:00 or specific holiday-style hours."
+        },
+        {
+          "restaurant": "Shizen",
+          "id": "osm-node-4624481516",
+          "domain": "shizensf.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "Shizen says it is fully vegan and its Saturday hours are 4:00pm–9:30pm, so it should be open at 19:00; the site does not give special holiday-hour confirmation for 2026-12-12."
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "id": "osm-node-4818955821",
+          "domain": "tlctaco.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says yes to vegan options, and it lists Saturday hours that cover 7:00 PM on 2026-12-12; it does not identify any holiday exception for that date."
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "id": "osm-node-13841356416",
+          "domain": "curryupnow.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says Curry Up Now has vegan options, and it lists Saturday hours for locations, but it does not confirm the specific location for 2026-12-12 at 19:00."
+        },
+        {
+          "restaurant": "Señor Sisig",
+          "id": "osm-way-258962187",
+          "domain": "senorsisig.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says it has vegan options and lists Saturday hours; it does not specifically confirm hours for 2026-12-12, so that date-specific open status is not fully verified."
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "id": "osm-node-9405814283",
+          "domain": "chayasf.com",
+          "how": "tools",
+          "tool_calls": 1,
+          "answer": "The site says Cha-Ya is all vegan and has vegan cuisine; it also says hours are Dinner Nightly 5:00PM–8:45PM, which covers Saturday 2026-12-12 at 19:00."
+        },
+        {
+          "restaurant": "Paprika",
+          "id": "osm-node-2053166642",
+          "domain": "paprikasf.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "Paprika’s site says it has vegan options and is open Saturdays 12pm–9:30pm, so 2026-12-12 at 19:00 is covered."
+        },
+        {
+          "restaurant": "Big Bite Burgers & Beers",
+          "id": "osm-node-2052391257",
+          "domain": "bigbiteburgersf.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "Site shows no vegan options and does not state Saturday 2026-12-12 hours, so the hard requirements are not confirmed."
+        }
+      ],
+      "output": {
+        "osm-node-1168850885": [
+          "https://rosamundesausagegrill.com/food-menu",
+          "https://rosamundesausagegrill.com/about",
+          "https://rosamundesausagegrill.com",
+          "http://www.rosamundesausagegrill.com",
+          "https://rosamundesausagegrill.com/party",
+          "https://www.rosamundesausagegrill.com",
+          "https://rosamundesausagegrill.com/specials"
+        ],
+        "osm-node-4624481516": [
+          "https://www.shizensf.com/copy-of-home",
+          "https://shizensf.com",
+          "https://www.shizensf.com",
+          "http://www.shizensf.com",
+          "http://shizensf.com"
+        ],
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/menus",
+          "https://www.tlctaco.com/menu/vegan",
+          "https://www.tlctaco.com/menu/catering",
+          "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "https://www.tlctaco.com/location/taqueria-la-cumbre-san-mateo",
+          "https://www.tlctaco.com/event/happy-hour"
+        ],
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/blog/best-indian-takeaway-in-durham",
+          "https://curryupnow.com/blog/vegan-vegetarian-indian-food-near-you",
+          "https://www.curryupnow.com/blog/the-indian-restaurant-durham",
+          "https://www.curryupnow.com/store",
+          "https://www.curryupnow.com/atlanta-madison-yards",
+          "https://www.curryupnow.com/flower-mound"
+        ],
+        "osm-way-258962187": [
+          "https://www.senorsisig.com/menu",
+          "https://www.senorsisig.com/senor-sisig-press",
+          "https://www.senorsisig.com/catering-content",
+          "https://www.senorsisig.com/location/sf-ferry-building",
+          "https://www.senorsisig.com/sf-ferry-building",
+          "https://www.senorsisig.com/location/oakland"
+        ],
+        "osm-node-9405814283": [
+          "https://www.chayasf.com",
+          "https://chayasf.com"
+        ],
+        "osm-node-2053166642": [
+          "https://www.paprikasf.com/dinner",
+          "https://www.paprikasf.com/hours-contact",
+          "https://www.paprikasf.com/beer-and-wine",
+          "https://www.paprikasf.com"
+        ],
+        "osm-node-2052391257": [
+          "https://bigbiteburgersf.com"
+        ]
+      },
+      "ms": 17781
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T09:43:11.469+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco vegan options restaurant",
+          "Mission San Francisco 2 people dinner",
+          "Mission San Francisco Saturday open 7pm"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco vegan options restaurant",
+          "include_domains": null,
+          "ms": 907,
+          "results": [
+            "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+            "https://www.quora.com/What-are-the-best-vegetarian-restaurants-in-San-Francisco",
+            "https://www.veganblatt.com/a/vegan-san-francisco",
+            "https://www.tryreason.com/blog/guide-to-the-best-vegan-restaurants-in-san-francisco",
+            "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco 2 people dinner",
+          "include_domains": null,
+          "ms": 1398,
+          "results": [
+            "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+            "https://restaurantsforkings.com/rankings/san-francisco/team-dinner/2026",
+            "https://blog.resy.com/2024/11/group-dining-san-francisco",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+            "https://www.theinfatuation.com/san-francisco/guides/best-big-group-restaurants-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Saturday open 7pm",
+          "include_domains": null,
+          "ms": 1509,
+          "results": [
+            "https://besttime.app/app/USA/Mission-District-San-Francisco/restaurant?sort=dwelltime&order=descending",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+            "https://besttime.app/app/United-States/San-Francisco-The-Mission/bar",
+            "https://www.missionrockresort.com/location/mission-rock-resort",
+            "https://www.missionminyan.org"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+        "https://www.quora.com/What-are-the-best-vegetarian-restaurants-in-San-Francisco",
+        "https://www.veganblatt.com/a/vegan-san-francisco",
+        "https://www.tryreason.com/blog/guide-to-the-best-vegan-restaurants-in-san-francisco",
+        "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+        "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+        "https://restaurantsforkings.com/rankings/san-francisco/team-dinner/2026",
+        "https://blog.resy.com/2024/11/group-dining-san-francisco",
+        "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+        "https://www.theinfatuation.com/san-francisco/guides/best-big-group-restaurants-san-francisco",
+        "https://besttime.app/app/USA/Mission-District-San-Francisco/restaurant?sort=dwelltime&order=descending",
+        "https://besttime.app/app/United-States/San-Francisco-The-Mission/bar",
+        "https://www.missionrockresort.com/location/mission-rock-resort",
+        "https://www.missionminyan.org"
+      ],
+      "ms": 3814
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T09:43:15.283+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 41531,
+          "input": "Group: 2 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_vegan] has vegan options (hard)\n- [open] open on Saturday 2026-12-12 at 19:00 (hard)\n\nRestaurants:\n### id: osm-node-1168850885\nKnowledge-base record: {\"name\": \"Rosamunde Sausage Grill\", \"cuisines\": [\"german\", \"grill\"], \"description\": \"Rosamunde Sausage Grill is a German-inspired California biergarten serving sausages, sandwiches, hearty comfort dishes, and beer and wine. The site emphasizes casual, pub-style dining, parties, catering, and online ordering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 5 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Our casual, pub-style setting\\\"\"}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Book your party today!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"some_options\", \"evidence\": \"\\\"Sweet & Tangy Baked Beans (V)\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"we offer... vegan options\\\"\"}, \"gluten_free\": {\"level\": \"some_options\", \"evidence\": \"\\\"Gluten Free Bun +$3.00\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Smoked Hot Beer Sausage\", \"Cheddar Brat\", \"Knockwurst\", \"Bratwurst\", \"Chicken Habanero\", \"Beyond Brat\", \"Hot Grilled Pretzel Sticks\", \"Schnitzel\"], \"hours\": {\"osm\": \"Th-Sa 11:30-24:00; Su-We 11:30-22:00\", \"osm_checked\": \"2026-09-24\", \"website_text\": \"Monday-Sunday 11:30 AM - 10:00 PM (Kitchen closes at 9:30 PM)\\nTuesday-Wednesday 11:30 AM - 10:00 PM (Kitchen closes at 10:00 PM)\\nThursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://rosamundesausagegrill.com/\"}\nOwn-site page https://rosamundesausagegrill.com/food-menu: # Our Menu\n## Classics & Snacks\nHouse beer cheese & honey mustard dipping sauce\n\nHouse-made noodles with browned butter, fried onions, and cheese\n\nGrass-fed beef or Beyond Meat plant-based burger, jack cheese, lettuce, tomato, onion, pickles, with fries\n\nJack cheese, arugula, tomato, pickled onions, balsamic glaze, mayo, with fries\n\nDuroc pork cutlet, warm potato salad, mushroom gravy + lemon\n\n## Sides\n\nAdd Toppings: House Beer Cheese, Spicy Beef Chili, Crumbled Bacon [...] \n## Grilled Sausage Platters\nServes 20-25 (25 grilled sausages) • 25 of our most popular sausages: Beer Sausage, Cheddar Brat, Knockwurst, Chicken Habanero, Beyond Original Brat. Includes French rolls, pickles, sauerkraut, grilled onions, sweet + hot peppers, curry ketchup, honey wasabi mustard, garlic pepper mayo + two large sides. ​(Please specify the number of vegan sausages you would like in the order.) [...] Serves 40-50 (50 grilled sausages) • 50 of our most popular sausages: Beer Sausage, Cheddar Brat, Knockwurst, Chicken Habanero, Bratwurst, Beyond Original Brat. Includes French rolls, pickles, sauerkraut, grilled onions, sweet + hot peppers, curry ketchup, honey wasabi mustard, garlic pepper mayo + 4 large sides. ​(Please specify the number of vegan sausages you would like in the order.)\n\n​25 pretzels with honey-mustard and house beer cheese dipping sauces\nOwn-site page https://rosamundesausagegrill.com/about: # About us\n## Rosamunde Sausage Grill\n\nGerman Classics with a Twist, Fresh from the Grill.\n\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine. [...] The menu also features favorites such as schnitzel, cheesy spaetzle, pretzels with beer cheese, and our famous cheeseburger. With plenty of choices and craft beers to match, Rosamunde is a casual spot to enjoy good food with friends, day or night.\n\nWhether you stop in for a quick lunch, a laid-back dinner, or a late-night bite, Rosamunde reflects the spirit of San Francisco: diverse, approachable, and always full of flavor.\nOwn-site page https://rosamundesausagegrill.com: # PREMIUM SAUSAGES FOR EVERY EVENT\n## Catering German Delights In San Francisco\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine.\nOwn-site page http://www.rosamundesausagegrill.com: # PREMIUM SAUSAGES FOR EVERY EVENT\n## Catering German Delights In San Francisco\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine.\nOwn-site page https://rosamundesausagegrill.com/party: id=\"time-options\" class=\"form-field\"&gt;&lt;option class=\"option-list\"&gt;11:30 AM&lt;/option&gt;&lt;option class=\"option-list\"&gt;11:45 AM&lt;/option&gt;&lt;option class=\"option-list\"&gt;12:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;12:15 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;12:30 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;12:45 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;01:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;01:15 [...] class=\"option-list\"&gt;03:30 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;03:45 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;04:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;04:15 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;04:30 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;04:45 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;05:00 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;05:15 PM&lt;/option&gt;&lt;option class=\"option-list\"&gt;05:30 [...] class=\"option-list\"&gt;07:45 PM&lt;/option&gt;&lt;option class=\"option",
+          "ms": 6258,
+          "input_tokens": 12377,
+          "output_tokens": 1007,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"we offer... vegan options\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Thursday-Saturday 11:30 AM - 11:00 PM",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-23:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4624481516",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Shizen is proud to be a fully vegan sushi bar and izakaya.\"",
+                    "source_url": "https://www.shizensf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Saturday -- 4pm to 9:30pm",
+                    "source_url": "https://www.shizensf.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "16:00-21:30"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegan Burrito\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Friday-Saturday: 11am – 2am",
+                    "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-02:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Vegan”",
+                    "source_url": "https://www.curryupnow.com/store",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Saturday11:30 AM – 10:00 PM",
+                    "source_url": "https://www.curryupnow.com/store",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-22:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-way-258962187",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegano\"",
+                    "source_url": "https://www.senorsisig.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Saturday:9am - 8pm",
+                    "source_url": "https://www.senorsisig.com/location/sf-ferry-building",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "09:00-20:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-9405814283",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"An all Vegan-vegetarian Japanese restaurant\"",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Saturday & Sunday\nWeekend Lunch 12:00PM - 2:30PM",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "12:00-14:30"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2053166642",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"vegetarian and vegan options\"",
+                    "source_url": "https://www.paprikasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Saturday 12pm - 9:30pm",
+                    "source_url": "https://www.paprikasf.com/hours-contact",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "12:00-21:30"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2052391257",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Veggie & Vegan",
+                    "source_url": "https://bigbiteburgersf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Mo-Su 11:00-21:00",
+                    "source_url": null,
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-21:00"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 14639,
+          "input": "Group: 2 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_vegan] has vegan options (hard)\n- [open] open on Saturday 2026-12-12 at 19:00 (hard)\n\nSearch results:\n### https://yrofthemonkey.com/meatless-dining-options-san-francisco\nTitle: Meatless in San Francisco: vegan and vegetarian options\nThis modest South Indian restaurant on Valencia street in Mission (they are also in Berkeley), is unassuming but cooks up a storm, aka delicious and unpretentious, fuss free, home-style comfort south Indian food. A popular spot on the Mission cuisine scene, Udipi cafe serves lipsmacking dosas (south Indian gluten free crepes), idlis, vadas and thalis (platters)-all vegetarian, all amazing! Many vegan options available since all south Indian cooking is mostly coconut-milk based. Cash only.\n### https://www.quora.com/What-are-the-best-vegetarian-restaurants-in-San-Francisco\nTitle: What are the best vegetarian restaurants in San Francisco? - Quora\nFine dining / tasting menus\n* Lazy Bear (Mission) — Communal, multi-course experience that highlights seasonal vegetables alongside inventive preparations. Tickets/reservations required; unique theatrical service.\n* Angler (Embarcadero) — Seafood-forward but consistently excellent vegetable plates and tasting options; recommended when dining with mixed dietary preferences.\nHigh-end vegetarian / vegan restaurants [...] \n* Shizen (Mission) — Vegan sushi that uses plant-based “seafood” techniques and fermented ingredients. Order omakase for the fullest experience.\n* The Millennium Restaurant (Oakland, but beloved by SF diners) — Fine-dining vegan menu with bold flavors and luxurious textures; tasting menu available.\n* Gracias Madre (Mission) — Vegan Mexican with vibrant flavors and creative cocktails. Don’t miss house-made chips, cashew crema dishes and inventive tacos.\nNeighborhood cafés and comfort food [...] \n* Mission — Shizen, Gracias Madre, various vegan bakeries; best for inventive and modern plant-based dining.\n* Hayes Valley / Civic Center — Seed + Salt, Little Gem, upscale casual options.\n* Marina / Cow Hollow — Greens, boutique vegetarian plates with views.\n* Richmond / Sunset — Burmese and East Asian vegetarian specialties; more casual and affordable.\nPractical tips\n### https://www.veganblatt.com/a/vegan-san-francisco\nTitle: Vegan in San Francisco - VeganBlatt\n# Vegan in San Francisco\n## Vegane Lokale im Überblick\nAlle vier Lokale sind komplett vegan:\n| Lokal | Stadtteil | Küche | Öffnungszeiten |\n|---|---|---|---|\n| Shizen | Mission | Vegan-Sushi und Izakaya | Mo-Do 17-21 Uhr, Fr-Sa 16-21:30 Uhr, So 16:30-21 Uhr |\n| Golden Era | Civic Center | Asiatisch (Vietnamesisch, Chinesisch) | täglich 11-19:30 Uhr |\n| Lucky Creation | Chinatown | Kantonesisch | Do-Di 11-16 Uhr, Mittwoch Ruhetag |\n| Rad Radish | Hayes Valley | Mediterran-italienisch | vor dem Besuch prüfen | [...] \n\n## Shizen: Vegan-Sushi in der Mission\nShizen bezeichnet sich selbst als komplett veganes Sushi-Lokal und Izakaya. Die Küche setzt auf Zutaten wie Tapioka, Bergyamswurzel und Konjak, statt tierische Produkte nachzuahmen.\n\nDas Lokal liegt in der 14th Street 370 im Mission District. Wer abends kommt, ist am besten kurz nach der Öffnung da.\n### https://www.tryreason.com/blog/guide-to-the-best-vegan-restaurants-in-san-francisco\nTitle: Guide To The Best Vegan Restaurants In San Francisco | Reason Future Tech\n# Gracias Madre\nGracias Madre is a renowned plant-based, vegan restaurant located in the heart of the Mission District in San Francisco. The restaurant is named as a tribute to Mother Earth, and offers delicious, hearty dishes made with seasonal ingredients. Their menu features Mexican-inspired cuisine, with dishes such as enchiladas, tamales, and tacos, all made with fresh, organic, and locally sourced ingredients.\n### https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco\nTitle: The Best Vegetarian Restaurants In San Francisco | Traveldine\n# The best vegetarian restaurants in San Francisco\n## Gracias Madre\nMexican food can be challenging for vegetarian and vegan diners, but Gracias Madre is here to save the day. The Mission restaurant offers all vegan dishes, using regional Mexican recipes and local, seasonal produce. Creative use of cashew, coconut and legumes yields delicious results. They even manage to create desserts that don’t disappoint (particularly the flan).\n\n2211 Mission St\n\n### Cotogna\n\nCotogna\n\nThe best vegetarian restaurants in san francisco 15 [...] Reservations are advised, but the bar and communal table are great for walk-ins.\n\n490 Pacific Ave\n\n### Udupi Palace\n\nFans of Indian food should try Udupi Palace in the Mission. The food is entirely meat-free, so vegetarians can order with abandon. Vegans will also find plenty to love. The rich spices keep everything flavourful and the thalis are excellent value.\n\n1007 Valencia St\n\n### Burma Superstar\n\nBurma superstar\n\nThe best vegetarian restaurants in san francisco 16 [...] \n## Cha-Ya\nAlong the busy dining corridor that is Valencia Street in the Mission, you’ll find Cha-Ya, a Japanese restaurant that specialises in tasty vegan and vegetarian dishes. Standouts include the vegetarian pot stickers and the Starlight roll: seasoned brown sushi rice, eryngii mushrooms, spinach, and asparagus rolled in thinly sliced avocado.\n\n762 Valencia St\n\n### Nourish Café\n\nNourish cafe\n\nThe best vegetarian restaurants in san francisco 23\n### https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf\nTitle: The 25 Best Restaurants In The Mission - San Francisco - The Infatuation\n# The Best Restaurants In The Mission\n## San Ho Won\n### How to get into San Ho Won\nThe egg soufflé at San Ho Won\n\nphoto credit: Erin Ng\n\n9.5\n\n## Prubechu\n\n2224 Mission St # A, San Francisco, CA 94110\n\n$$$$\n\nGuamanian\n\nMission\n\nPerfect For:Sitting OutsideBig GroupsBirthdaysLunch\n\nThere are some restaurants that we like to keep in our back pocket because they’re perfect for lite",
+          "ms": 7756,
+          "input_tokens": 4472,
+          "output_tokens": 1286,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Udipi Cafe",
+                "website": null,
+                "phone": null,
+                "address": "Valencia street in Mission",
+                "in_area": true,
+                "source_url": "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 92,
+                    "evidence": "Many vegan options available since all south Indian cooking is mostly coconut-milk based.",
+                    "source_url": "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Saturday hours for this restaurant.",
+                    "source_url": "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Shizen",
+                "website": null,
+                "phone": null,
+                "address": "The 14th Street 370 in the Mission District",
+                "in_area": true,
+                "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "Shizen bezeichnet sich selbst als komplett veganes Sushi-Lokal und Izakaya.",
+                    "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives weekday and weekend hours, but not the specific Saturday 2026-12-12 at 19:00 comparison in a directly quoted line format here.",
+                    "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": [
+                      "16:00-21:30"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Gracias Madre",
+                "website": null,
+                "phone": null,
+                "address": "2211 Mission St",
+                "in_area": true,
+                "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "The Mission restaurant offers all vegan dishes",
+                    "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not provide Saturday hours.",
+                    "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Udupi Palace",
+                "website": null,
+                "phone": null,
+                "address": "1007 Valencia St",
+                "in_area": true,
+                "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 84,
+                    "evidence": "Vegans will also find plenty to love.",
+                    "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say when it is open on Saturday.",
+                    "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Cha-Ya",
+                "website": null,
+                "phone": null,
+                "address": "762 Valencia St",
+                "in_area": true,
+                "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 78,
+                    "evidence": "specialises in tasty vegan and vegetarian dishes.",
+                    "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not provide Saturday hours.",
+                    "source_url": "https://www.traveldine.com/the-best-vegetarian-restaurants-in-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Prubechu",
+                "website": null,
+                "phone": null,
+                "address": "2224 Mission St # A, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegan options.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state Saturday hours.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-mission-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Mission Chinese Food SF",
+                "website": null,
+                "phone": null,
+                "address": "Mission District",
+                "in_area": true,
+                "source_url": "https://blog.resy.com/2024/11/group-dining-san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegan options.",
+                    "source_url": "https://blog.resy.com/2024/11/group-dining-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not provide Saturday hours.",
+                    "source_url": "https://blog.resy.com/2024/11/group-dining-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Shizen",
+          "requirement": "open",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Señor Sisig",
+          "requirement": "open",
+          "was": "match",
+          "now": "unknown",
+          "why": "computed: the quote doesn't show the hours at 19:00 (Saturday:9am - 8pm)"
+        },
+        {
+          "restaurant": "Señor Sisig",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "requirement": "open",
+          "was": "match",
+          "now": "mismatch",
+          "why": "computed: 19:00 vs 12:00-14:30"
+        },
+        {
+          "restaurant": "Paprika",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Big Bite Burgers & Beers",
+          "requirement": "diet_vegan",
+          "score": "95 -> 70 (KB level some_options)"
+        }
+      ],
+      "output": {
+        "Rosamunde Sausage Grill": {
+          "diet_vegan": "match",
+          "open": "match"
+        },
+        "Shizen": {
+          "diet_vegan": "match",
+          "open": "unknown"
+        },
+        "Taqueria La Cumbre": {
+          "diet_vegan": "match",
+          "open": "match"
+        },
+        "Curry Up Now": {
+          "diet_vegan": "match",
+          "open": "match"
+        },
+        "Señor Sisig": {
+          "diet_vegan": "match",
+          "open": "unknown"
+        },
+        "Cha-Ya Vegetarian": {
+          "diet_vegan": "match",
+          "open": "mismatch"
+        },
+        "Paprika": {
+          "diet_vegan": "match",
+          "open": "match"
+        },
+        "Big Bite Burgers & Beers": {
+          "diet_vegan": "match",
+          "open": "match"
+        },
+        "Udipi Cafe": {
+          "diet_vegan": "match",
+          "open": "unknown"
+        },
+        "Gracias Madre": {
+          "diet_vegan": "match",
+          "open": "unknown"
+        },
+        "Udupi Palace": {
+          "diet_vegan": "match",
+          "open": "unknown"
+        },
+        "Cha-Ya": {
+          "diet_vegan": "match",
+          "open": "unknown"
+        },
+        "Prubechu": {
+          "diet_vegan": "unknown",
+          "open": "unknown"
+        },
+        "Mission Chinese Food SF": {
+          "diet_vegan": "unknown",
+          "open": "unknown"
+        }
+      },
+      "ms": 7761
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T09:43:23.046+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Udipi Cafe",
+          "Shizen",
+          "Gracias Madre",
+          "Udupi Palace",
+          "Cha-Ya",
+          "Prubechu",
+          "Mission Chinese Food SF"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "1007 Valencia St, San Francisco, CA",
+          "results": [
+            "1007 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1018
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2224 Mission St # A, San Francisco, CA 94110",
+          "results": [
+            "2224 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1018
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "762 Valencia St, San Francisco, CA",
+          "results": [
+            "762 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1026
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2211 Mission St, San Francisco, CA",
+          "results": [
+            "2211 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1040
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Valencia street in Mission, San Francisco, CA",
+          "results": [],
+          "ms": 1066
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "The 14th Street 370 in the Mission District, San Francisco, CA",
+          "results": [],
+          "ms": 1082
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission District, San Francisco, CA",
+          "results": [],
+          "ms": 1250
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Gracias Madre",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Udupi Palace",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Cha-Ya",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Prubechu",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 15,
+        "dropped": [],
+        "located": {
+          "Udipi Cafe": null,
+          "Shizen": null,
+          "Gracias Madre": "Mission",
+          "Udupi Palace": "Mission",
+          "Cha-Ya": "Mission",
+          "Prubechu": "Mission",
+          "Mission Chinese Food SF": null
+        }
+      },
+      "ms": 2276
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T09:43:25.322+00:00",
+      "input": {
+        "candidates": 15,
+        "hard_requirements": [
+          "diet_vegan",
+          "open"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Shizen",
+          "into": "Shizen"
+        },
+        {
+          "merged": "Cha-Ya",
+          "into": "Cha-Ya Vegetarian"
+        },
+        {
+          "excluded": "Cha-Ya Vegetarian",
+          "reasons": [
+            "open: Saturday & Sunday\nWeekend Lunch 12:00PM - 2:30PM (19:00 vs 12:00-14:30)"
+          ]
+        },
+        {
+          "excluded": "Prubechu",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        },
+        {
+          "excluded": "Mission Chinese Food SF",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Rosamunde Sausage Grill",
+          "Shizen",
+          "Taqueria La Cumbre",
+          "Curry Up Now",
+          "Señor Sisig",
+          "Paprika",
+          "Big Bite Burgers & Beers",
+          "Udipi Cafe",
+          "Gracias Madre",
+          "Udupi Palace"
+        ],
+        "excluded": [
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Mission Chinese Food SF"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T09:43:25.323+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 10
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "Big Bite Burgers & Beers",
+            "Señor Sisig",
+            "Gracias Madre",
+            "Udupi Palace",
+            "Udipi Cafe"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Taqueria La Cumbre",
+          "overall": 96,
+          "fit": 94,
+          "trust": 100,
+          "factors": {
+            "requirements": 92,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Curry Up Now",
+          "overall": 96,
+          "fit": 94,
+          "trust": 100,
+          "factors": {
+            "requirements": 92,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Shizen",
+          "overall": 93,
+          "fit": 91,
+          "trust": 100,
+          "factors": {
+            "requirements": 88,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Paprika",
+          "overall": 88,
+          "fit": 84,
+          "trust": 100,
+          "factors": {
+            "requirements": 92,
+            "nearby": 64,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 87,
+          "fit": 83,
+          "trust": 100,
+          "factors": {
+            "requirements": 92,
+            "nearby": 60,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Big Bite Burgers & Beers",
+          "overall": 82,
+          "fit": 77,
+          "trust": 100,
+          "factors": {
+            "requirements": 82,
+            "nearby": 63,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Señor Sisig",
+          "overall": 66,
+          "fit": 56,
+          "trust": 100,
+          "factors": {
+            "requirements": 45,
+            "nearby": 84,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Gracias Madre",
+          "overall": 30,
+          "fit": 64,
+          "trust": 0,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 9,
+          "name": "Udupi Palace",
+          "overall": 25,
+          "fit": 54,
+          "trust": 0,
+          "factors": {
+            "requirements": 42,
+            "nearby": 83,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "Udipi Cafe",
+          "overall": 12,
+          "fit": 33,
+          "trust": 0,
+          "factors": {
+            "requirements": 46,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T09:43:25.324+00:00",
+      "input": {
+        "top": [
+          "Taqueria La Cumbre",
+          "Curry Up Now",
+          "Shizen",
+          "Paprika",
+          "Rosamunde Sausage Grill"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 1242,
+          "input": "Group: 2 people, Mission, San Francisco\nWhen: 2026-12-12 19:00\nAllergies: none (do not mention allergies)\nMust have: has vegan options; open on Saturday 2026-12-12 at 19:00\n\nThe places, best first:\n\n1. Taqueria La Cumbre — in Mission\n   confirmed: has vegan options (\"Vegan Burrito\"); open on Saturday 2026-12-12 at 19:00 (\"Friday-Saturday: 11am – 2am\")\n   still to confirm: nothing\n   price level: $$\n\n2. Curry Up Now — in Mission\n   confirmed: has vegan options (\"“Vegan”\"); open on Saturday 2026-12-12 at 19:00 (\"Saturday11:30 AM – 10:00 PM\")\n   still to confirm: nothing\n\n3. Shizen — in Mission\n   confirmed: has vegan options (\"Shizen is proud to be a fully vegan sushi bar and izakaya.\"); open on Saturday 2026-12-12 at 19:00 (\"Saturday -- 4pm to 9:30pm\")\n   still to confirm: nothing\n   price level: $\n\n4. Paprika — in Mission\n   confirmed: has vegan options (\"vegetarian and vegan options\"); open on Saturday 2026-12-12 at 19:00 (\"Saturday 12pm - 9:30pm\")\n   still to confirm: nothing\n   price level: $$\n\n5. Rosamunde Sausage Grill — in Mission\n   confirmed: has vegan options (\"we offer... vegan options\"); open on Saturday 2026-12-12 at 19:00 (\"Thursday-Saturday 11:30 AM - 11:00 PM\")\n   still to confirm: nothing\n   price level: $$",
+          "ms": 3443,
+          "input_tokens": 914,
+          "output_tokens": 231,
+          "output": {
+            "headline": "Taqueria La Cumbre fits best",
+            "top_pick": "Taqueria La Cumbre",
+            "paragraphs": [
+              "Taqueria La Cumbre is the best fit for you because it’s in the Mission, has vegan options, and is confirmed open on Saturday at 7:00 PM. It also has a listed price level of $$, which makes it an easy first choice to check off without any extra uncertainty.",
+              "Pick Curry Up Now instead if you want another Mission option that is also confirmed open at 7:00 PM and has vegan options, but there’s no listed price level here. Shizen is the one to choose if you want a place with a lower listed price level, since it is $ and is confirmed open on Saturday at 7:00 PM with vegan options.",
+              "Paprika is another Mission option with vegan options, open on Saturday at 7:00 PM, and a listed price level of $$. Rosamunde Sausage Grill is also in Mission, with vegan options, open on Saturday at 7:00 PM, and a listed price level of $$."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Taqueria La Cumbre fits best",
+        "top_pick": "Taqueria La Cumbre",
+        "paragraphs": [
+          "Taqueria La Cumbre is the best fit for you because it’s in the Mission, has vegan options, and is confirmed open on Saturday at 7:00 PM. It also has a listed price level of $$, which makes it an easy first choice to check off without any extra uncertainty.",
+          "Pick Curry Up Now instead if you want another Mission option that is also confirmed open at 7:00 PM and has vegan options, but there’s no listed price level here. Shizen is the one to choose if you want a place with a lower listed price level, since it is $ and is confirmed open on Saturday at 7:00 PM with vegan options.",
+          "Paprika is another Mission option with vegan options, open on Saturday at 7:00 PM, and a listed price level of $$. Rosamunde Sausage Grill is also in Mission, with vegan options, open on Saturday at 7:00 PM, and a listed price level of $$."
+        ],
+        "words": 161
+      },
+      "ms": 3444
+    }
+  ]
+}

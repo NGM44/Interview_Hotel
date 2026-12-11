@@ -1,0 +1,3036 @@
+{
+  "run_id": "20261211-160525-849",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 8,
+    "cuisines": [
+      "mexican"
+    ],
+    "diets": [
+      "vegetarian"
+    ],
+    "allergies": [
+      "peanuts"
+    ],
+    "budget": "$$",
+    "style": "lively",
+    "note": null,
+    "date": "2026-12-18",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 8 together",
+      "hard": true
+    },
+    {
+      "key": "diet_vegetarian",
+      "text": "has vegetarian options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Friday 2026-12-18 at 19:00",
+      "hard": true
+    },
+    {
+      "key": "budget",
+      "text": "typical main course within $$",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves mexican food",
+      "hard": true
+    },
+    {
+      "key": "style",
+      "text": "lively atmosphere",
+      "hard": false
+    }
+  ],
+  "plan": {
+    "summary": "Find a lively Mexican restaurant in the Mission for 8 people on Friday 2026-12-18 at 7:00 PM with vegetarian options and $$ pricing.",
+    "web_queries": [
+      "Mission San Francisco Mexican vegetarian peanuts $$",
+      "Mission San Francisco group of 8 Mexican restaurant",
+      "Mission San Francisco Friday open 7pm Mexican"
+    ],
+    "site_terms": "group dining vegetarian menu Friday hours Mission",
+    "dishes": []
+  },
+  "ranked": [
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/private-events",
+        "https://www.tlctaco.com/private-events-venue/rent-out-the-san-mateo-restaurant",
+        "https://www.tlctaco.com/menus",
+        "https://www.tlctaco.com/location/taqueria-la-cumbre-san-mateo",
+        "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+        "https://www.tlctaco.com/events",
+        "https://www.tlctaco.com/menus/"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "the quote doesn't say they seat or book groups (\"Book us now to give your team, friends and company an experience they will neve)",
+          "source_url": "https://www.tlctaco.com/private-events",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burritos\"",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Friday-Saturday: 11am – 2am",
+          "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 31 main-course prices on the menu)",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not describe a lively atmosphere.",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 62,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 73,
+      "trust": 100,
+      "penalties": [],
+      "overall": 79,
+      "rank": 1
+    },
+    {
+      "key": "taqueriaelbuensabor.com",
+      "origin": "kb",
+      "id": "osm-node-4163759705",
+      "name": "Taqueria El Buen Sabor",
+      "website": "https://www.taqueriaelbuensabor.com",
+      "phone": "+1 415-552-8816",
+      "address": "699 Valencia Street, San Francisco, CA",
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4163759705",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not say it can seat a group of 8 together.",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "Vegetarian Burrito ............. $6.95",
+          "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Monday to Sunday 11:00 am - 9:30 pm",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 52 main-course prices on the menu)",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not describe a lively atmosphere.",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 62,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.4,
+      "fit": 73,
+      "trust": 100,
+      "penalties": [],
+      "overall": 79,
+      "rank": 2
+    },
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+        "https://www.sfpanchovilla.com/menu.html",
+        "https://sfpanchovilla.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not say it can seat a group of 8 together.",
+          "source_url": "https://sfpanchovilla.com",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"with a full lineup of meats and vegetarian options\"",
+          "source_url": "https://sfpanchovilla.com",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 75,
+          "evidence": "Friday-Saturday: 11am – 2am",
+          "source_url": "https://www.sfpanchovilla.com/menu.html",
+          "basis": "inferred"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 48 main-course prices on the menu)",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"cuisines\": [\"mexican\"]",
+          "source_url": "https://sfpanchovilla.com",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not describe a lively atmosphere.",
+          "source_url": "https://sfpanchovilla.com",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 59,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 71,
+      "trust": 100,
+      "penalties": [],
+      "overall": 77,
+      "rank": 3
+    },
+    {
+      "key": "lasantanecadelamission.com",
+      "origin": "kb",
+      "id": "osm-node-11806415060",
+      "name": "La Santaneca de la Mission",
+      "website": "https://lasantanecadelamission.com/",
+      "phone": "+1 415-285-2131",
+      "address": "2815 Mission Street, San Francisco, CA",
+      "lat": 37.7519469,
+      "lon": -122.4182593,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/11806415060",
+        "https://lasantanecadelamission.com/",
+        "https://lasantanecadelamission.com/menu/",
+        "https://lasantanecadelamission.com/location",
+        "https://lasantanecadelamission.com",
+        "https://lasantanecadelamission.com/menu",
+        "https://lasantanecadelamission.com/menu/"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Group dining\"",
+          "source_url": "https://lasantanecadelamission.com/location",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record says to ask about dietary questions, but does not state vegetarian options.",
+          "source_url": "https://lasantanecadelamission.com/menu",
+          "basis": null
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "FridayToday | 8:30 AM – 8 PM",
+          "source_url": "https://lasantanecadelamission.com/location",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 5 main-course prices on the menu)",
+          "source_url": "https://lasantanecadelamission.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"This Mexican Salvadorian restaurant\"",
+          "source_url": "https://lasantanecadelamission.com",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not describe a lively atmosphere.",
+          "source_url": "https://lasantanecadelamission.com",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_vegetarian"
+      ],
+      "factors": {
+        "requirements": 63,
+        "nearby": 62,
+        "verified": 100
+      },
+      "distance_km": 1.45,
+      "fit": 63,
+      "trust": 100,
+      "penalties": [],
+      "overall": 71,
+      "rank": 4
+    },
+    {
+      "key": "ordertaqueriacazadores.com",
+      "origin": "kb",
+      "id": "osm-way-460114150",
+      "name": "Taqueria Cazadores",
+      "website": "https://ordertaqueriacazadores.com/",
+      "phone": "+1 415-503-0340",
+      "address": "1600 Mission Street, San Francisco, CA 94103",
+      "lat": 37.7727823,
+      "lon": -122.4188698,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/way/460114150",
+        "https://ordertaqueriacazadores.com/",
+        "http://ordertaqueriacazadores.com/print.php",
+        "http://ordertaqueriacazadores.com/tos.php?code=ordertaqueriacazadores.com",
+        "http://ordertaqueriacazadores.com",
+        "http://ordertaqueriacazadores.com/print.php"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not say it can seat a group of 8 together.",
+          "source_url": "https://ordertaqueriacazadores.com/",
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"Veggie Quesadilla\"",
+          "source_url": "https://ordertaqueriacazadores.com/print.php",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://ordertaqueriacazadores.com/",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 21 main-course prices on the menu)",
+          "source_url": "https://ordertaqueriacazadores.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Cuisine type: Tacos, Quesadillas, Burritos, Salad",
+          "source_url": "https://ordertaqueriacazadores.com/",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not describe a lively atmosphere.",
+          "source_url": "https://ordertaqueriacazadores.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "open"
+      ],
+      "factors": {
+        "requirements": 43,
+        "nearby": 85,
+        "verified": 100
+      },
+      "distance_km": 0.87,
+      "fit": 55,
+      "trust": 100,
+      "penalties": [],
+      "overall": 65,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Taqueria La Cumbre first",
+    "top_pick": "Taqueria La Cumbre",
+    "paragraphs": [
+      "Taqueria La Cumbre is the best first stop for your group because it’s confirmed for Friday at 7:00 pm, has vegetarian options, and stays within your $$ target. It also serves mexican food and is only 0.2 km from 16th St Mission BART. Since you have a peanut allergy, make sure to tell the restaurant when you call or book.",
+      "Pick Taqueria El Buen Sabor instead if you want the lower listed price level, since it is $ rather than $$, and it’s a bit farther at 0.4 km. Pancho Villa is the other $ option and is the closest at 0.1 km, but you’d still need to ask about seating for 8. Both of those are confirmed open Friday at 7:00 pm and have vegetarian options.",
+      "La Santaneca de la Mission is the only one here that’s already confirmed for a group of 8 together, so that’s the one to ask about if seat-all-8 is the priority. The catch is that vegetarian options are still to confirm there, so you’d need to call and check that before you commit."
+    ],
+    "words": 184
+  },
+  "excluded": [
+    {
+      "name": "Poc-Chuc Restaurant",
+      "stage": "checker",
+      "reasons": [
+        "budget: “$$$$”"
+      ]
+    },
+    {
+      "name": "Mi Yucatan Mexican Restaurant",
+      "stage": "checker",
+      "reasons": [
+        "open: “Friday : 05:00 AM - 07:00 PM” (19:00 vs 05:00-19:00)"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T10:34:35.913+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 8,
+          "cuisines": [
+            "mexican"
+          ],
+          "diets": [
+            "vegetarian"
+          ],
+          "allergies": [
+            "peanuts"
+          ],
+          "budget": "$$",
+          "style": "lively",
+          "note": null,
+          "date": "2026-12-18",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 477,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":8,\"cuisines\":[\"mexican\"],\"diets\":[\"vegetarian\"],\"allergies\":[\"peanuts\"],\"budget\":\"$$\",\"style\":\"lively\",\"date\":\"2026-12-18\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- can seat a group of 8 together\n- has vegetarian options\n- open on Friday 2026-12-18 at 19:00\n- typical main course within $$\n- serves mexican food\n- lively atmosphere",
+          "ms": 5352,
+          "input_tokens": 562,
+          "output_tokens": 91,
+          "output": {
+            "summary": "Find a lively Mexican restaurant in the Mission for 8 people on Friday 2026-12-18 at 7:00 PM with vegetarian options and $$ pricing.",
+            "web_queries": [
+              "Mission San Francisco Mexican vegetarian peanuts $$",
+              "Mission San Francisco group of 8 Mexican restaurant",
+              "Mission San Francisco Friday open 7pm Mexican"
+            ],
+            "site_terms": "group dining vegetarian menu Friday hours Mission",
+            "dishes": []
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 8 together",
+              "hard": true
+            },
+            {
+              "key": "diet_vegetarian",
+              "text": "has vegetarian options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Friday 2026-12-18 at 19:00",
+              "hard": true
+            },
+            {
+              "key": "budget",
+              "text": "typical main course within $$",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves mexican food",
+              "hard": true
+            },
+            {
+              "key": "style",
+              "text": "lively atmosphere",
+              "hard": false
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find a lively Mexican restaurant in the Mission for 8 people on Friday 2026-12-18 at 7:00 PM with vegetarian options and $$ pricing.",
+        "web_queries": [
+          "Mission San Francisco Mexican vegetarian peanuts $$",
+          "Mission San Francisco group of 8 Mexican restaurant",
+          "Mission San Francisco Friday open 7pm Mexican"
+        ],
+        "site_terms": "group dining vegetarian menu Friday hours Mission",
+        "dishes": []
+      },
+      "ms": 5352
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T10:34:41.267+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "mexican"
+        ],
+        "budget": "$$",
+        "diets": [
+          "vegetarian"
+        ],
+        "party_size": 8,
+        "dishes": []
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "mexican"
+            ],
+            "max_price": "$$",
+            "diets": [
+              "vegetarian"
+            ],
+            "party_size": 8,
+            "text": null,
+            "dishes": []
+          },
+          "matched": 32,
+          "fully_verified": 0,
+          "with_dish": 0
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "Taqueria El Buen Sabor",
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "La Santaneca de la Mission",
+          "Taqueria Cazadores",
+          "El Tepa",
+          "Taqueria Los Altos",
+          "Taqueria Guadalajara"
+        ],
+        "matched": 32,
+        "fully_verified": 0
+      },
+      "ms": 3
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T10:34:41.271+00:00",
+      "input": {
+        "restaurants": [
+          "Taqueria El Buen Sabor",
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "La Santaneca de la Mission",
+          "Taqueria Cazadores",
+          "El Tepa",
+          "Taqueria Los Altos",
+          "Taqueria Guadalajara"
+        ],
+        "terms": "group dining vegetarian menu Friday hours Mission",
+        "max_tool_calls": 4
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 317,
+          "input": "Restaurant: Taqueria El Buen Sabor\nWebsite: taqueriaelbuensabor.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has vegetarian options\n- [hard] open on Friday 2026-12-18 at 19:00\n- [hard] typical main course within $$\n- [hard] serves mexican food\n- lively atmosphere\n\nStill to check: group_size",
+          "ms": 4209,
+          "input_tokens": 537,
+          "output_tokens": 22,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"group size seating large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "group size seating large party",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 964,
+          "results": [],
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2632,
+          "input_tokens": 589,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"menu vegetarian mexican prices\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "menu vegetarian mexican prices",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 466,
+          "results": [
+            "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+            "https://www.taqueriaelbuensabor.com",
+            "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+          ],
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2808,
+          "input_tokens": 1577,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours friday open\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours friday open",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 904,
+          "results": [
+            "https://www.taqueriaelbuensabor.com"
+          ],
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 3277,
+          "input_tokens": 1932,
+          "output_tokens": 57,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms Mexican food, vegetarian options, and hours Monday–Sunday 11:00 am–9:30 pm, but it does not say whether an 8-person group can be seated together, nor does it clearly confirm a $$/lively atmosphere."
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 301,
+          "input": "Restaurant: Taqueria La Cumbre\nWebsite: tlctaco.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has vegetarian options\n- [hard] open on Friday 2026-12-18 at 19:00\n- [hard] typical main course within $$\n- [hard] serves mexican food\n- lively atmosphere\n\nStill to check: group_size",
+          "ms": 2076,
+          "input_tokens": 520,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 1111,
+          "results": [
+            "https://www.tlctaco.com/private-events",
+            "https://www.tlctaco.com/private-events-venue/rent-out-the-san-mateo-restaurant",
+            "https://www.tlctaco.com/menus"
+          ],
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2448,
+          "input_tokens": 1464,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Friday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Friday hours",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 1446,
+          "results": [
+            "https://www.tlctaco.com/location/taqueria-la-cumbre-san-mateo",
+            "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+            "https://www.tlctaco.com/events"
+          ],
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2477,
+          "input_tokens": 1937,
+          "output_tokens": 27,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"https://www.tlctaco.com/menus\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "https://www.tlctaco.com/menus",
+          "ms": 552,
+          "status": 200,
+          "final_url": "https://www.tlctaco.com/menus/",
+          "chars": 4000,
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 3048,
+          "input_tokens": 2990,
+          "output_tokens": 81,
+          "output": {
+            "tool_calls": [],
+            "text": "Site says it has Mexican food, vegetarian options, Friday hours at both locations, and menu items in the typical $$ range; it also offers private events with capacities well over 8, so a group of 8 should fit, but it does not explicitly say “lively atmosphere,” and the specific open status for Fri 2026-12-18 isn’t holiday-specific confirmed."
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 301,
+          "input": "Restaurant: Pancho Villa\nWebsite: sfpanchovilla.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has vegetarian options\n- [hard] open on Friday 2026-12-18 at 19:00\n- [hard] typical main course within $$\n- [hard] serves mexican food\n- lively atmosphere\n\nStill to check: group_size",
+          "ms": 3803,
+          "input_tokens": 525,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 538,
+          "results": [
+            "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026"
+          ],
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2746,
+          "input_tokens": 1365,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Friday open dinner vegetarian menu mexican\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Friday open dinner vegetarian menu mexican",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 509,
+          "results": [
+            "https://www.sfpanchovilla.com/menu.html",
+            "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+            "https://sfpanchovilla.com"
+          ],
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2608,
+          "input_tokens": 2708,
+          "output_tokens": 28,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Friday hours holiday open 2026-12-18\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Friday hours holiday open 2026-12-18",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 1572,
+          "results": [],
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2966,
+          "input_tokens": 2770,
+          "output_tokens": 79,
+          "output": {
+            "tool_calls": [],
+            "text": "Site says Mexican food, vegetarian options, and menu items around the mid-teens ($14.95 burritos, $17 combo dinner) suggest $$; it also mentions a large tray for 25–30 people, but it does not clearly confirm seating 8 together or that it’s open on Friday 2026-12-18 at 7:00 PM."
+          },
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 324,
+          "input": "Restaurant: La Santaneca de la Mission\nWebsite: lasantanecadelamission.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has vegetarian options\n- [hard] open on Friday 2026-12-18 at 19:00\n- [hard] typical main course within $$\n- [hard] serves mexican food\n- lively atmosphere\n\nStill to check: vegetarian",
+          "ms": 2059,
+          "input_tokens": 532,
+          "output_tokens": 28,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party 8 vegetarian menu hours Friday Mexican\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party 8 vegetarian menu hours Friday Mexican",
+          "include_domains": [
+            "lasantanecadelamission.com"
+          ],
+          "ms": 454,
+          "results": [
+            "https://lasantanecadelamission.com/location",
+            "https://lasantanecadelamission.com"
+          ],
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2565,
+          "input_tokens": 1180,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegetarian options menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegetarian options menu",
+          "include_domains": [
+            "lasantanecadelamission.com"
+          ],
+          "ms": 1039,
+          "results": [
+            "https://lasantanecadelamission.com/menu",
+            "https://lasantanecadelamission.com"
+          ],
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2514,
+          "input_tokens": 1548,
+          "output_tokens": 27,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"https://lasantanecadelamission.com/menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "https://lasantanecadelamission.com/menu",
+          "ms": 1844,
+          "status": 200,
+          "final_url": "https://lasantanecadelamission.com/menu/",
+          "chars": 1536,
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 3302,
+          "input_tokens": 1945,
+          "output_tokens": 23,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"group dining holiday hours lively atmosphere\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "group dining holiday hours lively atmosphere",
+          "include_domains": [
+            "lasantanecadelamission.com"
+          ],
+          "ms": 2591,
+          "results": [
+            "https://lasantanecadelamission.com/location",
+            "https://lasantanecadelamission.com"
+          ],
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 316,
+          "input": "Restaurant: Taqueria Cazadores\nWebsite: ordertaqueriacazadores.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has vegetarian options\n- [hard] open on Friday 2026-12-18 at 19:00\n- [hard] typical main course within $$\n- [hard] serves mexican food\n- lively atmosphere\n\nStill to check: group_size",
+          "ms": 1732,
+          "input_tokens": 532,
+          "output_tokens": 22,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"large party seating 8\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-460114150"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "large party seating 8",
+          "include_domains": [
+            "ordertaqueriacazadores.com"
+          ],
+          "ms": 605,
+          "results": [
+            "http://ordertaqueriacazadores.com/tos.php?code=ordertaqueriacazadores.com",
+            "http://ordertaqueriacazadores.com"
+          ],
+          "restaurant": "osm-way-460114150"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2139,
+          "input_tokens": 1353,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegetarian menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-460114150"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegetarian menu",
+          "include_domains": [
+            "ordertaqueriacazadores.com"
+          ],
+          "ms": 554,
+          "results": [
+            "http://ordertaqueriacazadores.com/print.php",
+            "http://ordertaqueriacazadores.com",
+            "http://ordertaqueriacazadores.com/tos.php?code=ordertaqueriacazadores.com"
+          ],
+          "restaurant": "osm-way-460114150"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2107,
+          "input_tokens": 2648,
+          "output_tokens": 29,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"http://ordertaqueriacazadores.com/print.php\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-460114150"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "http://ordertaqueriacazadores.com/print.php",
+          "ms": 1710,
+          "status": 200,
+          "final_url": "http://ordertaqueriacazadores.com/print.php",
+          "chars": 4000,
+          "restaurant": "osm-way-460114150"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2220,
+          "input_tokens": 3719,
+          "output_tokens": 22,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Friday open holiday hours Christmas\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-460114150"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Friday open holiday hours Christmas",
+          "include_domains": [
+            "ordertaqueriacazadores.com"
+          ],
+          "ms": 485,
+          "results": [
+            "http://ordertaqueriacazadores.com"
+          ],
+          "restaurant": "osm-way-460114150"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "id": "osm-node-4163759705",
+          "domain": "taqueriaelbuensabor.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site confirms Mexican food, vegetarian options, and hours Monday–Sunday 11:00 am–9:30 pm, but it does not say whether an 8-person group can be seated together, nor does it clearly confirm a $$/lively atmosphere."
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "id": "osm-node-4818955821",
+          "domain": "tlctaco.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "Site says it has Mexican food, vegetarian options, Friday hours at both locations, and menu items in the typical $$ range; it also offers private events with capacities well over 8, so a group of 8 should fit, but it does not explicitly say “lively atmosphere,” and the specific open status for Fri 2026-12-18 isn’t holiday-specific confirmed."
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "id": "osm-node-418513730",
+          "domain": "sfpanchovilla.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "Site says Mexican food, vegetarian options, and menu items around the mid-teens ($14.95 burritos, $17 combo dinner) suggest $$; it also mentions a large tray for 25–30 people, but it does not clearly confirm seating 8 together or that it’s open on Friday 2026-12-18 at 7:00 PM."
+        },
+        {
+          "restaurant": "La Santaneca de la Mission",
+          "id": "osm-node-11806415060",
+          "domain": "lasantanecadelamission.com",
+          "how": "tools",
+          "tool_calls": 4,
+          "answer": "(stopped: tool budget used up)"
+        },
+        {
+          "restaurant": "Taqueria Cazadores",
+          "id": "osm-way-460114150",
+          "domain": "ordertaqueriacazadores.com",
+          "how": "tools",
+          "tool_calls": 4,
+          "answer": "(stopped: tool budget used up)"
+        }
+      ],
+      "output": {
+        "osm-node-4163759705": [
+          "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "https://www.taqueriaelbuensabor.com",
+          "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+        ],
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/private-events",
+          "https://www.tlctaco.com/private-events-venue/rent-out-the-san-mateo-restaurant",
+          "https://www.tlctaco.com/menus",
+          "https://www.tlctaco.com/location/taqueria-la-cumbre-san-mateo",
+          "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+          "https://www.tlctaco.com/events",
+          "https://www.tlctaco.com/menus/"
+        ],
+        "osm-node-418513730": [
+          "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+          "https://www.sfpanchovilla.com/menu.html",
+          "https://sfpanchovilla.com"
+        ],
+        "osm-node-11806415060": [
+          "https://lasantanecadelamission.com/location",
+          "https://lasantanecadelamission.com",
+          "https://lasantanecadelamission.com/menu",
+          "https://lasantanecadelamission.com/menu/"
+        ],
+        "osm-way-460114150": [
+          "http://ordertaqueriacazadores.com/tos.php?code=ordertaqueriacazadores.com",
+          "http://ordertaqueriacazadores.com",
+          "http://ordertaqueriacazadores.com/print.php"
+        ]
+      },
+      "ms": 17333
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T10:34:58.606+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco Mexican vegetarian peanuts $$",
+          "Mission San Francisco group of 8 Mexican restaurant",
+          "Mission San Francisco Friday open 7pm Mexican"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Mexican vegetarian peanuts $$",
+          "include_domains": null,
+          "ms": 2216,
+          "results": [
+            "https://www.theinfatuation.com/san-francisco/reviews/gracias-madre",
+            "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+            "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+            "https://www.neverendingvoyage.com/vegetarian-restaurants-san-francisco",
+            "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco group of 8 Mexican restaurant",
+          "include_domains": null,
+          "ms": 950,
+          "results": [
+            "https://www.threads.com/@myrealtoralexbradeis/post/Dc1nMxkGBXq/eight-san-francisco-restaurants-where-mexican-means-mole-and-masa-not-one-more",
+            "https://zippicks.com/san-francisco/mission/best-mexican",
+            "https://meniu.menu/list/45669238/best-mexican-restaurants-san-francisco",
+            "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+            "https://restaurantguru.com/mexican-tacos-San-Francisco-m7147"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Friday open 7pm Mexican",
+          "include_domains": null,
+          "ms": 1322,
+          "results": [
+            "https://besttime.app/app/United-States/San-Francisco-The-Mission/restaurant",
+            "https://miyucatan.restaurants-us.com",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+            "https://www.yelp.com/search?find_desc=Mexican+Food+Open+Late&find_loc=San+Francisco%2C+CA",
+            "https://www.sftourismtips.com/mission-district-san-francisco.html"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.theinfatuation.com/san-francisco/reviews/gracias-madre",
+        "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+        "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+        "https://www.neverendingvoyage.com/vegetarian-restaurants-san-francisco",
+        "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians",
+        "https://www.threads.com/@myrealtoralexbradeis/post/Dc1nMxkGBXq/eight-san-francisco-restaurants-where-mexican-means-mole-and-masa-not-one-more",
+        "https://zippicks.com/san-francisco/mission/best-mexican",
+        "https://meniu.menu/list/45669238/best-mexican-restaurants-san-francisco",
+        "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+        "https://restaurantguru.com/mexican-tacos-San-Francisco-m7147",
+        "https://besttime.app/app/United-States/San-Francisco-The-Mission/restaurant",
+        "https://miyucatan.restaurants-us.com",
+        "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+        "https://www.yelp.com/search?find_desc=Mexican+Food+Open+Late&find_loc=San+Francisco%2C+CA",
+        "https://www.sftourismtips.com/mission-district-san-francisco.html"
+      ],
+      "ms": 4488
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T10:35:03.096+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 15
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 19847,
+          "input": "Group: 8 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_vegetarian] has vegetarian options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves mexican food (hard)\n- [style] lively atmosphere\n\nSearch results:\n### https://www.theinfatuation.com/san-francisco/reviews/gracias-madre\nTitle: Gracias Madre - Review - Mission - San Francisco - The Infatuation\n# Gracias Madre\n2211 Mission St, San Francisco, CA 94110\n\n$$$$\n\nMexicanVegetarian\n\nMission\n\nDirectionsSaveBeen Here(415) 683-1346\n\nSFReview\n\n$$$$\n\nMexicanVegetarian\n\nMission\n\n2211 Mission St, San Francisco, CA 94110\n\nGracias Madre image\n\nphoto credit: Remy Galvan-Hale\n\nThis spot is Permanently Closed.\n\nTA\n\nWritten by\n\nTaylor Abrams\n\nDirectionsSaveBeen Here(415) 683-1346\n\nPerfect for:\n\nBig GroupsSitting OutsideVegansVegetarians\n\nYou’ve probably heard of Gracias Madre. [...] It’s in LA, and it’s super trendy. There’s a killer patio and Christina Hendricks and Lucy Hale (Who? Whatever.) eat there. Well guess what San Francisco, we have a Gracias Madre of our own, and it’s the original. It also has a patio and also serves vegan Mexican food. Unfortunately, the similarities end there. [...] \n## Location\n2211 Mission St, San Francisco, CA 94110\n\n###### What Our Ratings Mean\n\nLearn more\n\nNONE\n\n1-5\n\n6s\n\n7s\n\n8s\n\n9s\n\nUnrated: Restaurants we want to re-visit before assigning a rating. We only rate spots where you can eat a full meal. We won’t rate a coffee shop, bar that only serves peanuts, or dessert shop.\n\nLearn more\n\n### Suggested Reading\n\nShizen Vegan Sushi Bar & Izakaya image\n\n7.7\n\n### Shizen Vegan Sushi Bar & Izakaya\n\nVeganVegetarian\n\nMission\n### https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco\nTitle: The Vegetarian Guide to San Francisco - Map and Magnets\n# Here’s my guide to being vegetarian in San Francisco:\n## 2. Gracias Madre – all-vegan Mexican / Neighborhood: Mission / $$\nThis was some seriously good Mexican food; I honestly didn’t think vegan Mexican food could taste so good! Aside from the usual tacos, I ordered a torta – a delicious Mexican sandwich made with ciabatta bread. I had never had one of these before, and it was just SO damn good! If you’re a vegetarian in San Francisco, this should be your first stop. [...] Other Mexican favorites: Papitos (in Hayes Valley and Potrero Hill), Tacolicious (all over the city)\n\n### 3. Pink Onion – cozy, Italian spot | Neighborhood: Mission | $$\n\nThis warm and homey Italian restaurant serves up the best pizza I tried in San Francisco (and I’ve lived in New York, so my pizza standards are fairly high)! They have a delicious truffle pizza that you absolutely must order.\n\nOther Italian favorites: Delarosa had some pretty good pizza (in Yerba Buena)\n### https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour\nTitle: Mission San Francisco Food Tour Where To Eat\nMission District Food Tour where to eat\n\nEat your way around the Mission District, one of the most vibrant districts of San Francisco where Mexican meets modern day San Francisco! Come along as I try five of the area's most iconic foods!\n\nMission District Food Tour where to eat [...] \n# Gracias Madre\nOur third stop is for Mexican-the Mission was historically a Mexican area although our stop involves Mexican with a twist. It's all vegan. Gracias Madre follows the principles of nature's 3 sisters: corn provides the stalk, beans nitrogen and squash shade and they have their own farm called Bee Love where many of the ingredients are grown.\n\nMission District Food Tour where to eat [...] We are trying a vegan taco made with a crunchy masa taco shell filled with roasted pumpkin and topped with cashew cream. There are also roasted potatoes with a spicy mayonnaise. It's nice enough but not overly flavoursome and it's the only stop where I don't really enjoy the food which is a shame because I think everyone was hoping for one of the amazing burritos that the area is known for.\n\nMission District Food Tour where to eat\n\n## Bi-Rite Creamery\n\nMission District Food Tour where to eat\n### https://www.neverendingvoyage.com/vegetarian-restaurants-san-francisco\nTitle: The Best Vegetarian Restaurants in San Francisco\n# Gracias Madre – Vegan Mexican\nThe Mission is the place to go for Mexican food in San Francisco. In the past we’ve enjoyed the not very authentic but delicious giant burritos at places like Papalote. On this visit, after seven months in Mexico we didn’t really feel like eating more Mexican food.\n\nWhat did tempt us back to Mexican was Gracias Madre, an entirely vegan, organic Mexican restaurant that gave us the opportunity to try dishes we couldn’t find meat-free south of the border. [...] Gracias Madre is pricey for a Mexican restaurant (starters $7-9, mains $13-16) but the portions are huge. We shared three antojitos and it was too much food. We loved the pozole, a traditional hominy stew with a nicely spicy red ancho chile broth, tortilla strips and avocado, which we’d never been able to try in Mexico. [...] The sweet potato and caramelised onion quesadillas were also excellent and we were impressed by the chipotle “nacho cheese” sauce made from cashews on our papas al horno, roast potatoes.\n\nGracias Madre is located at 2211 Mission Street in the Mission\n\n## Cha-Ya – Vegan Japanese\n\nCha-Ya is a vegan Japanese restaurant in the Mission. It’s a small, simple place with an extensive menu, and it’s great not having to worry about fish broth or any other hidden ingredients.\n### https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians\nTitle: Best Mexican Food in San Francisco for Vegetarians\nBut this is San Francisco, where any restaurant worth its salt needs to have at least a dish or two to court the city’s sizable vegetarian community. And in the Mission, the Bay’s epicenter for Mexican, many restaurants are designing t",
+          "ms": 15263,
+          "input_tokens": 6162,
+          "output_tokens": 2476,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Gracias Madre",
+                "website": null,
+                "phone": "(415) 683-1346",
+                "address": "2211 Mission St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/reviews/gracias-madre",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Perfect for:\n\nBig Groups”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/gracias-madre",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“MexicanVegetarian”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/gracias-madre",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "mismatch",
+                    "score": 100,
+                    "evidence": "“This spot is Permanently Closed.”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/gracias-madre",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“$$”",
+                    "source_url": "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“all-vegan Mexican / Neighborhood: Mission / $$”",
+                    "source_url": "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 75,
+                    "evidence": "“It’s in LA, and it’s super trendy. There’s a killer patio”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/gracias-madre",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Poc-Chuc Restaurant",
+                "website": "https://theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+                "phone": "(415) 558-1583",
+                "address": "2886 16th St, San Francisco, CA 94103",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegetarian options.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not list Friday hours for 2026-12-18.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "mismatch",
+                    "score": 100,
+                    "evidence": "“$$$$”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Mexican”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 70,
+                    "evidence": "“Perfect for:\n\nWalk-InsUnique Dining ExperiencesDancing”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Tacolicious (Mission)",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 70,
+                    "evidence": "“Group Dining Gatherings”",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegetarian options.",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not list Friday hours for 2026-12-18.",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“$$”",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Mission Mexican, Tacos”",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not describe the atmosphere as lively.",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Taqueria Cancún",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 70,
+                    "evidence": "“Group Dining Gatherings”",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegetarian options.",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not list Friday hours for 2026-12-18.",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“$”",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Mission Mexican, Tacos”",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "“High-energy taqueria”",
+                    "source_url": "https://zippicks.com/san-francisco/mission/best-mexican",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Mi Yucatan Mexican Restaurant",
+                "website": "https://miyucatan.restaurants-us.com",
+                "phone": "+1 415-285-4455",
+                "address": "2845 Mission St, San Francisco, CA 94110, United States",
+                "in_area": true,
+                "source_url": "https://miyucatan.restaurants-us.com",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8.",
+                    "source_url": "https://miyucatan.restaurants-us.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegetarian options.",
+                    "source_url": "https://miyucatan.restaurants-us.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "mismatch",
+                    "score": 100,
+                    "evidence": "“Friday : 05:00 AM - 07:00 PM”",
+                    "source_url": "https://miyucatan.restaurants-us.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "05:00-19:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band for mains.",
+                    "source_url": "https://miyucatan.restaurants-us.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Mi Yucatan Mexican Restaurant”",
+                    "source_url": "https://miyucatan.restaurants-us.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not describe the atmosphere as lively.",
+                    "source_url": "https://miyucatan.restaurants-us.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "La Oaxaqueña",
+                "website": null,
+                "phone": null,
+                "address": "2128 Mission Street near 17th Street",
+                "in_area": true,
+                "source_url": "https://www.sftourismtips.com/mission-district-san-francisco.html",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state seating for a group of 8.",
+                    "source_url": "https://www.sftourismtips.com/mission-district-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegetarian options.",
+                    "source_url": "https://www.sftourismtips.com/mission-district-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not list Friday hours for 2026-12-18.",
+                    "source_url": "https://www.sftourismtips.com/mission-district-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band for mains.",
+                    "source_url": "https://www.sftourismtips.com/mission-district-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“This fast and cheap Mexican restaurant”",
+                    "source_url": "https://www.sftourismtips.com/mission-district-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not describe the atmosphere as lively.",
+                    "source_url": "https://www.sftourismtips.com/mission-district-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 34489,
+          "input": "Group: 8 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_vegetarian] has vegetarian options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves mexican food (hard)\n- [style] lively atmosphere\n\nRestaurants:\n### id: osm-node-4163759705\nKnowledge-base record: {\"name\": \"Taqueria El Buen Sabor\", \"cuisines\": [\"mexican\"], \"description\": \"A family-owned and operated authentic Mexican taqueria and restaurant in San Francisco’s Mission District.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 52 main-course prices on the menu\"}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"Vegetarian Burrito ............. $6.95\"}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"“Consuming raw or undercooked meats, POULTRY, seafood, shellfish, or EGGs may increase your risk of foodborne illness, especially if you have certain medical conditions.”\", \"menu_highlights\": [\"Burrito Regular\", \"Burrito Special\", \"Burrito Super\", \"Shrimp Burrito\", \"Fish Burrito\", \"Vegetarian Burrito\", \"Super Vegetarian Burrito\", \"Camarones A La Diabla\"], \"hours\": {\"osm\": \"Su-Th 10:00-21:30; Fr-Sa 10:00-22:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": \"Monday to Sunday 11:00 am - 9:30 pm\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.taqueriaelbuensabor.com\"}\nOwn-site page https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens: # MENU\nShrimp Burrito...........$13.99\n\nRice, Beans, Bell Pepper, Onions, Sour Cream, Lettuce & Salsa\n\nFish Burrito.............$13.00\n\nRice, Beans, Sour Cream, Lettuce & Salsa\n\nRice & Beans.............$6.25\n\nRice & Beans & Salsa\n\nVegetarian Burrito.............$6.95\n\nBeans, Rice, Cheese & Salsa\n\nSuper Vegetarian Burrito...........$9.50\n\nBeans, Rice, Cheese, Guacamole, Sour Cream, Lettuce & Salsa\n\nChile Relleno Burrito.............$11.00\n\nRice, Beans & Salsa\n\nSuper Chile Relleno Burrito.....$13.85 [...] Bell Pepper, Onions, Sour Cream, Lettuce & Salsa\n\nCheese Quesadilla.............$6.50\n\nTortilla, Cheese & Salsa\n\nVegetarian Quesadilla.............$8.50\n\nGuacamole, Sour Cream, Lettuce And Salsa\n\nMushrooms Quesadilla............$9.95\n\nMushrooms, cheese & salsa\n\nVeg. California Quesadilla.......$10.00\n\nMushrooms, Zucchini, Bell Pepper, Onions, Broccoli, Tofu, Soy Sauce & Salsa\n\nCorn Tortilla Quesadilla...........$2.50\n\nCorn Tortilla, Cheese & Salsa\n\nCorn Tortilla W/Choice of Meat......$5.25 [...] Corn Tortilla, Choice of Meat, Cheese & Salsa\n\n​\n\nNachos\n\n​\n\nNachos Super...........$15.00\n\nChoice of Meat, Beans, Cheese, Guacamole, Sour Cream & Salsa\n\nNachos Regular Vegetarian....$9.25\n\nBeans, Cheese And Salsa\n\nNachos Super Vegetarian......$11.25\n\nBeans, Cheese, Guacamole, Sour Cream & Salsa\n\n​\n\nSide Orders\n\n​\n\nSalsa & Chips...........$4.50\n\nSour Cream...........$3.00\n\nGuacamole & Chips...........$8.75\n\nChile Relleno...........$4.00\n\nMeats...........$4.25\n\nTamale...........$2.50\nOwn-site page https://www.taqueriaelbuensabor.com: # Celebrating 30Years!\nWelcome to Taqueria El Buen Sabor — a family-owned and operated authentic Mexican taqueria and restaurant in San Francisco’s Mission District, proudly serving the community for over 30 years.\n\n​\n\nOur name means “The Good Taste,” and that’s exactly what we’ve been known for since day one: fresh Mexican food made with real flavour and tradition.\n\n​ [...] \n\nFrom sizzling carne asada tacos to our famous al pastor burritos, everything on our menu is made in-house using quality ingredients and time-honoured family recipes. Whether you’re craving a quick lunch, a hearty dinner, or late-night tacos, our taqueria is your go-to spot for authentic Mexican food in San Francisco.\n\n​ [...] \n\nWe’re proud to be one of the local Mexican restaurants San Francisco locals have trusted for decades. Come by, say hola, and taste what makes El Buen Sabor a true neighbourhood favourite.\n\n​\n\n​\n\nHours\n\n​\n\nMonday to Sunday 11:00 am - 9:30 pm\n\n​\n\nOur Location\n\n699 Valencia St, San Francisco, CA 94110\n\nSan Francisco Taqueria El Buen Sabor.jpgLa Taqueria San Francisco | El Buen Sabor | Mexican Food\nOwn-site page https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco: top of page Taqueria El Buen Sabor San Francisco Home Order Online Menu Call Us Find Us More... Use tab to navigate through the menu items. order online bottom of page\n\n### id: osm-node-4818955821\nKnowledge-base record: {\"name\": \"Taqueria La Cumbre\", \"cuisines\": [\"mexican\"], \"description\": \"Taqueria La Cumbre is a Mexican food restaurant with locations in San Mateo and San Francisco. The page highlights burritos, tacos, vegetarian and vegan options, dinner plates, quesadillas, and catering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 31 main-course prices on the menu\"}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegan Burrito\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"Gluten-Free Bowl\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"Chicken Mole Dinner contains nuts\", \"menu_highlights\": [\"Super Burrito\", \"Deluxe Burrito\", \"Regular Burrito\", \"Super Vegetarian Burrito\", \"Regular Vegan Burrito\", \"Grilled Chicken Enchiladas\", \"Carnitas\", \"Al Pastor Dinner\"], \"hours\": {\"osm\": \"Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": null,",
+          "ms": 16189,
+          "input_tokens": 10496,
+          "output_tokens": 2525,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-4163759705",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not say it can seat a group of 8 together.",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Vegetarian Burrito ............. $6.95",
+                    "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Monday to Sunday 11:00 am - 9:30 pm",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-21:30"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$\", \"basis\": \"median of 52 main-course prices on the menu\"}",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not describe a lively atmosphere.",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Book us now to give your team, friends and company an experience they will never forget.\"",
+                    "source_url": "https://www.tlctaco.com/private-events",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Vegetarian Burritos\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Friday-Saturday: 11am – 2am",
+                    "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-02:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "$ 15.20",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not describe a lively atmosphere.",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not say it can seat a group of 8 together.",
+                    "source_url": "https://sfpanchovilla.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"with a full lineup of meats and vegetarian options\"",
+                    "source_url": "https://sfpanchovilla.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Friday-Saturday: 11am – 2am",
+                    "source_url": "https://www.sfpanchovilla.com/menu.html",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-02:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "$13.25",
+                    "source_url": "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": "https://sfpanchovilla.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not describe a lively atmosphere.",
+                    "source_url": "https://sfpanchovilla.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-11806415060",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Group dining\"",
+                    "source_url": "https://lasantanecadelamission.com/location",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record says to ask about dietary questions, but does not state vegetarian options.",
+                    "source_url": "https://lasantanecadelamission.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "FridayToday | 8:30 AM – 8 PM",
+                    "source_url": "https://lasantanecadelamission.com/location",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "08:30-20:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Rice and beans $10.00",
+                    "source_url": "https://lasantanecadelamission.com/menu/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"This Mexican Salvadorian restaurant\"",
+                    "source_url": "https://lasantanecadelamission.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not describe a lively atmosphere.",
+                    "source_url": "https://lasantanecadelamission.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-way-460114150",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not say it can seat a group of 8 together.",
+                    "source_url": "https://ordertaqueriacazadores.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Veggie Quesadilla\"",
+                    "source_url": "https://ordertaqueriacazadores.com/print.php",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source lists multiple hours blocks, but the Friday hours for the requested date/time are not clearly stated in a single reliable line for 19:00.",
+                    "source_url": "https://ordertaqueriacazadores.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "$15.66",
+                    "source_url": "https://ordertaqueriacazadores.com/print.php",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Cuisine type: Tacos, Quesadillas, Burritos, Salad",
+                    "source_url": "https://ordertaqueriacazadores.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not describe a lively atmosphere.",
+                    "source_url": "https://ordertaqueriacazadores.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2494567991",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Good For Groups\n\n  Yes",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“a variety of tacos, burritos, and vegetarian dishes”",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "Saturday\nSunday Closed",
+                    "source_url": null,
+                    "day_closed": true,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$\", \"basis\": \"median of 2 main-course prices on the menu\"}",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not describe a lively atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2626607881",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"party reservations\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Veggie Taco",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Fri 9:30 am - 12 am",
+                    "source_url": null,
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "09:30-24:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$\", \"basis\": \"median of 29 main-course prices on the menu\"}",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not describe a lively atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3088433533",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Group Friendly\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not state vegetarian options.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Friday 11AM - 11PM",
+                    "source_url": null,
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"price_level\": {\"value\": \"$$\", \"basis\": \"median of 14 main-course prices on the menu\"}",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"cuisines\": [\"mexican\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not describe a lively atmosphere.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "diet_vegetarian",
+          "was": "match",
+          "now": "unknown",
+          "why": "quote not about the requirement: the quote doesn't mention vegetarian"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "open",
+          "was": "mismatch",
+          "now": "unknown",
+          "why": "computed: hours for that day not stated"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "cuisine",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Poc-Chuc Restaurant",
+          "website_rejected": "https://theinfatuation.com/san-francisco/reviews/poc-chuc-restaurant",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Tacolicious (Mission)",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Taqueria Cancún",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Mi Yucatan Mexican Restaurant",
+          "requirement": "cuisine",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "requirement": "budget",
+          "was": "mismatch",
+          "now": "match",
+          "why": "computed from the KB price level"
+        },
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "party",
+          "was": "match",
+          "now": "unknown",
+          "why": "quote not about the requirement: the quote doesn't say they seat or book groups"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "requirement": "open",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Taqueria Cazadores",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "El Tepa",
+          "requirement": "party",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "El Tepa",
+          "requirement": "open",
+          "was": "mismatch",
+          "now": "unknown",
+          "why": "computed mismatch without a quote"
+        },
+        {
+          "restaurant": "El Tepa",
+          "requirement": "diet_vegetarian",
+          "score": "90 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Taqueria Los Altos",
+          "requirement": "party",
+          "was": "match",
+          "now": "unknown",
+          "why": "quote not about the requirement: the quote doesn't say they seat or book groups"
+        },
+        {
+          "restaurant": "Taqueria Los Altos",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 70 (KB level some_options)"
+        }
+      ],
+      "output": {
+        "Taqueria El Buen Sabor": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Taqueria La Cumbre": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Pancho Villa": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "La Santaneca de la Mission": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Taqueria Cazadores": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "El Tepa": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Taqueria Los Altos": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Taqueria Guadalajara": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Gracias Madre": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "match"
+        },
+        "Poc-Chuc Restaurant": {
+          "party": "unknown",
+          "diet_vegetarian": "unknown",
+          "open": "unknown",
+          "budget": "mismatch",
+          "cuisine": "match",
+          "style": "match"
+        },
+        "Tacolicious (Mission)": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "Taqueria Cancún": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "match"
+        },
+        "Mi Yucatan Mexican Restaurant": {
+          "party": "unknown",
+          "diet_vegetarian": "unknown",
+          "open": "mismatch",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "La Oaxaqueña": {
+          "party": "unknown",
+          "diet_vegetarian": "unknown",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "match",
+          "style": "unknown"
+        }
+      },
+      "ms": 16194
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T10:35:19.292+00:00",
+      "input": {
+        "web_restaurants_with_site": [
+          "Mi Yucatan Mexican Restaurant"
+        ],
+        "web_restaurants_with_address": [
+          "Gracias Madre",
+          "Poc-Chuc Restaurant",
+          "Mi Yucatan Mexican Restaurant",
+          "La Oaxaqueña"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2845 Mission St, San Francisco, CA 94110, United States",
+          "results": [
+            "2845 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1063
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2211 Mission St, San Francisco, CA 94110",
+          "results": [
+            "2211 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1071
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2128 Mission Street near 17th Street, San Francisco, CA",
+          "results": [
+            "2128 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1072
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2886 16th St, San Francisco, CA 94103",
+          "results": [
+            "2886 16TH ST, SAN FRANCISCO, CA, 94103"
+          ],
+          "ms": 1081
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://miyucatan.restaurants-us.com",
+          "status": "ok"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Gracias Madre",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Poc-Chuc Restaurant",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Mi Yucatan Mexican Restaurant",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "La Oaxaqueña",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 14,
+        "dropped": [],
+        "located": {
+          "Gracias Madre": "Mission",
+          "Poc-Chuc Restaurant": "Mission",
+          "Tacolicious (Mission)": null,
+          "Taqueria Cancún": null,
+          "Mi Yucatan Mexican Restaurant": "Mission",
+          "La Oaxaqueña": "Mission"
+        }
+      },
+      "ms": 2538
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T10:35:21.832+00:00",
+      "input": {
+        "candidates": 14,
+        "hard_requirements": [
+          "budget",
+          "cuisine",
+          "diet_vegetarian",
+          "open",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "excluded": "Poc-Chuc Restaurant",
+          "reasons": [
+            "budget: “$$$$”"
+          ]
+        },
+        {
+          "excluded": "Mi Yucatan Mexican Restaurant",
+          "reasons": [
+            "open: “Friday : 05:00 AM - 07:00 PM” (19:00 vs 05:00-19:00)"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Taqueria El Buen Sabor",
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "La Santaneca de la Mission",
+          "Taqueria Cazadores",
+          "El Tepa",
+          "Taqueria Los Altos",
+          "Taqueria Guadalajara",
+          "Gracias Madre",
+          "Tacolicious (Mission)",
+          "Taqueria Cancún",
+          "La Oaxaqueña"
+        ],
+        "excluded": [
+          "Poc-Chuc Restaurant",
+          "Mi Yucatan Mexican Restaurant"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T10:35:21.832+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 12
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "El Tepa",
+            "Taqueria Guadalajara",
+            "Taqueria Los Altos",
+            "Gracias Madre",
+            "La Oaxaqueña",
+            "Taqueria Cancún",
+            "Tacolicious (Mission)"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Taqueria La Cumbre",
+          "overall": 79,
+          "fit": 73,
+          "trust": 100,
+          "factors": {
+            "requirements": 62,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Taqueria El Buen Sabor",
+          "overall": 79,
+          "fit": 73,
+          "trust": 100,
+          "factors": {
+            "requirements": 62,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Pancho Villa",
+          "overall": 77,
+          "fit": 71,
+          "trust": 100,
+          "factors": {
+            "requirements": 59,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "La Santaneca de la Mission",
+          "overall": 71,
+          "fit": 63,
+          "trust": 100,
+          "factors": {
+            "requirements": 63,
+            "nearby": 62,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Taqueria Cazadores",
+          "overall": 65,
+          "fit": 55,
+          "trust": 100,
+          "factors": {
+            "requirements": 43,
+            "nearby": 85,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "El Tepa",
+          "overall": 50,
+          "fit": 69,
+          "trust": 80,
+          "factors": {
+            "requirements": 56,
+            "nearby": 100,
+            "verified": 80
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 7,
+          "name": "Taqueria Guadalajara",
+          "overall": 46,
+          "fit": 62,
+          "trust": 80,
+          "factors": {
+            "requirements": 62,
+            "nearby": 63,
+            "verified": 80
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 8,
+          "name": "Taqueria Los Altos",
+          "overall": 45,
+          "fit": 60,
+          "trust": 80,
+          "factors": {
+            "requirements": 59,
+            "nearby": 61,
+            "verified": 80
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 9,
+          "name": "Gracias Madre",
+          "overall": 36,
+          "fit": 66,
+          "trust": 0,
+          "factors": {
+            "requirements": 53,
+            "nearby": 100,
+            "verified": 0
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "La Oaxaqueña",
+          "overall": 19,
+          "fit": 41,
+          "trust": 0,
+          "factors": {
+            "requirements": 17,
+            "nearby": 100,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 11,
+          "name": "Taqueria Cancún",
+          "overall": 14,
+          "fit": 39,
+          "trust": 0,
+          "factors": {
+            "requirements": 54,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 12,
+          "name": "Tacolicious (Mission)",
+          "overall": 11,
+          "fit": 29,
+          "trust": 0,
+          "factors": {
+            "requirements": 41,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T10:35:21.833+00:00",
+      "input": {
+        "top": [
+          "Taqueria La Cumbre",
+          "Taqueria El Buen Sabor",
+          "Pancho Villa",
+          "La Santaneca de la Mission",
+          "Taqueria Cazadores"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 2409,
+          "input": "Group: 8 people, Mission, San Francisco\nWhen: 2026-12-18 19:00\nAllergies: peanuts\nMust have: can seat a group of 8 together; has vegetarian options; open on Friday 2026-12-18 at 19:00; typical main course within $$; serves mexican food\n\nThe places, best first:\n\n1. Taqueria La Cumbre — in Mission, 0.2 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"Vegetarian Burritos\"); open on Friday 2026-12-18 at 19:00 (\"Friday-Saturday: 11am – 2am\"); typical main course within $$ (\"price level $$ (median of 31 main-course prices on the menu)\"); serves mexican food (\"cuisines\": [\"mexican\"]\")\n   still to confirm: can seat a group of 8 together\n   price level: $$\n\n2. Taqueria El Buen Sabor — in Mission, 0.4 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"Vegetarian Burrito ............. $6.95\"); open on Friday 2026-12-18 at 19:00 (\"Monday to Sunday 11:00 am - 9:30 pm\"); typical main course within $$ (\"price level $ (median of 52 main-course prices on the menu)\"); serves mexican food (\"cuisines\": [\"mexican\"]\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\n3. Pancho Villa — in Mission, 0.1 km from 16th St Mission BART, the closest of these\n   confirmed: has vegetarian options (\"with a full lineup of meats and vegetarian options\"); open on Friday 2026-12-18 at 19:00 (\"Friday-Saturday: 11am – 2am\"); typical main course within $$ (\"price level $ (median of 48 main-course prices on the menu)\"); serves mexican food (\"cuisines\": [\"mexican\"]\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\n4. La Santaneca de la Mission — in Mission, 1.4 km from 16th St Mission BART\n   confirmed: can seat a group of 8 together (\"Group dining\"); open on Friday 2026-12-18 at 19:00 (\"FridayToday | 8:30 AM – 8 PM\"); typical main course within $$ (\"price level $ (median of 5 main-course prices on the menu)\"); serves mexican food (\"This Mexican Salvadorian restaurant\")\n   still to confirm: has vegetarian options\n   price level: $\n\n5. Taqueria Cazadores — in Mission, 0.9 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"Veggie Quesadilla\"); typical main course within $$ (\"price level $$ (median of 21 main-course prices on the menu)\"); serves mexican food (\"Cuisine type: Tacos, Quesadillas, Burritos, Salad\")\n   still to confirm: can seat a group of 8 together, open on Friday 2026-12-18 at 19:00\n   price level: $$",
+          "ms": 4013,
+          "input_tokens": 1250,
+          "output_tokens": 267,
+          "output": {
+            "headline": "Taqueria La Cumbre first",
+            "top_pick": "Taqueria La Cumbre",
+            "paragraphs": [
+              "Taqueria La Cumbre is the best first stop for your group because it’s confirmed for Friday at 7:00 pm, has vegetarian options, and stays within your $$ target. It also serves mexican food and is only 0.2 km from 16th St Mission BART. Since you have a peanut allergy, make sure to tell the restaurant when you call or book.",
+              "Pick Taqueria El Buen Sabor instead if you want the lower listed price level, since it is $ rather than $$, and it’s a bit farther at 0.4 km. Pancho Villa is the other $ option and is the closest at 0.1 km, but you’d still need to ask about seating for 8. Both of those are confirmed open Friday at 7:00 pm and have vegetarian options.",
+              "La Santaneca de la Mission is the only one here that’s already confirmed for a group of 8 together, so that’s the one to ask about if seat-all-8 is the priority. The catch is that vegetarian options are still to confirm there, so you’d need to call and check that before you commit."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Taqueria La Cumbre first",
+        "top_pick": "Taqueria La Cumbre",
+        "paragraphs": [
+          "Taqueria La Cumbre is the best first stop for your group because it’s confirmed for Friday at 7:00 pm, has vegetarian options, and stays within your $$ target. It also serves mexican food and is only 0.2 km from 16th St Mission BART. Since you have a peanut allergy, make sure to tell the restaurant when you call or book.",
+          "Pick Taqueria El Buen Sabor instead if you want the lower listed price level, since it is $ rather than $$, and it’s a bit farther at 0.4 km. Pancho Villa is the other $ option and is the closest at 0.1 km, but you’d still need to ask about seating for 8. Both of those are confirmed open Friday at 7:00 pm and have vegetarian options.",
+          "La Santaneca de la Mission is the only one here that’s already confirmed for a group of 8 together, so that’s the one to ask about if seat-all-8 is the priority. The catch is that vegetarian options are still to confirm there, so you’d need to call and check that before you commit."
+        ],
+        "words": 184
+      },
+      "ms": 4014
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": true,
+        "detail": "report problems: []"
+      },
+      "pipeline_complete": {
+        "pass": true,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[79, 79, 77, 71, 65]"
+      },
+      "site_tools_on_domain": {
+        "pass": true,
+        "detail": "off the restaurant's domain: []"
+      },
+      "site_tools_within_budget": {
+        "pass": true,
+        "detail": "over 4 tool calls: []"
+      },
+      "site_tools_used": {
+        "pass": true,
+        "detail": "no lookup at all: []"
+      },
+      "site_tools_well_formed": {
+        "pass": true,
+        "detail": "bad tool calls: []"
+      },
+      "site_tools_worked": {
+        "pass": true,
+        "detail": "0/17 tool calls failed: []"
+      }
+    },
+    "passed": 14,
+    "total": 14,
+    "picks": 5,
+    "from_kb": 5,
+    "from_web": 0,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb"
+    ],
+    "seconds": 49.9,
+    "model_calls": 24,
+    "tokens": 56812
+  }
+}

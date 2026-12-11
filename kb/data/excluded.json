@@ -1,0 +1,26 @@
+[
+  {
+    "id": "osm-node-2879135418",
+    "name": "Elsy's",
+    "website": "http://orderelsysrestaurant.com/",
+    "reason": "website is not this restaurant (hijacked or parked domain)"
+  },
+  {
+    "id": "osm-node-999083604",
+    "name": "Giordano Bros.",
+    "website": "https://www.giordanobros.com/mission/",
+    "reason": "a web page says closed: This spot is Permanently Closed."
+  },
+  {
+    "id": "osm-node-3136295373",
+    "name": "Big Chef Tom's Belly Burgers",
+    "website": "http://bctbellyburgers.com",
+    "reason": "a web page says closed: Permanently closed"
+  },
+  {
+    "id": "osm-node-3999212623",
+    "name": "Mikado Sushi",
+    "website": "https://www.mikadosushisf.com/",
+    "reason": "a web page says closed: “Permanent stängd”"
+  }
+]

@@ -1,0 +1,520 @@
+{
+ "a05be8edd2a0": {
+  "verdict": "supports",
+  "reason": "A gratuity policy for parties of 6 or more directly indicates the restaurant accommodates parties of that size.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "02c224959d15": {
+  "verdict": "supports",
+  "reason": "Calling itself an all vegan-vegetarian restaurant directly supports that vegan options are available.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "71779580c43b": {
+  "verdict": "weak",
+  "reason": "\"Groups and Parties\" suggests group accommodation but does not clearly state they can seat a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "3ae7289dc501": {
+  "verdict": "supports",
+  "reason": "A clearly labeled vegan dish directly supports that the restaurant has vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "aee7696d7dc6": {
+  "verdict": "supports",
+  "reason": "\"Book your party today!\" is a large-party invitation that supports accommodating a group of 6.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "a18cc8aebfb3": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says the restaurant offers vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "8ead11484e87": {
+  "verdict": "supports",
+  "reason": "\"Group reservations\" directly supports that the restaurant accepts groups such as 6 diners.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "b3ae5b2fc609": {
+  "verdict": "supports",
+  "reason": "The quote explicitly states vegan options are available.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "a1d31e1927b5": {
+  "verdict": "supports",
+  "reason": "A clearly labeled vegan burrito directly supports that the restaurant has vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "75ae6ba67c18": {
+  "verdict": "supports",
+  "reason": "Offering private events supports the ability to accommodate a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "f5f604acc14b": {
+  "verdict": "supports",
+  "reason": "A clearly labeled vegan item directly supports that vegan options are available.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "d8e2d921ecc6": {
+  "verdict": "supports",
+  "reason": "Offering private events supports the ability to accommodate a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "cc0ac955552e": {
+  "verdict": "supports",
+  "reason": "\"Vegano\" is a clear vegan label, supporting that the restaurant has a vegan option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "bb658a8994f8": {
+  "verdict": "supports",
+  "reason": "\"Large Party & Private Dining\" directly supports accommodating a group of 8 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "28bde7de7761": {
+  "verdict": "supports",
+  "reason": "A clearly labeled gluten-free dish directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "080b94115dae": {
+  "verdict": "supports",
+  "reason": "Offering private events supports the ability to accommodate a group of 8 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "9311c7128a9d": {
+  "verdict": "supports",
+  "reason": "The quote explicitly states that every meat protein is halal-certified, directly supporting halal options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "5bd0f362a1f4": {
+  "verdict": "supports",
+  "reason": "A clearly labeled gluten-free item directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "f358e8e1503a": {
+  "verdict": "supports",
+  "reason": "A clearly labeled gluten-free bowl directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "5e7404b4f057": {
+  "verdict": "supports",
+  "reason": "\"Book your party today!\" is a large-party invitation that supports accommodating a group of 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "53cdb5185303": {
+  "verdict": "supports",
+  "reason": "A clearly labeled “Gluten Free Bun” is direct evidence that the restaurant has a gluten-free option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "f04020af1905": {
+  "verdict": "supports",
+  "reason": "A gratuity policy for parties of 6 or more indicates the restaurant accommodates large parties, which supports seating a group of 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "990debbe6955": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says they have some gluten-free items, which supports having gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "128e67b961c6": {
+  "verdict": "supports",
+  "reason": "“Large Party & Private Dining” directly indicates the restaurant accommodates larger groups such as 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "ec2c1e4cef21": {
+  "verdict": "supports",
+  "reason": "The menu item labeled “(V/gf)” is a clearly identified gluten-free dish, supporting gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "a96760a2eee0": {
+  "verdict": "supports",
+  "reason": "A menu item named “Gluten-Free Bowl” is direct evidence of a gluten-free option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "3b2d1ec6c3e6": {
+  "verdict": "supports",
+  "reason": "The quote explicitly states “Halal,” which supports that halal options are available.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "602a5f87dc5b": {
+  "verdict": "supports",
+  "reason": "The explicit label “gluten-free” supports that the restaurant has at least one gluten-free option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "600376546b13": {
+  "verdict": "supports",
+  "reason": "A gratuity policy for parties of 6 or more indicates the restaurant accommodates large parties, which supports seating a group of 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "b97167b532da": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says they have some gluten-free items, which supports having gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "402c2c50a403": {
+  "verdict": "supports",
+  "reason": "A “Gluten Free Burger” is a clearly labeled gluten-free item, supporting gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "e76e51aeea1a": {
+  "verdict": "supports",
+  "reason": "The quote explicitly describes the restaurant as serving “Mexican food,” directly supporting the cuisine claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "a340079e8083": {
+  "verdict": "supports",
+  "reason": "The quote directly states it is “a Mexican food restaurant,” which supports serving Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "31041f03304e": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says “authentic Mexican food,” directly supporting that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "4e6204433209": {
+  "verdict": "supports",
+  "reason": "The quote explicitly identifies the restaurant’s cuisine as Mexican food, even if non-traditional.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "ec269fa5985e": {
+  "verdict": "supports",
+  "reason": "Describing it as a “Mexican Salvadorian restaurant” supports that Mexican food is served there.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "a331d83d208a": {
+  "verdict": "supports",
+  "reason": "Mention of “private dining or large group reservations” directly supports accommodating a group of 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "98b1bc7b6c03": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says the restaurant offers Mexican food, which supports the cuisine claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "f9362a0e31ea": {
+  "verdict": "does_not_support",
+  "reason": "“REAL MISSION FLAVOR” does not say the restaurant serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "d6a729ed804e": {
+  "verdict": "supports",
+  "reason": "Calling it an “authentic Mexican taqueria and restaurant” directly supports serving Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "181601cb8116": {
+  "verdict": "supports",
+  "reason": "The quote explicitly describes the restaurant as a \"Mexican Salvadorian restaurant,\" which directly supports that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "be88a3201614": {
+  "verdict": "supports",
+  "reason": "The quote lists the cuisine as \"mexican,\" directly supporting the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "84f17da75359": {
+  "verdict": "supports",
+  "reason": "The quote lists the cuisine as \"mexican,\" which directly supports that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "318d900d8bea": {
+  "verdict": "supports",
+  "reason": "The quote lists the cuisine as \"mexican,\" directly supporting the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "079a7990e826": {
+  "verdict": "supports",
+  "reason": "The quote lists \"mexican\" among the cuisines, which directly supports that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "25b1a7d25b82": {
+  "verdict": "supports",
+  "reason": "The quote lists the cuisine as \"mexican,\" which directly supports the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "f46ddc0f0152": {
+  "verdict": "supports",
+  "reason": "The quote explicitly calls Pancho Villa a \"Mission-style Mexican restaurant,\" directly supporting that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "8d9bcecec3f5": {
+  "verdict": "supports",
+  "reason": "The quote explicitly describes the restaurant as an \"authentic Mexican taqueria and restaurant,\" which directly supports the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "b13e488a253c": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says it is \"A Mexican restaurant,\" directly supporting that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "661c185b3a5b": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says the restaurant is \"serving Mexican food,\" which directly supports the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "1b549f5004df": {
+  "verdict": "supports",
+  "reason": "The quote explicitly describes it as \"A casual Mexican taqueria,\" which directly supports that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "3e6eb1212e4e": {
+  "verdict": "supports",
+  "reason": "The quote explicitly mentions \"our Birria Taco with Cheese,\" directly supporting that birria tacos are on the menu.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "7a45fc8a559f": {
+  "verdict": "supports",
+  "reason": "The quote is simply \"Birria Tacos,\" which directly supports that birria tacos are on the menu.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "ef8cb631e9ad": {
+  "verdict": "supports",
+  "reason": "The quote lists \"Quesabirria Tacos (3),\" which directly supports that a birria taco item is on the menu.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "1f87d9bdf8be": {
+  "verdict": "weak",
+  "reason": "The quote says their birria tacos are worth a visit, which suggests they have them, but it is not a direct menu listing or restaurant statement.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "8765f465b49d": {
+  "verdict": "supports",
+  "reason": "The quote lists \"Gluten-Free\" among the cuisines/categories, which directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "5de8b6795dda": {
+  "verdict": "supports",
+  "reason": "The quote lists \"Korean\" among the cuisines, directly supporting that it serves Korean food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "1974306f75e8": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says they are known for \"Gluten Free Food,\" which directly supports that they have gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "36889dec6da5": {
+  "verdict": "supports",
+  "reason": "The quote says \"Best Korean Food,\" which directly supports that the restaurant serves Korean food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "603a40211c76": {
+  "verdict": "supports",
+  "reason": "The quote explicitly states \"Gluten Free Food,\" which directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "2aec56027314": {
+  "verdict": "supports",
+  "reason": "The quote explicitly labels Matko as a Korean restaurant, which directly supports serving Korean food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "d4286296f760": {
+  "verdict": "supports",
+  "reason": "The quote states Saturday hours of 11am to 2am, which includes 19:00 on Saturday.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "8471a680cc6a": {
+  "verdict": "supports",
+  "reason": "A clearly labeled item or option as “Vegan” supports that the restaurant has vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "73b4cf1bcd7d": {
+  "verdict": "supports",
+  "reason": "The quote lists Saturday hours from 11:30 AM to 10:00 PM, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "3483b2292425": {
+  "verdict": "supports",
+  "reason": "Saying the restaurant is fully vegan directly supports that it has vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "9fa27ab635bf": {
+  "verdict": "supports",
+  "reason": "The quote gives Saturday hours of 4pm to 9:30pm, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "10702525c400": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says there are vegetarian and vegan options, directly supporting the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "8b6f7ee68980": {
+  "verdict": "supports",
+  "reason": "The quote lists Saturday hours from 12pm to 9:30pm, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "84408e2de235": {
+  "verdict": "supports",
+  "reason": "The quote states Thursday-Saturday hours of 11:30 AM to 11:00 PM, which includes Saturday at 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "58eff7fc13e3": {
+  "verdict": "supports",
+  "reason": "The quote gives Saturday hours of 4pm to 9:30pm, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "bd778936d879": {
+  "verdict": "supports",
+  "reason": "The quote says dinner is served nightly from 5:00PM to 8:45PM, and nightly includes Saturday, covering 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "bea4b4390d78": {
+  "verdict": "supports",
+  "reason": "The quote states Friday-Saturday hours of 11am to 2am, which includes 19:00 on Saturday.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "2f5438671c1e": {
+  "verdict": "supports",
+  "reason": "The quote lists Saturday hours from 11:30 AM to 11:00 PM, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ "27b4a69cfbf9": {
+  "verdict": "supports",
+  "reason": "The quote lists Saturday hours from 12pm to 9:30pm, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ }
+}

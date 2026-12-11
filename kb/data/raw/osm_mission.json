@@ -1,0 +1,4546 @@
+{
+  "neighborhood": "Mission",
+  "fetched_at": "2026-12-11T08:35:34+00:00",
+  "source": "OpenStreetMap via Overpass API",
+  "server": "https://overpass-api.de/api/interpreter",
+  "license": "ODbL, (c) OpenStreetMap contributors",
+  "elements": [
+    {
+      "type": "node",
+      "id": 302448629,
+      "lat": 37.7680917,
+      "lon": -122.4245857,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:country": "US",
+        "addr:housenumber": "198",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Guerrero Street",
+        "amenity": "restaurant",
+        "check_date": "2026-01-24",
+        "cuisine": "lebanese",
+        "description": "Lebanese tapas",
+        "email": "mezzeandmooore@gmail.com",
+        "name": "Mezze and Mooore",
+        "opening_hours": "Mo-Sa 12:00-21:00; Su off",
+        "opening_hours:url": "https://www.mezzeandmooore.com/",
+        "phone": "+1 415 6545089",
+        "website": "https://www.mezzeandmooore.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 319020714,
+      "lat": 37.7664478,
+      "lon": -122.4222039,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "400",
+        "addr:postcode": "94103",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "name": "Little Star Pizza",
+        "opening_hours": "Su-Th 11:30-21:30; Fr,Sa 11:30-22:30",
+        "phone": "+1 415 551 7827",
+        "website": "http://www.littlestarpizza.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 418513730,
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "tags": {
+        "addr:housenumber": "3071",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-02",
+        "check_date:opening_hours": "2025-04-29",
+        "cuisine": "mexican",
+        "internet_access": "no",
+        "level": "0",
+        "name": "Pancho Villa",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+1-415-864-8840",
+        "website": "https://sfpanchovilla.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 418514113,
+      "lat": 37.7634365,
+      "lon": -122.4219094,
+      "tags": {
+        "addr:housenumber": "598",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "check_date:opening_hours": "2025-07-01",
+        "level": "0",
+        "name": "El Toro",
+        "opening_hours": "Mo-Sa 11:00-20:00; Su off",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 497304213,
+      "lat": 37.7641538,
+      "lon": -122.4219808,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "546",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2023-11-15",
+        "cuisine": "mexican",
+        "level": "0",
+        "name": "Puerto Allegre",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 528511751,
+      "lat": 37.7649404,
+      "lon": -122.4239386,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3198",
+        "addr:state": "CA",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-03",
+        "cuisine": "latin_american",
+        "description": "\"Latin cuisine\"",
+        "name": "Arepas",
+        "was:name": "Andalu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 529117811,
+      "lat": 37.7649453,
+      "lon": -122.4236628,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:country": "US",
+        "addr:housenumber": "3180-82",
+        "addr:postcode": "94103",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2025-12-30",
+        "contact:instagram": "pakwan_restaurant",
+        "contact:twitter": "PakwanBayArea",
+        "cuisine": "indian;pakistani",
+        "diet:chicken": "yes",
+        "diet:fish": "yes",
+        "diet:meat": "yes",
+        "diet:non-vegetarian": "yes",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Pakwan",
+        "opening_hours": "Mo-Su 11:00-23:00",
+        "outdoor_seating": "yes",
+        "phone": "+1-415-255-2440",
+        "takeaway": "yes",
+        "website": "https://pakwanrestaurant.com/guerrero/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 540452285,
+      "lat": 37.7614146,
+      "lon": -122.424342,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3621",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "check_date:opening_hours": "2026-07-09",
+        "cuisine": "italian;pizza",
+        "delivery": "no",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Delfina",
+        "opening_hours": "Mo-Sa 16:30-22:00; Su 16:30-21:00",
+        "outdoor_seating": "yes",
+        "phone": "+1 415 552 4055",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://www.delfinasf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 774058165,
+      "lat": 37.7533732,
+      "lon": -122.4184227,
+      "tags": {
+        "addr:housenumber": "2731",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-03-31",
+        "cuisine": "mexican",
+        "name": "La Corneta",
+        "opening_hours": "10:00-22:00",
+        "taqueria": "yes",
+        "website": "https://lacorneta.com/lacornetamissionst"
+      }
+    },
+    {
+      "type": "node",
+      "id": 998993721,
+      "lat": 37.7683585,
+      "lon": -122.4223963,
+      "tags": {
+        "addr:housenumber": "280",
+        "addr:postcode": "94103",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "check_date": "2026-05-10",
+        "cocktails": "yes",
+        "cuisine": "nepalese",
+        "description": "Nepali cuisine & bar",
+        "diet:gluten_free": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "drink:beer": "yes",
+        "drink:tea": "yes",
+        "drink:wine": "yes",
+        "indoor_seating": "yes",
+        "name": "Dancing Yak",
+        "opening_hours": "Tu-Fr 17:00-22:00; Sa-Su 12:00-15:00,17:00-22:00",
+        "outdoor_seating": "no",
+        "reservation": "yes",
+        "website": "https://dancingyaksf.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 998994829,
+      "lat": 37.765011,
+      "lon": -122.4225656,
+      "tags": {
+        "addr:housenumber": "3122",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-11-08",
+        "diet:vegan": "no",
+        "diet:vegetarian": "yes",
+        "name": "Pork Store Cafe Valencia",
+        "opening_hours": "Mo-Su 08:00-16:00",
+        "website": "http://porkstorecafe.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 999083604,
+      "lat": 37.764981,
+      "lon": -122.42232,
+      "tags": {
+        "addr:housenumber": "3108",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "cuisine": "sandwich",
+        "name": "Giordano Bros.",
+        "name:en": "Rudi’s Sports Bar and Restaurant",
+        "opening_hours": "Mo-Fr 16:00-23:00; Sa-Su 10:00-23:00",
+        "website": "https://www.giordanobros.com/mission/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1168850885,
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2832",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-09-24",
+        "check_date:opening_hours": "2026-09-24",
+        "cuisine": "german;grill",
+        "name": "Rosamunde Sausage Grill",
+        "opening_hours": "Th-Sa 11:30-24:00; Su-We 11:30-22:00",
+        "phone": "+1 415 970 9015",
+        "website": "https://rosamundesausagegrill.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1193723957,
+      "lat": 37.7538352,
+      "lon": -122.4206991,
+      "tags": {
+        "addr:housenumber": "1199",
+        "addr:postcode": "94110",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2025-10-30",
+        "check_date:opening_hours": "2025-10-30",
+        "cuisine": "italian",
+        "name": "Beretta",
+        "opening_hours": "Mo-Th 17:00-22:00; Fr 17:00-23:30; Sa 11:00-23:30; Su 11:00-22:00",
+        "source": "http://berettasf.com",
+        "website": "https://berettasf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1224107297,
+      "lat": 37.7505445,
+      "lon": -122.418138,
+      "tags": {
+        "addr:housenumber": "2901",
+        "addr:postcode": "94110",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-02-26",
+        "check_date:opening_hours": "2026-02-26",
+        "cuisine": "arab;coffee_shop",
+        "diet:vegetarian": "yes",
+        "disused:cuisine": "coffee_shop",
+        "name": "Reem’s California - Mission",
+        "old_name": "Mission Pie",
+        "opening_hours": "Tu-Sa 11:00-21:00; Su,Mo 11:00-15:00",
+        "outdoor_seating": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "shop": "bakery",
+        "website": "https://www.reemscalifornia.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1243920973,
+      "lat": 37.7664568,
+      "lon": -122.4218982,
+      "tags": {
+        "addr:housenumber": "401",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "name": "Pica Pica",
+        "phone": "+1 415-400-5453",
+        "website": "https://picapica.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1256305829,
+      "lat": 37.7523861,
+      "lon": -122.4144794,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3111",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-01",
+        "cuisine": "indian",
+        "level": "0",
+        "name": "Bir Kitchen",
+        "smoking": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1374010118,
+      "lat": 37.7611972,
+      "lon": -122.4194734,
+      "tags": {
+        "addr:housenumber": "2234",
+        "addr:postcode": "94110",
+        "addr:street": "Mission Street",
+        "alt_name": "Lung Shan Restaurant",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "delivery": "yes",
+        "name": "Mission Chinese Food",
+        "opening_hours": "11:30-15:00,17:00-22:30; Tu,We 17:00-22:30",
+        "phone": "+1-415-863-2800",
+        "takeaway": "yes",
+        "website": "https://www.missionchinesefood.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1430564725,
+      "lat": 37.7597035,
+      "lon": -122.4189945,
+      "tags": {
+        "addr:housenumber": "2331",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "check_date": "2024-04-09",
+        "cuisine": "seafood",
+        "name": "La Playa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1609848215,
+      "lat": 37.7619673,
+      "lon": -122.4192207,
+      "tags": {
+        "addr:housenumber": "2199",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2024-09-15",
+        "cuisine": "tapas",
+        "name": "Murales Wine Bar & Tapas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1763890157,
+      "lat": 37.7522296,
+      "lon": -122.4202774,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3388",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-06-26",
+        "check_date:opening_hours": "2025-12-18",
+        "cuisine": "middle_eastern;chicken",
+        "name": "Ezzo Rotisserie",
+        "opening_hours": "Mo-Th 11:00-21:00; Fr,Sa 11:00-23:00; Su 11:00-20:00",
+        "phone": "+1-415-410-1026"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1930069976,
+      "lat": 37.7519906,
+      "lon": -122.4210514,
+      "tags": {
+        "addr:housenumber": "3409",
+        "addr:street": "24th Street",
+        "alt_name": "Papalote",
+        "amenity": "restaurant",
+        "check_date": "2026-11-27",
+        "check_date:diet:vegetarian": "2026-11-27",
+        "check_date:opening_hours": "2026-10-29",
+        "cuisine": "mexican",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Papalote Mexican Grill",
+        "opening_hours": "Su-We 11:00-21:00; Th-Sa 11:00-22:00",
+        "outdoor_seating": "yes",
+        "website": "https://papalote-sf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1970069123,
+      "lat": 37.7487462,
+      "lon": -122.421395,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3601",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "26th Street",
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "name": "Chome"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1974596596,
+      "lat": 37.7526426,
+      "lon": -122.4183118,
+      "tags": {
+        "addr:housenumber": "2779",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-03-27",
+        "check_date:opening_hours": "2025-03-27",
+        "cuisine": "mexican",
+        "indoor_seating": "yes",
+        "name": "Taqueria El Farolito",
+        "name:en": "Taqueria El Farolito",
+        "opening_hours": "Mo-Su 10:00-03:00",
+        "outdoor_seating": "patio",
+        "payment:cards": "no",
+        "payment:cash": "yes",
+        "payment:credit_cards": "no",
+        "payment:debit_cards": "no",
+        "taqueria": "yes",
+        "website": "https://elfarolitosf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2026996074,
+      "lat": 37.7635113,
+      "lon": -122.4199873,
+      "tags": {
+        "addr:housenumber": "3316",
+        "addr:postcode": "94110",
+        "addr:street": "17th Street",
+        "amenity": "restaurant",
+        "check_date": "2025-12-30",
+        "cuisine": "indian",
+        "diet:chicken": "yes",
+        "diet:fish": "yes",
+        "diet:meat": "yes",
+        "diet:non-vegetarian": "yes",
+        "diet:seafood": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "email": "aahasfo@gmail.com",
+        "name": "Aaha Indian Cuisine",
+        "opening_hours": "Tu-Th 11:30-14:30, 17:00-22:30; Fr, Sa 12:00-23:00; Su 12:00-22:00",
+        "phone": "+1-415-814-2049",
+        "website": "https://www.aahasfo.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2052391257,
+      "lat": 37.7522237,
+      "lon": -122.4203687,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3392",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-09-24",
+        "check_date:opening_hours": "2026-09-24",
+        "cuisine": "burger",
+        "level": "0",
+        "name": "Big Bite Burgers & Beers",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "outdoor_seating": "yes",
+        "phone": "+1 4158214821",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2053166642,
+      "lat": 37.7523088,
+      "lon": -122.4190911,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3324",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "cuisine": "czech;hungarian",
+        "name": "Paprika",
+        "opening_hours": "Mo-Fr 16:30-21:00; Sa 12:00-21:30; Su 15:00-21:00",
+        "phone": "+1-415-375-1477",
+        "website": "https://www.paprikasf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2055080122,
+      "lat": 37.7518835,
+      "lon": -122.422723,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3599",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-07-18",
+        "cuisine": "italian",
+        "name": "Fiore Caffè",
+        "opening_hours": "Tu-Sa 17:00-21:00",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "phone": "+1-415-642-4822",
+        "website": "https://www.ordercaffefioresf.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2059371794,
+      "lat": 37.749513,
+      "lon": -122.4183556,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2966",
+        "addr:postcode": "94110",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-20",
+        "check_date:opening_hours": "2026-05-20",
+        "cuisine": "middle_eastern",
+        "name": "Old Jerusalem",
+        "opening_hours": "Su-Th 11:00-00:00; Fr-Sa 11:00-01:00",
+        "phone": "+1 415-642-5958",
+        "website": "http://oldjerusalem.mobile-webview1.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2069159585,
+      "lat": 37.7571026,
+      "lon": -122.4209958,
+      "tags": {
+        "addr:housenumber": "995",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "name": "Sarita's Grill & Beer",
+        "opening_hours": "Th-Tu 11:00-21:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2069159603,
+      "lat": 37.7552136,
+      "lon": -122.4208071,
+      "tags": {
+        "addr:housenumber": "1101",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2025-02-11",
+        "cuisine": "indian",
+        "name": "Aditi",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2071005284,
+      "lat": 37.7490224,
+      "lon": -122.4202077,
+      "tags": {
+        "addr:floor": "0",
+        "addr:housenumber": "1499",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-10-14",
+        "check_date:opening_hours": "2025-03-06",
+        "cuisine": "indian",
+        "level": "0",
+        "name": "Diwali Indian Cuisine",
+        "opening_hours:signed": "no",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "url": "https://www.diwalisf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2073438778,
+      "lat": 37.759023,
+      "lon": -122.4145442,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "El Faro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2131700907,
+      "lat": 37.7589266,
+      "lon": -122.41238,
+      "tags": {
+        "addr:housenumber": "2401",
+        "addr:street": "Harrison Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-14",
+        "cuisine": "italian",
+        "name": "Flour + Water",
+        "opening_hours": "17:00-20:30",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-826-7000",
+        "website": "https://flourandwater.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2131713351,
+      "lat": 37.7571569,
+      "lon": -122.4147641,
+      "tags": {
+        "addr:housenumber": "2500",
+        "addr:street": "Folsom Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-18",
+        "cuisine": "italian",
+        "name": "Heirloom Cafe",
+        "opening_hours": "Mo,Su off; Tu-Sa 17:45-21:30",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-821-2500",
+        "website": "https://heirloom-sf.com/",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2198198539,
+      "lat": 37.7637176,
+      "lon": -122.4216087,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "577",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2024-12-29",
+        "cuisine": "vietnamese",
+        "diet:vegetarian": "yes",
+        "level": "0",
+        "name": "Thanh Tam II",
+        "opening_hours": "Mo-Sa 11:00-21:00; Su 11:00-21:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2248278382,
+      "lat": 37.7645128,
+      "lon": -122.4194612,
+      "tags": {
+        "addr:housenumber": "2029",
+        "addr:postcode": "94110",
+        "amenity": "restaurant",
+        "cuisine": "sandwich",
+        "name": "The Sandwich Place",
+        "source": "(415) 431-3811"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2337474422,
+      "lat": 37.7647024,
+      "lon": -122.4217174,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "509",
+        "addr:postcode": "94110",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "salvadoran",
+        "name": "Panchita's Pupuseria To-Go"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2338837948,
+      "lat": 37.75642,
+      "lon": -122.419137,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2023-02-24",
+        "cuisine": "american",
+        "delivery": "no",
+        "name": "Foreign Cinema",
+        "outdoor_seating": "yes",
+        "smoking": "no",
+        "takeaway": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2340735754,
+      "lat": 37.7527543,
+      "lon": -122.4083195,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2023-02-05",
+        "cuisine": "american",
+        "description": "Old San Francisco diner with many vegan options.",
+        "diet:vegan": "yes",
+        "name": "St Francis Fountain",
+        "opening_hours": "Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-826-4200",
+        "website": "https://stfrancisfountainsf.com/",
+        "wheelchair": "yes",
+        "wheelchair:description": "Bathroom is tiny."
+      }
+    },
+    {
+      "type": "node",
+      "id": 2403912708,
+      "lat": 37.7631643,
+      "lon": -122.4109893,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1890",
+        "addr:postcode": "94110",
+        "addr:street": "Bryant Street",
+        "amenity": "restaurant",
+        "name": "Ernest",
+        "opening_hours": "We-Su 17:00-21:30",
+        "phone": "+1-415-829-2961",
+        "website": "https://www.ernestsf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2485515167,
+      "lat": 37.7604625,
+      "lon": -122.419399,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2288",
+        "addr:postcode": "94110",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-07-26",
+        "cuisine": "mexican",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Taqueria Cancun",
+        "outdoor_seating": "no",
+        "phone": "+1 415 2529560",
+        "taqueria": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "website": "https://taqueriacancunsf.net",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2494567991,
+      "lat": 37.7622039,
+      "lon": -122.4151815,
+      "tags": {
+        "addr:housenumber": "2198",
+        "addr:street": "Folsom Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-17",
+        "cuisine": "mexican",
+        "name": "El Tepa",
+        "opening_hours": "Mo-Fr 10:00-20:00; Sa 11:00-16:00; Su off",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-255-8372",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2594294765,
+      "lat": 37.7621654,
+      "lon": -122.4159719,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3248",
+        "addr:postcode": "94110",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "check_date:opening_hours": "2026-07-08",
+        "cuisine": "mexican",
+        "name": "Gallardo's",
+        "opening_hours": "Mo-Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2612990005,
+      "lat": 37.7615757,
+      "lon": -122.4258676,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "499",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Dolores Street",
+        "amenity": "restaurant",
+        "name": "Bandit"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2626607881,
+      "lat": 37.751742,
+      "lon": -122.4185844,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2830",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "changing_table": "no",
+        "check_date": "2025-02-27",
+        "check_date:opening_hours": "2025-02-27",
+        "cuisine": "mexican",
+        "highchair": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Taqueria Los Altos",
+        "opening_hours": "Nov-Feb: Su-Th 11:00-22:00; Fr,Sa 11:00-23:00",
+        "outdoor_seating": "yes",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2627594114,
+      "lat": 37.7588872,
+      "lon": -122.4167358,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3380",
+        "addr:postcode": "94110",
+        "addr:street": "20th Street",
+        "amenity": "restaurant",
+        "check_date": "2025-10-09",
+        "cuisine": "sandwich",
+        "name": "Mr. Pickle's Sandwich Shop",
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-17:00; Su 11:00-17:00",
+        "phone": "+1-415-826-0143",
+        "source": "website",
+        "website": "http://www.sfmrpickles.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2639373746,
+      "lat": 37.76491,
+      "lon": -122.4244936,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3214",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-04",
+        "contact:instagram": "salmonbarsf",
+        "cuisine": "seafood;japanese",
+        "email": "salmonbarsf@gmail.com",
+        "name": "Salmon Bar",
+        "opening_hours": "Mo-Th 11:30-14:30,17:00-21:30; Fr-Su 11:30-21:30",
+        "opening_hours:url": "https://salmonbarsf.com/",
+        "reservation": "yes",
+        "website": "https://salmonbarsf.com/",
+        "website:menu": "https://salmonbarsf.com/menu",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2653087230,
+      "lat": 37.7602124,
+      "lon": -122.4213111,
+      "tags": {
+        "addr:housenumber": "799",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "middle_eastern",
+        "name": "SF Grill",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "operator": "Diaa Askandafi;Mohamed Ismail",
+        "phone": "+1 628-201-4962",
+        "website": "https://sfgrills.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2656775523,
+      "lat": 37.7521029,
+      "lon": -122.4192066,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3331",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "cuisine": "mexican;salvadoran",
+        "name": "Frisco Flavor",
+        "opening_hours": "Sa,Su 10:00-23:00; Tu-Fr 13:00-23:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2657930588,
+      "lat": 37.7617297,
+      "lon": -122.422948,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3560",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "check_date": "2025-05-25",
+        "cocktails": "yes",
+        "contact:instagram": "goodgoodcultureclub",
+        "cuisine": "hawaiian;asian;american",
+        "diet:gluten_free": "yes",
+        "diet:meat": "yes",
+        "diet:organic": "yes",
+        "diet:pescetarian": "yes",
+        "diet:vegetarian": "yes",
+        "dog": "no",
+        "drink:wine": "yes",
+        "email": "hello@ggccsf.com",
+        "indoor_seating": "yes",
+        "name": "Good Good Culture Club",
+        "old_name": "Liholiho Yacht Club",
+        "opening_hours": "Tu-Sa 17:30-21:30",
+        "opening_hours:url": "https://goodgoodcultureclub.com/pages/good-info",
+        "outdoor_seating": "yes",
+        "reservation": "yes",
+        "reservation:url": "https://goodgoodcultureclub.com/pages/reservations",
+        "website": "https://goodgoodcultureclub.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2797770808,
+      "lat": 37.7570488,
+      "lon": -122.416514,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1001",
+        "addr:postcode": "94110",
+        "addr:street": "South Van Ness Avenue",
+        "amenity": "restaurant",
+        "check_date": "2025-10-09",
+        "cuisine": "peruvian",
+        "level": "0",
+        "name": "Brasa Bros",
+        "smoking": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2879135418,
+      "lat": 37.7508233,
+      "lon": -122.4181756,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:country": "US",
+        "addr:housenumber": "2893",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-09-24",
+        "check_date:opening_hours": "2026-09-24",
+        "cuisine": "salvadoran",
+        "name": "Elsy's",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "phone": "+1 415-642-0104",
+        "smoking": "no",
+        "website": "http://orderelsysrestaurant.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2879135419,
+      "lat": 37.750729,
+      "lon": -122.4184495,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2026-09-24",
+        "check_date:opening_hours": "2026-09-24",
+        "cuisine": "american",
+        "name": "Red Cafe",
+        "opening_hours": "Su 08:00-16:00; Mo,Tu,Th-Sa 07:30-16:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3088433533,
+      "lat": 37.7525646,
+      "lon": -122.4150082,
+      "tags": {
+        "addr:housenumber": "3146",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-03-09",
+        "cuisine": "mexican",
+        "level": "0",
+        "name": "Taqueria Guadalajara",
+        "smoking": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3106243623,
+      "lat": 37.7575762,
+      "lon": -122.4115977,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2850",
+        "addr:postcode": "94110",
+        "addr:street": "21st Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-09",
+        "cuisine": "japanese",
+        "description": "Japanese restaurant",
+        "diet:vegetarian": "yes",
+        "name": "Bon, nene",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-872-9332",
+        "website": "https://bonnene.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3136295373,
+      "lat": 37.7724907,
+      "lon": -122.4164857,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1550",
+        "addr:postcode": "94103",
+        "addr:street": "Howard Street",
+        "amenity": "restaurant",
+        "cuisine": "burger",
+        "name": "Big Chef Tom's Belly Burgers",
+        "opening_hours": "Mo-Fr 10:30-21:00;Sa,Su 12:00-21:00",
+        "phone": "+1 415 513 1331",
+        "website": "http://bctbellyburgers.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3188130257,
+      "lat": 37.7650523,
+      "lon": -122.4176658,
+      "tags": {
+        "addr:housenumber": "2901",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-01-24",
+        "cuisine": "filipino",
+        "name": "Irma's Pampagna Restaurant",
+        "phone": "+1 415-626-6688"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3190914162,
+      "lat": 37.7636964,
+      "lon": -122.4214076,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "581",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "Little Chihuahua",
+        "opening_hours": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 10:00-23:00; Su 10:00-22:00",
+        "phone": "+1-415-355-9144",
+        "website": "https://www.thelittlechihuahua.com/location/mission"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3202476750,
+      "lat": 37.750874,
+      "lon": -122.418158,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2889",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-09-24",
+        "cuisine": "mexican",
+        "name": "La Taqueria",
+        "opening_hours": "Mo-Tu off; We-Sa 11:00-20:45; Su 11:00-19:45",
+        "phone": "+1-415-285-7117",
+        "taqueria": "yes",
+        "website": "https://lataqueriasf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3202518738,
+      "lat": 37.7552263,
+      "lon": -122.4206951,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3295",
+        "addr:state": "CA",
+        "addr:street": "22nd Street",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Esperpento",
+        "phone": "+1 415 282 8867",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3238413661,
+      "lat": 37.7728747,
+      "lon": -122.4155503,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "210",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "11th Street",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "name": "Una Pizza Napoletana",
+        "note": "Open Wed-Sat from 5pm until they're out of dough.",
+        "opening_hours": "We; Th; Fr; Sa",
+        "website": "https://unapizza.com/home"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3482714279,
+      "lat": 37.7703535,
+      "lon": -122.4226078,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "174",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "alt_name": "Golden Ramen",
+        "amenity": "restaurant",
+        "contact:facebook": "MenyaKanemaruValencia",
+        "contact:instagram": "menyakanemaruvalencia",
+        "contact:twitter": "MenyaRamen",
+        "cuisine": "japanese;ramen",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "email": "golden-ramen@menya-kanemaru.com",
+        "name": "Menya Kanemaru",
+        "name:ja": "麺屋金丸",
+        "old_name": "Orenchi Beyond",
+        "opening_hours": "Mo-Th 11:00-21:00; Fr,Sa 11:00-22:00; Su 11:00-21:30",
+        "opening_hours:url": "https://www.menya-kanemaru.com/",
+        "phone": "+1 415 5276577",
+        "reservation": "yes",
+        "smoking": "no",
+        "website": "https://www.menya-kanemaru.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3482714280,
+      "lat": 37.7702854,
+      "lon": -122.422604,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "178",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "pizza",
+        "delivery": "yes",
+        "level": "0",
+        "name": "Pizza Zone N Grill",
+        "website": "https://www.pizzazonegrill.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3493626502,
+      "lat": 37.7587697,
+      "lon": -122.4152321,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3595400315,
+      "lat": 37.7708545,
+      "lon": -122.4152136,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:country": "US",
+        "addr:housenumber": "1600",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Folsom Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-17",
+        "cuisine": "thai",
+        "level": "0",
+        "microbrewery": "no",
+        "name": "Manora`s Thai Cuisine",
+        "outdoor_seating": "no",
+        "website": "https://www.manorathai.com/",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3595400316,
+      "lat": 37.771744,
+      "lon": -122.4144315,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:country": "US",
+        "addr:housenumber": "1516",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Folsom Street",
+        "amenity": "restaurant",
+        "cuisine": "sushi",
+        "name": "Eat Sushi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3595467593,
+      "lat": 37.7710876,
+      "lon": -122.4150529,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:country": "US",
+        "addr:housenumber": "1582",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Folsom Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-17",
+        "cuisine": "american",
+        "email": "info@thewillowssf.com",
+        "internet_access": "wlan",
+        "microbrewery": "no",
+        "name": "The Willows",
+        "opening_hours": "Su 11:00-24:00; Sa 11:00-02:00; Mo-Th 11:30-24:00; Fr 11:30-02:00",
+        "operator": "pub",
+        "outdoor_seating": "yes",
+        "phone": "+1-415-529-2039",
+        "sport": "billiards",
+        "website": "http://www.TheWillowsSF.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3666754521,
+      "lat": 37.7650124,
+      "lon": -122.4224952,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3120",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "cuisine": "spanish;tapas",
+        "delivery": "no",
+        "diet:vegetarian": "yes",
+        "name": "Picaro",
+        "opening_hours": "11:30-22:00",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://picarocafe.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3740699568,
+      "lat": 37.7544797,
+      "lon": -122.4211054,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1152",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-06-25",
+        "check_date:opening_hours": "2026-06-25",
+        "cuisine": "persian",
+        "name": "Delam",
+        "opening_hours": "Tu-Su 17:00-21:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3740699571,
+      "lat": 37.7546305,
+      "lon": -122.421068,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1142",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2025-02-04",
+        "cuisine": "indian",
+        "name": "NTR Biryani",
+        "website": "http://www.deccanhousesf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3740699577,
+      "lat": 37.7547605,
+      "lon": -122.4210817,
+      "tags": {
+        "addr:housenumber": "1132",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-06-25",
+        "check_date:opening_hours": "2026-06-25",
+        "cuisine": "italian",
+        "name": "Bottega",
+        "opening_hours": "Su-Th 11:00-23:00; Fr,Sa 11:00-24:00",
+        "website": "https://www.bottegavalencia.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3740701646,
+      "lat": 37.7565145,
+      "lon": -122.421243,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1020",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-07-18",
+        "indoor_seating": "yes",
+        "name": "Mission's Kitchen",
+        "opening_hours": "Mo-Su 08:00-14:45",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3881392634,
+      "lat": 37.7542989,
+      "lon": -122.4094514,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2500",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Bryant Street",
+        "amenity": "restaurant",
+        "capacity": "30",
+        "check_date": "2023-02-05",
+        "cuisine": "asian",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "name": "The Spice Jar",
+        "note": "email: hello@thespicejarSF.com",
+        "opening_hours": "Tu-Sa 11:30-14:30,17:00-22:00; Su 17:00-22:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-829-3668",
+        "smoking": "outside",
+        "takeaway": "yes",
+        "website": "http://www.thespicejarsf.com",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3881392635,
+      "lat": 37.757371,
+      "lon": -122.4213131,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "974",
+        "addr:postcode": "94110",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "mexican;californian",
+        "email": "lolorestaurantsf@gmail.com",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "Loló",
+        "opening_hours": "Mo-Th 17:00-21:30; Fr-Sa 17:00-22:00",
+        "opening_hours:url": "https://www.lolosf.com/",
+        "outdoor_seating": "yes",
+        "phone": "+1 415 6435656",
+        "website": "https://www.lolosf.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3881440383,
+      "lat": 37.7605744,
+      "lon": -122.4194295,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2282",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-05-25",
+        "cuisine": "seafood",
+        "name": "Mission Street Oyster Bar",
+        "opening_hours": "10:00-22:30",
+        "phone": "+1-415-621-6987",
+        "website": "https://missionstreetoysterbarsf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3890789571,
+      "lat": 37.7589538,
+      "lon": -122.4214893,
+      "tags": {
+        "addr:housenumber": "870",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-11",
+        "name": "Echigo Home Cook",
+        "opening_hours": "Tu-Th 17:00-00:30, Fr-Su 11:00-00:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3903390511,
+      "lat": 37.7606026,
+      "lon": -122.4213179,
+      "tags": {
+        "addr:housenumber": "775",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "bar_and_grill",
+        "name": "Curio",
+        "opening_hours": "Th-Sa 17:00-22:00 open, Su 11:00-16:00 open, Fr-Sa 22:00-02:00 open \"only bar\"",
+        "phone": "+1 415-551-7306",
+        "website": "https://www.curiobarsf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3999212622,
+      "lat": 37.7601585,
+      "lon": -122.4110872,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "710",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Florida Street",
+        "amenity": "restaurant",
+        "capacity": "50",
+        "cuisine": "thai",
+        "name": "Farmhouse Kitchen",
+        "opening_hours": "Mo-Fr 11:00-14:30,17:00-22:00; Sa-Su 11:00-22:00",
+        "phone": "+1 415-814-2920",
+        "takeaway": "yes",
+        "website": "http://farmhousesf.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3999212623,
+      "lat": 37.7658696,
+      "lon": -122.4106913,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1684",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Bryant Street",
+        "amenity": "restaurant",
+        "capacity": "30",
+        "cuisine": "japanese",
+        "delivery": "yes",
+        "name": "Mikado Sushi",
+        "opening_hours": "Mo-Th 12:00-15:00,16:00-21:30; Fr-Sa 12:00-15:00,16:00-22:30; Su 12:00-15:00,16:00-21:00",
+        "phone": "+1 415-565-0988",
+        "takeaway": "yes",
+        "website": "https://www.mikadosushisf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4010350383,
+      "lat": 37.7648565,
+      "lon": -122.4249358,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3232",
+        "addr:postcode": "94103",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-04",
+        "cuisine": "ramen",
+        "diet:vegetarian": "yes",
+        "drink:beer": "yes",
+        "drink:sake": "yes",
+        "name": "Ramen Izakaya Goku",
+        "opening_hours:signed": "no",
+        "payment:credit_cards": "yes",
+        "phone": "+1 415 9340321;+1 415 9313118",
+        "takeaway": "yes",
+        "was:website": "http://ramenizakayagokusf.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4010366889,
+      "lat": 37.7696206,
+      "lon": -122.4221812,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "211",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "burmese",
+        "delivery": "no",
+        "name": "Burma Love",
+        "opening_hours": "Su-Th 11:30-22:00; Fr,Sa 11:30-22:30",
+        "outdoor_seating": "no",
+        "phone": "+1-415-861-2100",
+        "smoking": "no",
+        "takeaway": "no",
+        "website": "https://www.burmalove.co/",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4055719117,
+      "lat": 37.7726374,
+      "lon": -122.4221049,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1695",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "Market Street",
+        "amenity": "restaurant",
+        "check_date": "2025-12-02",
+        "cuisine": "sushi",
+        "level": "0",
+        "name": "Rocket Sushi",
+        "phone": "+1 415-872-9368",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4060877704,
+      "lat": 37.7629422,
+      "lon": -122.4196457,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2026-01-24",
+        "cuisine": "mexican",
+        "level": "0",
+        "name": "La Oaxaqueña",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4069228330,
+      "lat": 37.7499316,
+      "lon": -122.4206245,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1432",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "bicycle": "yes",
+        "capacity": "49",
+        "check_date": "2026-03-27",
+        "cuisine": "pizza",
+        "drink:beer": "yes",
+        "food": "yes",
+        "live_music": "yes",
+        "name": "Hi Hat",
+        "opening_hours": "Mo-Fr 16:00-22:00; Sa-Su 15:00-22:00",
+        "payment:credit_cards": "yes",
+        "phone": "+1-415-795-1139",
+        "smoking": "no",
+        "website": "https://hihatsf.com/",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4098701615,
+      "lat": 37.7623214,
+      "lon": -122.4196138,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "barbecue",
+        "name": "Southpaw"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4098701616,
+      "lat": 37.7623723,
+      "lon": -122.4195982,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2026-01-24",
+        "cuisine": "yucatan",
+        "level": "0",
+        "name": "Yucatasia",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4117252907,
+      "lat": 37.7636076,
+      "lon": -122.4196996,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2092",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "contact:instagram": "https://www.instagram.com/newcastillitotaqueria/",
+        "cuisine": "taqueria",
+        "name": "New Castillito Taqueria",
+        "outdoor_seating": "no",
+        "phone": "+1-415-621-6971",
+        "taqueria": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4117313924,
+      "lat": 37.7528298,
+      "lon": -122.4104152,
+      "tags": {
+        "addr:housenumber": "2916",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "name": "La Espiga De Oro",
+        "pupuseria": "yes",
+        "taqueria": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4117790309,
+      "lat": 37.7646312,
+      "lon": -122.419828,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-06-06",
+        "name": "Aramex",
+        "payment:bitcoincash": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "website": "https://www.aramexrestaurantinc.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4117790310,
+      "lat": 37.7645729,
+      "lon": -122.4198081,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Vallartas Taco Bar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4117790313,
+      "lat": 37.7644542,
+      "lon": -122.4197773,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Western Donut Chinese Food"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4148116889,
+      "lat": 37.7613271,
+      "lon": -122.4194967,
+      "tags": {
+        "addr:housenumber": "2224",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-02-01",
+        "cuisine": "guamanian",
+        "name": "Prubechu",
+        "opening_hours": "Mo-Tu off; We-Sa 12:00-15:00,17:00-21:30; Su 11:00-15:00",
+        "outdoor_seating": "yes",
+        "phone": "+1 415-853-0671",
+        "website": "https://www.prubechu.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4151902171,
+      "lat": 37.7619237,
+      "lon": -122.4197,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3406",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-10-03",
+        "cuisine": "burmese;noodle;curry",
+        "diet:vegan": "no",
+        "diet:vegetarian": "yes",
+        "internet_access": "no",
+        "level": "0",
+        "name": "YAMO",
+        "opening_hours": "Mo-Fr 17:30-21:00",
+        "payment:cards": "no",
+        "payment:cash": "yes",
+        "payment:credit_cards": "no",
+        "payment:debit_cards": "no",
+        "phone": "+1-415-553-8911",
+        "website": "https://yamosf.net/",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4163759705,
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "699",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "mexican",
+        "diet:vegetarian": "yes",
+        "microbrewery": "no",
+        "name": "Taqueria El Buen Sabor",
+        "opening_hours": "Su-Th 10:00-21:30; Fr-Sa 10:00-22:00",
+        "outdoor_seating": "no",
+        "payment:mastercard": "yes",
+        "phone": "+1 415 552 8816",
+        "smoking": "no",
+        "website": "https://www.taqueriaelbuensabor.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4163772425,
+      "lat": 37.7616235,
+      "lon": -122.4211224,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "El Mil Amores"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4202554089,
+      "lat": 37.7525492,
+      "lon": -122.4153293,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3150",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "brand:contact:facebook": "wisesonsdeli",
+        "brand:contact:instagram": "wisesons",
+        "brand:contact:twitter": "wisesonsdeli",
+        "check_date": "2026-03-09",
+        "cuisine": "jewish;sandwich;bagel",
+        "indoor_seating": "yes",
+        "name": "Wise Sons",
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 08:00-20:00",
+        "opening_hours:signed": "yes",
+        "opening_hours:url": "https://www.wisesonsdeli.com/location/24thstreet/",
+        "outdoor_seating": "yes",
+        "phone": "+1 415-831-7237",
+        "takeaway": "yes",
+        "website": "https://www.wisesonsdeli.com/location/24thstreet/",
+        "website:menu": "https://www.wisesonsdeli.com/location/24thstreet/#menu-24th-st",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4218361465,
+      "lat": 37.7604354,
+      "lon": -122.4193987,
+      "tags": {
+        "addr:housenumber": "2290",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-05-25",
+        "level": "0",
+        "name": "Fiesta Bowls"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4218366860,
+      "lat": 37.7606315,
+      "lon": -122.4194313,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "salvadoran",
+        "name": "El Salvador Restaurant",
+        "website": "https://elsalvadorestaurant.com/menu/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4242979789,
+      "lat": 37.7530667,
+      "lon": -122.4065501,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2700",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-17",
+        "cuisine": "chinese",
+        "name": "Wok & Go",
+        "outdoor_seating": "no",
+        "phone": "+1-415-642-4313",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://www.wokgochinese.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4307902891,
+      "lat": 37.768305,
+      "lon": -122.417625,
+      "tags": {
+        "addr:housenumber": "301",
+        "addr:street": "South Van Ness Avenue",
+        "amenity": "restaurant",
+        "check_date": "2023-01-13",
+        "cuisine": "mexican",
+        "name": "Doña Mago",
+        "phone": "+1 415-573-8586"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4322169615,
+      "lat": 37.7646792,
+      "lon": -122.4220397,
+      "tags": {
+        "addr:housenumber": "506",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "vietnamese",
+        "level": "0",
+        "name": "Sunflower",
+        "opening_hours": "Mo-Fr off",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4412503666,
+      "lat": 37.76486,
+      "lon": -122.4248697,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3228",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "16th Street",
+        "alt_name": "Angie's Pizza",
+        "amenity": "restaurant",
+        "check_date": "2022-12-17",
+        "contact:instagram": "angiespizzasf",
+        "cuisine": "pizza",
+        "drink:beer": "yes",
+        "drink:wine": "yes",
+        "indoor_seating": "yes",
+        "name": "Angie's",
+        "opening_hours": "Su,Mo,Th 17:00-21:00; Fr,Sa 17:00-22:00; We,Tu off",
+        "opening_hours:url": "http://angiespizzasf.com/",
+        "phone": "+1 415 829 2040",
+        "website": "http://angiespizzasf.com/",
+        "website:menu": "http://angiespizzasf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4427827894,
+      "lat": 37.7644469,
+      "lon": -122.4062778,
+      "tags": {
+        "addr:housenumber": "2249",
+        "addr:postcode": "94103",
+        "addr:street": "17th Street",
+        "amenity": "restaurant",
+        "cuisine": "sandwich",
+        "name": "Two Sons Sandwiches",
+        "opening_hours": "Mo-Fr 07:00-16:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4503252852,
+      "lat": 37.7525003,
+      "lon": -122.4208684,
+      "tags": {
+        "addr:housenumber": "1270",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date:opening_hours": "2025-10-30",
+        "cuisine": "italian",
+        "level": "0",
+        "name": "La Bella Cucina",
+        "phone": "+1-415-400-5308",
+        "website": "https://www.labellacucinasf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4533350891,
+      "lat": 37.7566555,
+      "lon": -122.4191308,
+      "tags": {
+        "addr:housenumber": "2518",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-24",
+        "name": "El Techo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4534868891,
+      "lat": 37.7603171,
+      "lon": -122.4197672,
+      "tags": {
+        "addr:housenumber": "3416",
+        "addr:street": "19th Street",
+        "amenity": "restaurant",
+        "cuisine": "american",
+        "name": "Lazy Bear"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4548821703,
+      "lat": 37.7534917,
+      "lon": -122.4184106,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2721;2723",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-08-27",
+        "check_date:opening_hours": "2026-08-27",
+        "cuisine": "salvadorian",
+        "name": "Las Palmeras",
+        "opening_hours": "Su-Fr 10:00-19:00; Sa 10:00-20:30",
+        "phone": "+1-415-285-7796"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4574293103,
+      "lat": 37.7629624,
+      "lon": -122.4085307,
+      "tags": {
+        "addr:housenumber": "2501",
+        "addr:street": "Mariposa Street",
+        "amenity": "restaurant",
+        "name": "The Morris",
+        "phone": "+1-415-612-8480"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4613790814,
+      "lat": 37.7641235,
+      "lon": -122.4197746,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "Castillito Yucateco"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4613945720,
+      "lat": 37.7653459,
+      "lon": -122.4170749,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2024-04-06",
+        "name": "Poc-Chuc",
+        "phone": "+1 415-558-1583",
+        "website": "http://www.poc-chuc.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4624481516,
+      "lat": 37.7682823,
+      "lon": -122.4216684,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "370",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "14th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-07-09",
+        "check_date:opening_hours": "2026-07-09",
+        "contact:facebook": "ShizenSF",
+        "contact:instagram": "shizensf",
+        "cuisine": "sushi;japanese;ramen",
+        "description": "Vegan sushi bar & izakaya",
+        "diet:gluten_free": "yes",
+        "diet:vegan": "only",
+        "diet:vegetarian": "only",
+        "drink:beer": "yes",
+        "drink:sake": "yes",
+        "drink:tea": "yes",
+        "drink:wine": "yes",
+        "name": "Shizen",
+        "opening_hours": "Mo-Th 17:00-21:30; Fr-Sa 16:00-22:00; Su 16:30-21:00",
+        "opening_hours:url": "https://www.shizensf.com/contact-us",
+        "phone": "+1 415 6785767",
+        "reservation": "required",
+        "website": "https://www.shizensf.com/",
+        "website:menu": "https://www.shizensf.com/menu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4628137433,
+      "lat": 37.7658161,
+      "lon": -122.4106886,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-06-02",
+        "cuisine": "chinese",
+        "name": "Jade Cafe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4659839437,
+      "lat": 37.760961,
+      "lon": -122.4213756,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "741",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "delivery": "no",
+        "name": "Tacolicious",
+        "opening_hours": "Su-Th 11:30-21:30; Fr,Sa 11:30-22:30",
+        "phone": "+1-415-626-1344",
+        "smoking": "no",
+        "website": "https://www.tacolicious.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4749176144,
+      "lat": 37.7610163,
+      "lon": -122.4213772,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "741",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "check_date:opening_hours": "2025-07-31",
+        "cuisine": "mexican",
+        "level": "0",
+        "name": "Mosto",
+        "opening_hours": "Su-Th 17:00-23:00, Fr,Sa 17:00-24:00",
+        "website": "https://www.mostobar.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4818955821,
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "tags": {
+        "addr:housenumber": "515",
+        "addr:postcode": "94110",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "mexican",
+        "diet:non-vegetarian": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "level": "0",
+        "name": "Taqueria La Cumbre",
+        "name:en": "Taqueria La Cumbre",
+        "opening_hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00",
+        "phone": "+1-415-863-8205",
+        "website": "https://www.tlctaco.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4906748330,
+      "lat": 37.7488274,
+      "lon": -122.4179805,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3015",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-06-17",
+        "cuisine": "peruvian",
+        "delivery": "no",
+        "name": "El Aji",
+        "opening_hours": "Tu-Th 10:00-17:00; Fr-Su 10:00-19:00",
+        "outdoor_seating": "no",
+        "payment:bitcoincash": "yes",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://www.orderelajica.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4906756300,
+      "lat": 37.7491873,
+      "lon": -122.417418,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3364",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "26th Street",
+        "amenity": "restaurant",
+        "cuisine": "peruvian",
+        "name": "Asu Mare! #2",
+        "opening_hours": "Mo-Fr 12:00-15:00",
+        "phone": "+1-415-240-0938"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4911533921,
+      "lat": 37.7597918,
+      "lon": -122.41894,
+      "tags": {
+        "addr:housenumber": "2327",
+        "addr:postcode": "94110",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "check_date": "2026-09-29",
+        "cuisine": "caribbean;tapas",
+        "level": "0",
+        "name": "Sangria & Salt",
+        "website": "https://sangriaandsalt.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4934827143,
+      "lat": 37.7524827,
+      "lon": -122.4161477,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3198",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-07-08",
+        "check_date:opening_hours": "2026-07-08",
+        "cuisine": "donut",
+        "name": "The Jelly Donut",
+        "opening_hours": "Tu-Fr 05:30-18:00; Sa-Su 06:00-18:00; Mo off",
+        "outdoor_seating": "no",
+        "phone": "+1-415-648-1419",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4934847364,
+      "lat": 37.7525164,
+      "lon": -122.4156658,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3166",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-03-09",
+        "cuisine": "thai",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "fax": "+1 415 5253096",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "Chili Cha Cha 2",
+        "opening_hours": "Mo,We-Su 11:00-15:30,16:30-22:00; Tu off",
+        "opening_hours:signed": "yes",
+        "outdoor_seating": "no",
+        "phone": "+1 415 8292960",
+        "reservation": "yes",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://www.chilisf.com/",
+        "website:menu": "https://www.chilisf.com/menu",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4938877438,
+      "lat": 37.751592,
+      "lon": -122.4182331,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2839",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "Taqueria San Jose",
+        "opening_hours": "Mo-Su 10:00-22:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4945079439,
+      "lat": 37.7512779,
+      "lon": -122.4185025,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2854",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-02-26",
+        "check_date:opening_hours": "2026-02-26",
+        "cuisine": "italian",
+        "name": "La Traviata",
+        "opening_hours": "Tu-Su 17:00-21:30",
+        "phone": "+1-415-282-0500",
+        "smoking": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4945080616,
+      "lat": 37.7488505,
+      "lon": -122.418295,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3006",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-06-17",
+        "cuisine": "mexican",
+        "name": "Chavita's Mexican Restaurant",
+        "opening_hours": "Mo-Su 07:00-22:30",
+        "outdoor_seating": "no",
+        "phone": "+1-415-285-6927",
+        "website": "https://www.chavitasca.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4947861135,
+      "lat": 37.7530272,
+      "lon": -122.4071143,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2732",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "cuisine": "guatemalan",
+        "name": "Antigua Guatemala"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4947875276,
+      "lat": 37.7530166,
+      "lon": -122.4072134,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2736",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-11",
+        "cuisine": "sandwich",
+        "delivery": "yes",
+        "name": "Dagwood & Scoops",
+        "opening_hours": "Mo-Fr 13:00-17:45, Sa-Su 13:00-16:45",
+        "outdoor_seating": "no",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1-415-814-3459",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://www.dagwoodandscoops.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4949380456,
+      "lat": 37.7499624,
+      "lon": -122.4180749,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2943",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2026-02-26",
+        "check_date:opening_hours": "2026-02-26",
+        "cuisine": "nicaraguan",
+        "name": "El Rinconcito Nicaraguense",
+        "opening_hours": "Mo-Th 11:00-19:45; Fr,Sa 11:00-21:45; Su 11:00-20:45",
+        "phone": "+1-415-643-4620",
+        "smoking": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5089298921,
+      "lat": 37.7687132,
+      "lon": -122.4148499,
+      "tags": {
+        "addr:housenumber": "64",
+        "addr:postcode": "94103",
+        "addr:street": "14th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-07-13",
+        "cuisine": "italian_pizza",
+        "name": "Pink Onion",
+        "opening_hours": "Tu-Su 11:00-22:00",
+        "phone": "+1-415-529-2635",
+        "website": "https://www.pinkonionpizza.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5274208225,
+      "lat": 37.7552248,
+      "lon": -122.4203609,
+      "tags": {
+        "addr:housenumber": "3275",
+        "addr:street": "22nd Street",
+        "amenity": "restaurant",
+        "cuisine": "sandwich",
+        "name": "Breakfast Little",
+        "opening_hours": "Mo-Fr 07:00-14:30; Sa 07:00-15:00; Su 08:00-15:00",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5440825343,
+      "lat": 37.7620368,
+      "lon": -122.4181639,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2246",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-01-24",
+        "cuisine": "pizza",
+        "name": "Supreme Pizza",
+        "opening_hours": "Mo-Th 11:00-21:00; Fr-Su 11:00-22:00",
+        "phone": "+1 415-437-9400",
+        "website": "https://www.supremepizzasf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5762574353,
+      "lat": 37.7600535,
+      "lon": -122.4207644,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3465",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "19th Street",
+        "amenity": "restaurant",
+        "check_date": "2025-01-22",
+        "cuisine": "indian",
+        "name": "Kola Pasi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5907459285,
+      "lat": 37.7647073,
+      "lon": -122.4230933,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3147",
+        "addr:state": "CA",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2022-09-17",
+        "name": "Cauliflower"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5998503286,
+      "lat": 37.7585218,
+      "lon": -122.4195545,
+      "tags": {
+        "addr:housenumber": "3515",
+        "addr:street": "20th Street",
+        "amenity": "restaurant",
+        "name": "Little Kite Asian Fusion",
+        "phone": "+1-415-285-4926"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6167347391,
+      "lat": 37.7576619,
+      "lon": -122.4104108,
+      "tags": {
+        "addr:housenumber": "2780",
+        "addr:postcode": "94110",
+        "addr:street": "21st Street",
+        "amenity": "restaurant",
+        "contact:instagram": "elmilamoresrestaurant21",
+        "cuisine": "breakfast;mexican",
+        "name": "El Mil Amores",
+        "opening_hours": "Mo-Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6171912807,
+      "lat": 37.7618873,
+      "lon": -122.42177,
+      "tags": {
+        "addr:housenumber": "694",
+        "addr:postcode": "94110",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2025-05-25",
+        "cuisine": "chinese",
+        "name": "Dumpling Story",
+        "opening_hours": "Su-Th 12:00-21:00; Fr-Sa 12:00-21:30",
+        "phone": "+1-415-757-0890",
+        "website": "https://www.dumplingstoryvalencia.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6171912808,
+      "lat": 37.7619864,
+      "lon": -122.4217976,
+      "tags": {
+        "addr:housenumber": "680",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-10-01",
+        "cuisine": "yemeni",
+        "disused:amenity": "restaurant",
+        "name": "Mandi House",
+        "website": "https://www.mandihouse.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6496135010,
+      "lat": 37.7639461,
+      "lon": -122.4219693,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "West of Pecos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6554177495,
+      "lat": 37.7527139,
+      "lon": -122.4086093,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2817",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "email": "eatattheroosevelt@gmail.com",
+        "name": "Roosevelt Tamale Parlor",
+        "opening_hours": "Tu-Th 17:30-21:30; Fr 11:00-15:00,17:30-21:30; Sa 12:00-15:00,17:30-21:30; Su 10:30-15:30",
+        "phone": "+1-415-824-2600",
+        "website": "https://www.rooseveltsipneat.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6779456786,
+      "lat": 37.7589056,
+      "lon": -122.4126981,
+      "tags": {
+        "addr:housenumber": "2400",
+        "addr:street": "Harrison Street",
+        "amenity": "restaurant",
+        "cuisine": "french",
+        "name": "Mijoté",
+        "opening_hours": "Mo, Tu, Fr-Su 17:00-21:00",
+        "website": "https://www.mijotesf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6780339985,
+      "lat": 37.7640544,
+      "lon": -122.4216475,
+      "tags": {
+        "addr:housenumber": "557",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-01-26",
+        "check_date:opening_hours": "2026-01-26",
+        "level": "0",
+        "name": "Barberio",
+        "opening_hours": "Mo-Sa 17:30-21:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6821718111,
+      "lat": 37.76157,
+      "lon": -122.4217238,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "702",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "changing_table:count": "1",
+        "changing_table:location": "unisex_toilet",
+        "check_date": "2026-05-10",
+        "indoor_seating": "yes",
+        "name": "Anatolian Table",
+        "outdoor_seating": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6824083560,
+      "lat": 37.7732563,
+      "lon": -122.4181114,
+      "tags": {
+        "addr:housenumber": "1559",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "Shanghai China Restaurant",
+        "name:zh": "上海飯店",
+        "phone": "+1 415 621 8188"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6824083565,
+      "lat": 37.7733138,
+      "lon": -122.4180637,
+      "tags": {
+        "addr:housenumber": "1555",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "name": "Zaoh",
+        "start_date": "1984"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7044895254,
+      "lat": 37.7608194,
+      "lon": -122.4216435,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "758",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2025-04-24",
+        "check_date:opening_hours": "2025-04-24",
+        "cuisine": "greek",
+        "diet:vegetarian": "yes",
+        "drink:wine": "yes",
+        "name": "Souvla",
+        "opening_hours": "11:00-22:00",
+        "website": "https://www.souvla.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8870316917,
+      "lat": 37.7526561,
+      "lon": -122.4134238,
+      "tags": {
+        "addr:housenumber": "3066",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-11",
+        "cuisine": "indian;pizza",
+        "name": "Tadka",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-580-7052",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9067183497,
+      "lat": 37.7650093,
+      "lon": -122.4227137,
+      "tags": {
+        "addr:housenumber": "3128",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "cuisine": "ramen",
+        "name": "Ushio Ramen",
+        "opening_hours": "Mo-Su 17:30-21:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9338307160,
+      "lat": 37.7732653,
+      "lon": -122.4213497,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1655",
+        "addr:postcode": "94103",
+        "addr:street": "Market Street",
+        "amenity": "restaurant",
+        "check_date": "2026-08-06",
+        "contact:yelp": "https://www.yelp.com/biz/spice-of-america-san-francisco-2",
+        "diet:vegetarian": "yes",
+        "level": "0",
+        "name": "Veg-o-licious"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9351770517,
+      "lat": 37.7647786,
+      "lon": -122.4223084,
+      "tags": {
+        "addr:housenumber": "3111",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-03-10",
+        "cuisine": "hawaiian;barbecue;vietnamese",
+        "drink:beer": "yes",
+        "drink:coffee": "yes",
+        "name": "Sunflower Hawaiian Barbecue",
+        "phone": "+1 415 6265022",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9405814283,
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "762",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2025-05-25",
+        "contact:facebook": "https://www.facebook.com/Cha-Ya-Vegetarian-San-Francisco-109684878154/",
+        "contact:instagram": "chayasanfrancisco",
+        "contact:yelp": "https://www.yelp.com/biz/cha-ya-san-francisco-5",
+        "contact:youtube": "https://www.youtube.com/channel/UCFZpso1_o70x_yCgxHWz_fw",
+        "cuisine": "japanese",
+        "diet:vegan": "only",
+        "diet:vegetarian": "only",
+        "email": "info@chayasf.com",
+        "level": "0",
+        "name": "Cha-Ya Vegetarian",
+        "opening_hours": "Mo,We-Fr 17:00-21:00; Tu off; Sa-Su 12:00-15:00,17:00-21:00",
+        "opening_hours:url": "https://www.chayasf.com/",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415 2527825",
+        "takeaway": "yes",
+        "website": "https://www.chayasf.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9421608838,
+      "lat": 37.7649529,
+      "lon": -122.4234693,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3170",
+        "addr:state": "CA",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-01-15",
+        "cuisine": "chinese",
+        "delivery": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Big Lantern",
+        "opening_hours": "Mo-Th,Su 11:00-23:00; Fr,Sa 11:00-24:00",
+        "opening_hours:url": "https://www.biglanternsf.com/location.aspx",
+        "phone": "+1 415 8638100",
+        "takeaway": "yes",
+        "website": "https://www.biglanternsf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9719734494,
+      "lat": 37.7646399,
+      "lon": -122.4220361,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "508",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "nepalese;indian",
+        "name": "Himalayan Hub"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9719772830,
+      "lat": 37.7650372,
+      "lon": -122.4182812,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2931",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2024-04-06",
+        "contact:facebook": "maruyasf",
+        "contact:instagram": "maruyasf",
+        "contact:twitter": "MaruyaSF",
+        "cuisine": "sushi",
+        "diet:vegetarian": "yes",
+        "drink:sake": "yes",
+        "name": "Maruya",
+        "opening_hours": "Mo,Tu off; We,Th 17:30-19:00; Fr,Sa 17:30-20:00; Su 17:30-19:00",
+        "opening_hours:url": "https://www.maruyasf.org/",
+        "outdoor_seating": "no",
+        "payment:credit_cards": "yes",
+        "phone": "+1 415 5030702",
+        "reservation": "recommended",
+        "takeaway": "no",
+        "website": "https://www.maruyasf.org/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9982788010,
+      "lat": 37.7550505,
+      "lon": -122.4233674,
+      "tags": {
+        "addr:housenumber": "1000",
+        "addr:street": "Guerrero Street",
+        "amenity": "restaurant",
+        "cuisine": "brunch",
+        "name": "Plain Jane"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10000412135,
+      "lat": 37.7554246,
+      "lon": -122.4208414,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3296",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "22nd Street",
+        "amenity": "restaurant",
+        "check_date": "2026-11-29",
+        "check_date:diet:vegetarian": "2026-11-29",
+        "cuisine": "diner",
+        "diet:local": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Boogaloos",
+        "opening_hours": "09:00-15:00",
+        "outdoor_seating": "yes",
+        "phone": "+1-415-896-4611",
+        "website": "http://www.boogaloossf.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10142050226,
+      "lat": 37.7528786,
+      "lon": -122.4096066,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2862",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-13",
+        "cuisine": "italian",
+        "name": "Limoncello",
+        "opening_hours": "Mo-Th 15:00-21:00, Fr-Sa 15:00-22:00",
+        "phone": "+1-415-800-7418",
+        "website": "https://limoncellostogo.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10555829842,
+      "lat": 37.7650345,
+      "lon": -122.4178771,
+      "tags": {
+        "addr:housenumber": "2909",
+        "addr:street": "16th Street",
+        "amenity": "restaurant",
+        "check_date": "2024-04-06",
+        "cuisine": "mexican;yucatecan",
+        "indoor_seating": "yes",
+        "name": "Cocina Mayah Restaurant",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10587783608,
+      "lat": 37.7621042,
+      "lon": -122.4191411,
+      "tags": {
+        "addr:housenumber": "2193",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2024-09-15",
+        "cuisine": "japanese",
+        "name": "KO"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10587939935,
+      "lat": 37.7620508,
+      "lon": -122.41797,
+      "tags": {
+        "addr:housenumber": "3332",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-01-24",
+        "cuisine": "vietnamese",
+        "level": "0",
+        "name": "Chuck’s Takeaway",
+        "opening_hours": "Tu-Sa 11:00-15:00",
+        "website": "https://www.chuckstakeaway.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10600380562,
+      "lat": 37.7574545,
+      "lon": -122.4187776,
+      "tags": {
+        "addr:housenumber": "2475",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-01",
+        "name": "La Taza Restaurant and Bar",
+        "opening_hours": "Mo-Th 06:00-14:00; Fr-Sa 06:00-14:30; Su 07:00-14:30",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10600380563,
+      "lat": 37.7575345,
+      "lon": -122.4187923,
+      "tags": {
+        "addr:housenumber": "2471",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-01",
+        "cuisine": "mexican",
+        "name": "Loltún",
+        "phone": "+1 415-817-1286",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10609344597,
+      "lat": 37.7530268,
+      "lon": -122.4068302,
+      "tags": {
+        "addr:housenumber": "2708",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-05",
+        "description": "Tapas restaurant with patio.",
+        "email": "info@destapas.com",
+        "name": "DESTAPAS",
+        "opening_hours": "Mo,Su off; Tu-Fr 17:00-21:00; Sa 12:00-21:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-829-7045",
+        "website": "https://destapas.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10633881105,
+      "lat": 37.7588022,
+      "lon": -122.4148482,
+      "tags": {
+        "addr:housenumber": "2400",
+        "addr:street": "Folsom Street",
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "email": "hello@basecampsf.com",
+        "name": "Base Camp",
+        "opening_hours": "Su-Th 17:00-21:00; Fr-Sa 17:00-22:00",
+        "phone": "+1-415-654-5349",
+        "website": "https://basecampsf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10635743464,
+      "lat": 37.7545147,
+      "lon": -122.4091513,
+      "tags": {
+        "addr:housenumber": "2848",
+        "addr:street": "23rd Street",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "cuisine": "indian;nepalese;curry",
+        "diet:chicken": "yes",
+        "diet:lamb": "yes",
+        "diet:meat": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Namaste Indian Cuisine",
+        "opening_hours": "17:00-21:00",
+        "phone": "+14157963640",
+        "website": "https://namasteindianbistro.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10636048961,
+      "lat": 37.7616681,
+      "lon": -122.4107535,
+      "tags": {
+        "addr:housenumber": "2875",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-09",
+        "cuisine": "american",
+        "description": "Osito is a high-energy American communal dining experience",
+        "name": "Osito",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-817-1585",
+        "website": "https://www.ositosf.co/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10647281314,
+      "lat": 37.7529848,
+      "lon": -122.4080783,
+      "tags": {
+        "addr:housenumber": "2794",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-10",
+        "cuisine": "mexican",
+        "internet_access": "no",
+        "name": "Taqueria San Francisco",
+        "payment:cards": "no",
+        "payment:credit_cards": "no",
+        "payment:debit_cards": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10650775710,
+      "lat": 37.752659,
+      "lon": -122.4133628,
+      "tags": {
+        "addr:housenumber": "3064",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-11",
+        "cuisine": "seafood;sushi",
+        "name": "Basa Seafood Express",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-550-2388"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10652821575,
+      "lat": 37.7527189,
+      "lon": -122.4087084,
+      "tags": {
+        "addr:housenumber": "2833",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-12",
+        "cuisine": "mexican",
+        "name": "La Torta Gorda",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10652851800,
+      "lat": 37.7529279,
+      "lon": -122.4088748,
+      "tags": {
+        "addr:housenumber": "2838",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-12",
+        "cuisine": "chinese",
+        "name": "Punjab Restaurant",
+        "opening_hours": "Mo off; Tu-Su 11:00-20:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10653584702,
+      "lat": 37.7528571,
+      "lon": -122.4097611,
+      "tags": {
+        "addr:housenumber": "2872",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-12",
+        "cuisine": "mexican",
+        "name": "Tio Chilo's Grill",
+        "opening_hours": "Mo off; Tu-Th 10:00-19:00; Fr 10:00-20:00; Sa 09:00-20:00; Su 09:00-18:00",
+        "phone": "+1 415-285-1382",
+        "website": "https://www.tiochilos.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10653584703,
+      "lat": 37.7528573,
+      "lon": -122.4098627,
+      "tags": {
+        "addr:housenumber": "2878",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-12",
+        "cuisine": "japanese",
+        "name": "Sake Bomb",
+        "opening_hours": "Mo-Th,Su 12:00-15:00,17:00-22:00; Fr-Sa 12:00-15:00,17:00-22:30",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-824-2878",
+        "website": "https://www.sakebombsf.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10653793785,
+      "lat": 37.7528365,
+      "lon": -122.4103254,
+      "tags": {
+        "addr:housenumber": "2904",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-12",
+        "cuisine": "mexican",
+        "name": "El Tomate",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10653835785,
+      "lat": 37.7527506,
+      "lon": -122.4117568,
+      "tags": {
+        "addr:housenumber": "2990",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2023-02-12",
+        "diet:keto": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "email": "hello@healthyishrepublic.com",
+        "name": "Healthyish Republic",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-601-2856",
+        "website": "https://www.healthyishrepublic.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10691775450,
+      "lat": 37.7567276,
+      "lon": -122.4209442,
+      "tags": {
+        "addr:housenumber": "1007",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-07-18",
+        "check_date:opening_hours": "2025-07-31",
+        "cuisine": "indian",
+        "description": "South Indian food",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "level": "0",
+        "name": "Udupi Palace",
+        "opening_hours": "Su-We 09:00-21:10; Th 09:00-21:20; Fr-Sa 09:00-21:50",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1-415-970-8000",
+        "url": "https://udupisanfran.com/",
+        "website": "https://udupipalacesanfranciscoca.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10966081889,
+      "lat": 37.7603713,
+      "lon": -122.418882,
+      "tags": {
+        "addr:housenumber": "3388",
+        "addr:street": "19th Street",
+        "amenity": "restaurant",
+        "check_date": "2025-11-25",
+        "name": "Café de Olla",
+        "opening_hours": "Mo off; Tu-We 11:00-20:00; Th-Fr 11:00-22:00; Sa 10:00-22:00; Su 10:00-15:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-870-5755",
+        "website": "https://cafedeollasf.square.site/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11275963269,
+      "lat": 37.7617229,
+      "lon": -122.4093077,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "vietnamese",
+        "name": "Bobo’s Cafe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11799118246,
+      "lat": 37.7647764,
+      "lon": -122.4195057,
+      "tags": {
+        "addr:housenumber": "2011",
+        "addr:postcode": "94110",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2024-04-06",
+        "name": "Kitava Kitchen",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "phone": "+1-415-780-1661",
+        "website": "https://www.kitava.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11806415019,
+      "lat": 37.7611238,
+      "lon": -122.4191544,
+      "tags": {
+        "addr:housenumber": "2243",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2024-04-09",
+        "old_name": "Bissap Baobab",
+        "shop": "vacant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11806415030,
+      "lat": 37.7604611,
+      "lon": -122.419071,
+      "tags": {
+        "addr:housenumber": "2293",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "check_date": "2025-05-25",
+        "cuisine": "mexican",
+        "name": "El Porteño II",
+        "outdoor_seating": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11806415038,
+      "lat": 37.7594948,
+      "lon": -122.4189835,
+      "tags": {
+        "addr:housenumber": "2345",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2024-04-09",
+        "cuisine": "mediterranean",
+        "name": "Arabian Nights"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11806415055,
+      "lat": 37.7487937,
+      "lon": -122.417976,
+      "tags": {
+        "addr:housenumber": "3017",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-06-17",
+        "name": "Shaska",
+        "opening_hours": "08:00-17:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11806415056,
+      "lat": 37.7484001,
+      "lon": -122.4179396,
+      "tags": {
+        "addr:housenumber": "3047",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-06-17",
+        "cuisine": "latin_american",
+        "level": "0",
+        "name": "El Honduras",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+1 415-341-0013"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11806415060,
+      "lat": 37.7519469,
+      "lon": -122.4182593,
+      "tags": {
+        "addr:housenumber": "2815",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-12-18",
+        "check_date:opening_hours": "2025-12-18",
+        "cuisine": "mexican",
+        "name": "La Santaneca de la Mission",
+        "opening_hours": "Th-Tu 08:30-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11806415068,
+      "lat": 37.7519135,
+      "lon": -122.4182569,
+      "tags": {
+        "addr:housenumber": "2823",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-12-18",
+        "check_date:opening_hours": "2025-12-18",
+        "cuisine": "mexican",
+        "name": "Mr. Pollo",
+        "opening_hours:signed": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12467348168,
+      "lat": 37.7585189,
+      "lon": -122.4196096,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3515",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "20th Street",
+        "addr:unit": "B",
+        "amenity": "restaurant",
+        "name": "Tadaima",
+        "opening_hours": "Mo-Th 11:00-16:00, Fr-Su 11:00-19:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12541355701,
+      "lat": 37.7622319,
+      "lon": -122.4214839,
+      "tags": {
+        "addr:housenumber": "665",
+        "addr:postcode": "94110",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-01-23",
+        "cuisine": "japanese",
+        "name": "Taishoken"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12748976201,
+      "lat": 37.7554866,
+      "lon": -122.4194911,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3230",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "22nd Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-27",
+        "cuisine": "japanese",
+        "level": "0",
+        "name": "Michiba Kitchen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12761648701,
+      "lat": 37.764041,
+      "lon": -122.4219626,
+      "tags": {
+        "addr:housenumber": "550",
+        "addr:postcode": "94110",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "indian",
+        "level": "0",
+        "name": "Apna Chulha",
+        "opening_hours": "Mo-Su 11:00-23:00",
+        "phone": "+1-415-400-4774",
+        "website": "https://www.apnachulhasf.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12863374038,
+      "lat": 37.7587444,
+      "lon": -122.4189233,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-06-01",
+        "check_date:opening_hours": "2025-06-01",
+        "cuisine": "barbecue",
+        "level": "0",
+        "name": "Pete's BBQ",
+        "opening_hours": "Mo-Sa 11:00-17:30; Su off",
+        "phone": "+1 415-826-1009",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12863374040,
+      "lat": 37.7580398,
+      "lon": -122.4191698,
+      "tags": {
+        "addr:housenumber": "2434",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-12-30",
+        "cuisine": "curry",
+        "indoor_seating": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "level": "0",
+        "name": "Mission Curry House",
+        "outdoor_seating": "no",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+1-415-872-9130"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12872349014,
+      "lat": 37.7659027,
+      "lon": -122.421819,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "443",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "name": "Venga Empanadas",
+        "website": "http://www.vengaempanadas.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12954295701,
+      "lat": 37.7666694,
+      "lon": -122.4072637,
+      "tags": {
+        "addr:housenumber": "225",
+        "addr:street": "Potrero Avenue",
+        "amenity": "restaurant",
+        "name": "Martin De Porres House of Hospitality",
+        "website": "https://martindeporres.org/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13062606921,
+      "lat": 37.7635152,
+      "lon": -122.4219306,
+      "tags": {
+        "addr:housenumber": "590",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2025-08-10",
+        "cuisine": "chinese",
+        "diet:vegetarian": "yes",
+        "name": "Bao",
+        "opening_hours": "11:30-14:30,17:30-21:30",
+        "phone": "+1-415-658-7453",
+        "website": "https://www.baovalencia.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13256223401,
+      "lat": 37.7688248,
+      "lon": -122.4150413,
+      "tags": {
+        "addr:housenumber": "76",
+        "addr:postcode": "94103",
+        "addr:street": "14th Street",
+        "amenity": "restaurant",
+        "check_date": "2025-10-29",
+        "cuisine": "bagel",
+        "name": "Bageletto",
+        "opening_hours": "Sa-Su 08:00-15:00; Mo-Fr 07:00-14:00",
+        "outdoor_seating": "yes",
+        "phone": "+1-415-869-8811",
+        "website": "https://bageletto.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13393504106,
+      "lat": 37.7529042,
+      "lon": -122.4183693,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2763",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "check_date": "2025-12-21",
+        "contact:facebook": "https://www.facebook.com/people/Casa-de-la-Condesa-Restaurant/100063724923783/",
+        "cuisine": "mexican",
+        "currency:XBT": "yes",
+        "name": "Casa de la Condesa",
+        "opening_hours": "We-Mo 11:00-20:00",
+        "payment:lightning": "yes",
+        "payment:lightning:operator": "square",
+        "payment:lightning_contactless": "no",
+        "payment:onchain": "no",
+        "phone": "+1-415-829-3300",
+        "website": "https://www.casadelacondesa.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13480221713,
+      "lat": 37.7644549,
+      "lon": -122.4216868,
+      "tags": {
+        "addr:housenumber": "525",
+        "addr:postcode": "94110",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "japanese;curry",
+        "name": "Curry Hyuga",
+        "website": "https://curryhyuga.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13533404762,
+      "lat": 37.752772,
+      "lon": -122.411405,
+      "tags": {
+        "addr:housenumber": "2962",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-02-07",
+        "cuisine": "mexican",
+        "name": "La Vaca Birria"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13606033239,
+      "lat": 37.7529918,
+      "lon": -122.4078167,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2778",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-02-27",
+        "contact:twitter": "https://x.com/Dmaizecatering",
+        "cuisine": "salvadoran",
+        "currency:XBT": "yes",
+        "name": "Pupuseria Metapan",
+        "payment:lightning": "yes",
+        "payment:lightning:operator": "square",
+        "payment:lightning_contactless": "no",
+        "payment:onchain": "no",
+        "phone": "+1-415-374-7504",
+        "website": "https://dmaize.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13630930796,
+      "lat": 37.7524149,
+      "lon": -122.4139425,
+      "tags": {
+        "addr:housenumber": "2801",
+        "addr:street": "Folsom Street",
+        "amenity": "restaurant",
+        "check_date": "2026-03-09",
+        "cuisine": "peruvian",
+        "diet:chicken": "yes",
+        "diet:gluten_free": "yes",
+        "diet:meat": "yes",
+        "diet:seafood": "yes",
+        "diet:vegetarian": "yes",
+        "email": "cholosynew@gmail.com",
+        "level": "0",
+        "name": "Cholo Soy",
+        "opening_hours": "Mo,Su 11:00-21:00; Tu-Sa 11:00-22:00",
+        "phone": "+1 415-341-0027",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13631136504,
+      "lat": 37.7523378,
+      "lon": -122.415493,
+      "tags": {
+        "addr:housenumber": "3161",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-17",
+        "cuisine": "mexican",
+        "level": "0",
+        "name": "Donaji Restaurant",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13696517263,
+      "lat": 37.7523837,
+      "lon": -122.4178273,
+      "tags": {
+        "addr:housenumber": "3266",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Itria",
+        "website": "https://www.itriasf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13699309840,
+      "lat": 37.7523953,
+      "lon": -122.4143903,
+      "tags": {
+        "addr:housenumber": "3109",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-17",
+        "cuisine": "salvadoran",
+        "level": "0",
+        "name": "Anjotitos Salvadoreños \"Aminta\"",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13700173435,
+      "lat": 37.7532006,
+      "lon": -122.4186936,
+      "tags": {
+        "addr:housenumber": "2738",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "cuisine": "breakfast;american;latin_american",
+        "name": "Mission's Kitchen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13700173444,
+      "lat": 37.7535578,
+      "lon": -122.4187306,
+      "tags": {
+        "addr:housenumber": "2706",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "cuisine": "filipino",
+        "name": "Kababayan",
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-18:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13719736164,
+      "lat": 37.7513204,
+      "lon": -122.418211,
+      "tags": {
+        "addr:housenumber": "2859",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "cuisine": "peruvian;chicken",
+        "name": "Roosters",
+        "opening_hours": "Mo-Th 11:30-20:30; Fr 11:30-21:30; Sa 08:30-21:30; Su 08:30-20:30",
+        "website": "https://roostersperu.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13724354401,
+      "lat": 37.7559862,
+      "lon": -122.421209,
+      "tags": {
+        "addr:housenumber": "1050",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-11-28",
+        "check_date:diet:vegetarian": "2026-11-28",
+        "check_date:opening_hours": "2026-05-18",
+        "cuisine": "vietnamese",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Hem by LeQuy",
+        "opening_hours": "We-Mo 11:00-21:00",
+        "outdoor_seating": "no",
+        "phone": "+1-415-829-3442",
+        "self_service": "no",
+        "website": "https://pholequy.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13724354423,
+      "lat": 37.7588762,
+      "lon": -122.4214772,
+      "tags": {
+        "addr:housenumber": "878",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "ethiopian",
+        "name": "Cafe Ethiopia",
+        "opening_hours": "We-Mo 17:00-20:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13725887499,
+      "lat": 37.7599004,
+      "lon": -122.421276,
+      "tags": {
+        "addr:housenumber": "807",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "vietnamese",
+        "name": "Chic N' Time",
+        "opening_hours": "Tu-Th 16:30-21:00; Fr-Su 12:00-21:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13725904217,
+      "lat": 37.7558203,
+      "lon": -122.4208567,
+      "tags": {
+        "addr:housenumber": "1071",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "sushi",
+        "indoor_seating": "yes",
+        "name": "Sushi Easy",
+        "opening_hours": "Mo-Fr 17:00-22:00; Sa,Su 12:00-22:00",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13737988462,
+      "lat": 37.7530331,
+      "lon": -122.4067021,
+      "tags": {
+        "addr:housenumber": "2704",
+        "addr:street": "24th Street",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Caprizza Ristorante"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13762267226,
+      "lat": 37.7554984,
+      "lon": -122.4193889,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3224",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "22nd Street",
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "House of Dim Sum",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "website": "https://www.whadaphosf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13762384812,
+      "lat": 37.755485,
+      "lon": -122.4195707,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3234",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "22nd Street",
+        "amenity": "restaurant",
+        "cuisine": "chicken",
+        "name": "Zhengxin Chicken Steak",
+        "phone": "+1-415-829-3294",
+        "website": "https://zhengxinca.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13762384813,
+      "lat": 37.7554985,
+      "lon": -122.4194071,
+      "tags": {
+        "addr:housenumber": "3224 1/2",
+        "addr:street": "22nd Street",
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "Al Carajo",
+        "website": "https://alcarajosf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13765423259,
+      "lat": 37.7570402,
+      "lon": -122.4205847,
+      "tags": {
+        "addr:housenumber": "3274",
+        "addr:street": "21st Street",
+        "amenity": "restaurant",
+        "check_date": "2026-04-26",
+        "cuisine": "pizza",
+        "name": "Serrano's Pizza",
+        "phone": "+1-415-695-1615",
+        "website": "https://www.serranospizza.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13768569901,
+      "lat": 37.755244,
+      "lon": -122.4204804,
+      "tags": {
+        "addr:housenumber": "3279",
+        "addr:street": "22nd Street",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "Heung Yuen",
+        "phone": "+1 415-648-2666",
+        "website": "http://www.heungyuen.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13810110230,
+      "lat": 37.7550685,
+      "lon": -122.4230324,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1001",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Guerrero Street",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "indoor_seating": "yes",
+        "name": "Luisa's Ristorante and Wine Bar",
+        "outdoor_seating": "no",
+        "phone": "+1 415-800-7544",
+        "website": "https://italianrestaurantsanfrancisco.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13816468429,
+      "lat": 37.7642724,
+      "lon": -122.4219904,
+      "tags": {
+        "addr:housenumber": "538",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "japanese",
+        "diet:non-vegetarian": "yes",
+        "diet:seafood": "yes",
+        "diet:vegetarian": "yes",
+        "level": "0",
+        "name": "Kiku Sushi & Vegetarian",
+        "opening_hours": "Mo off; Tu-Th 11:30-14:30,17:00-21:00; Fr 11:30-14:30,17:00-21:30; Sa 12:00-15:00,17:00-21:30; Su 17:00-21:30",
+        "phone": "+1-415-400-4171",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13816468430,
+      "lat": 37.7644439,
+      "lon": -122.422009,
+      "tags": {
+        "addr:housenumber": "524",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "peruvian",
+        "level": "0",
+        "name": "Limón",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13826382601,
+      "lat": 37.7548227,
+      "lon": -122.4230049,
+      "tags": {
+        "addr:housenumber": "1009",
+        "addr:street": "Guerrero Street",
+        "amenity": "restaurant",
+        "check_date": "2026-07-18",
+        "cuisine": "sushi",
+        "indoor_seating": "yes",
+        "name": "Fenikkusu",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13826382603,
+      "lat": 37.7549036,
+      "lon": -122.4230099,
+      "tags": {
+        "addr:housenumber": "1007",
+        "addr:street": "Guerrero Street",
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "Frenchie",
+        "outdoor_seating": "no",
+        "phone": "+1 415-793-5897",
+        "website": "https://frenchiewinebar.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13826382604,
+      "lat": 37.7549491,
+      "lon": -122.4230133,
+      "tags": {
+        "addr:housenumber": "1005",
+        "addr:street": "Guerrero Street",
+        "amenity": "restaurant",
+        "cuisine": "thai",
+        "indoor_seating": "yes",
+        "name": "Aroi Thai",
+        "outdoor_seating": "no",
+        "phone": "+1 415-655-9696",
+        "website": "https://www.aroisf.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13841164652,
+      "lat": 37.7643316,
+      "lon": -122.4216861,
+      "tags": {
+        "addr:housenumber": "535",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "name": "Yummy Pizza",
+        "phone": "+1 415-500-4244",
+        "website": "https://www.yummypizzatwo.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13841356416,
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "tags": {
+        "addr:housenumber": "659",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "check_date": "2026-05-10",
+        "cuisine": "indian",
+        "name": "Curry Up Now",
+        "opening_hours": "Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00",
+        "phone": "+1-800-536-0000",
+        "website": "https://www.curryupnow.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13948047252,
+      "lat": 37.7560426,
+      "lon": -122.4068271,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1000",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Potrero Avenue",
+        "amenity": "restaurant",
+        "contact:facebook": "https://www.facebook.com/dolores.waterfall",
+        "contact:instagram": "https://www.instagram.com/doloreswaterfall",
+        "cuisine": "mexican",
+        "name": "Waterfall Cevicheria",
+        "opening_hours": "Mo-Su 12:00-20:00",
+        "phone": "+1-415-658-7134",
+        "website": "https://doloreswaterfall.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13950940798,
+      "lat": 37.7556396,
+      "lon": -122.4067771,
+      "tags": {
+        "addr:housenumber": "1028",
+        "addr:street": "Potrero Avenue",
+        "amenity": "restaurant",
+        "cuisine": "mexican;salvadoran",
+        "name": "La Paz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14284531770,
+      "lat": 37.7645938,
+      "lon": -122.4220333,
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "510",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "name": "Valencia Table"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14418809910,
+      "lat": 37.7679296,
+      "lon": -122.4179671,
+      "tags": {
+        "addr:housenumber": "328",
+        "addr:street": "South Van Ness Avenue",
+        "amenity": "restaurant",
+        "check_date": "2026-11-25",
+        "name": "Los Yaquis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 169204244,
+      "center": {
+        "lat": 37.7688222,
+        "lon": -122.4151242
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "82",
+        "addr:postcode": "94103",
+        "addr:state": "CA",
+        "addr:street": "14th Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "check_date": "2022-09-24",
+        "contact:facebook": "izakayarintaro",
+        "contact:instagram": "mr_rintaro",
+        "cuisine": "japanese",
+        "drink:beer": "yes",
+        "drink:sake": "yes",
+        "drink:wine": "yes",
+        "indoor_seating": "yes",
+        "name": "Rintaro",
+        "opening_hours": "Mo-Sa 17:00-22:00; Su off",
+        "opening_hours:url": "https://izakayarintaro.com/",
+        "outdoor_seating": "patio",
+        "reservation": "recommended",
+        "website": "https://izakayarintaro.com/",
+        "website:menu": "https://izakayarintaro.com/#menu",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 224919831,
+      "center": {
+        "lat": 37.7639162,
+        "lon": -122.4167047
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3176",
+        "addr:postcode": "94110",
+        "addr:street": "17th Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "check_date": "2024-01-27",
+        "cuisine": "burger",
+        "height": "7",
+        "leisure": "bowling_alley",
+        "name": "Mission Bowling Club"
+      }
+    },
+    {
+      "type": "way",
+      "id": 255956517,
+      "center": {
+        "lat": 37.771486,
+        "lon": -122.4167664
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "regional",
+        "height": "7",
+        "name": "1601 Bar And Kitchen"
+      }
+    },
+    {
+      "type": "way",
+      "id": 258962187,
+      "center": {
+        "lat": 37.7571348,
+        "lon": -122.4213507
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "990",
+        "addr:state": "CA",
+        "addr:street": "Valencia Street",
+        "amenity": "restaurant",
+        "building": "retail",
+        "check_date": "2026-05-10",
+        "cuisine": "filipino",
+        "diet:vegan": "yes",
+        "name": "Señor Sisig",
+        "opening_hours": "Su,Mo-Th 11:00-20:00; Fr,Sa 11:00-21:00",
+        "opening_hours:url": "https://www.senorsisig.com/restaurant",
+        "outdoor_seating": "patio;parklet",
+        "phone": "+1 855 7474455",
+        "takeaway": "yes",
+        "website": "https://www.senorsisig.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 259056907,
+      "center": {
+        "lat": 37.7559699,
+        "lon": -122.4068923
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1002",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Potrero Avenue",
+        "amenity": "restaurant",
+        "building": "yes",
+        "check_date:currency:XBT": "2025-12-12",
+        "contact:instagram": "https://www.instagram.com/newkirkssf/",
+        "cuisine": "sandwich;burger;cheesesteak;salad;soup",
+        "currency:XBT": "yes",
+        "height": "5",
+        "name": "Newkirk's",
+        "opening_hours": "Tu-Fr 08:00-15:00; Sa 09:00-14:00",
+        "payment:lightning": "yes",
+        "payment:lightning:operator": "square",
+        "payment:lightning_contactless": "no",
+        "payment:onchain": "no",
+        "phone": "+1-415-962-7695",
+        "website": "https://www.newkirkssf.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 259067807,
+      "center": {
+        "lat": 37.7557666,
+        "lon": -122.4096554
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2406",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Bryant Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "check_date": "2026-03-28",
+        "cuisine": "mexican",
+        "name": "El Metate",
+        "opening_hours": "10:00-21:00",
+        "outdoor_seating": "yes",
+        "phone": "+1-415-641-7209",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 260177843,
+      "center": {
+        "lat": 37.7603955,
+        "lon": -122.4197069
+      },
+      "tags": {
+        "addr:housenumber": "3416",
+        "addr:street": "19th Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "barbecue",
+        "height": "8",
+        "name": "Hi Lo BBQ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 260345816,
+      "center": {
+        "lat": 37.7620461,
+        "lon": -122.4188706
+      },
+      "tags": {
+        "addr:housenumber": "3378",
+        "addr:postcode": "94110",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "contact:facebook": "RamenwellSF",
+        "contact:instagram": "ramenwellsf",
+        "contact:yelp": "https://www.yelp.com/biz/ramenwell-san-francisco-2",
+        "cuisine": "japanese;ramen",
+        "email": "ramenwell@gmail.com",
+        "height": "7",
+        "name": "Ramenwell",
+        "opening_hours": "Mo off; Tu 17:00-20:15; We,Th 11:30-14:30,16:30-20:15; Fr-Su 11:30-14:30,16:30-20:45",
+        "opening_hours:url": "https://www.ramenwell.com/",
+        "phone": "+1 415 5897680",
+        "reservation": "yes",
+        "website": "https://www.ramenwell.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 260946370,
+      "center": {
+        "lat": 37.759246,
+        "lon": -122.4110476
+      },
+      "tags": {
+        "addr:housenumber": "3000",
+        "addr:street": "20th Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "height": "5",
+        "name": "Penny Roma",
+        "website": "https://pennyroma.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 261103517,
+      "center": {
+        "lat": 37.761791,
+        "lon": -122.4179711
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3349",
+        "addr:postcode": "94110",
+        "addr:street": "18th Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "check_date": "2026-01-24",
+        "cuisine": "salvadoran",
+        "height": "11",
+        "name": "Balompié Cafe",
+        "opening_hours": "Mo-Tu off; We-Fr 10:00-20:00; Sa-Su 09:00-20:00",
+        "outdoor_seating": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 261146642,
+      "center": {
+        "lat": 37.7586558,
+        "lon": -122.4166125
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "check_date": "2025-10-09",
+        "cuisine": "mexican",
+        "name": "San Jalisco"
+      }
+    },
+    {
+      "type": "way",
+      "id": 342355386,
+      "center": {
+        "lat": 37.7587446,
+        "lon": -122.4152285
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "3321",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "20th Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "breakfast;coffee_shop",
+        "name": "Kahnfections",
+        "website": "https://kahnfections.com/",
+        "website:menu": "https://kahnfections.com/menu/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 460114150,
+      "center": {
+        "lat": 37.7727823,
+        "lon": -122.4188698
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "1600",
+        "addr:postcode": "94103",
+        "addr:street": "Mission Street",
+        "amenity": "restaurant",
+        "cuisine": "mexican",
+        "name": "Taqueria Cazadores",
+        "opening_hours": "Mo-Fr 09:00-18:30",
+        "outdoor_seating": "yes",
+        "phone": "+1 415 503 0340",
+        "website": "http://taqueriacazadores.net/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 505189954,
+      "center": {
+        "lat": 37.7595859,
+        "lon": -122.4102109
+      },
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "2170",
+        "addr:postcode": "94110",
+        "addr:state": "CA",
+        "addr:street": "Bryant Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "check_date": "2023-02-22",
+        "cuisine": "korean",
+        "description": "Korean, charcoal BBQ restaurant",
+        "email": "hello@sanhowon.com",
+        "name": "San Ho Won",
+        "opening_hours": "Mo-Tu off; We-Th,Su 17:00-21:30; Fr-Sa 17:00-22:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1 415-868-4479",
+        "website": "https://www.sanhowon.com/",
+        "wheelchair": "yes"
+      }
+    }
+  ]
+}

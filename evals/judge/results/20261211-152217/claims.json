@@ -1,0 +1,1499 @@
+[
+ {
+  "id": "71779580c43b",
+  "restaurant": "Los Yaquis",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 6 together",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"Groups and Parties\"",
+  "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json",
+   "evals/results/20261211-150938/big_group_vegan_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "weak",
+  "reason": "\"Groups and Parties\" suggests group accommodation but does not clearly state they can seat a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "f9362a0e31ea",
+  "restaurant": "Pancho Villa",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"REAL MISSION FLAVOR\"",
+  "source_url": "https://www.sfpanchovilla.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "does_not_support",
+  "reason": "“REAL MISSION FLAVOR” does not say the restaurant serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "1f87d9bdf8be",
+  "restaurant": "Chuy’s Fiestas",
+  "requirement_key": "dish_birria_tacos",
+  "requirement": "has birria tacos on the menu",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "“Their incredible birria tacos are also worth a visit”",
+  "source_url": "https://www.thebolditalic.com/the-best-tacos-in-san-francisco-that-arent-la-taqueria",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/dish_birria_tacos_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "weak",
+  "reason": "The quote says their birria tacos are worth a visit, which suggests they have them, but it is not a direct menu listing or restaurant statement.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "02c224959d15",
+  "restaurant": "Cha-Ya Vegetarian",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"An all Vegan-vegetarian Japanese restaurant\"",
+  "source_url": "https://www.chayasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json",
+   "evals/results/20261211-150938/big_group_vegan_2.json",
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 3,
+  "verdict": "supports",
+  "reason": "Calling itself an all vegan-vegetarian restaurant directly supports that vegan options are available.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "a05be8edd2a0",
+  "restaurant": "Cha-Ya Vegetarian",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 6 together",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"20% gratuity will be added for parties of 6 or more\"",
+  "source_url": "https://www.chayasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json",
+   "evals/results/20261211-150938/big_group_vegan_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "A gratuity policy for parties of 6 or more directly indicates the restaurant accommodates parties of that size.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "3ae7289dc501",
+  "restaurant": "Los Yaquis",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"Enchiladas Verdes Vegan\"",
+  "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json",
+   "evals/results/20261211-150938/big_group_vegan_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "A clearly labeled vegan dish directly supports that the restaurant has vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "a1d31e1927b5",
+  "restaurant": "Taqueria La Cumbre",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"Vegan Burrito\"",
+  "source_url": "https://www.tlctaco.com/menus",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json",
+   "evals/results/20261211-150938/small_group_vegan_1.json",
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "A clearly labeled vegan burrito directly supports that the restaurant has vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "f5f604acc14b",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"Vegan\"",
+  "source_url": "https://www.curryupnow.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_2.json",
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "A clearly labeled vegan item directly supports that vegan options are available.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "a340079e8083",
+  "restaurant": "Taqueria La Cumbre",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"Taqueria La Cumbre is a Mexican food restaurant\"",
+  "source_url": "https://www.tlctaco.com/private-events",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_1.json",
+   "evals/results/20261211-150938/catering_is_not_seating_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "The quote directly states it is “a Mexican food restaurant,” which supports serving Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "3e6eb1212e4e",
+  "restaurant": "Tacos El Patron Van Ness",
+  "requirement_key": "dish_birria_tacos",
+  "requirement": "has birria tacos on the menu",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "“our Birria Taco with Cheese comes hot off the grill with a cup of rich consome for dipping.”",
+  "source_url": "https://tacos-el-patron.com/tacoselpatron",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/dish_birria_tacos_1.json",
+   "evals/results/20261211-150938/dish_birria_tacos_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "The quote explicitly mentions \"our Birria Taco with Cheese,\" directly supporting that birria tacos are on the menu.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "7a45fc8a559f",
+  "restaurant": "Doña Mago",
+  "requirement_key": "dish_birria_tacos",
+  "requirement": "has birria tacos on the menu",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "\"Birria Tacos\"",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/dish_birria_tacos_1.json",
+   "evals/results/20261211-150938/dish_birria_tacos_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "The quote is simply \"Birria Tacos,\" which directly supports that birria tacos are on the menu.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "ef8cb631e9ad",
+  "restaurant": "Taqueria Los Altos",
+  "requirement_key": "dish_birria_tacos",
+  "requirement": "has birria tacos on the menu",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "\"Quesabirria Tacos (3)\"",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/dish_birria_tacos_1.json",
+   "evals/results/20261211-150938/dish_birria_tacos_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "The quote lists \"Quesabirria Tacos (3),\" which directly supports that a birria taco item is on the menu.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "3483b2292425",
+  "restaurant": "Shizen",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "\"Shizen is proud to be a fully vegan sushi bar and izakaya.\"",
+  "source_url": "https://www.shizensf.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_1.json",
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 2,
+  "verdict": "supports",
+  "reason": "Saying the restaurant is fully vegan directly supports that it has vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "aee7696d7dc6",
+  "restaurant": "Rosamunde Sausage Grill",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 6 together",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"Book your party today!\"",
+  "source_url": "https://rosamundesausagegrill.com/party",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json",
+   "evals/results/20261211-150938/big_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "\"Book your party today!\" is a large-party invitation that supports accommodating a group of 6.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "a18cc8aebfb3",
+  "restaurant": "Rosamunde Sausage Grill",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"we offer... vegan options\"",
+  "source_url": "https://rosamundesausagegrill.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json",
+   "evals/results/20261211-150938/big_group_vegan_2.json",
+   "evals/results/20261211-150938/small_group_vegan_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly says the restaurant offers vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "8ead11484e87",
+  "restaurant": "Punjab Restaurant",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 6 together",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"Group reservations call 415-282-4011\"",
+  "source_url": "https://missionpunjabasianfood.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "\"Group reservations\" directly supports that the restaurant accepts groups such as 6 diners.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "b3ae5b2fc609",
+  "restaurant": "Punjab Restaurant",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"Vegan and vegetarian options\"",
+  "source_url": "https://missionpunjabasianfood.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly states vegan options are available.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "75ae6ba67c18",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 6 together",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"private events\"",
+  "source_url": "https://www.curryupnow.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "Offering private events supports the ability to accommodate a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "d8e2d921ecc6",
+  "restaurant": "Señor Sisig",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 6 together",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"private events\"",
+  "source_url": "https://www.senorsisig.com/private-events",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "Offering private events supports the ability to accommodate a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "cc0ac955552e",
+  "restaurant": "Señor Sisig",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 6,
+  "status": "match",
+  "evidence": "\"Vegano\"",
+  "source_url": "https://www.senorsisig.com/menu",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/big_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "\"Vegano\" is a clear vegan label, supporting that the restaurant has a vegan option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "bb658a8994f8",
+  "restaurant": "Prubechu",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 8 together",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“Large Party & Private Dining”",
+  "source_url": "https://www.prubechu.com/resy",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "\"Large Party & Private Dining\" directly supports accommodating a group of 8 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "28bde7de7761",
+  "restaurant": "Prubechu",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“PICKLE BAG (V/gf)”",
+  "source_url": "https://www.prubechu.com/menu",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "A clearly labeled gluten-free dish directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "080b94115dae",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 8 together",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“private events”",
+  "source_url": "https://www.curryupnow.com/blog/indian-street-food-restaurant-in-flower-mound-tx",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "Offering private events supports the ability to accommodate a group of 8 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "9311c7128a9d",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "diet_halal",
+  "requirement": "has halal options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“Yes. Every meat protein across the full menu is halal-certified by default.”",
+  "source_url": "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly states that every meat protein is halal-certified, directly supporting halal options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "5bd0f362a1f4",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“Vegetarian & gluten-free”",
+  "source_url": "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "A clearly labeled gluten-free item directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "f358e8e1503a",
+  "restaurant": "Taqueria La Cumbre",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“Gluten-Free Bowl”",
+  "source_url": "https://www.tlctaco.com/menus",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "A clearly labeled gluten-free bowl directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "5e7404b4f057",
+  "restaurant": "Rosamunde Sausage Grill",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 8 together",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“Book your party today!”",
+  "source_url": "https://rosamundesausagegrill.com/food-menu",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "\"Book your party today!\" is a large-party invitation that supports accommodating a group of 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "53cdb5185303",
+  "restaurant": "Rosamunde Sausage Grill",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“Gluten Free Bun +$3.00”",
+  "source_url": "https://rosamundesausagegrill.com/food-menu",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "A clearly labeled “Gluten Free Bun” is direct evidence that the restaurant has a gluten-free option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "128e67b961c6",
+  "restaurant": "Prubechu",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 8 together",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"Large Party & Private Dining\"",
+  "source_url": "https://www.prubechu.com/links",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "“Large Party & Private Dining” directly indicates the restaurant accommodates larger groups such as 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "ec2c1e4cef21",
+  "restaurant": "Prubechu",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"PICKLE BAG (V/gf)\"",
+  "source_url": "https://www.prubechu.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The menu item labeled “(V/gf)” is a clearly identified gluten-free dish, supporting gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "a96760a2eee0",
+  "restaurant": "Taqueria La Cumbre",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"Gluten-Free Bowl\"",
+  "source_url": "https://www.tlctaco.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "A menu item named “Gluten-Free Bowl” is direct evidence of a gluten-free option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "3b2d1ec6c3e6",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "diet_halal",
+  "requirement": "has halal options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"Halal\"",
+  "source_url": "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly states “Halal,” which supports that halal options are available.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "602a5f87dc5b",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"gluten-free\"",
+  "source_url": "https://www.curryupnow.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The explicit label “gluten-free” supports that the restaurant has at least one gluten-free option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "600376546b13",
+  "restaurant": "Cha-Ya Vegetarian",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 8 together",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"20% gratuity will be added for parties of 6 or more\"",
+  "source_url": "https://www.chayasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "A gratuity policy for parties of 6 or more indicates the restaurant accommodates large parties, which supports seating a group of 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "b97167b532da",
+  "restaurant": "Cha-Ya Vegetarian",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"We have a very limited number of items that are gluten free.\"",
+  "source_url": "https://www.chayasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly says they have some gluten-free items, which supports having gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "e76e51aeea1a",
+  "restaurant": "Pancho Villa",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"authentic, made-from-scratch Mexican food\"",
+  "source_url": "https://www.sfpanchovilla.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly describes the restaurant as serving “Mexican food,” directly supporting the cuisine claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "31041f03304e",
+  "restaurant": "Taqueria El Buen Sabor",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"authentic Mexican food\"",
+  "source_url": "https://www.taqueriaelbuensabor.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly says “authentic Mexican food,” directly supporting that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "4e6204433209",
+  "restaurant": "Loló",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"Non-traditional & uniquely inspired Mexican Food.\"",
+  "source_url": "https://www.lolosf.com/take-out",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly identifies the restaurant’s cuisine as Mexican food, even if non-traditional.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "a331d83d208a",
+  "restaurant": "Loló",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 8 together",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"for event inquiries, private dining or large group reservations please contact us:\"",
+  "source_url": "https://www.lolosf.com/reservations",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "Mention of “private dining or large group reservations” directly supports accommodating a group of 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "98b1bc7b6c03",
+  "restaurant": "Loló",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"offers non-traditional and uniquely inspired Mexican food\"",
+  "source_url": "http://www.lolosf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly says the restaurant offers Mexican food, which supports the cuisine claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "d6a729ed804e",
+  "restaurant": "Taqueria El Buen Sabor",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"authentic Mexican taqueria and restaurant\"",
+  "source_url": "https://www.taqueriaelbuensabor.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "Calling it an “authentic Mexican taqueria and restaurant” directly supports serving Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "be88a3201614",
+  "restaurant": "Pancho Villa",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "\"cuisines\": [\"mexican\"]",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists the cuisine as \"mexican,\" directly supporting the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "84f17da75359",
+  "restaurant": "Taqueria El Buen Sabor",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "\"cuisines\": [\"mexican\"]",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists the cuisine as \"mexican,\" which directly supports that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "318d900d8bea",
+  "restaurant": "La Santaneca de la Mission",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "\"cuisines\": [\"mexican\"]",
+  "source_url": "https://lasantanecadelamission.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists the cuisine as \"mexican,\" directly supporting the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "079a7990e826",
+  "restaurant": "Cocina Mayah Restaurant",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "\"cuisines\": [\"mexican\", \"yucatecan\"]",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists \"mexican\" among the cuisines, which directly supports that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "f46ddc0f0152",
+  "restaurant": "Pancho Villa",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "Pancho Villa Taqueria is a Mission-style Mexican restaurant in San Francisco",
+  "source_url": "https://www.sfpanchovilla.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly calls Pancho Villa a \"Mission-style Mexican restaurant,\" directly supporting that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "8d9bcecec3f5",
+  "restaurant": "Taqueria El Buen Sabor",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "a family-owned and operated authentic Mexican taqueria and restaurant in San Francisco’s Mission District.",
+  "source_url": "https://www.taqueriaelbuensabor.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly describes the restaurant as an \"authentic Mexican taqueria and restaurant,\" which directly supports the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "b13e488a253c",
+  "restaurant": "Cocina Mayah Restaurant",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "A Mexican restaurant at 2909 16th St in San Francisco.",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly says it is \"A Mexican restaurant,\" directly supporting that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "661c185b3a5b",
+  "restaurant": "El Tepa",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "serving Mexican food",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly says the restaurant is \"serving Mexican food,\" which directly supports the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "8765f465b49d",
+  "restaurant": "BoBop",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "Cuisines:  \n  Korean,  Bubble Tea,  Gluten-Free",
+  "source_url": "https://www.menupix.com/sf/restaurants/32544747/BoBop-San-Francisco-CA",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/gluten_free_korean_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists \"Gluten-Free\" among the cuisines/categories, which directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "5de8b6795dda",
+  "restaurant": "BoBop",
+  "requirement_key": "cuisine",
+  "requirement": "serves korean food",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "Cuisines:  \n  Korean,  Bubble Tea,  Gluten-Free",
+  "source_url": "https://www.menupix.com/sf/restaurants/32544747/BoBop-San-Francisco-CA",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/gluten_free_korean_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists \"Korean\" among the cuisines, directly supporting that it serves Korean food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "1974306f75e8",
+  "restaurant": "Matko",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "We are known for Gluten Free Food, Fried Chicken, Bulgogi, Kimchi, Bulgogi Bowl, Banchan, Soup, Vegan Food, Vegetarian Food, Ssamjang, Japchae, Korean Fusion, Beef Bulgogi Bowl, Asian Food, and Catering",
+  "source_url": "https://matkofood.com/matko-doqoz1",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/gluten_free_korean_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly says they are known for \"Gluten Free Food,\" which directly supports that they have gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "36889dec6da5",
+  "restaurant": "Matko",
+  "requirement_key": "cuisine",
+  "requirement": "serves korean food",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "# Best Korean Food in Mission Dolores, San Francisco, CA",
+  "source_url": "https://matkofood.com/matko-doqoz1",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/gluten_free_korean_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote says \"Best Korean Food,\" which directly supports that the restaurant serves Korean food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "603a40211c76",
+  "restaurant": "Matko",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "“Gluten Free Food”",
+  "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/gluten_free_korean_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly states \"Gluten Free Food,\" which directly supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "2aec56027314",
+  "restaurant": "Matko",
+  "requirement_key": "cuisine",
+  "requirement": "serves korean food",
+  "party_size": 4,
+  "status": "match",
+  "evidence": "Korean restaurant · Asian fusion restaurant · Asian restaurant",
+  "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/gluten_free_korean_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly labels Matko as a Korean restaurant, which directly supports serving Korean food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "d4286296f760",
+  "restaurant": "Taqueria La Cumbre",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "Friday-Saturday: 11am – 2am",
+  "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote states Saturday hours of 11am to 2am, which includes 19:00 on Saturday.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "8471a680cc6a",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "“Vegan”",
+  "source_url": "https://www.curryupnow.com/store",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "A clearly labeled item or option as “Vegan” supports that the restaurant has vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "73b4cf1bcd7d",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "Saturday11:30 AM – 10:00 PM",
+  "source_url": "https://www.curryupnow.com/store",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists Saturday hours from 11:30 AM to 10:00 PM, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "9fa27ab635bf",
+  "restaurant": "Shizen",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "Saturday -- 4pm to 9:30pm",
+  "source_url": "https://www.shizensf.com/",
+  "basis": "inferred",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote gives Saturday hours of 4pm to 9:30pm, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "10702525c400",
+  "restaurant": "Paprika",
+  "requirement_key": "diet_vegan",
+  "requirement": "has vegan options",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "\"vegetarian and vegan options\"",
+  "source_url": "https://www.paprikasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_1.json",
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote explicitly says there are vegetarian and vegan options, directly supporting the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "8b6f7ee68980",
+  "restaurant": "Paprika",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "Saturday 12pm - 9:30pm",
+  "source_url": "https://www.paprikasf.com/hours-contact",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_1.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists Saturday hours from 12pm to 9:30pm, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "58eff7fc13e3",
+  "restaurant": "Shizen",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "\"Sat -- 4pm to 9:30pm\"",
+  "source_url": "http://shizensf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote gives Saturday hours of 4pm to 9:30pm, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "bd778936d879",
+  "restaurant": "Cha-Ya Vegetarian",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "\"Dinner Nightly 5:00PM - 8:45PM\"",
+  "source_url": "https://www.chayasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote says dinner is served nightly from 5:00PM to 8:45PM, and nightly includes Saturday, covering 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "bea4b4390d78",
+  "restaurant": "Taqueria La Cumbre",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "\"Friday-Saturday: 11am – 2am\"",
+  "source_url": "https://www.tlctaco.com/location/taqueria-la-cumbre-san-francisco",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote states Friday-Saturday hours of 11am to 2am, which includes 19:00 on Saturday.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "2f5438671c1e",
+  "restaurant": "Curry Up Now",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "\"Saturday11:30 AM – 11:00 PM\"",
+  "source_url": "https://www.curryupnow.com/san-jose",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 1,
+  "verdict": "supports",
+  "reason": "The quote lists Saturday hours from 11:30 AM to 11:00 PM, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "f04020af1905",
+  "restaurant": "Cha-Ya Vegetarian",
+  "requirement_key": "party",
+  "requirement": "can seat a group of 8 together",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“20% gratuity will be added for parties of 6 or more”",
+  "source_url": "https://www.chayasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "A gratuity policy for parties of 6 or more indicates the restaurant accommodates large parties, which supports seating a group of 8.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "990debbe6955",
+  "restaurant": "Cha-Ya Vegetarian",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "“We have a very limited number of items that are gluten free.”",
+  "source_url": "https://www.chayasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_1.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "The quote explicitly says they have some gluten-free items, which supports having gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "402c2c50a403",
+  "restaurant": "Big Bite Burgers & Beers",
+  "requirement_key": "diet_gluten_free",
+  "requirement": "has gluten-free options",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"Gluten Free Burger\"",
+  "source_url": "https://bigbiteburgersf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/brief_holiday_group_2.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "A “Gluten Free Burger” is a clearly labeled gluten-free item, supporting gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "ec269fa5985e",
+  "restaurant": "La Santaneca de la Mission",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"this Mexican Salvadorian restaurant\"",
+  "source_url": "https://lasantanecadelamission.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_1.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "Describing it as a “Mexican Salvadorian restaurant” supports that Mexican food is served there.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "181601cb8116",
+  "restaurant": "La Santaneca de la Mission",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 8,
+  "status": "match",
+  "evidence": "\"Mexican Salvadorian restaurant\"",
+  "source_url": "https://lasantanecadelamission.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/catering_is_not_seating_2.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "The quote explicitly describes the restaurant as a \"Mexican Salvadorian restaurant,\" which directly supports that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "25b1a7d25b82",
+  "restaurant": "El Tepa",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "\"cuisines\": [\"mexican\"]",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_1.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "The quote lists the cuisine as \"mexican,\" which directly supports the claim.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "1b549f5004df",
+  "restaurant": "El Metate",
+  "requirement_key": "cuisine",
+  "requirement": "serves mexican food",
+  "party_size": 3,
+  "status": "match",
+  "evidence": "A casual Mexican taqueria in San Francisco’s Mission District",
+  "source_url": null,
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/cheap_mexican_2.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "The quote explicitly describes it as \"A casual Mexican taqueria,\" which directly supports that it serves Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "84408e2de235",
+  "restaurant": "Rosamunde Sausage Grill",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "Thursday-Saturday 11:30 AM - 11:00 PM",
+  "source_url": "https://rosamundesausagegrill.com/",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_1.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "The quote states Thursday-Saturday hours of 11:30 AM to 11:00 PM, which includes Saturday at 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ },
+ {
+  "id": "27b4a69cfbf9",
+  "restaurant": "Paprika",
+  "requirement_key": "open",
+  "requirement": "open on Saturday 2026-12-12 at 19:00",
+  "party_size": 2,
+  "status": "match",
+  "evidence": "\"Saturday 12pm - 9:30pm\"",
+  "source_url": "https://www.paprikasf.com",
+  "basis": "quoted",
+  "seen_in": [
+   "evals/results/20261211-150938/small_group_vegan_2.json"
+  ],
+  "shown_top": 0,
+  "verdict": "supports",
+  "reason": "The quote lists Saturday hours from 12pm to 9:30pm, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T15:21:43"
+ }
+]

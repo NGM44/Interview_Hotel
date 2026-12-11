@@ -1,0 +1,114 @@
+[
+  {
+    "case": "brief_holiday_group",
+    "run": 1,
+    "passed": 14,
+    "total": 14,
+    "failed": {},
+    "top3": [
+      "Curry Up Now",
+      "Prubechu",
+      "Pancho Villa"
+    ],
+    "seconds": 34.8
+  },
+  {
+    "case": "big_group_vegan",
+    "run": 1,
+    "passed": 13,
+    "total": 13,
+    "failed": {},
+    "top3": [
+      "Cha-Ya Vegetarian",
+      "Prubechu",
+      "Curry Up Now"
+    ],
+    "seconds": 21.6
+  },
+  {
+    "case": "small_group_vegan",
+    "run": 1,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [
+      "Shizen",
+      "Cha-Ya Vegetarian",
+      "Taqueria La Cumbre"
+    ],
+    "seconds": 17.0
+  },
+  {
+    "case": "gluten_free_korean",
+    "run": 1,
+    "passed": 11,
+    "total": 11,
+    "failed": {},
+    "top3": [],
+    "seconds": 3.4
+  },
+  {
+    "case": "cheap_mexican",
+    "run": 1,
+    "passed": 10,
+    "total": 11,
+    "failed": {
+      "picks_have_contact": "missing contact: ['Cocina Mayah Restaurant', 'El Tepa']"
+    },
+    "top3": [
+      "Pancho Villa",
+      "Taqueria El Buen Sabor",
+      "La Santaneca de la Mission"
+    ],
+    "seconds": 14.6
+  },
+  {
+    "case": "closed_day",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "Prubechu"
+    ],
+    "seconds": 11.9
+  },
+  {
+    "case": "closed_day_early",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [],
+    "seconds": 6.9
+  },
+  {
+    "case": "dish_birria_tacos",
+    "run": 1,
+    "passed": 12,
+    "total": 14,
+    "failed": {
+      "picks_have_contact": "missing contact: ['Doña Mago', 'Taqueria Los Altos']",
+      "Loló dish_birria_tacos is not match": "Loló.dish_birria_tacos=match (\"Beef Birria Quesadillas\")"
+    },
+    "top3": [
+      "Loló",
+      "Doña Mago",
+      "Taqueria Los Altos"
+    ],
+    "seconds": 14.2
+  },
+  {
+    "case": "dish_not_invented",
+    "run": 1,
+    "passed": 10,
+    "total": 10,
+    "failed": {},
+    "top3": [
+      "YAMO",
+      "Shizen",
+      "Pink Onion"
+    ],
+    "seconds": 12.4
+  }
+]

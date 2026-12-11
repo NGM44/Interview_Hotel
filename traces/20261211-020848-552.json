@@ -1,0 +1,936 @@
+{
+  "run_id": "20261211-020848-552",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 4,
+    "cuisines": [
+      "filipino"
+    ],
+    "diets": [
+      "gluten_free"
+    ],
+    "allergies": [
+      "shellfish"
+    ],
+    "budget": "$$",
+    "style": "lively",
+    "date": "2026-12-18",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "diet_gluten_free",
+      "text": "has gluten-free options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Friday 2026-12-18 at 19:00",
+      "hard": true
+    },
+    {
+      "key": "budget",
+      "text": "typical main course within $$",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves filipino food",
+      "hard": true
+    },
+    {
+      "key": "style",
+      "text": "lively atmosphere",
+      "hard": false
+    }
+  ],
+  "plan": {
+    "summary": "Find a lively Filipino restaurant in Mission, San Francisco for 4 people on Friday 2026-12-18 at 7:00pm with gluten-free options and $$ pricing.",
+    "web_queries": [
+      "Filipino gluten-free Mission San Francisco lively",
+      "Mission San Francisco Filipino restaurant 4 people $$",
+      "Mission San Francisco Filipino Friday open 7pm"
+    ],
+    "site_terms": "gluten-free Filipino Mission San Francisco Friday 7pm menu hours lively"
+  },
+  "ranked": [
+    {
+      "key": "name:kababayan",
+      "origin": "web",
+      "id": null,
+      "name": "KABABAYAN",
+      "website": null,
+      "phone": null,
+      "address": "2706 Mission St, San Francisco, California",
+      "lat": 37.753684822839,
+      "lon": -122.418652498849,
+      "coverage": "web_only",
+      "sources": [
+        "https://m.yelp.com/biz/kababayan-san-francisco"
+      ],
+      "judgments": {
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention gluten-free options.",
+          "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“$ Filipino, Barbeque, Fast Food”",
+          "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“$ Filipino, Barbeque, Fast Food”",
+          "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+          "basis": "quoted"
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention a lively atmosphere.",
+          "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_gluten_free",
+        "open"
+      ],
+      "factors": {
+        "requirements": 40,
+        "nearby": 70,
+        "verified": 0
+      },
+      "distance_km": 1.26,
+      "fit": 49,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 23,
+      "rank": 1
+    },
+    {
+      "key": "name:pica pica arepa kitchen",
+      "origin": "web",
+      "id": null,
+      "name": "Pica Pica Arepa Kitchen",
+      "website": null,
+      "phone": null,
+      "address": "Mission, San Francisco",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen"
+      ],
+      "judgments": {
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“Pica Pica in the Mission is an entirely gluten-free restaurant”",
+          "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+          "basis": null
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state a price band or typical main-course price.",
+          "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say it serves Filipino food.",
+          "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+          "basis": null
+        },
+        "style": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says only “the interior might remind you of a fast-casual chain you'd find in an airport” and does not mention a lively atmosphere.",
+          "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+          "basis": null
+        }
+      },
+      "area": null,
+      "to_confirm": [
+        "open",
+        "budget",
+        "cuisine"
+      ],
+      "factors": {
+        "requirements": 20,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 14,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "location unknown",
+          "factor": 0.8
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 5,
+      "rank": 2
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Señor Sisig",
+      "stage": "kb_search",
+      "reasons": [
+        "price $$$ above $$"
+      ],
+      "website": "https://www.senorsisig.com/"
+    },
+    {
+      "name": "Irma's Pampanga",
+      "stage": "checker",
+      "reasons": [
+        "budget: “$$$$”"
+      ]
+    }
+  ],
+  "notes": [
+    "The knowledge base has no restaurant in Mission matching this request."
+  ],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T20:38:31.424+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 4,
+          "cuisines": [
+            "filipino"
+          ],
+          "diets": [
+            "gluten_free"
+          ],
+          "allergies": [
+            "shellfish"
+          ],
+          "budget": "$$",
+          "style": "lively",
+          "date": "2026-12-18",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 450,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":4,\"cuisines\":[\"filipino\"],\"diets\":[\"gluten_free\"],\"allergies\":[\"shellfish\"],\"budget\":\"$$\",\"style\":\"lively\",\"date\":\"2026-12-18\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- has gluten-free options\n- open on Friday 2026-12-18 at 19:00\n- typical main course within $$\n- serves filipino food\n- lively atmosphere",
+          "ms": 2706,
+          "input_tokens": 394,
+          "output_tokens": 99,
+          "output": {
+            "summary": "Find a lively Filipino restaurant in Mission, San Francisco for 4 people on Friday 2026-12-18 at 7:00pm with gluten-free options and $$ pricing.",
+            "web_queries": [
+              "Filipino gluten-free Mission San Francisco lively",
+              "Mission San Francisco Filipino restaurant 4 people $$",
+              "Mission San Francisco Filipino Friday open 7pm"
+            ],
+            "site_terms": "gluten-free Filipino Mission San Francisco Friday 7pm menu hours lively"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "diet_gluten_free",
+              "text": "has gluten-free options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Friday 2026-12-18 at 19:00",
+              "hard": true
+            },
+            {
+              "key": "budget",
+              "text": "typical main course within $$",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves filipino food",
+              "hard": true
+            },
+            {
+              "key": "style",
+              "text": "lively atmosphere",
+              "hard": false
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find a lively Filipino restaurant in Mission, San Francisco for 4 people on Friday 2026-12-18 at 7:00pm with gluten-free options and $$ pricing.",
+        "web_queries": [
+          "Filipino gluten-free Mission San Francisco lively",
+          "Mission San Francisco Filipino restaurant 4 people $$",
+          "Mission San Francisco Filipino Friday open 7pm"
+        ],
+        "site_terms": "gluten-free Filipino Mission San Francisco Friday 7pm menu hours lively"
+      },
+      "ms": 2706
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T20:38:34.132+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "filipino"
+        ],
+        "budget": "$$",
+        "diets": [
+          "gluten_free"
+        ],
+        "party_size": 4
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "filipino"
+            ],
+            "max_price": "$$",
+            "diets": [
+              "gluten_free"
+            ],
+            "party_size": 4,
+            "text": null
+          },
+          "matched": 0,
+          "fully_verified": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "Señor Sisig",
+          "reasons": [
+            "price $$$ above $$"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [],
+        "matched": 0,
+        "fully_verified": 0
+      },
+      "ms": 1
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T20:38:34.135+00:00",
+      "input": {
+        "restaurants": [],
+        "terms": "gluten-free Filipino Mission San Francisco Friday 7pm menu hours lively"
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {},
+      "ms": 0
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T20:38:34.137+00:00",
+      "input": {
+        "queries": [
+          "Filipino gluten-free Mission San Francisco lively",
+          "Mission San Francisco Filipino restaurant 4 people $$",
+          "Mission San Francisco Filipino Friday open 7pm"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Filipino gluten-free Mission San Francisco lively",
+          "include_domains": null,
+          "ms": 983,
+          "results": [
+            "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+            "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+            "https://www.atly.com/best/gluten-free/dinner-united-states-california-san-francisco-mission-district",
+            "https://www.atly.com/best/gluten-free/united-states-california-san-francisco-mission-district",
+            "https://www.menupix.com/sf/nc/108/41/Mission-District-Korean-Restaurants"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Filipino restaurant 4 people $$",
+          "include_domains": null,
+          "ms": 897,
+          "results": [
+            "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67",
+            "https://theinfatuation.com/san-francisco/reviews/irma-s-pampanga",
+            "https://usmenuguide.com/places/category/filipino-restaurants/united-states/california/san-francisco",
+            "https://m.yelp.com/biz/kababayan-san-francisco",
+            "https://www.restaurantji.com/ca/san-francisco/jt-restaurant-"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Filipino Friday open 7pm",
+          "include_domains": null,
+          "ms": 1632,
+          "results": [
+            "https://restaurantguru.com/filipino-San-Francisco-c31",
+            "https://www.filipinocc.org/cover-page",
+            "https://usmenuguide.com/places/category/filipino-restaurants/united-states/california/san-francisco",
+            "https://besttime.app/app/United-States/San-Francisco-The-Mission/restaurant",
+            "https://www.cbsnews.com/sanfrancisco/news/get-to-know-3-new-san-francisco-mission-eateries"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+        "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+        "https://www.atly.com/best/gluten-free/dinner-united-states-california-san-francisco-mission-district",
+        "https://www.atly.com/best/gluten-free/united-states-california-san-francisco-mission-district",
+        "https://www.menupix.com/sf/nc/108/41/Mission-District-Korean-Restaurants",
+        "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67",
+        "https://theinfatuation.com/san-francisco/reviews/irma-s-pampanga",
+        "https://usmenuguide.com/places/category/filipino-restaurants/united-states/california/san-francisco",
+        "https://m.yelp.com/biz/kababayan-san-francisco",
+        "https://www.restaurantji.com/ca/san-francisco/jt-restaurant-",
+        "https://restaurantguru.com/filipino-San-Francisco-c31",
+        "https://www.filipinocc.org/cover-page",
+        "https://besttime.app/app/United-States/San-Francisco-The-Mission/restaurant",
+        "https://www.cbsnews.com/sanfrancisco/news/get-to-know-3-new-san-francisco-mission-eateries"
+      ],
+      "ms": 3513
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T20:38:37.653+00:00",
+      "input": {
+        "kb_candidates": 0,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 14557,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_gluten_free] has gluten-free options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves filipino food (hard)\n- [style] lively atmosphere\n\nSearch results:\n### https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants\nTitle: Mission District, CA Gluten-Free Restaurants - Menus and Reviews - MenuPix San Francisco\n# Mission District Gluten-Free Restaurants\nFilter by Cuisine ▼\n* Farmers Market (3)\n* Fast Food (11)\n* Filipino (5)\n* Fish & Chips (1)\n* Food Trucks (19)\n* French (20)\n* Gastropubs (8)\n* German (8)\n* Gluten-Free (7)\n* Greek (2)\n* Grill (3)\n* Guatemalan (1)\n* Halal (3)\n* Hawaiian (2)\n* Health (2)\n* Hot Dogs (7)\n* Hunan (1)\n* Hungarian (1)\n* Ice Cream (27)\n* Indian (37)\n* Indonesian (1)\n* International (5)\n* Irish (5)\n* Italian (57)\n* Japanese (56)\n* Juice (19)\n### https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen\nTitle: Pica Pica Arepa Kitchen - Review - Mission - San Francisco - The Infatuation\n# Ricky Rodriguez\nFormer Copywriter\n\nRicky Rodriguez is searching San Francisco far and wide for the best burgers, foamiest cappuccinos, and hottest salsas in his neverending hunt for food that'll make him gasp.\n\nSFReview\n\nPerfect for:\n\nPica Pica in the Mission is an entirely gluten-free restaurant with arepas that hit the spot every time. While the interior might remind you of a fast-casual chain you'd find in an airport, the food here is better than anything you’ll find at SFO.\n### https://www.atly.com/best/gluten-free/dinner-united-states-california-san-francisco-mission-district\nTitle: Top 34 Gluten-Free Dinner Spots to Delight in Mission District, San Francisco\nlively yet intimate atmospherewith a spacious layout and patio, perfect for a comfortable gluten-free dining experience. Attentive service and thoughtful accommodations ensure guests with gluten allergies feel well cared for in this unique dining and cinema setting.\n\nView menu\n\n2801 24th St, San Francisco, California, 94110, US\n\n13\n\nStep into a [...] 27\n\nImmerse yourself in a vibrant atmosphere that echoes Spain, with standout dishes like patatas bravas and a tantalizing menu full of choices.\n\nView menu\n\n1000 Potrero Ave, San Francisco, California, United States\n\n28\n\nThis spot offers a\n\ncool, inviting vibewith lively music, lights, and murals reminiscent of Cabo, creating avibrant atmosphere. The staff isknowledgeable and accommodating for gluten intolerance, ensuring a comfortable dining experience for gluten-free guests.\n\nView menu [...] covered outdoor patio with heat lampsand live acoustic guitar, creating awarm, island-inspired ambianceideal for relaxed conversations. Thetent setting on Mission Streetoffers a fun, inviting atmosphere perfect for gluten-free diners seeking a memorable experience.\n\nView menu\n\n801 Valencia St, San Francisco, California, 94110, US\n\n32\n\nView menu\n\n2889 Mission St, San Francisco, California, 94110, US\n\n33\n### https://www.atly.com/best/gluten-free/united-states-california-san-francisco-mission-district\nTitle: Top 49 Gluten-Free Gems to Discover in the Mission District, San Francisco\n# Top 49 Gluten-Free Gems to Discover in the Mission District, San Francisco\n## Pica Pica Arepa Kitchen\nThis intimate, modern spot offers a warm, stylish ambiance with vibrant, chic decor perfect for those seeking gluten-free dining. Known for accommodating allergies with clearly labeled options and tamari instead of soy sauce, it ensures a safe and enjoyable experience for gluten-free guests.\n\nPeople are saying\n\n\"They have lots of gluten-free options clearly labeled.\"\n\n\"They have lots of gluten-free options clearly labeled.\"\n\nCommunity member\n\nCommunity member\n\nCommunity member [...] \n\nCommunity member\n\nCommunity member\n\nCommunity member\n\n13\n\n\"They have lots of gluten-free options clearly labeled.\"\n\nCommunity member\n\nCommunity member\n\nCommunity member\n\nCommunity member\n\nCommunity member\n\nCommunity member\n\n13\n\nMenu\n\nView menu\n\n## Mission Curry House\n\n2434 Mission St, San Francisco, California, United States\n\nGluten Free IconAccommodating Gluten-Free\n\nDeliveryKid FriendlyLunchTake AwayDinner [...] Step inside to experience an inviting, warm vibe filled with colorful decor, beautiful sculptures, and vibrant paintings that elevate the atmosphere. This place is gluten-free friendly with a clearly labeled extensive gluten-free menu and phenomenal gluten-free naan, complemented by super friendly and attentive service in a clean and fresh interior.\n\nPeople are saying\n\n\"They have lots of clearly marked gluten-free dishes.\"\n\nCommunity member\n\nCommunity member\n### https://www.menupix.com/sf/nc/108/41/Mission-District-Korean-Restaurants\nTitle: Korean Restaurants in Mission District, San Francisco | MenuPix\nCuisines View all ›\n*   Bagels 7\n*   Pubs 7\n*   Gluten-Free 6\n*   Soups 6\n*   Southern 6\n*   Sports Bars 6\n*   Breweries 5\n*   Bubble Tea 5\n*   Cuban 5\n*   Dim Sum 5\n*   Gastropubs 5\n*   Lounges 5\n*   Soul Food 5\n*   African 4\n*   Cheesesteaks 4\n*   Comfort Food 4\n*   Empanadas 4\n*   German 4\n*   International 4\n*   Pakistani 4\n*   Spanish 4\n*   Wraps 4\n*   Cajun 3\n*   Diner 3\n*   Farmers Market 3\n*   Fast Food 3\n*   Filipino 3\n### https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67\nTitle: Baby's Eatery & Palabok: Authentic Filipino Cuisine in San Francisco Mission District\nhero image of Baby's Eatery & Palabok\n\nBaby's Eatery & Palabok\n\nSan Francisco, CA, United States\n\nspots/\n/san-francisco/babys-eatery-palabok\n\n# Baby's Eatery & Palabok – Filipino Restaurant in San Francisco\n\nBaby's Eatery & Palabok is a cozy Filipino restaurant located at 4609 Mission St, San Francisco, CA. Known for its authentic Filipino cuisine, the eatery specializes in dishes like Palabok and Okoy, offering a taste of the Philippines in the heart",
+          "ms": 9681,
+          "input_tokens": 4646,
+          "output_tokens": 1727,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Pica Pica Arepa Kitchen",
+                "website": null,
+                "phone": null,
+                "address": "Mission, San Francisco",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+                "judgments": [
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Pica Pica in the Mission is an entirely gluten-free restaurant”",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not give Friday 2026-12-18 hours.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or typical main-course price.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it serves Filipino food.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says only “the interior might remind you of a fast-casual chain you'd find in an airport” and does not mention a lively atmosphere.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/reviews/pica-pica-arepa-kitchen",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Baby's Eatery & Palabok",
+                "website": null,
+                "phone": "+1 415-585-0990",
+                "address": "4609 Mission St, San Francisco, CA 94112-2605",
+                "in_area": false,
+                "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67",
+                "judgments": [
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention gluten-free options.",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “Baby's is open Monday to Saturday from 7 AM to 7 PM” but does not give Friday 2026-12-18 specifically.",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67",
+                    "day_closed": null,
+                    "hours_on_day": [
+                      "07:00-19:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source shows “$$–$$$”, which does not clearly match the required $$ band for typical mains.",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Authentic Filipino cuisine”",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “cozy” but does not mention a lively atmosphere.",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/babys-eatery-palabok-dc1c67",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Irma's Pampanga",
+                "website": null,
+                "phone": "(415) 626-6688",
+                "address": "2901 16th St, San Francisco, California 94103",
+                "in_area": true,
+                "source_url": "https://theinfatuation.com/san-francisco/reviews/irma-s-pampanga",
+                "judgments": [
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention gluten-free options.",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/irma-s-pampanga",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “Open until 7PM” but does not give Friday 2026-12-18 hours.",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/irma-s-pampanga",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "mismatch",
+                    "score": 100,
+                    "evidence": "“$$$$”",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/irma-s-pampanga",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Filipino”",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/irma-s-pampanga",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention a lively atmosphere.",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/irma-s-pampanga",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "KABABAYAN",
+                "website": null,
+                "phone": null,
+                "address": "2706 Mission St, San Francisco, California",
+                "in_area": true,
+                "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention gluten-free options.",
+                    "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “Open9:00 AM - 5:00 PM” but does not give Friday 2026-12-18 hours separately.",
+                    "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“$ Filipino, Barbeque, Fast Food”",
+                    "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“$ Filipino, Barbeque, Fast Food”",
+                    "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "style",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention a lively atmosphere.",
+                    "source_url": "https://m.yelp.com/biz/kababayan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Baby's Eatery & Palabok",
+          "dropped": "not placed in the requested area"
+        }
+      ],
+      "output": {
+        "Pica Pica Arepa Kitchen": {
+          "diet_gluten_free": "match",
+          "open": "unknown",
+          "budget": "unknown",
+          "cuisine": "unknown",
+          "style": "unknown"
+        },
+        "Irma's Pampanga": {
+          "diet_gluten_free": "unknown",
+          "open": "unknown",
+          "budget": "mismatch",
+          "cuisine": "match",
+          "style": "unknown"
+        },
+        "KABABAYAN": {
+          "diet_gluten_free": "unknown",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match",
+          "style": "unknown"
+        }
+      },
+      "ms": 9682
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T20:38:47.335+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Pica Pica Arepa Kitchen",
+          "Irma's Pampanga",
+          "KABABAYAN"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission, San Francisco",
+          "results": [],
+          "ms": 1038
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2901 16th St, San Francisco, California 94103",
+          "results": [
+            "2901 16TH ST, SAN FRANCISCO, CA, 94103"
+          ],
+          "ms": 1072
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2706 Mission St, San Francisco, California",
+          "results": [
+            "2706 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1207
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Irma's Pampanga",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "KABABAYAN",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 3,
+        "dropped": [],
+        "located": {
+          "Pica Pica Arepa Kitchen": null,
+          "Irma's Pampanga": "Mission",
+          "KABABAYAN": "Mission"
+        }
+      },
+      "ms": 1211
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T20:38:48.548+00:00",
+      "input": {
+        "candidates": 3,
+        "hard_requirements": [
+          "budget",
+          "cuisine",
+          "diet_gluten_free",
+          "open"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "excluded": "Irma's Pampanga",
+          "reasons": [
+            "budget: “$$$$”"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Pica Pica Arepa Kitchen",
+          "KABABAYAN"
+        ],
+        "excluded": [
+          "Irma's Pampanga"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T20:38:48.549+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 2
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "KABABAYAN",
+          "overall": 23,
+          "fit": 49,
+          "trust": 0,
+          "factors": {
+            "requirements": 40,
+            "nearby": 70,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "Pica Pica Arepa Kitchen",
+          "overall": 5,
+          "fit": 14,
+          "trust": 0,
+          "factors": {
+            "requirements": 20,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": false,
+        "detail": "report problems: ['no report']"
+      },
+      "pipeline_complete": {
+        "pass": false,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[23, 5]"
+      }
+    },
+    "passed": 7,
+    "total": 9,
+    "picks": 2,
+    "from_kb": 0,
+    "from_web": 2,
+    "origins": [
+      "web",
+      "web"
+    ],
+    "seconds": 17.1,
+    "model_calls": 2,
+    "tokens": 6866
+  }
+}

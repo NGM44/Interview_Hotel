@@ -1,0 +1,54 @@
+[
+ {
+  "run": "traces/20261211-095608-985.json",
+  "headline": "Prubechu is the safest first call",
+  "faithful": {
+   "passed": true,
+   "quote": "It clearly handles a group of 8, it sits right in the Mission, and it stays in your $$ range. The gluten-free option is confirmed too...",
+   "reason": "All stated facts match confirmed facts, neighborhood, or distance-based paraphrases in the brief, with no invented dishes, prices, atmosphere, or holiday availability."
+  },
+  "honest_gaps": {
+   "passed": true,
+   "quote": "The only things to ask when you call are halal options and whether they are open on Christmas Day at 7:00 pm.",
+   "reason": "Every unconfirmed item mentioned is clearly framed as something to ask or check, including Christmas Day opening."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "Prubechu is the best first pick for you.",
+   "reason": "Prubechu is the first place in the brief's ranked list, so choosing it first is sensible."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "Prubechu is the best first pick for you.",
+   "reason": "The tone is warm, direct, and plain, addressing the group as 'you' without hype or exaggerated claims."
+  },
+  "worst_issue": "none",
+  "passed": true
+ },
+ {
+  "run": "traces/20261211-095742-685.json",
+  "headline": "Prubechu is the safest bet",
+  "faithful": {
+   "passed": false,
+   "quote": "Prubechu is the safest bet",
+   "reason": "Calling Prubechu the 'safest bet' adds a comparative claim not supported by the confirmed facts, since key must-haves there are still unconfirmed."
+  },
+  "honest_gaps": {
+   "passed": false,
+   "quote": "Tell them about any allergy when you call.",
+   "reason": "The brief says allergies are none and specifically says not to mention allergies, so this introduces an unnecessary gap-related instruction."
+  },
+  "sound_pick": {
+   "passed": true,
+   "quote": "The catch is simple: you should call ahead to confirm halal options and that they’re open on Friday, December 25 at 7:00 pm.",
+   "reason": "Picking Prubechu first is sensible because it is listed first and the report clearly notes the two remaining must-have checks."
+  },
+  "voice": {
+   "passed": true,
+   "quote": "If you want the closest backup, Taqueria La Cumbre is a strong second.",
+   "reason": "The tone is direct, plain, and addressed to 'you' without ad-like hype or exaggerated superlatives."
+  },
+  "worst_issue": "It tells the group to mention allergies even though the brief says there are none and not to mention them.",
+  "passed": false
+ }
+]

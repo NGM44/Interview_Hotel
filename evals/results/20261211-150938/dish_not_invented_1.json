@@ -1,0 +1,1780 @@
+{
+  "case": {
+    "id": "dish_not_invented",
+    "why": "Added 2026-12-11 with dish search. A mood is not a dish: 'something warm' must not turn into pho or ramen, or the menus would be searched for a dish nobody asked for.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 3,
+      "note": "It's cold out, we want something warm and cozy",
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "dishes_none": true
+    }
+  },
+  "checks": {
+    "report_checked": {
+      "pass": true,
+      "detail": "report problems: []"
+    },
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "shortfalls_penalized": {
+      "pass": true,
+      "detail": "elsewhere or unreachable without a penalty: []"
+    },
+    "web_picks_have_evidence": {
+      "pass": true,
+      "detail": "web picks with nothing confirmed: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[100, 100, 98, 92, 80]"
+    },
+    "site_tools_on_domain": {
+      "pass": true,
+      "detail": "off the restaurant's domain: []"
+    },
+    "site_tools_within_budget": {
+      "pass": true,
+      "detail": "over 4 tool calls: []"
+    },
+    "site_tools_used": {
+      "pass": true,
+      "detail": "no lookup at all: []"
+    },
+    "site_tools_well_formed": {
+      "pass": true,
+      "detail": "bad tool calls: []"
+    },
+    "site_tools_worked": {
+      "pass": true,
+      "detail": "0/19 tool calls failed: []"
+    },
+    "picks no dish": {
+      "pass": true,
+      "detail": "dishes=[]"
+    }
+  },
+  "requirements": [],
+  "plan": {
+    "summary": "Find a warm, cozy restaurant in the Mission for 3 people in San Francisco.",
+    "web_queries": [
+      "warm cozy Mission San Francisco restaurant",
+      "Mission San Francisco table for 3 cozy",
+      "Mission San Francisco warm comfort food"
+    ],
+    "site_terms": "warm cozy comfort food",
+    "dishes": []
+  },
+  "ranked": [
+    {
+      "key": "yamosf.net",
+      "origin": "kb",
+      "id": "osm-node-4151902171",
+      "name": "YAMO",
+      "website": "https://yamosf.net/",
+      "phone": "+1 415-553-8911",
+      "address": "3406 18th Street, San Francisco, CA 94110",
+      "lat": 37.7619237,
+      "lon": -122.4197,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4151902171",
+        "https://yamosf.net/",
+        "https://yamosf.net/menu",
+        "https://yamosf.net"
+      ],
+      "judgments": {},
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": null,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.34,
+      "fit": 100,
+      "trust": 100,
+      "penalties": [],
+      "overall": 100,
+      "rank": 1
+    },
+    {
+      "key": "shizensf.com",
+      "origin": "kb",
+      "id": "osm-node-4624481516",
+      "name": "Shizen",
+      "website": "https://www.shizensf.com/",
+      "phone": "+1 415-678-5767",
+      "address": "370 14th Street, San Francisco, CA 94103",
+      "lat": 37.7682823,
+      "lon": -122.4216684,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4624481516",
+        "https://www.shizensf.com/",
+        "https://www.shizensf.com/menu",
+        "http://www.shizensf.com",
+        "http://shizensf.com",
+        "https://shizensf.com"
+      ],
+      "judgments": {},
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": null,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.42,
+      "fit": 100,
+      "trust": 100,
+      "penalties": [],
+      "overall": 100,
+      "rank": 2
+    },
+    {
+      "key": "pinkonionpizza.com",
+      "origin": "kb",
+      "id": "osm-node-5089298921",
+      "name": "Pink Onion",
+      "website": "https://www.pinkonionpizza.com/",
+      "phone": "+1 415-529-2635",
+      "address": "64 14th Street, San Francisco, CA 94103",
+      "lat": 37.7687132,
+      "lon": -122.4148499,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/5089298921",
+        "https://www.pinkonionpizza.com/",
+        "https://www.pinkonionpizza.com"
+      ],
+      "judgments": {},
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": null,
+        "nearby": 97,
+        "verified": 100
+      },
+      "distance_km": 0.57,
+      "fit": 97,
+      "trust": 100,
+      "penalties": [],
+      "overall": 98,
+      "rank": 3
+    },
+    {
+      "key": "lolosf.com",
+      "origin": "kb",
+      "id": "osm-node-3881392635",
+      "name": "Loló",
+      "website": "https://www.lolosf.com/",
+      "phone": "+1 415-643-5656",
+      "address": "974 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.757371,
+      "lon": -122.4213131,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/3881392635",
+        "https://www.lolosf.com/",
+        "https://www.lolosf.com/dine-in",
+        "https://www.lolosf.com/reservations",
+        "https://www.lolosf.com"
+      ],
+      "judgments": {},
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": null,
+        "nearby": 85,
+        "verified": 100
+      },
+      "distance_km": 0.86,
+      "fit": 85,
+      "trust": 100,
+      "penalties": [],
+      "overall": 92,
+      "rank": 4
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "http://www.rosamundesausagegrill.com"
+      ],
+      "judgments": {},
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": null,
+        "nearby": 60,
+        "verified": 100
+      },
+      "distance_km": 1.49,
+      "fit": 60,
+      "trust": 100,
+      "penalties": [],
+      "overall": 80,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "YAMO is the easiest first call",
+    "top_pick": "YAMO",
+    "paragraphs": [
+      "YAMO is the first place I’d try. It’s in the Mission, it’s listed at $, and there’s nothing still to confirm, so you have a simple starting point for three people without extra back-and-forth. For your group, that’s the main win: close, ranked first, and straightforward on price.",
+      "Shizen is the other $ option in the Mission, so it makes sense if YAMO isn’t available or if you want to compare two places at the same price. Pink Onion and Loló are also in the Mission, but there’s no listed price, so if you care about budget, you’d need to ask when you call. Rosamunde Sausage Grill is the only $$ option here, so pick that one if you’re comfortable with a higher listed price.",
+      "If you want the shortest path to a decision, start with YAMO, then Shizen. If both work out, you can stop there. If not, Pink Onion or Loló are the ones where you’ll want to confirm price before you lock anything in."
+    ],
+    "words": 173
+  },
+  "excluded": [
+    {
+      "name": "Angie's Pizza",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    },
+    {
+      "name": "Potto",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    },
+    {
+      "name": "Rintaro",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T09:49:09.347+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 3,
+          "note": "It's cold out, we want something warm and cozy",
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 233,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":3,\"cuisines\":[],\"diets\":[],\"allergies\":[],\"note\":\"It's cold out, we want something warm and cozy\"}\nHoliday: none\nRequirements to search for:\n",
+          "ms": 2604,
+          "input_tokens": 485,
+          "output_tokens": 66,
+          "output": {
+            "summary": "Find a warm, cozy restaurant in the Mission for 3 people in San Francisco.",
+            "web_queries": [
+              "warm cozy Mission San Francisco restaurant",
+              "Mission San Francisco table for 3 cozy",
+              "Mission San Francisco warm comfort food"
+            ],
+            "site_terms": "warm cozy comfort food",
+            "dishes": []
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": []
+        }
+      ],
+      "output": {
+        "summary": "Find a warm, cozy restaurant in the Mission for 3 people in San Francisco.",
+        "web_queries": [
+          "warm cozy Mission San Francisco restaurant",
+          "Mission San Francisco table for 3 cozy",
+          "Mission San Francisco warm comfort food"
+        ],
+        "site_terms": "warm cozy comfort food",
+        "dishes": []
+      },
+      "ms": 2604
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T09:49:11.952+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": null,
+        "budget": null,
+        "diets": null,
+        "party_size": 3,
+        "dishes": []
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": null,
+            "diets": [],
+            "party_size": 3,
+            "text": null,
+            "dishes": []
+          },
+          "matched": 162,
+          "fully_verified": 138,
+          "with_dish": 0
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "Hem by LeQuy",
+          "YAMO",
+          "Rosamunde Sausage Grill",
+          "Fiore Caffè",
+          "Pink Onion",
+          "Shizen",
+          "Old Jerusalem",
+          "Loló"
+        ],
+        "matched": 162,
+        "fully_verified": 138
+      },
+      "ms": 10
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T09:49:11.963+00:00",
+      "input": {
+        "restaurants": [
+          "Hem by LeQuy",
+          "YAMO",
+          "Rosamunde Sausage Grill",
+          "Fiore Caffè",
+          "Pink Onion",
+          "Shizen",
+          "Old Jerusalem",
+          "Loló"
+        ],
+        "terms": "warm cozy comfort food",
+        "max_tool_calls": 4
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 129,
+          "input": "Restaurant: Hem by LeQuy\nWebsite: pholequy.com\n\nThe group needs:\n\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2378,
+          "input_tokens": 465,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours reservations menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13724354401"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours reservations menu",
+          "include_domains": [
+            "pholequy.com"
+          ],
+          "ms": 991,
+          "results": [
+            "https://www.pholequy.com"
+          ],
+          "restaurant": "osm-node-13724354401"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2442,
+          "input_tokens": 584,
+          "output_tokens": 26,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Hem by LeQuy private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13724354401"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Hem by LeQuy private dining large party",
+          "include_domains": [
+            "pholequy.com"
+          ],
+          "ms": 1742,
+          "results": [
+            "https://www.pholequy.com"
+          ],
+          "restaurant": "osm-node-13724354401"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2804,
+          "input_tokens": 689,
+          "output_tokens": 25,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"https://www.pholequy.com\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13724354401"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "https://www.pholequy.com",
+          "ms": 861,
+          "status": 200,
+          "final_url": "https://www.pholequy.com",
+          "chars": 16,
+          "restaurant": "osm-node-13724354401"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 3369,
+          "input_tokens": 729,
+          "output_tokens": 38,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms Hem by LeQuy’s location at 1050 Valencia St, San Francisco, but it does not clearly provide the other hard requirements I checked for."
+          },
+          "restaurant": "osm-node-13724354401"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 119,
+          "input": "Restaurant: YAMO\nWebsite: yamosf.net\n\nThe group needs:\n\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 1827,
+          "input_tokens": 459,
+          "output_tokens": 18,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4151902171"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours",
+          "include_domains": [
+            "yamosf.net"
+          ],
+          "ms": 515,
+          "results": [
+            "https://yamosf.net"
+          ],
+          "restaurant": "osm-node-4151902171"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2457,
+          "input_tokens": 845,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4151902171"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas hours",
+          "include_domains": [
+            "yamosf.net"
+          ],
+          "ms": 490,
+          "results": [
+            "https://yamosf.net"
+          ],
+          "restaurant": "osm-node-4151902171"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2471,
+          "input_tokens": 1208,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"holiday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4151902171"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "holiday hours",
+          "include_domains": [
+            "yamosf.net"
+          ],
+          "ms": 1515,
+          "results": [],
+          "restaurant": "osm-node-4151902171"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 3252,
+          "input_tokens": 1250,
+          "output_tokens": 36,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms Yamo is a tiny counter-service restaurant with dine-in and take-out, but it does not clearly state current regular hours or any holiday hours."
+          },
+          "restaurant": "osm-node-4151902171"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 153,
+          "input": "Restaurant: Rosamunde Sausage Grill\nWebsite: rosamundesausagegrill.com\n\nThe group needs:\n\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2010,
+          "input_tokens": 478,
+          "output_tokens": 18,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 460,
+          "results": [
+            "http://www.rosamundesausagegrill.com"
+          ],
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2460,
+          "input_tokens": 618,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours locations\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours locations",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 522,
+          "results": [
+            "http://www.rosamundesausagegrill.com"
+          ],
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 3008,
+          "input_tokens": 759,
+          "output_tokens": 34,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms Rosamunde Sausage Grill exists and describes its menu/catering, but it does not show confirmed hours or the other hard requirements."
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 137,
+          "input": "Restaurant: Fiore Caffè\nWebsite: ordercaffefioresf.com\n\nThe group needs:\n\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2101,
+          "input_tokens": 473,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours holiday open Christmas\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2055080122"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours holiday open Christmas",
+          "include_domains": [
+            "ordercaffefioresf.com"
+          ],
+          "ms": 1258,
+          "results": [],
+          "restaurant": "osm-node-2055080122"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2490,
+          "input_tokens": 522,
+          "output_tokens": 18,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2055080122"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours",
+          "include_domains": [
+            "ordercaffefioresf.com"
+          ],
+          "ms": 3458,
+          "results": [
+            "https://www.ordercaffefioresf.com"
+          ],
+          "restaurant": "osm-node-2055080122"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2437,
+          "input_tokens": 603,
+          "output_tokens": 27,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"https://www.ordercaffefioresf.com\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2055080122"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "https://www.ordercaffefioresf.com",
+          "ms": 997,
+          "status": 200,
+          "final_url": "https://www.ordercaffefioresf.com",
+          "chars": 180,
+          "restaurant": "osm-node-2055080122"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2487,
+          "input_tokens": 690,
+          "output_tokens": 28,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms only the ordering homepage/menu, and it does not show hours or any holiday-specific open/closed info."
+          },
+          "restaurant": "osm-node-2055080122"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 133,
+          "input": "Restaurant: Pink Onion\nWebsite: pinkonionpizza.com\n\nThe group needs:\n\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2120,
+          "input_tokens": 462,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours location menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-5089298921"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours location menu",
+          "include_domains": [
+            "pinkonionpizza.com"
+          ],
+          "ms": 2938,
+          "results": [],
+          "restaurant": "osm-node-5089298921"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2295,
+          "input_tokens": 507,
+          "output_tokens": 18,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-5089298921"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "menu",
+          "include_domains": [
+            "pinkonionpizza.com"
+          ],
+          "ms": 1911,
+          "results": [
+            "https://www.pinkonionpizza.com"
+          ],
+          "restaurant": "osm-node-5089298921"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 4411,
+          "input_tokens": 849,
+          "output_tokens": 56,
+          "output": {
+            "tool_calls": [],
+            "text": "Pink Onion’s site confirms the basics: 64 14th St, San Francisco, CA 94103; hours 4–10 every day; and it serves pizza plus pasta/panini. Nothing else was needed or left unclear from the site."
+          },
+          "restaurant": "osm-node-5089298921"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 123,
+          "input": "Restaurant: Shizen\nWebsite: shizensf.com\n\nThe group needs:\n\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2371,
+          "input_tokens": 458,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4624481516"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "shizensf.com"
+          ],
+          "ms": 1066,
+          "results": [
+            "http://www.shizensf.com",
+            "http://shizensf.com",
+            "https://shizensf.com"
+          ],
+          "restaurant": "osm-node-4624481516"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2623,
+          "input_tokens": 1143,
+          "output_tokens": 38,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms Shizen is fully vegan and lists regular hours plus a holiday closure Dec 24–26; it does not mention any private dining/large-party details."
+          },
+          "restaurant": "osm-node-4624481516"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 150,
+          "input": "Restaurant: Old Jerusalem\nWebsite: oldjerusalem.mobile-webview1.com\n\nThe group needs:\n\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2010,
+          "input_tokens": 474,
+          "output_tokens": 18,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2059371794"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours",
+          "include_domains": [
+            "oldjerusalem.mobile-webview1.com"
+          ],
+          "ms": 1100,
+          "results": [
+            "http://oldjerusalem.mobile-webview1.com",
+            "http://oldjerusalem.mobile-webview1.com/print.php",
+            "http://oldjerusalem.mobile-webview1.com/tos.php?code=oldjerusalem.mobile-webview1.com"
+          ],
+          "restaurant": "osm-node-2059371794"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2417,
+          "input_tokens": 870,
+          "output_tokens": 23,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"catering private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2059371794"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "catering private dining large party",
+          "include_domains": [
+            "oldjerusalem.mobile-webview1.com"
+          ],
+          "ms": 2005,
+          "results": [],
+          "restaurant": "osm-node-2059371794"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2460,
+          "input_tokens": 924,
+          "output_tokens": 31,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms regular opening hours and does not mention private dining or large-party arrangements; no holiday hours or other special requirements are stated."
+          },
+          "restaurant": "osm-node-2059371794"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 119,
+          "input": "Restaurant: Loló\nWebsite: lolosf.com\n\nThe group needs:\n\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 3805,
+          "input_tokens": 458,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours holiday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours holiday",
+          "include_domains": [
+            "lolosf.com"
+          ],
+          "ms": 923,
+          "results": [],
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2393,
+          "input_tokens": 500,
+          "output_tokens": 18,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours",
+          "include_domains": [
+            "lolosf.com"
+          ],
+          "ms": 1031,
+          "results": [
+            "https://www.lolosf.com/reservations",
+            "https://www.lolosf.com"
+          ],
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2496,
+          "input_tokens": 824,
+          "output_tokens": 22,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large group reservations\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large group reservations",
+          "include_domains": [
+            "lolosf.com"
+          ],
+          "ms": 532,
+          "results": [
+            "https://www.lolosf.com/reservations"
+          ],
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2870,
+          "input_tokens": 979,
+          "output_tokens": 45,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms Loló is open for indoor and outdoor dining, accepts reservations up to one month in advance, and handles private dining/large group inquiries by email; it does not state holiday-specific hours."
+          },
+          "restaurant": "osm-node-3881392635"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Hem by LeQuy",
+          "id": "osm-node-13724354401",
+          "domain": "pholequy.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site confirms Hem by LeQuy’s location at 1050 Valencia St, San Francisco, but it does not clearly provide the other hard requirements I checked for."
+        },
+        {
+          "restaurant": "YAMO",
+          "id": "osm-node-4151902171",
+          "domain": "yamosf.net",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site confirms Yamo is a tiny counter-service restaurant with dine-in and take-out, but it does not clearly state current regular hours or any holiday hours."
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "id": "osm-node-1168850885",
+          "domain": "rosamundesausagegrill.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site confirms Rosamunde Sausage Grill exists and describes its menu/catering, but it does not show confirmed hours or the other hard requirements."
+        },
+        {
+          "restaurant": "Fiore Caffè",
+          "id": "osm-node-2055080122",
+          "domain": "ordercaffefioresf.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site confirms only the ordering homepage/menu, and it does not show hours or any holiday-specific open/closed info."
+        },
+        {
+          "restaurant": "Pink Onion",
+          "id": "osm-node-5089298921",
+          "domain": "pinkonionpizza.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "Pink Onion’s site confirms the basics: 64 14th St, San Francisco, CA 94103; hours 4–10 every day; and it serves pizza plus pasta/panini. Nothing else was needed or left unclear from the site."
+        },
+        {
+          "restaurant": "Shizen",
+          "id": "osm-node-4624481516",
+          "domain": "shizensf.com",
+          "how": "tools",
+          "tool_calls": 1,
+          "answer": "The site confirms Shizen is fully vegan and lists regular hours plus a holiday closure Dec 24–26; it does not mention any private dining/large-party details."
+        },
+        {
+          "restaurant": "Old Jerusalem",
+          "id": "osm-node-2059371794",
+          "domain": "oldjerusalem.mobile-webview1.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site confirms regular opening hours and does not mention private dining or large-party arrangements; no holiday hours or other special requirements are stated."
+        },
+        {
+          "restaurant": "Loló",
+          "id": "osm-node-3881392635",
+          "domain": "lolosf.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site confirms Loló is open for indoor and outdoor dining, accepts reservations up to one month in advance, and handles private dining/large group inquiries by email; it does not state holiday-specific hours."
+        }
+      ],
+      "output": {
+        "osm-node-13724354401": [
+          "https://www.pholequy.com"
+        ],
+        "osm-node-4151902171": [
+          "https://yamosf.net"
+        ],
+        "osm-node-1168850885": [
+          "http://www.rosamundesausagegrill.com"
+        ],
+        "osm-node-2055080122": [
+          "https://www.ordercaffefioresf.com"
+        ],
+        "osm-node-5089298921": [
+          "https://www.pinkonionpizza.com"
+        ],
+        "osm-node-4624481516": [
+          "http://www.shizensf.com",
+          "http://shizensf.com",
+          "https://shizensf.com"
+        ],
+        "osm-node-2059371794": [
+          "http://oldjerusalem.mobile-webview1.com",
+          "http://oldjerusalem.mobile-webview1.com/print.php",
+          "http://oldjerusalem.mobile-webview1.com/tos.php?code=oldjerusalem.mobile-webview1.com"
+        ],
+        "osm-node-3881392635": [
+          "https://www.lolosf.com/reservations",
+          "https://www.lolosf.com"
+        ]
+      },
+      "ms": 22516
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T09:49:34.480+00:00",
+      "input": {
+        "queries": [
+          "warm cozy Mission San Francisco restaurant",
+          "Mission San Francisco table for 3 cozy",
+          "Mission San Francisco warm comfort food"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "warm cozy Mission San Francisco restaurant",
+          "include_domains": null,
+          "ms": 1581,
+          "results": [
+            "https://www.theinfatuation.com/san-francisco/guides/best-cozy-sf-restaurants",
+            "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/potto-3b5930",
+            "https://www.7x7.com/heated-restaurant-patios-san-francisco-2668472834.html",
+            "https://monaghansrvc.com/post/best-of-14-birthday-dinner-in-mission-district-san-francisco.p8807",
+            "https://www.sfstation.com/restaurants/business-directory/san-francisco/mission/3"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco table for 3 cozy",
+          "include_domains": null,
+          "ms": 1366,
+          "results": [
+            "https://www.theinfatuation.com/san-francisco/guides/best-cozy-sf-restaurants",
+            "https://www.opentable.com/landmark/restaurants-near-noe-mission-cozy-victorian",
+            "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+            "https://www.airbnb.com/mission-district-san-francisco-ca/stays/family-friendly",
+            "https://www.peerspace.com/neighborhood/mission-district--san-francisco--ca/wedding-reception"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco warm comfort food",
+          "include_domains": null,
+          "ms": 963,
+          "results": [
+            "https://10best.usatoday.com/food-drink/best-homestyle-san-francisco-ca",
+            "https://www.hivecolivingsf.com/blog/where-to-eat-mission-district-san-francisco",
+            "https://catercurator.com/blog/mission-chinese-food-san-francisco-modern-chinese-restaurant",
+            "https://taqueria-mi-sazon.res-menu.net",
+            "https://newmissionyoga.com/mission-yoga-neighborhood-guide-restaurants"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.theinfatuation.com/san-francisco/guides/best-cozy-sf-restaurants",
+        "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/potto-3b5930",
+        "https://www.7x7.com/heated-restaurant-patios-san-francisco-2668472834.html",
+        "https://monaghansrvc.com/post/best-of-14-birthday-dinner-in-mission-district-san-francisco.p8807",
+        "https://www.sfstation.com/restaurants/business-directory/san-francisco/mission/3",
+        "https://www.opentable.com/landmark/restaurants-near-noe-mission-cozy-victorian",
+        "https://usmenuguide.com/location/united-states/california/san-francisco/mission-district",
+        "https://www.airbnb.com/mission-district-san-francisco-ca/stays/family-friendly",
+        "https://www.peerspace.com/neighborhood/mission-district--san-francisco--ca/wedding-reception",
+        "https://10best.usatoday.com/food-drink/best-homestyle-san-francisco-ca",
+        "https://www.hivecolivingsf.com/blog/where-to-eat-mission-district-san-francisco",
+        "https://catercurator.com/blog/mission-chinese-food-san-francisco-modern-chinese-restaurant",
+        "https://taqueria-mi-sazon.res-menu.net",
+        "https://newmissionyoga.com/mission-yoga-neighborhood-guide-restaurants"
+      ],
+      "ms": 3910
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T09:49:38.392+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 18353,
+          "input": "Group: 3 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n\n\nSearch results:\n### https://www.theinfatuation.com/san-francisco/guides/best-cozy-sf-restaurants\nTitle: The 10 Best Cozy Restaurants In SF - San Francisco - The Infatuation\n# 10 SF Restaurants For When You Just Want To Feel Cozy\n## Angie's Pizza\nAngie’s Pizza has a perpetually sexy glow thanks to blobby mushroom lamps, candles, and the burning wood-fired oven, which is probably the closest thing you can get to a living room fireplace. The Mission spot also tempts you to stay awhile with its heavy pours of wine, and excellent seasonal pizzas that somehow taste better while you’re swaying along to a record off their vinyl collection. [...] \n## Kokkari Estiatorio\nOpenTable Logo\n\n---\n\nThe lamb chops at Kokkari Estiatorio\n\nphoto credit: Brit Finnegan\n\nA table with four armchairs at Kokkari Estiatorio\n\nphoto credit: Brit Finnegan\n\nThe tzatziki with pita at Kokkari Estiatorio\n\nphoto credit: Brit Finnegan\n\nMeat roasting over the fire at Kokkari Estiatorio\n\nphoto credit: Brit Finnegan\n\n7.7\n\n## Coco's Ramen\n\n3319 Mission St, San Francisco, CA 94110\n\n$$$$\n\nJapanese\n\nBernal Heights\n\nPerfect For:Casual Dinners [...] \n## Foreign Cinema\nYes, the patio at Foreign Cinema is technically outside, but it’s still one of the coziest spots in town. The Mission restaurant has the romance dials turned all the way up, with glowing twinkle lights, heat lamps, and tall white walls that keep the space feeling like a private backyard. Fried chicken, oysters, and seasonal pastas are exactly what you’ll want to eat while pretending to watch whatever movie is projected on the wall.\n\nREAD THE REVIEW\n\nRESERVE A TABLE WITH\n\nOpenTable Logo\n\n---\n### https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/potto-3b5930\nTitle: Potto Restaurant in San Francisco's Mission District – Cozy, Modern Dining\n# Potto – Unique Dining Experience in San Francisco\n## History\n### The story of Potto\nPotto was founded with a vision to create a dining space that combines creativity with a warm, inviting atmosphere. The founders aimed to offer a menu that reflects the diverse culinary landscape of San Francisco while maintaining a focus on sustainability and local sourcing. [...] \n## Offerings\n### Dining and food experience\nThe dining experience at Potto is designed to be both enjoyable and memorable. Guests can expect beautifully presented dishes that highlight the flavors of the season, paired with a carefully curated beverage selection.\n\n### Events and packages\n\nPotto offers special dining packages for events such as anniversaries and birthdays, allowing guests to celebrate in style. These packages often include multi-course meals and personalized service. [...] \n## Visit Potto Today\nPotto invites you to experience its exceptional culinary offerings and warm community atmosphere. With a commitment to quality and creativity, this restaurant stands out in San Francisco's dining scene. Whether you're celebrating a special occasion or simply enjoying a meal with friends, Potto promises a memorable experience that reflects the vibrant culture of the city.\n\nMary A\n\nMary\n\nAOliver Ahlén\n\nOliver\n\nAhlénSalsabiil Hasanah\n\nSalsabiil\n\nHasanahJenny Eliasson\n\nJenny\n### https://www.7x7.com/heated-restaurant-patios-san-francisco-2668472834.html\nTitle: 9 Warm + Cozy SF Patios to Escape the June Gloom - 7x7 Bay Area\nFrom the Marina’s aptly named The Patio to the Mission’s winning izakaya restaurant Rintaro, here are nine warm and cozy patios to snuggle up on this summer.\n\n### The Patio\n\n(Courtesy of @thepatio.sf)\n\nIn May, The Patio in the Marina completed its namesake’s long-awaited renovation: a warm and cozy outdoor space anchored around a fire pit. A green wall bedecked in native plants is charming by day while, after dark, the warming flames stave off the fog. [...] \n# Rintaro\nThe patio at the Bib Gourmand Izakaya spot Rintaro is a darling hideaway far from the Mission’s hustle. The courtyard evokes Japanese tranquility with its paper lanterns, firefly lights, and well-positioned plant life—the ideal ambiance for Yakitori-grilled goodies, heart-warming udons, and enough sake to make the clouds part. // 82 14th St. (Mission), izakayarintaro.com\n\n### Zazie\n\n(Courtesy of @zazie\\_sf) [...] \n# Foreign Cinema\nEnclosed on all four sides, the howling winds can’t touch you on one of the city's most celebrated patios. At Foreign Cinema, heat lamps and close quarters keep the courtyard cozy at weekend brunch while, at dinner, the soft, flickering glow of the nightly film adds an extra touch of magic. // 2534 Mission St. (Mission), foreigncinema.com\n\n### Um.Ma\n\n(Courtesy of @daniellelazier)\n### https://monaghansrvc.com/post/best-of-14-birthday-dinner-in-mission-district-san-francisco.p8807\nTitle: Best of 14 birthday dinner in Mission District San Francisco\n# Best of 14 birthday dinner in Mission District\n## 9.Destapas SF in Mission District\nFamily-owned with a warm and cozy atmosphere, and a mission to bring Spanish culinary traditions to San Francisco.\n\nDestapas SF was the chosen venue for a birthday dinner celebration, and it met expectations. The paella was a standout dish, making the evening memorable. It is a recommended location for marking special occasions.\n\n## 10.Loló\n\nColorful murals, eclectic vintage decor, and a vibrant patio. [...] \n## 12.Heirloom Café\nSee Also:\n\nSandwiches restaurants in Mission District San Francisco\n\nSandwiches restaurants in Mission District San Francisco\n\n## 13.SAN HO WON in Mission District\n\nAuthentic Korean cuisine, cozy atmosphere, and quality ingredients\n\nOn a recent chilly Saturday night, I dined at San Ho Won with my date. Despite having a 9:30 PM reservation, the restaurant was still crowded, which speaks volumes about its popularity. We opted for the house menu, which was abundant for two people.\n### https://www.sfstation.com/restaurants/business-directory/san-francisco/missi",
+          "ms": 4316,
+          "input_tokens": 5214,
+          "output_tokens": 419,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Angie's Pizza",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-cozy-sf-restaurants",
+                "judgments": [
+                  {
+                    "key": "group",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say anything about seating or booking for groups.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-cozy-sf-restaurants",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Potto",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/potto-3b5930",
+                "judgments": [
+                  {
+                    "key": "group",
+                    "status": "match",
+                    "score": 73,
+                    "evidence": "\"These packages often include multi-course meals and personalized service.\"",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/potto-3b5930",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Rintaro",
+                "website": "izakayarintaro.com",
+                "phone": null,
+                "address": "82 14th St. (Mission)",
+                "in_area": true,
+                "source_url": "https://www.7x7.com/heated-restaurant-patios-san-francisco-2668472834.html",
+                "judgments": [
+                  {
+                    "key": "group",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say anything about seating or booking for groups.",
+                    "source_url": "https://www.7x7.com/heated-restaurant-patios-san-francisco-2668472834.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 16996,
+          "input": "Group: 3 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n\n\nRestaurants:\n### id: osm-node-13724354401\nKnowledge-base record: {\"name\": \"Hem by LeQuy\", \"cuisines\": [\"vietnamese\"], \"description\": null, \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"unknown\", \"evidence\": null}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [], \"hours\": {\"osm\": \"We-Mo 11:00-21:00\", \"osm_checked\": \"2026-11-28\", \"website_text\": null, \"website_checked\": null}, \"website\": \"https://pholequy.com/\"}\nOwn-site page https://www.pholequy.com: Campbell. 104 San Tomas Aquino Rd, Campbell, CA 95008. (408) 871-7171. Monday - Sunday: 10:00 AM - 9:00 PM ; Palo Alto. 3906 Middlefield Rd, Palo Alto, CA 94306.\n\n### id: osm-node-4151902171\nKnowledge-base record: {\"name\": \"YAMO\", \"cuisines\": [\"burmese\", \"noodle\", \"curry\"], \"description\": \"Yamo is a small Burmese restaurant in San Francisco’s Mission district with counter seating and affordable, no-frills cooking. The site emphasizes quick counter-service style dining and takeout.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 13 main-course prices on the menu\"}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"small space with counter seating\\\"\"}, \"good_for_groups\": {\"value\": \"no\", \"evidence\": \"\\\"if you have a big group...this place ain't for you!\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Style With Tofu Instead Of Shrimp\\\"\"}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Samusas wraps\", \"Mango Chicken\", \"Black Bean Tofu\", \"Mushroom Tofu\", \"Yamo House Noodles\", \"Curry Beef\", \"Curry Chicken\", \"Curry Fish\"], \"hours\": {\"osm\": \"Mo-Fr 17:30-21:00\", \"osm_checked\": \"2026-10-03\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://yamosf.net/\"}\nOwn-site page https://yamosf.net: Palm Springs, CA\n\nGreat food in very intimate environment! Fresh ingredients, dishes prepared right in front of you and served hot. What's not to like?\n\nImage 12: Nikki B.\n\nNikki B.\n\nSan Francisco, CA\n\nAfter a few attempted times when the restaurant was not open as the hours are incorrect on Yelp, I finally made it here.\n\nThe restaurant is tiny, and looks like it is run by a mother and daughter who cook right in front of you. [...] Danville, CA\n\nReally tasty noodles and tea leaf salad for an incredibly affordable price. I chose to take out which seemed like a slightly quicker option although it was already very busy at 5:30 pm.\n\nI will definitely be coming back to try more dishes!\n\nImage 15: Angela Y.\n\nAngela Y.\n\nSan Francisco, CA\n\nA mother-daughter duo running this little establishment of 8 counter seats handling all dine-in and take-out orders, pretty impressive! [...] Image 17: Quoc H.\n\nQuoc H.\n\nSan Jose, CA\n\nCame around 6pm and there was small line. The shop is in mission so parking is major ass + a bit sketch in some areas. I'd recommend walking or public transportation. Shop is super small with maybe 6 spots counter seating for dine in. Service is quite slow as it is family run and only 1-2 people cook so we waited about 5min to order and 30min for food to go.\n\n### id: osm-node-1168850885\nKnowledge-base record: {\"name\": \"Rosamunde Sausage Grill\", \"cuisines\": [\"german\", \"grill\"], \"description\": \"Rosamunde Sausage Grill is a German-inspired California biergarten serving sausages, sandwiches, hearty comfort dishes, and beer and wine. The site emphasizes casual, pub-style dining, parties, catering, and online ordering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 5 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"Our casual, pub-style setting\\\"\"}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"Book your party today!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"some_options\", \"evidence\": \"\\\"Sweet & Tangy Baked Beans (V)\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"we offer... vegan options\\\"\"}, \"gluten_free\": {\"level\": \"some_options\", \"evidence\": \"\\\"Gluten Free Bun +$3.00\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Smoked Hot Beer Sausage\", \"Cheddar Brat\", \"Knockwurst\", \"Bratwurst\", \"Chicken Habanero\", \"Beyond Brat\", \"Hot Grilled Pretzel Sticks\", \"Schnitzel\"], \"hours\": {\"osm\": \"Th-Sa 11:30-24:00; Su-We 11:30-22:00\", \"osm_checked\": \"2026-09-24\", \"website_text\": \"Monday-Sunday 11:30 AM - 10:00 PM (Kitchen closes at 9:30 PM)\\nTuesday-Wednesday 11:30 AM - 10:00 PM (Kitchen closes at 10:00 PM)\\nThursday-Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://rosamundesausagegrill.com/\"}\nOwn-site page http://www.rosamundesausagegrill.com: # PREMIUM SAUSAGES FOR EVERY EVENT\n## Catering German Delights In San Francisco\nRosamunde is a German-inspired California biergarten that has been serving San Francisco's food scene since 1998. We offer classic and creative German sausages, sandwiches, hearty comfort dishes, and vegan options, all complemented by an extensive selection of craft beer and wine.\n\n### id: osm-node-2055080122\nKnowledge-base record: {\"name\": \"Fiore Caffè\", \"cuisines\": [\"italian\"], \"description\": \"Caffe Fiore is a restaurant in San Francisco, CA with online ordering and menu access.\", \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"unknown\"",
+          "ms": 5301,
+          "input_tokens": 5791,
+          "output_tokens": 539,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-13724354401",
+                "judgments": [
+                  {
+                    "key": "[party]",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No statement about seating or booking a group.",
+                    "source_url": "https://pholequy.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4151902171",
+                "judgments": [
+                  {
+                    "key": "[party]",
+                    "status": "mismatch",
+                    "score": 96,
+                    "evidence": "\"if you have a big group...this place ain't for you!\"",
+                    "source_url": "https://yamosf.net/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "[party]",
+                    "status": "match",
+                    "score": 97,
+                    "evidence": "\"Book your party today!\"",
+                    "source_url": "https://rosamundesausagegrill.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2055080122",
+                "judgments": [
+                  {
+                    "key": "[party]",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No statement about seating or booking a group.",
+                    "source_url": "https://www.ordercaffefioresf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-5089298921",
+                "judgments": [
+                  {
+                    "key": "[party]",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No statement about seating or booking a group.",
+                    "source_url": "https://www.pinkonionpizza.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4624481516",
+                "judgments": [
+                  {
+                    "key": "[party]",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "\"maximum party size is four people\"",
+                    "source_url": "https://www.shizensf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2059371794",
+                "judgments": [
+                  {
+                    "key": "[party]",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No statement about seating or booking a group.",
+                    "source_url": "http://oldjerusalem.mobile-webview1.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3881392635",
+                "judgments": [
+                  {
+                    "key": "[party]",
+                    "status": "match",
+                    "score": 94,
+                    "evidence": "\"private dining or large group reservations please contact us\"",
+                    "source_url": "https://www.lolosf.com/reservations",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Rintaro",
+          "website_rejected": "izakayarintaro.com",
+          "why": "domain does not match the restaurant's name"
+        }
+      ],
+      "output": {
+        "Hem by LeQuy": {},
+        "YAMO": {},
+        "Rosamunde Sausage Grill": {},
+        "Fiore Caffè": {},
+        "Pink Onion": {},
+        "Shizen": {},
+        "Old Jerusalem": {},
+        "Loló": {},
+        "Angie's Pizza": {},
+        "Potto": {},
+        "Rintaro": {}
+      },
+      "ms": 5304
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T09:49:43.697+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Rintaro"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "82 14th St. (Mission), San Francisco, CA",
+          "results": [
+            "82 14TH ST, SAN FRANCISCO, CA, 94103"
+          ],
+          "ms": 1157
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Rintaro",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 11,
+        "dropped": [],
+        "located": {
+          "Angie's Pizza": null,
+          "Potto": null,
+          "Rintaro": "Mission"
+        }
+      },
+      "ms": 1160
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T09:49:44.857+00:00",
+      "input": {
+        "candidates": 11,
+        "hard_requirements": []
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "excluded": "Angie's Pizza",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        },
+        {
+          "excluded": "Potto",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        },
+        {
+          "excluded": "Rintaro",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Hem by LeQuy",
+          "YAMO",
+          "Rosamunde Sausage Grill",
+          "Fiore Caffè",
+          "Pink Onion",
+          "Shizen",
+          "Old Jerusalem",
+          "Loló"
+        ],
+        "excluded": [
+          "Angie's Pizza",
+          "Potto",
+          "Rintaro"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T09:49:44.858+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 8
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "Fiore Caffè",
+            "Old Jerusalem",
+            "Hem by LeQuy"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "YAMO",
+          "overall": 100,
+          "fit": 100,
+          "trust": 100,
+          "factors": {
+            "requirements": null,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Shizen",
+          "overall": 100,
+          "fit": 100,
+          "trust": 100,
+          "factors": {
+            "requirements": null,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Pink Onion",
+          "overall": 98,
+          "fit": 97,
+          "trust": 100,
+          "factors": {
+            "requirements": null,
+            "nearby": 97,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Loló",
+          "overall": 92,
+          "fit": 85,
+          "trust": 100,
+          "factors": {
+            "requirements": null,
+            "nearby": 85,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 80,
+          "fit": 60,
+          "trust": 100,
+          "factors": {
+            "requirements": null,
+            "nearby": 60,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Fiore Caffè",
+          "overall": 80,
+          "fit": 61,
+          "trust": 100,
+          "factors": {
+            "requirements": null,
+            "nearby": 61,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Old Jerusalem",
+          "overall": 76,
+          "fit": 51,
+          "trust": 100,
+          "factors": {
+            "requirements": null,
+            "nearby": 51,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Hem by LeQuy",
+          "overall": 70,
+          "fit": 79,
+          "trust": 60,
+          "factors": {
+            "requirements": null,
+            "nearby": 79,
+            "verified": 60
+          },
+          "penalties": []
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T09:49:44.858+00:00",
+      "input": {
+        "top": [
+          "YAMO",
+          "Shizen",
+          "Pink Onion",
+          "Loló",
+          "Rosamunde Sausage Grill"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 586,
+          "input": "Group: 3 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: \n\nThe places, best first:\n\n1. YAMO — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n   price level: $\n\n2. Shizen — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n   price level: $\n\n3. Pink Onion — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n\n4. Loló — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n\n5. Rosamunde Sausage Grill — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n   price level: $$",
+          "ms": 6005,
+          "input_tokens": 685,
+          "output_tokens": 248,
+          "output": {
+            "headline": "YAMO is the easiest first call",
+            "top_pick": "YAMO",
+            "paragraphs": [
+              "YAMO is the first place I’d try. It’s in the Mission, it’s listed at $, and there’s nothing still to confirm, so you have a simple starting point for three people without extra back-and-forth. For your group, that’s the main win: close, ranked first, and straightforward on price.",
+              "Shizen is the other $ option in the Mission, so it makes sense if YAMO isn’t available or if you want to compare two places at the same price. Pink Onion and Loló are also in the Mission, but there’s no listed price, so if you care about budget, you’d need to ask when you call. Rosamunde Sausage Grill is the only $$ option here, so pick that one if you’re comfortable with a higher listed price.",
+              "If you want the shortest path to a decision, start with YAMO, then Shizen. If both work out, you can stop there. If not, Pink Onion or Loló are the ones where you’ll want to confirm price before you lock anything in."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "YAMO is the easiest first call",
+        "top_pick": "YAMO",
+        "paragraphs": [
+          "YAMO is the first place I’d try. It’s in the Mission, it’s listed at $, and there’s nothing still to confirm, so you have a simple starting point for three people without extra back-and-forth. For your group, that’s the main win: close, ranked first, and straightforward on price.",
+          "Shizen is the other $ option in the Mission, so it makes sense if YAMO isn’t available or if you want to compare two places at the same price. Pink Onion and Loló are also in the Mission, but there’s no listed price, so if you care about budget, you’d need to ask when you call. Rosamunde Sausage Grill is the only $$ option here, so pick that one if you’re comfortable with a higher listed price.",
+          "If you want the shortest path to a decision, start with YAMO, then Shizen. If both work out, you can stop there. If not, Pink Onion or Loló are the ones where you’ll want to confirm price before you lock anything in."
+        ],
+        "words": 173
+      },
+      "ms": 6006
+    }
+  ]
+}

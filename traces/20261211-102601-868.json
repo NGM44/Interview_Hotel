@@ -1,0 +1,1494 @@
+{
+  "run_id": "20261211-102601-868",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 4,
+    "cuisines": [
+      "indian",
+      "kaju masala"
+    ],
+    "diets": [
+      "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "$$",
+    "style": null,
+    "date": "2026-12-18",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "diet_vegetarian",
+      "text": "has vegetarian options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Friday 2026-12-18 at 19:00",
+      "hard": true
+    },
+    {
+      "key": "budget",
+      "text": "typical main course within $$",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves indian or kaju masala food",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco restaurants for 4 people serving Indian or kaju masala with vegetarian options, moderate prices, and open Friday 2026-12-18 at 7:00 PM.",
+    "web_queries": [
+      "Mission San Francisco Indian vegetarian $$",
+      "Mission San Francisco 4 people Indian restaurant",
+      "Mission San Francisco Friday open Indian restaurant"
+    ],
+    "site_terms": "vegetarian Indian menu hours Friday Mission $$ kaju masala"
+  },
+  "ranked": [
+    {
+      "key": "apnachulhasf.com",
+      "origin": "kb",
+      "id": "osm-node-12761648701",
+      "name": "Apna Chulha",
+      "website": "https://apnachulhasf.com/",
+      "phone": "+1 415-400-4774",
+      "address": "550 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.764041,
+      "lon": -122.4219626,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/12761648701",
+        "https://apnachulhasf.com/",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/drink-menu",
+        "https://apnachulhasf.com/specials",
+        "https://apnachulhasf.com/food-menu",
+        "https://apnachulhasf.com/about"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Lots of vegetarian options.\"",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday: 11 AM-3 PM | 5-11 PM\"",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 55 main-course prices on the menu)",
+          "source_url": "https://apnachulhasf.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"indian\"]",
+          "source_url": null,
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 95,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.25,
+      "fit": 96,
+      "trust": 100,
+      "penalties": [],
+      "overall": 97,
+      "rank": 1
+    },
+    {
+      "key": "aahasfo.com",
+      "origin": "kb",
+      "id": "osm-node-2026996074",
+      "name": "Aaha Indian Cuisine",
+      "website": "https://www.aahasfo.com/",
+      "phone": "+1 415-814-2049",
+      "address": "3316 17th Street, San Francisco, CA 94110",
+      "lat": 37.7635113,
+      "lon": -122.4199873,
+      "coverage": "osm_only",
+      "sources": [
+        "https://www.openstreetmap.org/node/2026996074",
+        "https://www.aahasfo.com",
+        "https://aahasfo.com/menu",
+        "https://aahasfo.com"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegan Options\"",
+          "source_url": "https://aahasfo.com",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Friday – Saturday: 12 PM – 11 PM\"",
+          "source_url": "https://www.aahasfo.com",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Dal Tadka\\n\\n$16.00\"",
+          "source_url": "https://aahasfo.com/menu",
+          "basis": "inferred"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Best Indian Food in Mission District, San Francisco\"",
+          "source_url": "https://www.aahasfo.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 90,
+        "nearby": 100,
+        "verified": 60
+      },
+      "distance_km": 0.17,
+      "fit": 93,
+      "trust": 60,
+      "penalties": [],
+      "overall": 86,
+      "rank": 2
+    },
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+        "https://www.curryupnow.com/blog/indian-street-food-in-atlanta-georgia",
+        "https://www.curryupnow.com/blog/corporate-catering-la-jolla"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"vegetarian\"",
+          "source_url": "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"open daily 11 AM to 10 PM\"",
+          "source_url": "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The record does not state a price level or typical main-course price band.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Indian street food\"",
+          "source_url": "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "budget"
+      ],
+      "factors": {
+        "requirements": 71,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.35,
+      "fit": 79,
+      "trust": 100,
+      "penalties": [],
+      "overall": 84,
+      "rank": 3
+    },
+    {
+      "key": "udupipalacesanfranciscoca.com",
+      "origin": "kb",
+      "id": "osm-node-10691775450",
+      "name": "Udupi Palace",
+      "website": "https://udupipalacesanfranciscoca.com/",
+      "phone": "+1 415-970-8000",
+      "address": "1007 Valencia Street, San Francisco, CA",
+      "lat": 37.7567276,
+      "lon": -122.4209442,
+      "coverage": "osm_only",
+      "sources": [
+        "https://www.openstreetmap.org/node/10691775450",
+        "https://udupipalacesanfranciscoca.com/17208",
+        "https://udupipalacesanfranciscoca.com",
+        "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Authentic South Indian Vegetarian Restaurant\"",
+          "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a",
+          "basis": "inferred",
+          "from": "web"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Fr-Sa 09:00-21:50\"",
+          "source_url": null,
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Chana Masala $14.95.\"",
+          "source_url": "https://udupipalacesanfranciscoca.com",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"cuisines\": [\"indian\"]",
+          "source_url": null,
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 92,
+        "nearby": 83,
+        "verified": 60
+      },
+      "distance_km": 0.93,
+      "fit": 89,
+      "trust": 60,
+      "penalties": [],
+      "overall": 83,
+      "rank": 4
+    },
+    {
+      "key": "name:aditi indian cuisine",
+      "origin": "web",
+      "id": null,
+      "name": "Aditi Indian Cuisine",
+      "website": null,
+      "phone": null,
+      "address": "1101 Valencia St, San Francisco, CA 94110",
+      "lat": 37.755242188528,
+      "lon": -122.42088629267,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL"
+      ],
+      "judgments": {
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"offers a full menu of traditional and contemporary meat, fish, veggie and rice dishes\"",
+          "source_url": "https://www.cbsnews.com/sanfrancisco/news/get-to-know-3-new-san-francisco-mission-eateries",
+          "basis": "inferred"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "hours for that day not stated",
+          "source_url": "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+          "basis": null
+        },
+        "budget": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"$20–30\"",
+          "source_url": "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Indian restaurant · Mission\"",
+          "source_url": "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "open"
+      ],
+      "factors": {
+        "requirements": 65,
+        "nearby": 76,
+        "verified": 0
+      },
+      "distance_km": 1.09,
+      "fit": 68,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 32,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Apna Chulha fits the brief best",
+    "top_pick": "Apna Chulha",
+    "paragraphs": [
+      "Go with Apna Chulha. It checks every box cleanly for your Friday dinner: it’s in the Mission, open at 7, clearly has lots of vegetarian options, and sits in the $$ lane. It’s also very close to 16th St Mission BART, which makes the whole thing easier for a group of four.",
+      "Pick Aaha Indian Cuisine if you want the same easy Mission meetup with a little more flexibility on the menu vibe. It’s also open Friday night, has vegetarian options, and stays in your price range. If you want a straightforward Indian dinner and don’t mind choosing between a few good-looking basics, this is a solid backup.",
+      "Udupi Palace is the move if your group wants a more explicitly vegetarian-leaning South Indian meal. It’s open Friday night and has a confirmed main in your budget, though it’s a bit farther from BART. Curry Up Now is the casual, street-food-style option, but its typical main-course price is still to confirm, so I’d only lean there if you’re flexible on budget. Aditi Indian Cuisine is also on the table, but you’ll want to call to confirm Friday 7 pm opening before you count on it."
+    ],
+    "words": 200
+  },
+  "excluded": [
+    {
+      "name": "Mission Curry House",
+      "stage": "link_checker",
+      "reasons": [
+        "website domain_gone"
+      ]
+    },
+    {
+      "name": "The Hall",
+      "stage": "checker",
+      "reasons": [
+        "budget: \"$$$$\""
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T04:55:36.841+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 4,
+          "cuisines": [
+            "indian",
+            "kaju masala"
+          ],
+          "diets": [
+            "vegetarian"
+          ],
+          "allergies": [],
+          "budget": "$$",
+          "style": null,
+          "date": "2026-12-18",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 425,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":4,\"cuisines\":[\"indian\",\"kaju masala\"],\"diets\":[\"vegetarian\"],\"allergies\":[],\"budget\":\"$$\",\"date\":\"2026-12-18\",\"time\":\"19:00\"}\nHoliday: none\nRequirements to search for:\n- has vegetarian options\n- open on Friday 2026-12-18 at 19:00\n- typical main course within $$\n- serves indian or kaju masala food",
+          "ms": 3543,
+          "input_tokens": 388,
+          "output_tokens": 95,
+          "output": {
+            "summary": "Find Mission, San Francisco restaurants for 4 people serving Indian or kaju masala with vegetarian options, moderate prices, and open Friday 2026-12-18 at 7:00 PM.",
+            "web_queries": [
+              "Mission San Francisco Indian vegetarian $$",
+              "Mission San Francisco 4 people Indian restaurant",
+              "Mission San Francisco Friday open Indian restaurant"
+            ],
+            "site_terms": "vegetarian Indian menu hours Friday Mission $$ kaju masala"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "diet_vegetarian",
+              "text": "has vegetarian options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Friday 2026-12-18 at 19:00",
+              "hard": true
+            },
+            {
+              "key": "budget",
+              "text": "typical main course within $$",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves indian or kaju masala food",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco restaurants for 4 people serving Indian or kaju masala with vegetarian options, moderate prices, and open Friday 2026-12-18 at 7:00 PM.",
+        "web_queries": [
+          "Mission San Francisco Indian vegetarian $$",
+          "Mission San Francisco 4 people Indian restaurant",
+          "Mission San Francisco Friday open Indian restaurant"
+        ],
+        "site_terms": "vegetarian Indian menu hours Friday Mission $$ kaju masala"
+      },
+      "ms": 3543
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T04:55:40.385+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "indian",
+          "kaju masala"
+        ],
+        "budget": "$$",
+        "diets": [
+          "vegetarian"
+        ],
+        "party_size": 4
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "indian",
+              "kaju masala"
+            ],
+            "max_price": "$$",
+            "diets": [
+              "vegetarian"
+            ],
+            "party_size": 4,
+            "text": null
+          },
+          "matched": 4,
+          "fully_verified": 1
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "Apna Chulha",
+          "Curry Up Now",
+          "Udupi Palace",
+          "Aaha Indian Cuisine"
+        ],
+        "matched": 4,
+        "fully_verified": 1
+      },
+      "ms": 1
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T04:55:40.387+00:00",
+      "input": {
+        "restaurants": [
+          "Apna Chulha",
+          "Curry Up Now",
+          "Udupi Palace",
+          "Aaha Indian Cuisine"
+        ],
+        "terms": "vegetarian Indian menu hours Friday Mission $$ kaju masala"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Aaha Indian Cuisine vegetarian Indian menu hours Friday Mission $$ kaju masala",
+          "include_domains": [
+            "aahasfo.com"
+          ],
+          "ms": 786,
+          "results": [
+            "https://www.aahasfo.com",
+            "https://aahasfo.com/menu",
+            "https://aahasfo.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Apna Chulha vegetarian Indian menu hours Friday Mission $$ kaju masala",
+          "include_domains": [
+            "apnachulhasf.com"
+          ],
+          "ms": 1111,
+          "results": [
+            "https://apnachulhasf.com/specials",
+            "https://apnachulhasf.com/food-menu",
+            "https://apnachulhasf.com/about"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Udupi Palace vegetarian Indian menu hours Friday Mission $$ kaju masala",
+          "include_domains": [
+            "udupipalacesanfranciscoca.com"
+          ],
+          "ms": 1275,
+          "results": [
+            "https://udupipalacesanfranciscoca.com/17208",
+            "https://udupipalacesanfranciscoca.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Curry Up Now vegetarian Indian menu hours Friday Mission $$ kaju masala",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1489,
+          "results": [
+            "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+            "https://www.curryupnow.com/blog/indian-street-food-in-atlanta-georgia",
+            "https://www.curryupnow.com/blog/corporate-catering-la-jolla"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-12761648701": [
+          "https://apnachulhasf.com/specials",
+          "https://apnachulhasf.com/food-menu",
+          "https://apnachulhasf.com/about"
+        ],
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+          "https://www.curryupnow.com/blog/indian-street-food-in-atlanta-georgia",
+          "https://www.curryupnow.com/blog/corporate-catering-la-jolla"
+        ],
+        "osm-node-10691775450": [
+          "https://udupipalacesanfranciscoca.com/17208",
+          "https://udupipalacesanfranciscoca.com"
+        ],
+        "osm-node-2026996074": [
+          "https://www.aahasfo.com",
+          "https://aahasfo.com/menu",
+          "https://aahasfo.com"
+        ]
+      },
+      "ms": 1491
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T04:55:41.881+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco Indian vegetarian $$",
+          "Mission San Francisco 4 people Indian restaurant",
+          "Mission San Francisco Friday open Indian restaurant"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Indian vegetarian $$",
+          "include_domains": null,
+          "ms": 913,
+          "results": [
+            "https://restaurantguru.com/vegan-San-Francisco-c234",
+            "https://restaurantguru.com/amp/Mission-Curry-House-San-Francisco",
+            "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a",
+            "https://www.yelp.com/search?find_desc=vegan+indian&find_loc=San+Francisco%2C+CA",
+            "https://passportpages.co/2018/03/09/the-best-places-for-legit-indian-food-in-san-francisco-california"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco 4 people Indian restaurant",
+          "include_domains": null,
+          "ms": 933,
+          "results": [
+            "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+            "https://www.opentable.com/cuisine/best-contemporary-indian-restaurants-san-francisco-bay-area-ca",
+            "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/diwali-indian-cuisine-9c4506",
+            "https://theinfatuation.com/san-francisco/reviews/mission-curry-house",
+            "https://www.curryupnow.com/sf-valencia"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Friday open Indian restaurant",
+          "include_domains": null,
+          "ms": 1760,
+          "results": [
+            "https://www.cbsnews.com/sanfrancisco/news/get-to-know-3-new-san-francisco-mission-eateries",
+            "https://www.yelp.com/biz/mission-curry-house-san-francisco",
+            "https://whatnow.com/san-francisco/restaurants/namaste-indian-cuisine-coming-to-san-francisco",
+            "https://besttime.app/app/USA/Mission-District-San-Francisco/restaurant?sort=dwelltime&order=descending",
+            "https://www.happycow.net/reviews/mission-curry-house-san-francisco-375104"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://restaurantguru.com/vegan-San-Francisco-c234",
+        "https://restaurantguru.com/amp/Mission-Curry-House-San-Francisco",
+        "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a",
+        "https://www.yelp.com/search?find_desc=vegan+indian&find_loc=San+Francisco%2C+CA",
+        "https://passportpages.co/2018/03/09/the-best-places-for-legit-indian-food-in-san-francisco-california",
+        "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+        "https://www.opentable.com/cuisine/best-contemporary-indian-restaurants-san-francisco-bay-area-ca",
+        "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/diwali-indian-cuisine-9c4506",
+        "https://theinfatuation.com/san-francisco/reviews/mission-curry-house",
+        "https://www.curryupnow.com/sf-valencia",
+        "https://www.cbsnews.com/sanfrancisco/news/get-to-know-3-new-san-francisco-mission-eateries",
+        "https://www.yelp.com/biz/mission-curry-house-san-francisco",
+        "https://whatnow.com/san-francisco/restaurants/namaste-indian-cuisine-coming-to-san-francisco",
+        "https://besttime.app/app/USA/Mission-District-San-Francisco/restaurant?sort=dwelltime&order=descending",
+        "https://www.happycow.net/reviews/mission-curry-house-san-francisco-375104"
+      ],
+      "ms": 3607
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T04:55:45.490+00:00",
+      "input": {
+        "kb_candidates": 4,
+        "web_pages": 15
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 16137,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_vegetarian] has vegetarian options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves indian or kaju masala food (hard)\n\nRestaurants:\n### id: osm-node-12761648701\nKnowledge-base record: {\"name\": \"Apna Chulha\", \"cuisines\": [\"indian\"], \"description\": \"Indian restaurant and full bar in San Francisco’s Mission District, offering dine-in, online ordering, catering, and private parties.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 55 main-course prices on the menu\"}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"\\\"We are taking online reservations!\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Holiday Parties The perfect venue for your Holiday Party!\\\"\"}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"\\\"We are taking online reservations!\\\"\"}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Lots of vegetarian options.\\\"\"}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Vegetable Samosa\", \"Saag Paneer\", \"Butter Chicken\", \"Lamb Rogan Josh\", \"Tandoori Chicken\", \"Paneer Tikka Kabab\", \"Veg Biryani\", \"Gulab Jamun\"], \"hours\": {\"osm\": \"Mo-Su 11:00-23:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": \"Sunday: 11 AM-3 PM | 5-11 PM Monday: 5-11 PM Tuesday: 12-3 PM | 5-11 PM Wednesday: 12-3 PM | 5-11 PM Thursday: 12-3 PM | 5-11 PM Friday: 11 AM-3 PM | 5-11 PM Saturday: 11 AM-3 PM | 5-11 PM\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://apnachulhasf.com/\"}\nOwn-site page https://apnachulhasf.com/specials: # Specials\nLunch buffet Tuesday - Thursday 12:00 pm - 2:30 pm   \n  \n Enjoy our all-you-can-eat buffet for $23, featuring favorites like butter chicken and tandoori chicken, along with a rotating selection of vegetarian dishes. Each buffet includes freshly made-to-order naan.\n\n12:00 PM - 02:30 PM\n\nHappy Hour - Friday & Saturday only!\n\n05:00 PM - 07:00 PM [...] Lunch Friday - Sunday 11:00 am - 2:30 pm   \n  \n Enjoy our all-you-can-eat buffet for $23, featuring favorites like butter chicken and tandoori chicken, along with a rotating selection of vegetarian dishes. Each buffet includes freshly made-to-order naan.\n\n11:00 AM - 02:30 PM\nOwn-site page https://apnachulhasf.com/food-menu: # Our Menu\n## Appetizers\nHouse made samosa served with chana masala and a mix of chutneys.\n\n## Soups & Salad\n\nDelicately spiced lentil soup garnished with vegetables.\n\nA delicately spiced chicken and lentil soup.\n\nSpring salad with croutons and cranberries.\n\nSliced cucumbers infused with our house spices.\n\n## Vegetarian\n\nFresh cut mixed vegetables cook in coconut milk.\n\nFresh cauliflower and potatoes cooked with herbs & spices.\n\nFresh eggplant, cooked in clay oven on charcoal fire. [...] Fresh cut vegetables, cooked with creamy sauce, almonds, nuts , and raisins.\n\nFresh spinach cooked with herbs and spices with homemade cheese cubes.\n\nSpicy garbanzo beans.\n\nLentils delicately spiced and sautéed with ginger and garlic.\n\nHomemade paneer in creamy tomato sauce.\n\nFresh mixed vegetables cooked with spices, apricots and potato straws.\n\nMixed veggies finely salted with various Punjabi spices.\n\nFresh spinach cooked with herbs and spices with potatoes. [...] Yellow lentils simmered and tempered with cumin, garlic, and ghee.\n\nHomemade paneer cooked in a rich, creamy tomato sauce with cashews and mild spices.\n\n## Chicken\n\nHot chicken curry with Indian spices.\n\nClay oven roasted chicken in creamy sauce.\n\nChicken cooked in hot spicy sauce with fresh potatoes.\n\nChicken cooked in coconut sauce with spices.\n\nChicken in a moderately mild creamy sauce with nuts.\n\nBoneless strips of tandoori chicken cooked in a mild creamy sauce.\nOwn-site page https://apnachulhasf.com/about: # About us\n## Apna chulha\n\nWelcome to Apna Chulha, where tradition meets innovation in the heart of our beautiful Indian restaurant and full bar. Founded in 2024, Apna Chulha was born from a deep passion for sharing the authentic flavors of India with the world. Our name, meaning Our Stove, symbolizes the warmth and comfort of home-cooked meals. [...] At Apna Chulha, we blend modern elegance with the vibrant colors, textures, and aromas of Indian culture. Every dish is crafted using traditional cooking methods, from the smoky tandoor to the slow-simmered curries, ensuring that each bite is a journey through India's rich culinary landscape. Our menu is thoughtfully curated, featuring both beloved classics and innovative dishes that showcase the diversity of Indian cuisine. [...] Our full bar complements the dining experience with a selection of creative cocktails, inspired by the spices and flavors of India, as well as a range of fine wines and spirits. Whether you're here for a special celebration or a casual meal, Apna Chulha offers a welcoming atmosphere that feels like home. We invite you to join us and discover the true essence of Indian hospitality and cuisine.\n\n### id: osm-node-13841356416\nKnowledge-base record: {\"name\": \"Curry Up Now\", \"cuisines\": [\"indian\"], \"description\": \"Indian street food restaurant & catering spot serving burritos, bowls, chaat, naan, thalis, and family-style entrées. The site also promotes pickup, delivery, catering, and food truck service.\", \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegetarian\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"vegan\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"gluten-free\\\"\"}, \"halal\": {\"level\": \"many_options\", \"evidence\": \"\\\"All meat is halal.\\\"\"}}, ",
+          "ms": 7684,
+          "input_tokens": 5212,
+          "output_tokens": 904,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-12761648701",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Lots of vegetarian options.\"",
+                    "source_url": "https://apnachulhasf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Friday: 11 AM-3 PM | 5-11 PM\"",
+                    "source_url": "https://apnachulhasf.com/",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-15:00",
+                      "17:00-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"price_level\": {\"value\": \"$$\", \"basis\": \"median of 55 main-course prices on the menu\"}",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"indian\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"vegetarian\"",
+                    "source_url": "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"open daily 11 AM to 10 PM\"",
+                    "source_url": "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not state a price level or typical main-course price band.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Indian street food\"",
+                    "source_url": "https://www.curryupnow.com/blog/event-catering-san-francisco-valencia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-10691775450",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The record does not state that vegetarian options are available.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Fr-Sa 09:00-21:50\"",
+                    "source_url": null,
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "09:00-21:50"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Chana Masala $14.95.\"",
+                    "source_url": "https://udupipalacesanfranciscoca.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"cuisines\": [\"indian\"]",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2026996074",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Vegan Options\"",
+                    "source_url": "https://aahasfo.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Friday – Saturday: 12 PM – 11 PM\"",
+                    "source_url": "https://www.aahasfo.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "12:00-23:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Dal Tadka\\n\\n$16.00\"",
+                    "source_url": "https://aahasfo.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Best Indian Food in Mission District, San Francisco\"",
+                    "source_url": "https://www.aahasfo.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 18967,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_vegetarian] has vegetarian options (hard)\n- [open] open on Friday 2026-12-18 at 19:00 (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves indian or kaju masala food (hard)\n\nSearch results:\n### https://restaurantguru.com/vegan-San-Francisco-c234\nTitle: Top 7 vegan restaurants in San Francisco, december 2026 - Restaurant Guru\nRose Indian Cuisine Restaurant 5 2342 votes $ $ $$ Open until 10PM Indian, Nepalese, Vegan, Vegetarian options 5. DNA Lounge Pizzeria, Club 4.9 9189 votes $ $ $$ Closed until tomorrow Italian, Pizza, Vegan, Vegetarian options 16th Street Mission 6. Sunset Indian Cuisine Restaurant 4.9 792 votes $ $ $$ Open until 1AM Indian, Nepalese, Vegan, Vegetarian options 7. Wildseed Vegetarian, Restaurant, Pizzeria, Pub & bar 4.9 3758 votes $ $ $$ Open until 9:30PM Vegan, Vegetarian, Cocktail bars 8. [...] Taco Boys Restaurant, Mexican 4.8 781 votes $ $ $$ Open until 2AM Mexican, Vegan, Vegetarian options 16th Street Mission 12. Savor Cafe Vegetarian, Cafe, Restaurant 4.8 780 votes $ $ $$ Closed until 5:30PM Vegetarian, Spanish, Vegan 13. Noe Indian Cuisine Restaurant 4.8 851 votes $ $ $$ Open until 10PM Indian, Nepalese, Vegetarian, Vegan 24th Street Mission 14. [...] Om Indian Cuisine Restaurant 4.8 1659 votes $ $ $$ Open until 12AM Indian, Gluten-free, Vegan, Vegetarian options 18. Udupi Palace Vegetarian, Restaurant 4.8 4093 votes $ $ $$ Open until 9:30PM Indian, Vegetarian, Vegan 24th Street Mission 19. Bizza (San Francisco) Pizzeria, Vegetarian 4.8 1145 votes $ $$$ Open until 10PM Pizza, Mediterranean, Vegan, Vegetarian options 20.\n### https://restaurantguru.com/amp/Mission-Curry-House-San-Francisco\nTitle: Mission Curry House, San Francisco - Restaurant menu, prices and reviews\nLog In\n\n# Mission Curry House\n\n597 votes \n\n#1145 of 6625 restaurants in San Francisco\n\n#410 of 649 cafeterias in San Francisco\n\n#2720 of 3417 seafood restaurants in San Francisco\n\n#3501 of 3852 pubs & bars in San Francisco\n\n#2780 of 14238 places to eat in San Francisco\n\nIndian,  Vegan,  Nepalese\n\nIndian,  Vegan,  Nepalese,  Gluten-free, Vegetarian options\n\nClosed until 4:30PM\n\nUpdated 2 months ago\n\n$$$$\n\nAverage price: $20-$30\n\nRestaurant menu \n\n+1 415-872-9130\n\nBook\n\nOrder via grubhub\n### https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a\nTitle: Udupi Palace: Authentic South Indian Vegetarian Restaurant in San Francisco's Mission District\nnova circleBenefits\n\nhero image of Udupi Palace\n\nUdupi Palace\n\nSan Francisco, CA, United States\n\nspots/\n/san-francisco/udupi-palace\n\nA queue forms reliably outside on 21st Street between 7 p.m. and 8 p.m. for hefty South Indian comfort. google Beating the peak rush earns you swift access to crepe-style dosas flanked by shareable sambar and coconut chutney. The House Curry Dosa packs genuine substance, especially washed down with cold mango juice. google [...] Do not head in expecting quiet candlelight, as high-volume Indian music videos frequently blare across the room. google Rather than getting stuck on basic dosas, we prefer splitting a varied Thali sampler plate alongside crisp samosas. google It makes for a fast, no-nonsense feast when hunger calls for big portions over polished formality.\n\nChristian Zettergren\n\nChristian\n\nZettergrenPaul-Alexandru Marosan\n\nPaul-Alexandru\n\nMarosanNadja Qurbanzada\n\nNadja\n\nQurbanzadaAlbin Olsson\n\nAlbin\n\nOlsson [...] \n\nIndian\n\n$$–$$$\n\n1007 1/2 Valencia St, San Francisco, CA 94110\n\n+1 415-970-8000\n\nAggregated Ratings4.2\n\nClaim this business / Suggest a revision\n\nRefresh your Nova Landing Page to drive a significant increase in traffic to your site.\n\nMore like this\n\nDr. Teeth and the Electric Mahem\n\n0recommendations\n\n### Dr. Teeth and the Electric Mahem\n\nSan Francisco, CA, United States\n\nKuba\n\n0recommendations\n\n### Kuba\n\nSan Francisco, CA, United States\n\nLuna Kitchen & Cocktails\n### https://www.yelp.com/search?find_desc=vegan+indian&find_loc=San+Francisco%2C+CA\nTitle: TOP 10 BEST Vegan Indian in San Francisco, CA - (2026 Guide) - Yelp\n# Top 10 Best vegan indian Near San Francisco, California (Updated 2026)\n### 1. Rose Indian Cuisine\n\n  4.7 (871 reviews)\n\n  Inner Sunset$$Closed until 10:15 AM\n  + On their website: vegan curry\n  + Vegan-friendly\n\"With lots of different vegan options, they are extremely accommodating and friendly.\" more\n\n  Order\n* Udupi Palace\n### 2. Udupi Palace\n\n  4.0 (1.6k reviews)\n\n  Mission$$Closed until 9:00 AM\n  + Vegan-friendly\n\"No one seems to have remarked yet on this super piece of fabulousness: Udupi Palace is VERY vegan...\" more\n\n  Order\n* Mission Curry House [...] \n\n### 3. Mission Curry House\n\n  4.5 (278 reviews)\n\n  Mission$$Closed until 11:00 AM\n\n  Locally owned & operated\n\n  Vegetarian friendly\n  + Vegan-friendly\n\"This was a creamy (vegan) option with loads of veggies and a hearty and super flavorful coconut...\" more\n\n  Order\n* Keeva Indian Kitchen\n### 4. Keeva Indian Kitchen\n\n  4.5 (821 reviews)\n\n  Inner Richmond$$Closed until 11:30 AM\n  + Vegan-friendly [...] \n### 7. Besharam\n\n  3.8 (632 reviews)\n\n  Potrero Hill$$$Closed until 5:00 PM\n  + Vegan-friendly\n\"I was happy to see the restaurant was packed as makes me very happy to see a vegetarian or vegan...\" more\n* Pakwan Restaurant - 16th Street\n### 8. Pakwan Restaurant - 16th Street\n\n  4.0 (2.1k reviews)\n\n  Mission$$Closed until 11:00 AM\n  + Vegan-friendly\n\"That Daal Chana is so good. The naan is perfecto. Very vegetarian friendly. 3 vegan curries on the...\" more\n\n  Order\n* Diwali Indian Cuisine\n### https://passportpages.co/2018/03/09/the-best-places-for-legit-indian-food-in-san-francisco-california\nTitle: The Best Places For Legit Indian Food in San Francisco, California – Passport Pages\n# The Best Places For Legit Indian Food in San Francisco, California\n## {Haven’t Been Yet}\nAbout Dosa: Dosa specializes in fusion flavors of India mixed with non-tra",
+          "ms": 10990,
+          "input_tokens": 5575,
+          "output_tokens": 1519,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Mission Curry House",
+                "website": "https://www.missioncurryhouse.com",
+                "phone": "+1 415-872-9130",
+                "address": "2434 Mission St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.happycow.net/reviews/mission-curry-house-san-francisco-375104",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 98,
+                    "evidence": "\"Serves meat, vegan options available. ... Vegan items are labelled and include momos, dosas, coconut vegetable curry, pakoras, daal and more.\"",
+                    "source_url": "https://www.happycow.net/reviews/mission-curry-house-san-francisco-375104",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 97,
+                    "evidence": "\"Open Mon-Sun 11:00am-3:00pm, Mon-Tue 4:30pm-10:00pm, Wed 4:30pm-11:00pm, Thu-Sun 4:30pm-10:00pm.\"",
+                    "source_url": "https://www.happycow.net/reviews/mission-curry-house-san-francisco-375104",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "16:30-22:00"
+                    ]
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 92,
+                    "evidence": "\"$$$$\"\"Average price: $20-$30\"",
+                    "source_url": "https://restaurantguru.com/amp/Mission-Curry-House-San-Francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Indian,  Vegan,  Nepalese\"",
+                    "source_url": "https://restaurantguru.com/amp/Mission-Curry-House-San-Francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Aditi Indian Cuisine",
+                "website": null,
+                "phone": null,
+                "address": "1101 Valencia St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 92,
+                    "evidence": "\"offers a full menu of traditional and contemporary meat, fish, veggie and rice dishes\"",
+                    "source_url": "https://www.cbsnews.com/sanfrancisco/news/get-to-know-3-new-san-francisco-mission-eateries",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives an address and price, but no Friday hours or open/closed status for 2026-12-18 at 19:00.",
+                    "source_url": "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"$20–30\"",
+                    "source_url": "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Indian restaurant · Mission\"",
+                    "source_url": "https://www.postcard.inc/places/aditi-indian-cuisine-san-francisco-hVsJe0uTxBL",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Udupi Palace",
+                "website": null,
+                "phone": "+1 415-970-8000",
+                "address": "1007 1/2 Valencia St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 98,
+                    "evidence": "\"Authentic South Indian Vegetarian Restaurant\"",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state Friday hours or whether it is open at 19:00 on Friday.",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 85,
+                    "evidence": "\"$$–$$$\"",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 94,
+                    "evidence": "\"Indian\"",
+                    "source_url": "https://www.novacircle.com/spots/north-america/united-states/california/san-francisco/san-francisco-ca/udupi-palace-fc468a",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "The Hall",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.opentable.com/cuisine/best-contemporary-indian-restaurants-san-francisco-bay-area-ca",
+                "judgments": [
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source describes the restaurant and cuisine, but does not explicitly say it has vegetarian options.",
+                    "source_url": "https://www.opentable.com/cuisine/best-contemporary-indian-restaurants-san-francisco-bay-area-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says it is bookable, but does not give Friday opening hours for 2026-12-18 at 19:00.",
+                    "source_url": "https://www.opentable.com/cuisine/best-contemporary-indian-restaurants-san-francisco-bay-area-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "mismatch",
+                    "score": 95,
+                    "evidence": "\"$$$$\"",
+                    "source_url": "https://www.opentable.com/cuisine/best-contemporary-indian-restaurants-san-francisco-bay-area-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 86,
+                    "evidence": "\"Contemporary indian • Mission District\"",
+                    "source_url": "https://www.opentable.com/cuisine/best-contemporary-indian-restaurants-san-francisco-bay-area-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Apna Chulha",
+          "requirement": "diet_vegetarian",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_vegetarian",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Aaha Indian Cuisine",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Mission Curry House",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Mission Curry House",
+          "requirement": "cuisine",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Aditi Indian Cuisine",
+          "requirement": "diet_vegetarian",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Udupi Palace",
+          "requirement": "diet_vegetarian",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        }
+      ],
+      "output": {
+        "Apna Chulha": {
+          "diet_vegetarian": "match",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Curry Up Now": {
+          "diet_vegetarian": "match",
+          "open": "match",
+          "budget": "unknown",
+          "cuisine": "match"
+        },
+        "Udupi Palace": {
+          "diet_vegetarian": "match",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Aaha Indian Cuisine": {
+          "diet_vegetarian": "match",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Mission Curry House": {
+          "diet_vegetarian": "match",
+          "open": "match",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Aditi Indian Cuisine": {
+          "diet_vegetarian": "match",
+          "open": "unknown",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "The Hall": {
+          "diet_vegetarian": "unknown",
+          "open": "unknown",
+          "budget": "mismatch",
+          "cuisine": "match"
+        }
+      },
+      "ms": 10996
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T04:55:56.488+00:00",
+      "input": {
+        "web_restaurants_with_site": [
+          "Mission Curry House"
+        ],
+        "web_restaurants_with_address": [
+          "Mission Curry House",
+          "Aditi Indian Cuisine",
+          "Udupi Palace"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2434 Mission St, San Francisco, CA 94110",
+          "results": [
+            "2434 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1359
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "1007 1/2 Valencia St, San Francisco, CA 94110",
+          "results": [
+            "1007 1/2 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1360
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "1101 Valencia St, San Francisco, CA 94110",
+          "results": [
+            "1101 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1379
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://www.missioncurryhouse.com",
+          "status": "domain_gone"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Mission Curry House",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Aditi Indian Cuisine",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Udupi Palace",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 7,
+        "dropped": [
+          "Mission Curry House"
+        ],
+        "located": {
+          "Aditi Indian Cuisine": "Mission",
+          "Udupi Palace": "Mission",
+          "The Hall": null
+        }
+      },
+      "ms": 1508
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T04:55:57.996+00:00",
+      "input": {
+        "candidates": 7,
+        "hard_requirements": [
+          "budget",
+          "cuisine",
+          "diet_vegetarian",
+          "open"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Udupi Palace",
+          "into": "Udupi Palace"
+        },
+        {
+          "excluded": "The Hall",
+          "reasons": [
+            "budget: \"$$$$\""
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Apna Chulha",
+          "Curry Up Now",
+          "Udupi Palace",
+          "Aaha Indian Cuisine",
+          "Aditi Indian Cuisine"
+        ],
+        "excluded": [
+          "The Hall"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T04:55:57.997+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 5
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Apna Chulha",
+          "overall": 97,
+          "fit": 96,
+          "trust": 100,
+          "factors": {
+            "requirements": 95,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Aaha Indian Cuisine",
+          "overall": 86,
+          "fit": 93,
+          "trust": 60,
+          "factors": {
+            "requirements": 90,
+            "nearby": 100,
+            "verified": 60
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Curry Up Now",
+          "overall": 84,
+          "fit": 79,
+          "trust": 100,
+          "factors": {
+            "requirements": 71,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Udupi Palace",
+          "overall": 83,
+          "fit": 89,
+          "trust": 60,
+          "factors": {
+            "requirements": 92,
+            "nearby": 83,
+            "verified": 60
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Aditi Indian Cuisine",
+          "overall": 32,
+          "fit": 68,
+          "trust": 0,
+          "factors": {
+            "requirements": 65,
+            "nearby": 76,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T04:55:57.998+00:00",
+      "input": {
+        "top": [
+          "Apna Chulha",
+          "Aaha Indian Cuisine",
+          "Curry Up Now",
+          "Udupi Palace",
+          "Aditi Indian Cuisine"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 2066,
+          "input": "Group: 4 people, Mission, San Francisco\nWhen: 2026-12-18 19:00\nAllergies: none (do not mention allergies)\nMust have: has vegetarian options; open on Friday 2026-12-18 at 19:00; typical main course within $$; serves indian or kaju masala food\n\nThe places, best first:\n\n1. Apna Chulha — in Mission, 0.2 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"Lots of vegetarian options.\"); open on Friday 2026-12-18 at 19:00 (\"Friday: 11 AM-3 PM | 5-11 PM\"); typical main course within $$ (\"price level $$ (median of 55 main-course prices on the menu)\"); serves indian or kaju masala food (\"cuisines\": [\"indian\"]\")\n   still to confirm: nothing\n\n2. Aaha Indian Cuisine — in Mission, 0.2 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"Vegan Options\"); open on Friday 2026-12-18 at 19:00 (\"Friday – Saturday: 12 PM – 11 PM\"); typical main course within $$ (\"Dal Tadka\\n\\n$16.00\"); serves indian or kaju masala food (\"Best Indian Food in Mission District, San Francisco\")\n   still to confirm: nothing\n\n3. Curry Up Now — in Mission, 0.3 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"vegetarian\"); open on Friday 2026-12-18 at 19:00 (\"open daily 11 AM to 10 PM\"); serves indian or kaju masala food (\"Indian street food\")\n   still to confirm: typical main course within $$\n\n4. Udupi Palace — in Mission, 0.9 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"Authentic South Indian Vegetarian Restaurant\"); open on Friday 2026-12-18 at 19:00 (\"Fr-Sa 09:00-21:50\"); typical main course within $$ (\"Chana Masala $14.95.\"); serves indian or kaju masala food (\"cuisines\": [\"indian\"]\")\n   still to confirm: nothing\n\n5. Aditi Indian Cuisine — in Mission, 1.1 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"offers a full menu of traditional and contemporary meat, fish, veggie and rice dishes\"); typical main course within $$ (\"$20–30\"); serves indian or kaju masala food (\"Indian restaurant · Mission\")\n   still to confirm: open on Friday 2026-12-18 at 19:00\n   note: no website, no phone",
+          "ms": 3866,
+          "input_tokens": 977,
+          "output_tokens": 281,
+          "output": {
+            "headline": "Apna Chulha fits the brief best",
+            "top_pick": "Apna Chulha",
+            "paragraphs": [
+              "Go with Apna Chulha. It checks every box cleanly for your Friday dinner: it’s in the Mission, open at 7, clearly has lots of vegetarian options, and sits in the $$ lane. It’s also very close to 16th St Mission BART, which makes the whole thing easier for a group of four.",
+              "Pick Aaha Indian Cuisine if you want the same easy Mission meetup with a little more flexibility on the menu vibe. It’s also open Friday night, has vegetarian options, and stays in your price range. If you want a straightforward Indian dinner and don’t mind choosing between a few good-looking basics, this is a solid backup.",
+              "Udupi Palace is the move if your group wants a more explicitly vegetarian-leaning South Indian meal. It’s open Friday night and has a confirmed main in your budget, though it’s a bit farther from BART. Curry Up Now is the casual, street-food-style option, but its typical main-course price is still to confirm, so I’d only lean there if you’re flexible on budget. Aditi Indian Cuisine is also on the table, but you’ll want to call to confirm Friday 7 pm opening before you count on it."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Apna Chulha fits the brief best",
+        "top_pick": "Apna Chulha",
+        "paragraphs": [
+          "Go with Apna Chulha. It checks every box cleanly for your Friday dinner: it’s in the Mission, open at 7, clearly has lots of vegetarian options, and sits in the $$ lane. It’s also very close to 16th St Mission BART, which makes the whole thing easier for a group of four.",
+          "Pick Aaha Indian Cuisine if you want the same easy Mission meetup with a little more flexibility on the menu vibe. It’s also open Friday night, has vegetarian options, and stays in your price range. If you want a straightforward Indian dinner and don’t mind choosing between a few good-looking basics, this is a solid backup.",
+          "Udupi Palace is the move if your group wants a more explicitly vegetarian-leaning South Indian meal. It’s open Friday night and has a confirmed main in your budget, though it’s a bit farther from BART. Curry Up Now is the casual, street-food-style option, but its typical main-course price is still to confirm, so I’d only lean there if you’re flexible on budget. Aditi Indian Cuisine is also on the table, but you’ll want to call to confirm Friday 7 pm opening before you count on it."
+        ],
+        "words": 200
+      },
+      "ms": 3867
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": true,
+        "detail": "report problems: []"
+      },
+      "pipeline_complete": {
+        "pass": true,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[97, 86, 84, 83, 32]"
+      }
+    },
+    "passed": 9,
+    "total": 9,
+    "picks": 5,
+    "from_kb": 4,
+    "from_web": 1,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "web"
+    ],
+    "seconds": 25.0,
+    "model_calls": 4,
+    "tokens": 14951
+  }
+}

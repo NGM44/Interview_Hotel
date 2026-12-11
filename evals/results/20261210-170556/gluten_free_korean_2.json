@@ -1,0 +1,648 @@
+{
+  "case": {
+    "id": "gluten_free_korean",
+    "why": "The only Korean restaurant says its dishes cannot be made without gluten: the honest answer is that the knowledge base has none.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 4,
+      "cuisines": [
+        "korean"
+      ],
+      "diets": [
+        "gluten_free"
+      ],
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "must_exclude": [
+        "San Ho Won"
+      ],
+      "must_not_rank": [
+        "San Ho Won"
+      ]
+    }
+  },
+  "checks": {
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[57, 25]"
+    },
+    "excludes San Ho Won": {
+      "pass": true,
+      "detail": "excluded=['san ho won', 'san ho won']"
+    },
+    "does not rank San Ho Won": {
+      "pass": true,
+      "detail": "ranked=['Matko', 'Namu Gaji']"
+    }
+  },
+  "requirements": [
+    {
+      "key": "diet_gluten_free",
+      "text": "has gluten-free options",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves korean food",
+      "hard": false
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco Korean restaurants with gluten-free options for a party of 4.",
+    "web_queries": [
+      "Mission San Francisco Korean gluten-free options",
+      "Mission San Francisco Korean restaurant 4 people",
+      "Mission San Francisco Korean dinner gluten-free"
+    ],
+    "site_terms": "gluten-free Korean menu Mission San Francisco"
+  },
+  "ranked": [
+    {
+      "key": "matkofood.com",
+      "origin": "web",
+      "id": null,
+      "name": "Matko",
+      "website": "https://matkofood.com/places/san-francisco",
+      "phone": null,
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://matkofood.com/places/san-francisco"
+      ],
+      "judgments": {
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"We are known for Japchae, Bulgogi Bowl, Vegan Food, Vegetarian Food, Soup, Ssamjang, Catering, Korean Fusion, Beef Bulgogi Bowl, Asian Food, Gluten Free Food, Bulgogi, Kimchi, Banchan, and Fried Chicken\"",
+          "source_url": "https://matkofood.com/places/san-francisco",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"We serve classic Korean dishes\"",
+          "source_url": "https://matkofood.com/places/san-francisco",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 90,
+        "nearby": 0,
+        "verified": 30
+      },
+      "distance_km": null,
+      "fit": 64,
+      "trust": 30,
+      "overall": 57,
+      "rank": 1
+    },
+    {
+      "key": "name:namu gaji",
+      "origin": "web",
+      "id": null,
+      "name": "Namu Gaji",
+      "website": null,
+      "phone": null,
+      "address": "499 Dolores Street, Mission, San Francisco",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://restaurantsforkings.com/city/san-francisco/namu-gaji"
+      ],
+      "judgments": {
+        "diet_gluten_free": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether Namu Gaji has gluten-free options.",
+          "source_url": "https://restaurantsforkings.com/city/san-francisco/namu-gaji",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Korean-Californian\"",
+          "source_url": "https://restaurantsforkings.com/city/san-francisco/namu-gaji",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [
+        "diet_gluten_free"
+      ],
+      "factors": {
+        "requirements": 45,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 32,
+      "trust": 0,
+      "overall": 25,
+      "rank": 2
+    }
+  ],
+  "excluded": [
+    {
+      "name": "San Ho Won",
+      "stage": "kb_search",
+      "reasons": [
+        "gluten_free: none (our dishes cannot be prepared without it.)"
+      ],
+      "website": "https://www.sanhowon.com/"
+    },
+    {
+      "name": "San Ho Won",
+      "stage": "checker",
+      "reasons": [
+        "already excluded as San Ho Won: gluten_free: none (our dishes cannot be prepared without it.)"
+      ]
+    }
+  ],
+  "notes": [
+    "The knowledge base has no restaurant in Mission matching this request."
+  ],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T11:38:17.849+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 4,
+          "cuisines": [
+            "korean"
+          ],
+          "diets": [
+            "gluten_free"
+          ],
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 244,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":4,\"cuisines\":[\"korean\"],\"diets\":[\"gluten_free\"],\"allergies\":[]}\nHoliday: none\nRequirements to search for:\n- has gluten-free options\n- serves korean food",
+          "ms": 2066,
+          "input_tokens": 327,
+          "output_tokens": 69,
+          "output": {
+            "summary": "Find Mission, San Francisco Korean restaurants with gluten-free options for a party of 4.",
+            "web_queries": [
+              "Mission San Francisco Korean gluten-free options",
+              "Mission San Francisco Korean restaurant 4 people",
+              "Mission San Francisco Korean dinner gluten-free"
+            ],
+            "site_terms": "gluten-free Korean menu Mission San Francisco"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "diet_gluten_free",
+              "text": "has gluten-free options",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves korean food",
+              "hard": false
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco Korean restaurants with gluten-free options for a party of 4.",
+        "web_queries": [
+          "Mission San Francisco Korean gluten-free options",
+          "Mission San Francisco Korean restaurant 4 people",
+          "Mission San Francisco Korean dinner gluten-free"
+        ],
+        "site_terms": "gluten-free Korean menu Mission San Francisco"
+      },
+      "ms": 2066
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T11:38:19.916+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "korean"
+        ],
+        "budget": null,
+        "diets": [
+          "gluten_free"
+        ],
+        "party_size": 4
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "korean"
+            ],
+            "max_price": null,
+            "diets": [
+              "gluten_free"
+            ],
+            "party_size": 4,
+            "text": null
+          },
+          "matched": 0,
+          "fully_verified": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "San Ho Won",
+          "reasons": [
+            "gluten_free: none (our dishes cannot be prepared without it.)"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [],
+        "matched": 0,
+        "fully_verified": 0
+      },
+      "ms": 2
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T11:38:19.919+00:00",
+      "input": {
+        "restaurants": [],
+        "terms": "gluten-free Korean menu Mission San Francisco"
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {},
+      "ms": 0
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T11:38:19.920+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco Korean gluten-free options",
+          "Mission San Francisco Korean restaurant 4 people",
+          "Mission San Francisco Korean dinner gluten-free"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Korean gluten-free options",
+          "include_domains": null,
+          "ms": 2049,
+          "results": [
+            "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+            "https://tried.reviews/sf/gluten-free",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/sushi",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+            "https://www.atly.com/best/gluten-free/united-states-california-san-francisco-mission-bay"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Korean restaurant 4 people",
+          "include_domains": null,
+          "ms": 2114,
+          "results": [
+            "https://restaurantsforkings.com/city/san-francisco/namu-gaji",
+            "https://www.theinfatuation.com/san-francisco/guides/best-korean-restaurants-sf",
+            "https://theinfatuation.com/san-francisco/reviews/san-ho-won",
+            "https://www.sfstation.com/restaurants/business-directory/korean-restaurant",
+            "https://usmenuguide.com/places/category/korean-restaurants/united-states/california/san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Korean dinner gluten-free",
+          "include_domains": null,
+          "ms": 1599,
+          "results": [
+            "https://matkofood.com/places/san-francisco",
+            "https://nogluten.app/posts/gluten-free-restaurants-san-francisco",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/korean",
+            "https://www.atly.com/best/gluten-free/dinner-united-states-california-san-francisco-mission-district",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/lunch"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+        "https://tried.reviews/sf/gluten-free",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/sushi",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+        "https://www.atly.com/best/gluten-free/united-states-california-san-francisco-mission-bay",
+        "https://restaurantsforkings.com/city/san-francisco/namu-gaji",
+        "https://www.theinfatuation.com/san-francisco/guides/best-korean-restaurants-sf",
+        "https://theinfatuation.com/san-francisco/reviews/san-ho-won",
+        "https://www.sfstation.com/restaurants/business-directory/korean-restaurant",
+        "https://usmenuguide.com/places/category/korean-restaurants/united-states/california/san-francisco",
+        "https://matkofood.com/places/san-francisco",
+        "https://nogluten.app/posts/gluten-free-restaurants-san-francisco",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/korean",
+        "https://www.atly.com/best/gluten-free/dinner-united-states-california-san-francisco-mission-district",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/lunch"
+      ],
+      "ms": 5763
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T11:38:25.691+00:00",
+      "input": {
+        "kb_candidates": 0,
+        "web_pages": 15
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 18786,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_gluten_free] has gluten-free options (hard)\n- [cuisine] serves korean food\n\nSearch results:\n### https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants\nTitle: Mission District, CA Gluten-Free Restaurants - Menus and Reviews - MenuPix San Francisco\n# Mission District Gluten-Free Restaurants\n* All Cuisines\n* African (7)\n* American (120)\n* American New (38)\n* Argentinean (1)\n* Asian (6)\n* Asian Fusion (28)\n* Bagels (10)\n* Bakery (60)\n* Bar (96)\n* Bar Food (39)\n* Barbecue (15)\n* Belgian (1)\n* Bistro (5)\n* Bodega (3)\n* Breakfast (67)\n* Breweries (6)\n* British (1)\n* Brunch (59)\n* Bubble Tea (4)\n* Burgers (47)\n* Burmese (3)\n* Cafe (65)\n* Cajun (8)\n* Californian (9)\n* Cambodian (1)\n* Cantonese (1) [...] \nFilter by Cuisine ▼\n* Farmers Market (3)\n* Fast Food (11)\n* Filipino (5)\n* Fish & Chips (1)\n* Food Trucks (19)\n* French (20)\n* Gastropubs (8)\n* German (8)\n* Gluten-Free (7)\n* Greek (2)\n* Grill (3)\n* Guatemalan (1)\n* Halal (3)\n* Hawaiian (2)\n* Health (2)\n* Hot Dogs (7)\n* Hunan (1)\n* Hungarian (1)\n* Ice Cream (27)\n* Indian (37)\n* Indonesian (1)\n* International (5)\n* Irish (5)\n* Italian (57)\n* Japanese (56)\n* Juice (19) [...] \n* Kabobs (2)\n* Karaoke (1)\n* Korean (10)\n* Latin American (60)\n* Lebanese (1)\n* Lounges (9)\n* Malaysian (1)\n* Meat Shops (2)\n* Mediterranean (29)\n* Mexican (148)\n* Middle Eastern (13)\n* Mongolian BBQ (1)\n* Moroccan (3)\n* Nepalese (2)\n* Nicaraguan (3)\n* Noodles (22)\n* Organic (2)\n* Pakistani (6)\n* Pasta (4)\n* Persian (1)\n* Peruvian (12)\n* Pizza (63)\n* Poke Bowls (3)\n* Polish (1)\n* Portuguese (1)\n* [Pubs (12\n### https://tried.reviews/sf/gluten-free\nTitle: Where can I eat gluten-free in San Francisco?\n# Where can I eat gluten-free in San Francisco?\n## 222 places\n222 of 222 restaurant pages, most evidence first. Outside the neighborhood guides, we've checked only a few places so far.\n*   1Some options Restaurant Bi-Rite Market 3639 18th St · Mission Bi-Rite Market's menu labels 2 dishes gluten-free, and 6 more gluten-free on request.2 labeled gluten-free 6 on request Orders on Square\n*   1Some options Restaurant Bir Kitchen 3111 24th St · Mission Bir Kitchen's menu labels 2 dishes gluten-free.2 labeled gluten-free [...] \n*   1Some options Café Cafe Josephine 199 Museum Way · Castro/Upper Market Cafe Josephine's menu labels 1 dish gluten-free.1 labeled gluten-free\n*   1Some options Restaurant Earthbar - Mission 1560 Mission St · Mission Earthbar - Mission's menu labels 1 dish gluten-free.1 labeled gluten-free [...] \n*   1Some options Restaurant Joyride Pizza 411 Valencia St · Mission Joyride Pizza says dishes can be made gluten-free on request.\n*   1Some options Restaurant Kimbara 3380 19th St · Mission Kimbara's menu says 1 dish can be made gluten-free on request.1 on request\n### https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/sushi\nTitle: Gluten-Free Sushi Restaurants in Mission District, San Francisco - 2026\nSalmon flight\n\nGluten-Free at Shizen Vegan Sushi Bar and Izakaya\n\nGluten-Free at Billingsgate [...] \n# Gluten-Free Sushi Restaurants in Mission District, San Francisco\n(15)\n\n  370 14th St, San Francisco, CA 94103\n\n  $$ • Sushi Restaurant\n\n  GF Menu\n\n  Gluten-Free at Shizen Vegan Sushi Bar and Izakaya\n\n  ### GF menu items: Sushi, Tofu, Ramen\n\n  Featured review snippet \"Menu has options clearly labeled and as others have noted, server asked all GF items to be ordered at once as they would be using a clean prep area.\"\n* ## 3. Aedan Koji Kitchen\n(1)\n\n  613 York St, San Francisco, CA 94110\n\n  Asian Grocery Store\n\n  GF Menu [...] \n## Neighborhoods\n* Bernal Heights\n* Castro\n* Civic Center\n* Cow Hollow\n* Fillmore District\n* Financial District\n* Fisherman's Wharf\n* Golden Gate Bridge\n* Golden Gate Park\n* Hunters Point\n* Marina\n* Mission District\n* Nob Hill\n* Outer Richmond\n* Outer Sunset\n* Pacific Heights\n* Pier 39\n* Portola\n* Potrero Hill\n* Presidio\n* Richmond District\n* Russian Hill\n* South of Market (SOMA)\n* Sunset District\n* Union Square\n### https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan\nTitle: Gluten-Free Vegan Friendly Places in Mission District, San Francisco - 2026\n# Gluten-Free Vegan Friendly Places in Mission District, San Francisco\n5 safety ratings\n\n  3378 18th St, San Francisco, CA 94110\n\n  $$ • Asian Restaurant\n\n  GF Menu\n\n  Gluten-Free at Ramenwell\n\n  ### GF menu items: Ramen, Cider\n\n  Featured review snippet \"There aren’t many GF options on the menu, but if you’re looking for traditional pork ramen, you’re in luck!\"\n* ## 6. Hila Gelato Caffè [...] \n(1)\n\n  1332, 3153 17th St, San Francisco, CA 94110\n\n  $ • Cafe\n\n  GF Menu\n\n  ### GF menu items: Beer, Cookies, Salad, Bread/Buns\n\n  Featured review snippet \"Has gluten free bread option available for any of the sandwiches.\"\n* ## 12. Boogaloos [...] \n(2)\n\n  3126 16th St, San Francisco, CA 94103\n\n  $$ • Middle Eastern Restaurant\n\n  GF Menu\n\n  ### GF menu items: Dessert, Pita, Wraps\n\n  Featured review snippet \"Lots of GF options clearly marked, including GF pita and chips for dip.\"\n* ## 19. KRUA Thai\n(4)\n\n  4 safety ratings\n\n  3214 16th St, San Francisco, CA 94103\n\n  $$ • Thai Restaurant\n\n  GF Menu\n\n  ### GF menu items: Dessert\n\n  Featured review snippet \"Eaten here too many times. Staff is knowledgeable and food is good!\"\n### https://www.atly.com/best/gluten-free/united-states-california-san-francisco-mission-bay\nTitle: Top 9 Gluten-Free Spots Across Mission Bay, San Francisco\nAtly LogoMost Reliable Celiac Map\n\n# Top 9 Gluten-Free Spots Across Mission Bay, San Francisco\n\nBased on 93 recommendations\n\nLast updated: July 1, 2026\n\n## House of Tadu Ethiopian Kitchen\n\n1130 4th St, San Francisco, California, 94158, US\n\nGluten Free IconAccommodating Gluten-Free\n\nDeliveryKid FriendlyLunchTake AwayDinner\n\n01\n\nHouse of Tadu Ethiopian Kitchen - Image 0\n\nHouse of Tadu Ethiopian Kitchen - Image 1\n\nHouse of Tadu Ethiopian Kitchen - Image 2 [...] \n## Gott’s ",
+          "ms": 5674,
+          "input_tokens": 5439,
+          "output_tokens": 779,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Namu Gaji",
+                "website": null,
+                "phone": null,
+                "address": "499 Dolores Street, Mission, San Francisco",
+                "in_area": true,
+                "source_url": "https://restaurantsforkings.com/city/san-francisco/namu-gaji",
+                "judgments": [
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether Namu Gaji has gluten-free options.",
+                    "source_url": "https://restaurantsforkings.com/city/san-francisco/namu-gaji",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Korean-Californian\"",
+                    "source_url": "https://restaurantsforkings.com/city/san-francisco/namu-gaji",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "San Ho Won",
+                "website": "https://theinfatuation.com/san-francisco/reviews/san-ho-won",
+                "phone": "(415) 868-4479",
+                "address": "2170 Bryant St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://theinfatuation.com/san-francisco/reviews/san-ho-won",
+                "judgments": [
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether San Ho Won has gluten-free options.",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/san-ho-won",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Korean\"",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/san-ho-won",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Matko",
+                "website": "https://matkofood.com/places/san-francisco",
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://matkofood.com/places/san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"We are known for Japchae, Bulgogi Bowl, Vegan Food, Vegetarian Food, Soup, Ssamjang, Catering, Korean Fusion, Beef Bulgogi Bowl, Asian Food, Gluten Free Food, Bulgogi, Kimchi, Banchan, and Fried Chicken\"",
+                    "source_url": "https://matkofood.com/places/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"We serve classic Korean dishes\"",
+                    "source_url": "https://matkofood.com/places/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Moon Bowls",
+                "website": null,
+                "phone": null,
+                "address": "60 Morris St, SoMa",
+                "in_area": false,
+                "source_url": "https://nogluten.app/posts/gluten-free-restaurants-san-francisco",
+                "judgments": [
+                  {
+                    "key": "diet_gluten_free",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"100% gluten-free Korean bowls and potstickers.\"",
+                    "source_url": "https://nogluten.app/posts/gluten-free-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"100% gluten-free Korean bowls and potstickers.\"",
+                    "source_url": "https://nogluten.app/posts/gluten-free-restaurants-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "San Ho Won",
+          "website_rejected": "https://theinfatuation.com/san-francisco/reviews/san-ho-won",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Moon Bowls",
+          "dropped": "not placed in the requested area"
+        }
+      ],
+      "output": {
+        "Namu Gaji": {
+          "diet_gluten_free": "unknown",
+          "cuisine": "match"
+        },
+        "San Ho Won": {
+          "diet_gluten_free": "unknown",
+          "cuisine": "match"
+        },
+        "Matko": {
+          "diet_gluten_free": "match",
+          "cuisine": "match"
+        }
+      },
+      "ms": 5678
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T11:38:31.374+00:00",
+      "input": {
+        "web_restaurants_with_site": [
+          "Matko"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://matkofood.com/places/san-francisco",
+          "status": "blocks_bots"
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "kept": 3,
+        "dropped": []
+      },
+      "ms": 1346
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T11:38:32.721+00:00",
+      "input": {
+        "candidates": 3,
+        "hard_requirements": [
+          "diet_gluten_free"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "excluded": "San Ho Won",
+          "reasons": [
+            "already excluded as San Ho Won: gluten_free: none (our dishes cannot be prepared without it.)"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Namu Gaji",
+          "Matko"
+        ],
+        "excluded": [
+          "San Ho Won"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T11:38:32.722+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 2
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Matko",
+          "overall": 57,
+          "fit": 64,
+          "trust": 30,
+          "factors": {
+            "requirements": 90,
+            "nearby": 0,
+            "verified": 30
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Namu Gaji",
+          "overall": 25,
+          "fit": 32,
+          "trust": 0,
+          "factors": {
+            "requirements": 45,
+            "nearby": 0,
+            "verified": 0
+          }
+        }
+      ],
+      "ms": 0
+    }
+  ]
+}

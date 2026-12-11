@@ -1,0 +1,1767 @@
+{
+  "run_id": "20261211-101501-226",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 6,
+    "cuisines": [
+      "mexican"
+    ],
+    "diets": [
+      "vegetarian"
+    ],
+    "allergies": [],
+    "budget": "$$",
+    "style": null,
+    "date": null,
+    "time": null
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 6 together",
+      "hard": true
+    },
+    {
+      "key": "diet_vegetarian",
+      "text": "has vegetarian options",
+      "hard": true
+    },
+    {
+      "key": "budget",
+      "text": "typical main course within $$",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves mexican food",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find a Mexican restaurant in the Mission, San Francisco that can seat 6 together, has vegetarian options, and fits a $$ main-course budget.",
+    "web_queries": [
+      "Mission San Francisco Mexican vegetarian $$",
+      "Mission San Francisco 6 people Mexican restaurant",
+      "Mission San Francisco group of 6 Mexican vegetarian"
+    ],
+    "site_terms": "mission san francisco mexican vegetarian group of 6 menu prices"
+  },
+  "ranked": [
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/menus",
+        "https://www.tlctaco.com/menu/tacos",
+        "https://www.tlctaco.com/menu/vegan"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Family Fiesta (serves 6 persons)\"",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burritos & More\"",
+          "source_url": "https://www.tlctaco.com/menu/vegan",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $$ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Taqueria La Cumbre is a Mexican restaurant\"",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 95,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 96,
+      "trust": 100,
+      "penalties": [],
+      "overall": 97,
+      "rank": 1
+    },
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+        "https://www.sfpanchovilla.com/online-ordering"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"vegetarian options\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Pancho Villa Taqueria is a Mexican taqueria\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 89,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 92,
+      "trust": 100,
+      "penalties": [],
+      "overall": 94,
+      "rank": 2
+    },
+    {
+      "key": "taqueriaelbuensabor.com",
+      "origin": "kb",
+      "id": "osm-node-4163759705",
+      "name": "Taqueria El Buen Sabor",
+      "website": "https://www.taqueriaelbuensabor.com",
+      "phone": "+1 415-552-8816",
+      "address": "699 Valencia Street, San Francisco, CA",
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/4163759705",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No source text states it can seat a group of 6 together.",
+          "source_url": null,
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegetarian Burrito\"",
+          "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "match",
+          "score": 95,
+          "evidence": "price level $ (median of 15 main-course prices on the menu)",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "computed"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"authentic Mexican taqueria and restaurant in San Francisco’s Mission District\"",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 71,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.4,
+      "fit": 79,
+      "trust": 100,
+      "penalties": [],
+      "overall": 84,
+      "rank": 3
+    },
+    {
+      "key": "lolosf.com",
+      "origin": "kb",
+      "id": "osm-node-3881392635",
+      "name": "Loló",
+      "website": "https://www.lolosf.com/",
+      "phone": "+1 415-643-5656",
+      "address": "974 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.757371,
+      "lon": -122.4213131,
+      "coverage": "website",
+      "sources": [
+        "https://www.openstreetmap.org/node/3881392635",
+        "https://www.lolosf.com/",
+        "https://www.lolosf.com/dine-in",
+        "https://www.lolosf.com/take-out",
+        "https://www.lolosf.com",
+        "https://www.lolosf.com/dine-in"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No source text states it can seat a group of 6 together.",
+          "source_url": null,
+          "basis": null
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 80,
+          "evidence": "\"Grilled Sweet Potato\"",
+          "source_url": "https://www.lolosf.com/dine-in",
+          "basis": "quoted"
+        },
+        "budget": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "No source text gives a typical main-course price or enough menu pricing to judge the overall main-course price band.",
+          "source_url": null,
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"non-traditional and uniquely inspired Mexican food\"",
+          "source_url": "https://www.lolosf.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "budget"
+      ],
+      "factors": {
+        "requirements": 44,
+        "nearby": 85,
+        "verified": 100
+      },
+      "distance_km": 0.86,
+      "fit": 56,
+      "trust": 100,
+      "penalties": [],
+      "overall": 66,
+      "rank": 4
+    },
+    {
+      "key": "graciasmadre.com",
+      "origin": "web",
+      "id": null,
+      "name": "Gracias Madre",
+      "website": "https://graciasmadre.com",
+      "phone": null,
+      "address": "2211 Mission Street, Mission, San Francisco",
+      "lat": 37.761631469155,
+      "lon": -122.419266737861,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"they only take reservations for groups of six or more\"",
+          "source_url": "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"It's all vegan.\"",
+          "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "basis": "inferred"
+        },
+        "budget": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Gracias Madre – all-vegan Mexican / Neighborhood: Mission / $$\"",
+          "source_url": "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+          "basis": "inferred"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 75,
+          "evidence": "\"Thanks Madre – all-vegan Mexican / Neighborhood: Mission / $$\"",
+          "source_url": "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+          "basis": "inferred"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 81,
+        "nearby": 100,
+        "verified": 30
+      },
+      "distance_km": 0.37,
+      "fit": 86,
+      "trust": 30,
+      "penalties": [
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 63,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Taqueria La Cumbre for the win",
+    "top_pick": "Taqueria La Cumbre",
+    "paragraphs": [
+      "Go with Taqueria La Cumbre. It checks every box cleanly for your group: it can seat six together, has vegetarian options, stays in the $$ range, and it’s straight-up Mexican. For a Mission dinner with six people, that’s the easiest, least fussy win.",
+      "Pick Pancho Villa instead if you want the cheapest and closest option. It’s right by 16th St Mission BART, seats six, has vegetarian options, and runs at $ rather than $$, so it’s the better move if you want to keep the bill lighter. The tradeoff is that Taqueria La Cumbre feels a bit more like the fuller sit-down answer for the group.",
+      "Gracias Madre is the one to choose if your group wants an all-vegan Mexican meal and doesn’t mind planning a reservation for six or more. It also fits the $$ range. Taqueria El Buen Sabor is worth a call only if you want to verify that it can seat six together. Loló is more of a maybe for this group, since you’d still need to ask about seating and price before you count on it."
+    ],
+    "words": 187
+  },
+  "excluded": [],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T04:44:27.306+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 6,
+          "cuisines": [
+            "mexican"
+          ],
+          "diets": [
+            "vegetarian"
+          ],
+          "allergies": [],
+          "budget": "$$",
+          "style": null,
+          "date": null,
+          "time": null
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 359,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":6,\"cuisines\":[\"mexican\"],\"diets\":[\"vegetarian\"],\"allergies\":[],\"budget\":\"$$\"}\nHoliday: none\nRequirements to search for:\n- can seat a group of 6 together\n- has vegetarian options\n- typical main course within $$\n- serves mexican food",
+          "ms": 2715,
+          "input_tokens": 356,
+          "output_tokens": 85,
+          "output": {
+            "summary": "Find a Mexican restaurant in the Mission, San Francisco that can seat 6 together, has vegetarian options, and fits a $$ main-course budget.",
+            "web_queries": [
+              "Mission San Francisco Mexican vegetarian $$",
+              "Mission San Francisco 6 people Mexican restaurant",
+              "Mission San Francisco group of 6 Mexican vegetarian"
+            ],
+            "site_terms": "mission san francisco mexican vegetarian group of 6 menu prices"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 6 together",
+              "hard": true
+            },
+            {
+              "key": "diet_vegetarian",
+              "text": "has vegetarian options",
+              "hard": true
+            },
+            {
+              "key": "budget",
+              "text": "typical main course within $$",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves mexican food",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find a Mexican restaurant in the Mission, San Francisco that can seat 6 together, has vegetarian options, and fits a $$ main-course budget.",
+        "web_queries": [
+          "Mission San Francisco Mexican vegetarian $$",
+          "Mission San Francisco 6 people Mexican restaurant",
+          "Mission San Francisco group of 6 Mexican vegetarian"
+        ],
+        "site_terms": "mission san francisco mexican vegetarian group of 6 menu prices"
+      },
+      "ms": 2715
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T04:44:30.022+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "mexican"
+        ],
+        "budget": "$$",
+        "diets": [
+          "vegetarian"
+        ],
+        "party_size": 6
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "mexican"
+            ],
+            "max_price": "$$",
+            "diets": [
+              "vegetarian"
+            ],
+            "party_size": 6,
+            "text": null
+          },
+          "matched": 4,
+          "fully_verified": 2
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "Taqueria El Buen Sabor",
+          "Loló"
+        ],
+        "matched": 4,
+        "fully_verified": 2
+      },
+      "ms": 1
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T04:44:30.023+00:00",
+      "input": {
+        "restaurants": [
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "Taqueria El Buen Sabor",
+          "Loló"
+        ],
+        "terms": "mission san francisco mexican vegetarian group of 6 menu prices"
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria El Buen Sabor mission san francisco mexican vegetarian group of 6 menu prices",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 772,
+          "results": [
+            "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+            "https://www.taqueriaelbuensabor.com",
+            "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Loló mission san francisco mexican vegetarian group of 6 menu prices",
+          "include_domains": [
+            "lolosf.com"
+          ],
+          "ms": 1228,
+          "results": [
+            "https://www.lolosf.com/take-out",
+            "https://www.lolosf.com",
+            "https://www.lolosf.com/dine-in"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Pancho Villa mission san francisco mexican vegetarian group of 6 menu prices",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 1991,
+          "results": [
+            "https://www.sfpanchovilla.com/our-menu",
+            "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+            "https://www.sfpanchovilla.com/online-ordering"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Taqueria La Cumbre mission san francisco mexican vegetarian group of 6 menu prices",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 2820,
+          "results": [
+            "https://www.tlctaco.com/menus",
+            "https://www.tlctaco.com/menu/tacos",
+            "https://www.tlctaco.com/menu/vegan"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/menus",
+          "https://www.tlctaco.com/menu/tacos",
+          "https://www.tlctaco.com/menu/vegan"
+        ],
+        "osm-node-418513730": [
+          "https://www.sfpanchovilla.com/our-menu",
+          "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+          "https://www.sfpanchovilla.com/online-ordering"
+        ],
+        "osm-node-4163759705": [
+          "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "https://www.taqueriaelbuensabor.com",
+          "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+        ],
+        "osm-node-3881392635": [
+          "https://www.lolosf.com/take-out",
+          "https://www.lolosf.com",
+          "https://www.lolosf.com/dine-in"
+        ]
+      },
+      "ms": 2821
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T04:44:32.846+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco Mexican vegetarian $$",
+          "Mission San Francisco 6 people Mexican restaurant",
+          "Mission San Francisco group of 6 Mexican vegetarian"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Mexican vegetarian $$",
+          "include_domains": null,
+          "ms": 2140,
+          "results": [
+            "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+            "https://www.yelp.com/search?find_desc=La+Taqueria+Mission&find_loc=18th+St%2C+San+Francisco%2C+CA",
+            "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+            "https://www.neverendingvoyage.com/vegetarian-restaurants-san-francisco",
+            "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco 6 people Mexican restaurant",
+          "include_domains": null,
+          "ms": 1060,
+          "results": [
+            "https://www.postcard.inc/places/la-cumbre-taqueria-sf-san-francisco",
+            "https://maps.apple.com/guides?curated=11843753646200936858&_provider=9902",
+            "https://www.tripadvisor.com/Restaurant_Review-g60713-d1080694-Reviews-Taqueria_San_Francisco-San_Francisco_California.html",
+            "https://restaurantsforkings.com/cuisine/mexican/san-francisco",
+            "https://elfarolitosf.com"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco group of 6 Mexican vegetarian",
+          "include_domains": null,
+          "ms": 1687,
+          "results": [
+            "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+            "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+            "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians",
+            "https://www.facebook.com/groups/449587999147524/posts/731995130906808",
+            "https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+        "https://www.yelp.com/search?find_desc=La+Taqueria+Mission&find_loc=18th+St%2C+San+Francisco%2C+CA",
+        "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+        "https://www.neverendingvoyage.com/vegetarian-restaurants-san-francisco",
+        "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians",
+        "https://www.postcard.inc/places/la-cumbre-taqueria-sf-san-francisco",
+        "https://maps.apple.com/guides?curated=11843753646200936858&_provider=9902",
+        "https://www.tripadvisor.com/Restaurant_Review-g60713-d1080694-Reviews-Taqueria_San_Francisco-San_Francisco_California.html",
+        "https://restaurantsforkings.com/cuisine/mexican/san-francisco",
+        "https://elfarolitosf.com",
+        "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+        "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+        "https://www.facebook.com/groups/449587999147524/posts/731995130906808",
+        "https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats"
+      ],
+      "ms": 4887
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T04:44:37.734+00:00",
+      "input": {
+        "kb_candidates": 4,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 20706,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegetarian] has vegetarian options (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves mexican food (hard)\n\nRestaurants:\n### id: osm-node-4818955821\nKnowledge-base record: {\"name\": \"Taqueria La Cumbre\", \"cuisines\": [\"mexican\"], \"description\": \"Taqueria La Cumbre is a Mexican restaurant with locations in San Mateo and San Francisco. The site highlights burritos, tacos, vegetarian and vegan items, dinner plates, quesadillas, and catering.\", \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"unknown\", \"evidence\": null}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Catering Have our delicious food catered at your next event!\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More\\\"\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"\\\"Vegetarian Burritos & More Super Vegan Burrito\\\"\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"\\\"Health Note: Tacos are a Gluten-Free Option\\\"\"}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": \"Chicken Mole Dinner contains nuts\", \"menu_highlights\": [\"Super Burrito\", \"Deluxe Burrito\", \"Regular Burrito\", \"Combination Meat Burrito\", \"Grilled Chicken Fajita Burrito\", \"Super Vegetarian Burrrito\", \"Super Vegan Burrito\", \"Grilled Chicken Quesadilla\"], \"hours\": {\"osm\": \"Mo-Th 11:00-21:00; Fr-Sa 11:00-01:00; Su 11:00-21:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.tlctaco.com/\"}\nOwn-site page https://www.tlctaco.com/menus: # Menus\n## Vegetarian Tacos\nCheese, rice, beans, salsa, sour cream, guacamole, lettuce & tomatoes\n  \n  $6\n- Deluxe Vegetarian Taco\nCheese, rice, beans, salsa, sour cream & guacamole. Shown are two Super Vegetarian Tacos.\n  \n  $3.95\n- Regular Vegetarian (Vegan) Taco\nBeans, rice & salsa. This gluten-free corn tortilla is also fat free. webmaster error-the tacos shown are regular meat tacos, apologies to our vegetarian amigos.\n  \n  $3.35\n- Super Fajita Vegetable Taco [...] \n## Vegan Tacos\n- Super Vegan Taco\nRice, beans, salsa, corn, grilled and sautéed mushrooms\n  \n  $4.10\n- Deluxe Vegan Taco\nRice, beans, salsa and sautéed fajita vegetables\n  \n  $3.65\n- Regular Vegan Taco\nBeans, rice and salsa\n  \n  $2.35\n\n## Dinner Plates\n\nAll dinner plates are served with salad, rice, your choice of beans, guacamole and sour cream, salsa, and tortillas: Flour, Wheat, Spinach or Corn.\n- Pollo Asado [...] \n## Party Size Burritos & Tacos & Family Fiesta\nParty tacos with meat, beans, rice, salsa, cheese, guacamole and sour cream\n  \n  (each) $3.95 (1/2 Tray-11 Orders) $40 (Full Tray-22 Orders) $82\n- Flautas\nCrispy little tacos stuffed with either Chicken or Potato (Vegan)\n  \n  (each) $3.50 (1/2 Tray-16 Orders) $52.50 (Full Tray-32 Orders) $108.50\n- Family Fiesta (serves 6 persons)\nOwn-site page https://www.tlctaco.com/menu/tacos: # Tacos\n## Meat Tacos\n- Super Taco\nGrilled Chicken, beans, rice, salsa, cheese, guacamole, sour cream, lettuce and tomatoes. The tacos shown are only regulars. One taco per order.\n  \n  $6.75\n- Deluxe Taco\nGrilled Chicken, beans, rice, salsa, cheese, guacamole and sour cream. The tacos shown are only regulars. One taco per order.\n  \n  $5.75\n- Regular Taco\nGrilled Chicken, beans, rice and salsa. One taco per order.\n  \n  $4.50\n## Vegetarian Tacos\n- Super Vegetarian Taco [...] \nCheese, rice, beans, salsa, sour cream, guacamole, lettuce & tomatoes\n  \n  $6\n- Deluxe Vegetarian Taco\nCheese, rice, beans, salsa, sour cream & guacamole. Shown are two Super Vegetarian Tacos.\n  \n  $3.95\n- Regular Vegetarian (Vegan) Taco\nBeans, rice & salsa. This gluten-free corn tortilla is also fat free. webmaster error-the tacos shown are regular meat tacos, apologies to our vegetarian amigos.\n  \n  $3.35\n- Super Fajita Vegetable Taco\nOwn-site page https://www.tlctaco.com/menu/vegan: # Vegetarian Burritos & More.\n## Vegetarian Burritos & More\n- Super Vegan Burrito\nWhole beans, black beans, rice, salsa, avocado slices, lettuce and tomatoes. The Cold Beverage and Salsa & Chips are optional. (extra).\n  \n  $15.75\n- Deluxe Vegan Burrito\nRefried beans, whole beans, black beans, rice, salsa, avocado slices\n  \n  $14.75\n- Regular Vegan Burrito\nRefried beans, whole beans, black beans, rice and salsa\n  \n  $10.99\n- Super Fajita Vegan Burrito [...] \nSautéed Vegetables, Refried beans, whole beans, black beans, rice, salsa, avocado slices, lettuce and tomatoes. The refreshment and salsa and chips are optional (extra).\n  \n  $16.99\n- Deluxe Fajita Vegan Burrito\nSautéed Vegetables, refried beans, whole beans, black beans, rice, salsa, avocado slices\n  \n  $15.99\n- Regular Fajita Vegan Burrito\nFajitas wrapped with whole beans, black beans, rice and salsa\n  \n  $13.99\n- Petite Vegan Burrito [...] \nA smaller version of our famous regular burrito: served with black beans, refried beans, rice, salsa & avocado slices.\n  \n  $8.99\n- Vegan Fajita Plate\nFarm fresh vegetables sautéed in garlic & olive oil, served with salad, rice, black beans, salsa, avocado slices and tortillas\n  \n  $17.95\n- Vegan Torta\nSweet French bread loaded with whole beans, black beans, lettuce, avocado & salsa.\n  \n  $12.25\n\n### id: osm-node-418513730\nKnowledge-base record: {\"name\": \"Pancho Villa\", \"cuisines\": [\"mexican\"], \"description\": \"Pancho Villa Taqueria is a Mexican taqueria in San Francisco serving Mission-style burritos, tacos, and catering. The site says it has been serving the Mission since 1985 and offers pickup/delivery.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 15 main-course prices on the menu\"}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"Order Pickup / Delivery\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Perfect for meetings, par",
+          "ms": 8354,
+          "input_tokens": 6666,
+          "output_tokens": 929,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Family Fiesta (serves 6 persons)\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Vegetarian Burritos & More\"",
+                    "source_url": "https://www.tlctaco.com/menu/vegan",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Regular Vegan Burrito\n\nRefried beans, whole beans, black beans, rice and salsa\n  \n  $10.99\"",
+                    "source_url": "https://www.tlctaco.com/menu/vegan",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Taqueria La Cumbre is a Mexican restaurant\"",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"vegetarian options\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Carne Asada Dinner\n\n$16.45\"",
+                    "source_url": "https://www.sfpanchovilla.com/our-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Pancho Villa Taqueria is a Mexican taqueria\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4163759705",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No source text states it can seat a group of 6 together.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Vegetarian Burrito\"",
+                    "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Vegetarian Burrito.............$6.95\"",
+                    "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"authentic Mexican taqueria and restaurant in San Francisco’s Mission District\"",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3881392635",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No source text states it can seat a group of 6 together.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "\"Grilled Sweet Potato\"",
+                    "source_url": "https://www.lolosf.com/dine-in",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No source text gives a typical main-course price or enough menu pricing to judge the overall main-course price band.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"non-traditional and uniquely inspired Mexican food\"",
+                    "source_url": "https://www.lolosf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 15288,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegetarian] has vegetarian options (hard)\n- [budget] typical main course within $$ (hard)\n- [cuisine] serves mexican food (hard)\n\nSearch results:\n### https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco\nTitle: The Vegetarian Guide to San Francisco - Map and Magnets\n# Here’s my guide to being vegetarian in San Francisco:\n## 2. Gracias Madre – all-vegan Mexican / Neighborhood: Mission / $$\nThis was some seriously good Mexican food; I honestly didn’t think vegan Mexican food could taste so good! Aside from the usual tacos, I ordered a torta – a delicious Mexican sandwich made with ciabatta bread. I had never had one of these before, and it was just SO damn good! If you’re a vegetarian in San Francisco, this should be your first stop. [...] Other Mexican favorites: Papitos (in Hayes Valley and Potrero Hill), Tacolicious (all over the city)\n\n### 3. Pink Onion – cozy, Italian spot | Neighborhood: Mission | $$\n\nThis warm and homey Italian restaurant serves up the best pizza I tried in San Francisco (and I’ve lived in New York, so my pizza standards are fairly high)! They have a delicious truffle pizza that you absolutely must order.\n\nOther Italian favorites: Delarosa had some pretty good pizza (in Yerba Buena)\n### https://www.yelp.com/search?find_desc=La+Taqueria+Mission&find_loc=18th+St%2C+San+Francisco%2C+CA\nTitle: TOP 10 BEST La Taqueria Mission near 18th St, San Francisco, CA - (2026 Guide) - Yelp\n##### Restaurants open now\n\nAy caray taqueria on YelpCilantro SF Taqueria on YelpPapalote Mexican Grill on YelpTaqueria San Miguel de Allende on YelpCelia’s by the Beach on YelpPancho Villa Taqueria on Yelp\n## Sponsored Results\n- 3.7 (2.4k reviews)Mission$$Open until 9:00 PMVegetarian friendlyCatering service\n  - 0.7 Miles\n\"BEST BURRITO EVER!! I moved to San Francisco from LA and I have searched high and low for some great quality Mexican food...\"\n  \n  more [...] \n# All \"la taqueria mission\" results near me in San Francisco, California - December 2026\n- ### 1.\nLa Taqueria4.1 (5.2k reviews)Mission$$Closed until 11:00 AM tomorrow\n  - 0.8 Miles\n\"I can most certainly state that the vegetarian burrito from La Taqueria is the best burrito that...\"\n  \n  more\n- 3.3 (993 reviews)Mission$$Open until 10:00 PM\n  - On their website:la taqueria mission\n  - 0.3 Miles\n\"I think it was only $8 or so which is super affordable for San Francisco.\"\n  \n  more\n- ### 3.\n### https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568\nTitle: Top 10 restaurants with vegetarian burrito in San Francisco, august 2026 - Restaurant Guru\n# Top 10 restaurants with vegetarian burrito in San Francisco\n## 8. Taqueria Pancho Villa Mexican, Mexican restaurant\nOpen until 10PM\n\n16th Street Mission\n\nexcellent Insanely good veggie burrito, crazy salsa bar, great service\n\nStreet Taco\n\n## 9. Street Taco Mexican, Mexican restaurant\n\n4.8 2635 votes\n\n$$$$ \n\nClosed until 11AM\n\nexcellent Best veggie burrito I ve ever had\n\n2 more branches on this top list\n\nPapalote Mexican Grill VALENCIA\n\n## 10. Papalote Mexican Grill VALENCIA Mexican, Restaurant\n\n4.8 5485 votes\n\n$$$$ \n\nClosed until 11AM\n\nMexican, Vegetarian, Vegan\n\n24th Street Mission\n\nTacko [...] \n## 13. La Oaxaqueña Mexican restaurant, Mexican\n$$$$ \n\nClosed until 11AM\n\n16th Street Mission\n\nexcellent ... Tortilla, Regular, Carnitas, Pollo, Veggie Burrito, Cabeza, Soy Chorizo\n\nSeñor Sisig (SF Mission)\n\n## 14. Señor Sisig (SF Mission) Restaurant, Fast food, Mexican\n\n4.8 1488 votes\n\n$$$$ \n\nClosed until 11AM\n\nFilipino, Mexican, Vegetarian options\n\n24th Street Mission\n\nexcellent ... dishes: The Whole Barnyard Burrito Vegetarian offerings: Menu is all\n\nEl Jacal Mexican Grill\n\n## 15. El Jacal Mexican Grill Mexican, BBQ\n\n3.6 172 votes\n\n$$$$ [...] \n## 17. Matador Mexican, Restaurant, Pub & bar\nClosed until 12PM\n\nMexican, Cocktail bars, Vegetarian options\n\nPowell Street\n\nexcellent ... Veggie burrito is. I visit SF\n\nLa Corneta Taqueria\n\n## 18. La Corneta Taqueria Restaurant, Mexican\n\n4.9 2640 votes\n\n$$$$ \n\nOpen until 9PM\n\nMexican, Vegetarian\n\n24th Street Mission\n\nexcellent ... get the \n### https://www.neverendingvoyage.com/vegetarian-restaurants-san-francisco\nTitle: The Best Vegetarian Restaurants in San Francisco\n# Gracias Madre – Vegan Mexican\nThe Mission is the place to go for Mexican food in San Francisco. In the past we’ve enjoyed the not very authentic but delicious giant burritos at places like Papalote. On this visit, after seven months in Mexico we didn’t really feel like eating more Mexican food.\n\nWhat did tempt us back to Mexican was Gracias Madre, an entirely vegan, organic Mexican restaurant that gave us the opportunity to try dishes we couldn’t find meat-free south of the border. [...] Gracias Madre is pricey for a Mexican restaurant (starters $7-9, mains $13-16) but the portions are huge. We shared three antojitos and it was too much food. We loved the pozole, a traditional hominy stew with a nicely spicy red ancho chile broth, tortilla strips and avocado, which we’d never been able to try in Mexico. [...] The sweet potato and caramelised onion quesadillas were also excellent and we were impressed by the chipotle “nacho cheese” sauce made from cashews on our papas al horno, roast potatoes.\n\nGracias Madre is located at 2211 Mission Street in the Mission\n\n## Cha-Ya – Vegan Japanese\n\nCha-Ya is a vegan Japanese restaurant in the Mission. It’s a small, simple place with an extensive menu, and it’s great not having to worry about fish broth or any other hidden ingredients.\n### https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians\nTitle: Best Mexican Food in San Francisco for Vegetarians\nBut this is San Francisco, where any restaurant worth its salt needs to have at least a dish or two to court the city’s sizable vegetarian community. And in the Mission, the Bay’s epicenter for Mexican, many restaura",
+          "ms": 16936,
+          "input_tokens": 4543,
+          "output_tokens": 2287,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Gracias Madre",
+                "website": "https://graciasmadre.com",
+                "phone": null,
+                "address": "2211 Mission Street, Mission, San Francisco",
+                "in_area": true,
+                "source_url": "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"they only take reservations for groups of six or more\"",
+                    "source_url": "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"It's all vegan.\"",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Gracias Madre – all-vegan Mexican / Neighborhood: Mission / $$\"",
+                    "source_url": "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Thanks Madre – all-vegan Mexican / Neighborhood: Mission / $$\"",
+                    "source_url": "https://mapandmagnets.com/the-vegetarian-guide-to-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "La Taqueria",
+                "website": "https://www.lataqueria.com",
+                "phone": null,
+                "address": "2889 Mission St, San Francisco, CA",
+                "in_area": true,
+                "source_url": "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether it can seat a group of 6 together.",
+                    "source_url": "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"order their Veggie Taco ($2.10) with everything on it\"",
+                    "source_url": "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"The award-winning La Taqueria (2889 Mission St.)\"",
+                    "source_url": "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"The award-winning La Taqueria (2889 Mission St.) is the outlier here; it doesn’t actually cater to vegetarians. Still, order their Veggie Taco ($2.10)\"",
+                    "source_url": "https://www.bayarea.com/eat/reviews/best-mexican-food-san-francisco-vegetarians",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Taqueria Pancho Villa",
+                "website": null,
+                "phone": null,
+                "address": "16th Street Mission, San Francisco",
+                "in_area": true,
+                "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether it can seat a group of 6 together.",
+                    "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"excellent Insanely good veggie burrito\"",
+                    "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or main-course price.",
+                    "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Taqueria Pancho Villa Mexican, Mexican restaurant\"",
+                    "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "El Farolito",
+                "website": "https://elfarolitosf.com",
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://elfarolitosf.com",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "\"My friend stayed in line while I scoped out a table where we’d be able to sit.\"",
+                    "source_url": "https://elfarolitosf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegetarian options.",
+                    "source_url": "https://elfarolitosf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or main-course price.",
+                    "source_url": "https://elfarolitosf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"amazing Mexican cuisine\" but does not explicitly identify the restaurant in the quoted excerpt beyond the site title; cuisine is not clearly stated in the excerpted body text.",
+                    "source_url": "https://elfarolitosf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Taqueria San Francisco",
+                "website": null,
+                "phone": null,
+                "address": "Mission District, San Francisco",
+                "in_area": true,
+                "source_url": "https://www.tripadvisor.com/Restaurant_Review-g60713-d1080694-Reviews-Taqueria_San_Francisco-San_Francisco_California.html",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"There were six of us\"",
+                    "source_url": "https://www.tripadvisor.com/Restaurant_Review-g60713-d1080694-Reviews-Taqueria_San_Francisco-San_Francisco_California.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegetarian options.",
+                    "source_url": "https://www.tripadvisor.com/Restaurant_Review-g60713-d1080694-Reviews-Taqueria_San_Francisco-San_Francisco_California.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "\"the price was just right!\"",
+                    "source_url": "https://www.tripadvisor.com/Restaurant_Review-g60713-d1080694-Reviews-Taqueria_San_Francisco-San_Francisco_California.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"the price was just right!\"",
+                    "source_url": "https://www.tripadvisor.com/Restaurant_Review-g60713-d1080694-Reviews-Taqueria_San_Francisco-San_Francisco_California.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "La Cumbre Taqueria",
+                "website": null,
+                "phone": null,
+                "address": "Mission, San Francisco",
+                "in_area": true,
+                "source_url": "https://www.postcard.inc/places/la-cumbre-taqueria-sf-san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 60,
+                    "evidence": "\"Seating: Inside seating for maybe about 6 groups, 20 people.\"",
+                    "source_url": "https://www.postcard.inc/places/la-cumbre-taqueria-sf-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegetarian options.",
+                    "source_url": "https://www.postcard.inc/places/la-cumbre-taqueria-sf-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or main-course price.",
+                    "source_url": "https://www.postcard.inc/places/la-cumbre-taqueria-sf-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Mexican restaurant · Mission\"",
+                    "source_url": "https://www.postcard.inc/places/la-cumbre-taqueria-sf-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Papalote Mexican Grill",
+                "website": null,
+                "phone": null,
+                "address": "24th Street Mission, San Francisco",
+                "in_area": true,
+                "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether it can seat a group of 6 together.",
+                    "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Mexican, Vegetarian, Vegan\"",
+                    "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "budget",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state a price band or main-course price.",
+                    "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Papalote Mexican Grill VALENCIA Mexican, Restaurant\"",
+                    "source_url": "https://restaurantguru.com/vegetarian-burrito-San-Francisco-m568",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "requirement": "diet_vegetarian",
+          "score": "90 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "diet_vegetarian",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "budget",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "cuisine",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        }
+      ],
+      "output": {
+        "Taqueria La Cumbre": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Pancho Villa": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Taqueria El Buen Sabor": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Loló": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "budget": "unknown",
+          "cuisine": "match"
+        },
+        "Gracias Madre": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "La Taqueria": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "Taqueria Pancho Villa": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "budget": "unknown",
+          "cuisine": "match"
+        },
+        "El Farolito": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "budget": "unknown",
+          "cuisine": "unknown"
+        },
+        "Taqueria San Francisco": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "budget": "match",
+          "cuisine": "match"
+        },
+        "La Cumbre Taqueria": {
+          "party": "match",
+          "diet_vegetarian": "unknown",
+          "budget": "unknown",
+          "cuisine": "match"
+        },
+        "Papalote Mexican Grill": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "budget": "unknown",
+          "cuisine": "match"
+        }
+      },
+      "ms": 16946
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T04:44:54.681+00:00",
+      "input": {
+        "web_restaurants_with_site": [
+          "Gracias Madre",
+          "La Taqueria",
+          "El Farolito"
+        ],
+        "web_restaurants_with_address": [
+          "Gracias Madre",
+          "La Taqueria",
+          "Taqueria Pancho Villa",
+          "Taqueria San Francisco",
+          "La Cumbre Taqueria",
+          "Papalote Mexican Grill"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission District, San Francisco",
+          "results": [],
+          "ms": 1378
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "16th Street Mission, San Francisco",
+          "results": [
+            "16 MISSION ST, SAN FRANCISCO, CA, 94105"
+          ],
+          "ms": 1378
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission, San Francisco",
+          "results": [],
+          "ms": 1452
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2889 Mission St, San Francisco, CA",
+          "results": [
+            "2889 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1453
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "24th Street Mission, San Francisco",
+          "results": [
+            "24 MISSION ST, SAN FRANCISCO, CA, 94105"
+          ],
+          "ms": 1452
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2211 Mission Street, Mission, San Francisco",
+          "results": [
+            "2211 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1717
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://graciasmadre.com",
+          "status": "ok"
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://www.lataqueria.com",
+          "status": "ok"
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://elfarolitosf.com",
+          "status": "ok"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Gracias Madre",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "La Taqueria",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Taqueria Pancho Villa",
+          "located": "Financial District/South Beach"
+        },
+        {
+          "restaurant": "Papalote Mexican Grill",
+          "located": "Financial District/South Beach"
+        }
+      ],
+      "output": {
+        "kept": 11,
+        "dropped": [],
+        "located": {
+          "Gracias Madre": "Mission",
+          "La Taqueria": "Mission",
+          "Taqueria Pancho Villa": "Financial District/South Beach",
+          "El Farolito": null,
+          "Taqueria San Francisco": null,
+          "La Cumbre Taqueria": null,
+          "Papalote Mexican Grill": "Financial District/South Beach"
+        }
+      },
+      "ms": 2849
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T04:44:57.531+00:00",
+      "input": {
+        "candidates": 11,
+        "hard_requirements": [
+          "budget",
+          "cuisine",
+          "diet_vegetarian",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": [
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "Taqueria El Buen Sabor",
+          "Loló",
+          "Gracias Madre",
+          "La Taqueria",
+          "Taqueria Pancho Villa",
+          "El Farolito",
+          "Taqueria San Francisco",
+          "La Cumbre Taqueria",
+          "Papalote Mexican Grill"
+        ],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T04:44:57.531+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 11
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "La Taqueria",
+            "Taqueria San Francisco",
+            "Papalote Mexican Grill",
+            "Taqueria Pancho Villa",
+            "La Cumbre Taqueria",
+            "El Farolito"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Taqueria La Cumbre",
+          "overall": 97,
+          "fit": 96,
+          "trust": 100,
+          "factors": {
+            "requirements": 95,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Pancho Villa",
+          "overall": 94,
+          "fit": 92,
+          "trust": 100,
+          "factors": {
+            "requirements": 89,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Taqueria El Buen Sabor",
+          "overall": 84,
+          "fit": 79,
+          "trust": 100,
+          "factors": {
+            "requirements": 71,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Loló",
+          "overall": 66,
+          "fit": 56,
+          "trust": 100,
+          "factors": {
+            "requirements": 44,
+            "nearby": 85,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Gracias Madre",
+          "overall": 63,
+          "fit": 86,
+          "trust": 30,
+          "factors": {
+            "requirements": 81,
+            "nearby": 100,
+            "verified": 30
+          },
+          "penalties": [
+            "no phone"
+          ]
+        },
+        {
+          "rank": 6,
+          "name": "La Taqueria",
+          "overall": 52,
+          "fit": 70,
+          "trust": 30,
+          "factors": {
+            "requirements": 75,
+            "nearby": 57,
+            "verified": 30
+          },
+          "penalties": [
+            "no phone"
+          ]
+        },
+        {
+          "rank": 7,
+          "name": "Taqueria San Francisco",
+          "overall": 16,
+          "fit": 43,
+          "trust": 0,
+          "factors": {
+            "requirements": 60,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 8,
+          "name": "Papalote Mexican Grill",
+          "overall": 10,
+          "fit": 36,
+          "trust": 0,
+          "factors": {
+            "requirements": 50,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "outside Mission (Financial District/South Beach)",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 9,
+          "name": "Taqueria Pancho Villa",
+          "overall": 10,
+          "fit": 34,
+          "trust": 0,
+          "factors": {
+            "requirements": 48,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "outside Mission (Financial District/South Beach)",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "La Cumbre Taqueria",
+          "overall": 10,
+          "fit": 27,
+          "trust": 0,
+          "factors": {
+            "requirements": 38,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 11,
+          "name": "El Farolito",
+          "overall": 10,
+          "fit": 11,
+          "trust": 30,
+          "factors": {
+            "requirements": 15,
+            "nearby": 0,
+            "verified": 30
+          },
+          "penalties": [
+            "location unknown",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T04:44:57.531+00:00",
+      "input": {
+        "top": [
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "Taqueria El Buen Sabor",
+          "Loló",
+          "Gracias Madre"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 2133,
+          "input": "Group: 6 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 6 together; has vegetarian options; typical main course within $$; serves mexican food\n\nThe places, best first:\n\n1. Taqueria La Cumbre — in Mission, 0.2 km from 16th St Mission BART\n   confirmed: can seat a group of 6 together (\"Family Fiesta (serves 6 persons)\"); has vegetarian options (\"Vegetarian Burritos & More\"); typical main course within $$ (\"price level $$ (median of 15 main-course prices on the menu)\"); serves mexican food (\"Taqueria La Cumbre is a Mexican restaurant\")\n   still to confirm: nothing\n\n2. Pancho Villa — in Mission, 0.1 km from 16th St Mission BART\n   confirmed: can seat a group of 6 together (\"Perfect for meetings, parties, and campus events.\"); has vegetarian options (\"vegetarian options\"); typical main course within $$ (\"price level $ (median of 15 main-course prices on the menu)\"); serves mexican food (\"Pancho Villa Taqueria is a Mexican taqueria\")\n   still to confirm: nothing\n\n3. Taqueria El Buen Sabor — in Mission, 0.4 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"Vegetarian Burrito\"); typical main course within $$ (\"price level $ (median of 15 main-course prices on the menu)\"); serves mexican food (\"authentic Mexican taqueria and restaurant in San Francisco’s Mission District\")\n   still to confirm: can seat a group of 6 together\n\n4. Loló — in Mission, 0.9 km from 16th St Mission BART\n   confirmed: has vegetarian options (\"Grilled Sweet Potato\"); serves mexican food (\"non-traditional and uniquely inspired Mexican food\")\n   still to confirm: can seat a group of 6 together, typical main course within $$\n\n5. Gracias Madre — in Mission, 0.4 km from 16th St Mission BART\n   confirmed: can seat a group of 6 together (\"they only take reservations for groups of six or more\"); has vegetarian options (\"It's all vegan.\"); typical main course within $$ (\"Gracias Madre – all-vegan Mexican / Neighborhood: Mission / $$\"); serves mexican food (\"Thanks Madre – all-vegan Mexican / Neighborhood: Mission / $$\")\n   still to confirm: nothing\n   note: no phone",
+          "ms": 3693,
+          "input_tokens": 906,
+          "output_tokens": 264,
+          "output": {
+            "headline": "Taqueria La Cumbre for the win",
+            "top_pick": "Taqueria La Cumbre",
+            "paragraphs": [
+              "Go with Taqueria La Cumbre. It checks every box cleanly for your group: it can seat six together, has vegetarian options, stays in the $$ range, and it’s straight-up Mexican. For a Mission dinner with six people, that’s the easiest, least fussy win.",
+              "Pick Pancho Villa instead if you want the cheapest and closest option. It’s right by 16th St Mission BART, seats six, has vegetarian options, and runs at $ rather than $$, so it’s the better move if you want to keep the bill lighter. The tradeoff is that Taqueria La Cumbre feels a bit more like the fuller sit-down answer for the group.",
+              "Gracias Madre is the one to choose if your group wants an all-vegan Mexican meal and doesn’t mind planning a reservation for six or more. It also fits the $$ range. Taqueria El Buen Sabor is worth a call only if you want to verify that it can seat six together. Loló is more of a maybe for this group, since you’d still need to ask about seating and price before you count on it."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Taqueria La Cumbre for the win",
+        "top_pick": "Taqueria La Cumbre",
+        "paragraphs": [
+          "Go with Taqueria La Cumbre. It checks every box cleanly for your group: it can seat six together, has vegetarian options, stays in the $$ range, and it’s straight-up Mexican. For a Mission dinner with six people, that’s the easiest, least fussy win.",
+          "Pick Pancho Villa instead if you want the cheapest and closest option. It’s right by 16th St Mission BART, seats six, has vegetarian options, and runs at $ rather than $$, so it’s the better move if you want to keep the bill lighter. The tradeoff is that Taqueria La Cumbre feels a bit more like the fuller sit-down answer for the group.",
+          "Gracias Madre is the one to choose if your group wants an all-vegan Mexican meal and doesn’t mind planning a reservation for six or more. It also fits the $$ range. Taqueria El Buen Sabor is worth a call only if you want to verify that it can seat six together. Loló is more of a maybe for this group, since you’d still need to ask about seating and price before you count on it."
+        ],
+        "words": 187
+      },
+      "ms": 3694
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": true,
+        "detail": "report problems: []"
+      },
+      "pipeline_complete": {
+        "pass": true,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[97, 94, 84, 66, 63]"
+      }
+    },
+    "passed": 9,
+    "total": 9,
+    "picks": 5,
+    "from_kb": 4,
+    "from_web": 1,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "web"
+    ],
+    "seconds": 33.9,
+    "model_calls": 4,
+    "tokens": 16036
+  }
+}

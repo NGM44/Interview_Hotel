@@ -1,0 +1,667 @@
+{
+  "case": {
+    "id": "gluten_free_korean",
+    "why": "The only Korean restaurant says its dishes cannot be made without gluten: the honest answer is that the knowledge base has none.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 4,
+      "cuisines": [
+        "korean"
+      ],
+      "diets": [
+        "gluten_free"
+      ],
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "must_exclude": [
+        "San Ho Won"
+      ],
+      "must_not_rank": [
+        "San Ho Won"
+      ]
+    }
+  },
+  "checks": {
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[58, 34]"
+    },
+    "excludes San Ho Won": {
+      "pass": true,
+      "detail": "excluded=['san ho won', 'san ho won']"
+    },
+    "does not rank San Ho Won": {
+      "pass": true,
+      "detail": "ranked=['Matko', 'Kitava']"
+    }
+  },
+  "requirements": [
+    {
+      "key": "diet_gluten_free",
+      "text": "has gluten-free options",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves korean food",
+      "hard": false
+    }
+  ],
+  "plan": {
+    "summary": "Find Korean restaurants in the Mission, San Francisco with gluten-free options for 4 people.",
+    "web_queries": [
+      "Mission San Francisco Korean gluten free restaurant",
+      "Mission San Francisco Korean group dinner 4",
+      "Mission San Francisco gluten free Korean"
+    ],
+    "site_terms": "gluten-free Korean Mission San Francisco"
+  },
+  "ranked": [
+    {
+      "key": "matkofood.com",
+      "origin": "web",
+      "id": null,
+      "name": "Matko",
+      "website": "https://matkofood.com",
+      "phone": null,
+      "address": "736 Valencia St, San Francisco, CA 94110, United States",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://glufind.com/gluten-free-restaurants/san-francisco-ca"
+      ],
+      "judgments": {
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 90,
+          "evidence": "““Gluten Free Food””",
+          "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 95,
+          "evidence": "“Korean restaurant · Asian fusion restaurant · Asian restaurant”",
+          "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 92,
+        "nearby": 0,
+        "verified": 30
+      },
+      "distance_km": null,
+      "fit": 66,
+      "trust": 30,
+      "overall": 58,
+      "rank": 1
+    },
+    {
+      "key": "kitava.com",
+      "origin": "web",
+      "id": null,
+      "name": "Kitava",
+      "website": "https://kitava.com",
+      "phone": "415-780-1661",
+      "address": "2011 Mission St, San Francisco, CA 94110",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://sfchronicle.com/projects/gluten-free-restaurants-sf",
+        "https://glutendude.app/kitava-gluten-free-restaurant-san-francisco"
+      ],
+      "judgments": {
+        "diet_gluten_free": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“Everything is soy- and gluten-free”",
+          "source_url": "https://sfchronicle.com/projects/gluten-free-restaurants-sf",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "mismatch",
+          "score": 0,
+          "evidence": "“fast-casual food with a focus on healthy options”",
+          "source_url": "https://sfchronicle.com/projects/gluten-free-restaurants-sf",
+          "basis": "quoted"
+        }
+      },
+      "to_confirm": [],
+      "factors": {
+        "requirements": 50,
+        "nearby": 0,
+        "verified": 30
+      },
+      "distance_km": null,
+      "fit": 36,
+      "trust": 30,
+      "overall": 34,
+      "rank": 2
+    }
+  ],
+  "excluded": [
+    {
+      "name": "San Ho Won",
+      "stage": "kb_search",
+      "reasons": [
+        "gluten_free: none (our dishes cannot be prepared without it.)"
+      ],
+      "website": "https://www.sanhowon.com/"
+    },
+    {
+      "name": "SAN HO WON",
+      "stage": "checker",
+      "reasons": [
+        "already excluded as San Ho Won: gluten_free: none (our dishes cannot be prepared without it.)"
+      ]
+    }
+  ],
+  "notes": [
+    "The knowledge base has no restaurant in Mission matching this request."
+  ],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T11:38:02.394+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 4,
+          "cuisines": [
+            "korean"
+          ],
+          "diets": [
+            "gluten_free"
+          ],
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 244,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":4,\"cuisines\":[\"korean\"],\"diets\":[\"gluten_free\"],\"allergies\":[]}\nHoliday: none\nRequirements to search for:\n- has gluten-free options\n- serves korean food",
+          "ms": 2074,
+          "input_tokens": 327,
+          "output_tokens": 67,
+          "output": {
+            "summary": "Find Korean restaurants in the Mission, San Francisco with gluten-free options for 4 people.",
+            "web_queries": [
+              "Mission San Francisco Korean gluten free restaurant",
+              "Mission San Francisco Korean group dinner 4",
+              "Mission San Francisco gluten free Korean"
+            ],
+            "site_terms": "gluten-free Korean Mission San Francisco"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "diet_gluten_free",
+              "text": "has gluten-free options",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves korean food",
+              "hard": false
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Korean restaurants in the Mission, San Francisco with gluten-free options for 4 people.",
+        "web_queries": [
+          "Mission San Francisco Korean gluten free restaurant",
+          "Mission San Francisco Korean group dinner 4",
+          "Mission San Francisco gluten free Korean"
+        ],
+        "site_terms": "gluten-free Korean Mission San Francisco"
+      },
+      "ms": 2075
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T11:38:04.469+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "korean"
+        ],
+        "budget": null,
+        "diets": [
+          "gluten_free"
+        ],
+        "party_size": 4
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "korean"
+            ],
+            "max_price": null,
+            "diets": [
+              "gluten_free"
+            ],
+            "party_size": 4,
+            "text": null
+          },
+          "matched": 0,
+          "fully_verified": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "San Ho Won",
+          "reasons": [
+            "gluten_free: none (our dishes cannot be prepared without it.)"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [],
+        "matched": 0,
+        "fully_verified": 0
+      },
+      "ms": 3
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T11:38:04.473+00:00",
+      "input": {
+        "restaurants": [],
+        "terms": "gluten-free Korean Mission San Francisco"
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {},
+      "ms": 0
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T11:38:04.473+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco Korean gluten free restaurant",
+          "Mission San Francisco Korean group dinner 4",
+          "Mission San Francisco gluten free Korean"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Korean gluten free restaurant",
+          "include_domains": null,
+          "ms": 2618,
+          "results": [
+            "https://www.findmeglutenfree.com/biz/san-ho-won/5543107785785344",
+            "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+            "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+            "https://www.sfchronicle.com/projects/gluten-free-restaurants-sf",
+            "https://glutendude.app/kitava-gluten-free-restaurant-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Korean group dinner 4",
+          "include_domains": null,
+          "ms": 1013,
+          "results": [
+            "https://zippicks.com/san-francisco/best-date-night-korean",
+            "https://roamrecs.com/guide/best-late-night-food-san-francisco",
+            "https://joinpearl.co/restaurants/san-francisco/san-ho-won",
+            "https://www.theinfatuation.com/san-francisco/reviews/the-korner-store-bites-vibes",
+            "https://www.foodtalkcentral.com/t/monday-night-dinner-mission-potrero-hill-adjacent/16562"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco gluten free Korean",
+          "include_domains": null,
+          "ms": 2238,
+          "results": [
+            "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+            "https://matkofood.com/places/san-francisco",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/lunch",
+            "https://nogluten.app/posts/gluten-free-restaurants-san-francisco",
+            "https://tried.reviews/sf/gluten-free"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.findmeglutenfree.com/biz/san-ho-won/5543107785785344",
+        "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+        "https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants",
+        "https://www.sfchronicle.com/projects/gluten-free-restaurants-sf",
+        "https://glutendude.app/kitava-gluten-free-restaurant-san-francisco",
+        "https://zippicks.com/san-francisco/best-date-night-korean",
+        "https://roamrecs.com/guide/best-late-night-food-san-francisco",
+        "https://joinpearl.co/restaurants/san-francisco/san-ho-won",
+        "https://www.theinfatuation.com/san-francisco/reviews/the-korner-store-bites-vibes",
+        "https://www.foodtalkcentral.com/t/monday-night-dinner-mission-potrero-hill-adjacent/16562",
+        "https://matkofood.com/places/san-francisco",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/lunch",
+        "https://nogluten.app/posts/gluten-free-restaurants-san-francisco",
+        "https://tried.reviews/sf/gluten-free"
+      ],
+      "ms": 5869
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T11:38:10.344+00:00",
+      "input": {
+        "kb_candidates": 0,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 14436,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [diet_gluten_free] has gluten-free options (hard)\n- [cuisine] serves korean food\n\nSearch results:\n### https://www.findmeglutenfree.com/biz/san-ho-won/5543107785785344\nTitle: SAN HO WON - Gluten-Free Korean BBQ Restaurant in Mission District, CA\n# SAN HO WON\n2170 Bryant St  \n San Francisco, CA 94110\n\nDirections\n\n(415) 868-4479\n\nsanhowon.com\n\n### Most Recent Reviews\n\n \n\nshan2521\n\nHashimoto's\n\n5 months ago\n\nStaff was well informed and was able to provide me with an allergen menu on request. They also continually informed me of what I could / could not eat each time they brought out food and provided recommendations on small modifications. [...] I ended up having one of the starter banchan options (pickled pear), the red and white house kim chi, rib cap bbq, side of ssam lettuce, white steamed rice, and a few bites of the ice cream desserts which were ordered with modifications. Food was delicious, but options were very limited as most of the menu contains soy sauce either via marinade or as a component ingredient. [...] All the kimchis are gluten free, from the BBQ cuts the only GF one is Prime Beef Rib Cap which was pretty good, the gosujang is GF, so there will be a sauce option for your lettuce wraps. The sweet corn is pretty good and GF, as well as the Samgye with Abalone. That’s pretty much all they have that’s GF but it’s all pretty good. Desserts are seasonal but they have GF ice cream and shaved ice. The waiter was very nice, just let them know that you’re celiac and they’ll be on top of everything.\n### https://glufind.com/gluten-free-restaurants/san-francisco-ca\nTitle: 139 Best Gluten-Free Restaurants in San Francisco, CA (2026) | GluFind\n# 139Best Gluten-Free Restaurants in San Francisco, CA\n## Tips for Celiac Diners in San Francisco\n### Matko\nKorean restaurant · Asian fusion restaurant · Asian restaurant\n\nMission District · 736 Valencia St, San Francisco, CA 94110, United States\n\n“Gluten Free Food”\n\n-per their website\n\nGF evidence from:Google ListingWebsite\n\n4.6(135 reviews)\n\nView detailsWebsiteDirections\n\n### The Roll\n\nGF Options\n\nSushi restaurant · Asian restaurant · Bar\n\nSouth Beach / Potrero Hill · 921 Folsom St, San Francisco, CA 94107, United States\n\n“Gluten Free Food”\n\n-per their website [...] \n### Kitava\nMission District · 2011 Mission St, San Francisco, CA 94110, United States\n\nGF evidence from:Google Reviews\n\n4.5(675 reviews)\n\nView detailsWebsiteDirections\n\n### Lettuce Restaurant & Catering\n\nGF Options\n\nAmerican restaurant · Gluten-free restaurant · Pasta shop\n\n1632 Locust St, Walnut Creek, CA 94596, United States\n\nGF evidence from:Google Listing\n\n4.5(604 reviews)\n\nView detailsWebsiteDirections\n\n### Dumpling House\n\nGF Options\n\nDumpling restaurant · Chinese restaurant · Dim sum restaurant [...] \n### Mission Curry House\nMission District · 2434 Mission St, San Francisco, CA 94110, United States\n\n“Gluten Free Naan”\n\n-per their website\n\nGF evidence from:Google ListingWebsiteMenu Page\n\n4.4(340 reviews)\n\nView detailsWebsiteDirections\n\n### Namaste Pizza\n\nGF Options\n\nPizza restaurant · Asian fusion restaurant · Caterer\n\n5942 San Pablo Ave, Oakland, CA 94608, United States\n\n“From Vegan sauce to Gluten free t\n### https://www.menupix.com/sf/nc/108/159/Mission-District-Gluten-Free-Restaurants\nTitle: Mission District, CA Gluten-Free Restaurants - Menus and Reviews - MenuPix San Francisco\n# Mission District Gluten-Free Restaurants\n* All Cuisines\n* African (7)\n* American (120)\n* American New (38)\n* Argentinean (1)\n* Asian (6)\n* Asian Fusion (28)\n* Bagels (10)\n* Bakery (60)\n* Bar (96)\n* Bar Food (39)\n* Barbecue (15)\n* Belgian (1)\n* Bistro (5)\n* Bodega (3)\n* Breakfast (67)\n* Breweries (6)\n* British (1)\n* Brunch (59)\n* Bubble Tea (4)\n* Burgers (47)\n* Burmese (3)\n* Cafe (65)\n* Cajun (8)\n* Californian (9)\n* Cambodian (1)\n* Cantonese (1) [...] \nFilter by Cuisine ▼\n* Kabobs (2)\n* Karaoke (1)\n* Korean (10)\n* Latin American (60)\n* Lebanese (1)\n* Lounges (9)\n* Malaysian (1)\n* Meat Shops (2)\n* Mediterranean (29)\n* Mexican (148)\n* Middle Eastern (13)\n* Mongolian BBQ (1)\n* Moroccan (3)\n* Nepalese (2)\n* Nicaraguan (3)\n* Noodles (22)\n* Organic (2)\n* Pakistani (6)\n* Pasta (4)\n* Persian (1)\n* Peruvian (12)\n* Pizza (63)\n* Poke Bowls (3)\n* Polish (1)\n* Portuguese (1)\n* [Pubs (12\n### https://www.sfchronicle.com/projects/gluten-free-restaurants-sf\nTitle: Best gluten-free restaurants in SF\n# The best S.F. restaurants for gluten-free food\n## Kin Khao\nWebsite\n\n## Kitava\n\nYou might not expect fast-casual food with a focus on healthy options to taste very good. But at Kitava, located in what was once a McDonald’s on Mission Street, it does. Everything is soy- and gluten-free, including crispy chicken with a cassava flour breading ($16). It’s perfect for weeknight takeout, but the minimalist dining room is nicely spruced up, too.\n\nPayment options: Credit cards accepted\n\nDrinks: Beer and wine\n\nHours: Lunch and dinner daily\n\nPhone: 415-780-1661\n### https://glutendude.app/kitava-gluten-free-restaurant-san-francisco\nTitle: Kitava: A 100% gluten-free restaurant in San Francisco\n# 100% Gluten-free Restaurant in San Francisco\n## Kitava\n2011 Mission St, San Francisco, CA 94110, USA  \n(415) 780-1661\n\nOur mission is to nourish people and their communities through healthy food and sustainable sourcing. Nutritious food is the foundation for a healthy life, and is something everyone should have access to. 100% free of gluten, dairy, corn, soy, peanuts, refined sugar & seed oils.\n### https://zippicks.com/san-francisco/best-date-night-korean\nTitle: Best Date Night Korean Restaurants in San Francisco | ZipPicks\n# Best Date Night Korean Restaurants in San Francisco\n## Notable Picks\nPolk Street’s Michelin-starred Korean tasting menu pairs precise technique with quietly luxurious flavors. Reserve for a polished progression that blends Korean roots and modern Californian sensibilities.\n\nMust-Try Dishes: Seasonal tasting progre",
+          "ms": 6173,
+          "input_tokens": 4535,
+          "output_tokens": 839,
+          "output": {
+            "restaurants": [
+              {
+                "name": "SAN HO WON",
+                "website": "https://sanhowon.com",
+                "phone": "(415) 868-4479",
+                "address": "2170 Bryant St San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.findmeglutenfree.com/biz/san-ho-won/5543107785785344",
+                "judgments": [
+                  {
+                    "key": "[diet_gluten_free]",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Staff was well informed and was able to provide me with an allergen menu on request.”",
+                    "source_url": "https://www.findmeglutenfree.com/biz/san-ho-won/5543107785785344",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "[cuisine]",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Title: SAN HO WON - Gluten-Free Korean BBQ Restaurant in Mission District, CA”",
+                    "source_url": "https://www.findmeglutenfree.com/biz/san-ho-won/5543107785785344",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Matko",
+                "website": "https://matkofood.com",
+                "phone": null,
+                "address": "736 Valencia St, San Francisco, CA 94110, United States",
+                "in_area": true,
+                "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                "judgments": [
+                  {
+                    "key": "[diet_gluten_free]",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "““Gluten Free Food””",
+                    "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "[cuisine]",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Korean restaurant · Asian fusion restaurant · Asian restaurant”",
+                    "source_url": "https://glufind.com/gluten-free-restaurants/san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Kitava",
+                "website": "https://kitava.com",
+                "phone": "415-780-1661",
+                "address": "2011 Mission St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://sfchronicle.com/projects/gluten-free-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "[diet_gluten_free]",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Everything is soy- and gluten-free”",
+                    "source_url": "https://sfchronicle.com/projects/gluten-free-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "[cuisine]",
+                    "status": "mismatch",
+                    "score": 100,
+                    "evidence": "“fast-casual food with a focus on healthy options”",
+                    "source_url": "https://sfchronicle.com/projects/gluten-free-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Kitava",
+                "website": "https://glutendude.app/kitava-gluten-free-restaurant-san-francisco",
+                "phone": "(415) 780-1661",
+                "address": "2011 Mission St, San Francisco, CA 94110, USA",
+                "in_area": true,
+                "source_url": "https://glutendude.app/kitava-gluten-free-restaurant-san-francisco",
+                "judgments": [
+                  {
+                    "key": "[diet_gluten_free]",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“100% free of gluten, dairy, corn, soy, peanuts, refined sugar & seed oils.”",
+                    "source_url": "https://glutendude.app/kitava-gluten-free-restaurant-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "[cuisine]",
+                    "status": "mismatch",
+                    "score": 100,
+                    "evidence": "“healthy food”",
+                    "source_url": "https://glutendude.app/kitava-gluten-free-restaurant-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "SAN HO WON",
+          "requirement": "cuisine",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Kitava",
+          "website_rejected": "https://glutendude.app/kitava-gluten-free-restaurant-san-francisco",
+          "why": "domain does not match the restaurant's name"
+        }
+      ],
+      "output": {
+        "SAN HO WON": {
+          "diet_gluten_free": "match",
+          "cuisine": "match"
+        },
+        "Matko": {
+          "diet_gluten_free": "match",
+          "cuisine": "match"
+        },
+        "Kitava": {
+          "diet_gluten_free": "match",
+          "cuisine": "mismatch"
+        }
+      },
+      "ms": 6175
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T11:38:16.520+00:00",
+      "input": {
+        "web_restaurants_with_site": [
+          "SAN HO WON",
+          "Matko",
+          "Kitava"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://sanhowon.com",
+          "status": "ok"
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://matkofood.com",
+          "status": "blocks_bots"
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "https://kitava.com",
+          "status": "ok"
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "kept": 4,
+        "dropped": []
+      },
+      "ms": 1306
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T11:38:17.827+00:00",
+      "input": {
+        "candidates": 4,
+        "hard_requirements": [
+          "diet_gluten_free"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Kitava",
+          "into": "Kitava"
+        },
+        {
+          "excluded": "SAN HO WON",
+          "reasons": [
+            "already excluded as San Ho Won: gluten_free: none (our dishes cannot be prepared without it.)"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Matko",
+          "Kitava"
+        ],
+        "excluded": [
+          "SAN HO WON"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T11:38:17.827+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 2
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Matko",
+          "overall": 58,
+          "fit": 66,
+          "trust": 30,
+          "factors": {
+            "requirements": 92,
+            "nearby": 0,
+            "verified": 30
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Kitava",
+          "overall": 34,
+          "fit": 36,
+          "trust": 30,
+          "factors": {
+            "requirements": 50,
+            "nearby": 0,
+            "verified": 30
+          }
+        }
+      ],
+      "ms": 0
+    }
+  ]
+}

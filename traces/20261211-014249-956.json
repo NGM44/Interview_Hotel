@@ -1,0 +1,486 @@
+{
+  "run_id": "20261211-014249-956",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 4,
+    "cuisines": [
+      "ethiopian"
+    ],
+    "diets": [],
+    "allergies": [],
+    "budget": null,
+    "style": null,
+    "date": null,
+    "time": null
+  },
+  "requirements": [
+    {
+      "key": "cuisine",
+      "text": "serves ethiopian food",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco restaurants serving Ethiopian food for 4 people.",
+    "web_queries": [
+      "Mission San Francisco Ethiopian restaurant",
+      "Mission San Francisco group of 4 Ethiopian",
+      "Mission San Francisco Ethiopian cuisine"
+    ],
+    "site_terms": "Ethiopian menu Mission San Francisco"
+  },
+  "ranked": [
+    {
+      "key": "oasiscafesf.com",
+      "origin": "web",
+      "id": null,
+      "name": "Cafe Ethiopia",
+      "website": "http://www.oasiscafesf.com",
+      "phone": "415-723-1955",
+      "address": "878 Valencia St, San Francisco, CA 94110",
+      "lat": 37.758855325612,
+      "lon": -122.421378543337,
+      "coverage": "web_only",
+      "sources": [
+        "https://theinfatuation.com/san-francisco/reviews/cafe-ethiopia"
+      ],
+      "judgments": {
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Ethiopian\"",
+          "source_url": "https://theinfatuation.com/san-francisco/reviews/cafe-ethiopia",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 100,
+        "nearby": 92,
+        "verified": 30
+      },
+      "distance_km": 0.71,
+      "fit": 98,
+      "trust": 30,
+      "penalties": [],
+      "overall": 83,
+      "rank": 1
+    }
+  ],
+  "excluded": [],
+  "notes": [
+    "The knowledge base has no restaurant in Mission matching this request."
+  ],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T20:12:37.384+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 4,
+          "cuisines": [
+            "ethiopian"
+          ],
+          "diets": [],
+          "allergies": [],
+          "budget": null,
+          "style": null,
+          "date": null,
+          "time": null
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 247,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":4,\"cuisines\":[\"ethiopian\"],\"diets\":[],\"allergies\":[]}\nHoliday: none\nRequirements to search for:\n- serves ethiopian food",
+          "ms": 2214,
+          "input_tokens": 329,
+          "output_tokens": 60,
+          "output": {
+            "summary": "Find Mission, San Francisco restaurants serving Ethiopian food for 4 people.",
+            "web_queries": [
+              "Mission San Francisco Ethiopian restaurant",
+              "Mission San Francisco group of 4 Ethiopian",
+              "Mission San Francisco Ethiopian cuisine"
+            ],
+            "site_terms": "Ethiopian menu Mission San Francisco"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "cuisine",
+              "text": "serves ethiopian food",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco restaurants serving Ethiopian food for 4 people.",
+        "web_queries": [
+          "Mission San Francisco Ethiopian restaurant",
+          "Mission San Francisco group of 4 Ethiopian",
+          "Mission San Francisco Ethiopian cuisine"
+        ],
+        "site_terms": "Ethiopian menu Mission San Francisco"
+      },
+      "ms": 2214
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T20:12:39.599+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "ethiopian"
+        ],
+        "budget": null,
+        "diets": [],
+        "party_size": 4
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "ethiopian"
+            ],
+            "max_price": null,
+            "diets": [],
+            "party_size": 4,
+            "text": null
+          },
+          "matched": 0,
+          "fully_verified": 0
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [],
+        "matched": 0,
+        "fully_verified": 0
+      },
+      "ms": 3
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T20:12:39.603+00:00",
+      "input": {
+        "restaurants": [],
+        "terms": "Ethiopian menu Mission San Francisco"
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {},
+      "ms": 0
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T20:12:39.603+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco Ethiopian restaurant",
+          "Mission San Francisco group of 4 Ethiopian",
+          "Mission San Francisco Ethiopian cuisine"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Ethiopian restaurant",
+          "include_domains": null,
+          "ms": 1155,
+          "results": [
+            "https://theinfatuation.com/san-francisco/reviews/cafe-ethiopia",
+            "https://www.happycow.net/reviews/cafe-ethiopia-san-francisco-29028",
+            "https://www.theinfatuation.com/san-francisco/guides/best-ethiopian-restaurants-sf",
+            "http://www.oasiscafesf.com",
+            "https://www.tripadvisor.com/Restaurant_Review-g60713-d20946918-Reviews-House_of_Tadu_Ethiopian_Kitchen-San_Francisco_California.html"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco group of 4 Ethiopian",
+          "include_domains": null,
+          "ms": 2949,
+          "results": [
+            "https://www.tripadvisor.com/Restaurant_Review-g60713-d368759-Reviews-Cafe_Ethiopia-San_Francisco_California.html",
+            "https://www.theinfatuation.com/san-francisco/guides/best-ethiopian-restaurants-sf",
+            "https://en.wikipedia.org/wiki/Mission_Dolores_(San_Francisco)",
+            "https://kids.kiddle.co/Mission_San_Francisco_de_As%C3%ADs",
+            "https://en.wikipedia.org/wiki/Mission_District,_San_Francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Ethiopian cuisine",
+          "include_domains": null,
+          "ms": 847,
+          "results": [
+            "https://house-of-tadu-ethiopian-kitchen.res-menu.net",
+            "https://maps.apple.com/place?address=878+Valencia+St%2C+San+Francisco%2C+CA++94110%2C+United+States&coordinate=37.7588873%2C-122.4215019&name=Cafe+Ethiopia&place-id=I6C1D51440A871C84&_provider=9902",
+            "https://citysquares.com/b/house-of-tadu-ethiopian-kitchen-25115798",
+            "https://www.tripadvisor.com/Restaurant_Review-g60713-d20946918-Reviews-House_of_Tadu_Ethiopian_Kitchen-San_Francisco_California.html",
+            "https://theinfatuation.com/san-francisco/cuisines/ethiopian"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://theinfatuation.com/san-francisco/reviews/cafe-ethiopia",
+        "https://www.happycow.net/reviews/cafe-ethiopia-san-francisco-29028",
+        "https://www.theinfatuation.com/san-francisco/guides/best-ethiopian-restaurants-sf",
+        "http://www.oasiscafesf.com",
+        "https://www.tripadvisor.com/Restaurant_Review-g60713-d20946918-Reviews-House_of_Tadu_Ethiopian_Kitchen-San_Francisco_California.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g60713-d368759-Reviews-Cafe_Ethiopia-San_Francisco_California.html",
+        "https://en.wikipedia.org/wiki/Mission_Dolores_(San_Francisco)",
+        "https://kids.kiddle.co/Mission_San_Francisco_de_As%C3%ADs",
+        "https://en.wikipedia.org/wiki/Mission_District,_San_Francisco",
+        "https://house-of-tadu-ethiopian-kitchen.res-menu.net",
+        "https://maps.apple.com/place?address=878+Valencia+St%2C+San+Francisco%2C+CA++94110%2C+United+States&coordinate=37.7588873%2C-122.4215019&name=Cafe+Ethiopia&place-id=I6C1D51440A871C84&_provider=9902",
+        "https://citysquares.com/b/house-of-tadu-ethiopian-kitchen-25115798",
+        "https://theinfatuation.com/san-francisco/cuisines/ethiopian"
+      ],
+      "ms": 4951
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T20:12:44.557+00:00",
+      "input": {
+        "kb_candidates": 0,
+        "web_pages": 13
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 15620,
+          "input": "Group: 4 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [cuisine] serves ethiopian food (hard)\n\nSearch results:\n### https://theinfatuation.com/san-francisco/reviews/cafe-ethiopia\nTitle: Cafe Ethiopia - Review - Mission - San Francisco - The Infatuation\n# Cafe Ethiopia\n878 Valencia St, San Francisco, CA 94110\n\n$$$$\n\nEthiopian\n\nMission\n\nWebsiteDirections\n415-723-1955\n\nSFReview\n\n$$$$\n\nEthiopian\n\nMission\n\n878 Valencia St, San Francisco, CA 94110\n\nCafe Ethiopia image\n\nphoto credit: Julia Chen\n\nJulia Chen\n\nJulia Chen\n\nWebsiteDirections\n415-723-1955\n\n## Perfect for\n\nCasual Dinners\n\nFor a quieter meal surrounded by woven baskets, postcards, and Ethiopian flags, go to Cafe Ethiopia. [...] The Mission spot is warm and homey, and feels like you’re in a friend’s apartment, if that friend had a sizable collection of Ethiopian paintings and art on display in their living room. Heavy pours of tej, or honey wine, are on deck, and the comforting food matches the relaxed space. This spot does a good job at executing classic Ethiopian dishes you’ll see on menus around town, including a milder chicken kitfo and a solid spicy ater. [...] It's all just what you'll want to eat while going on and on with a friend about a recent breakup, or how you just entered your second midlife crisis.\n\nCafe Ethiopia image\n\nphoto credit: Julia Chen\n\n## Included In\n\nAn Ethiopian vegetarian sampler at New Eritrea\n\n### The Best Ethiopian Spots In SF\n\n## Location\n\n878 Valencia St, San Francisco, CA 94110\n\n###### What Our Ratings Mean\n\nLearn more\n\nNONE\n\n1-5\n\n6s\n\n7s\n\n8s\n\n9s\n### https://www.happycow.net/reviews/cafe-ethiopia-san-francisco-29028\nTitle: Cafe Ethiopia - San Francisco California Restaurant - HappyCow\nLacto\n\nDelivery\n\nAfrican\n\nEthiopian\n\nNon-veg\n\nServes meat, vegan options available. Ethiopian food in San Francisco Mission district. While the menu is meat based, there is a vegetarian dishes section with around 12 items plus several appetizer/salads. Try the vegetarian combo. Vegans to specify. Open Mon 5:30pm-9:00pm, Wed-Sun 5:00pm-9:00pm.\n\nLoading image, please wait..\n### https://www.theinfatuation.com/san-francisco/guides/best-ethiopian-restaurants-sf\nTitle: The 5 Best Ethiopian Spots In SF - San Francisco - The Infatuation\n# The Best Ethiopian Spots In SF\n## House Of Tadu Ethiopian Kitchen\nHouse of Tadu in Mission Bay is a great place to meet for a quick dinner, like with a third-tier friend you finally made plans with after dodging their texts for six months. It’s easy to be in and out within 45 minutes as the counter-service operation is dialed in. Don’t skip the chicken tibs with their larger-than-usual tomato chunks that add an extra hit of juicy sweetness. Or the comforting misir wot, which is packed with onion and garlic and cooked to a textbook thick consistency. [...] And only a few bites of kitfo is all it takes to convince you to make lunch or dinner here part of your bi-weekly routine. \n\nREAD THE REVIEW\n\nHouse Of Tadu Ethiopian Kitchen image\n\nphoto credit: Melissa Zink\n\n8.4\n\n## Cafe Ethiopia\n\nSave spot\n\n878 Valencia St, San Francisco, CA 94110\n\n$$$$\n\nEthiopian\n\nMission\n\nPerfect For:Casual Dinners\n\nFor a quieter meal surrounded by woven baskets, postcards, and Ethiopian flags, go to Cafe Ethiopia. [...] The Mission spot is warm and homey, and feels like you’re in a friend’s apartment, if that friend had a large collection of Ethiopian paintings and art on display in their living room. Heavy pours of tej, or honey wine, are on deck, and the comforting food matches the relaxed space. This spot does a good job at executing classic Ethiopian dishes you’ll see on menus around town, including a milder chicken kitfo and a solid spicy ater.\n### http://www.oasiscafesf.com\nTitle: Exploring Eritrean and Ethiopian Restaurants in San Francisco\n# Exploring Eritrean and Ethiopian Restaurants in San Francisco\n## Cafe Ethiopia: A Casual Ethiopian Eatery\nCafe Ethiopia, situated in the Mission District, is a casual eatery offering a laid-back atmosphere and a variety of Ethiopian dishes. With its welcoming vibe and affordable prices, Cafe Ethiopia is an excellent choice for those looking to explore Ethiopian cuisine, featuring dishes like:\n### https://www.tripadvisor.com/Restaurant_Review-g60713-d20946918-Reviews-House_of_Tadu_Ethiopian_Kitchen-San_Francisco_California.html\nTitle: HOUSE OF TADU ETHIOPIAN KITCHEN, San Francisco - Mission Bay - Restaurant Reviews, Phone Number & Reservations - Order Online Food Delivery - Tripadvisor\n# House of Tadu Ethiopian Kitchen\nOrder delivery\n\nAbout\n\nHouse of Tadu Ethiopian Kitchen brings the authentic flavors of Ethiopian cuisine to the Mission Bay neighborhood of San Francisco & offers a menu that caters to both vegetarians and non-vegetarians alike. Whether you're looking for a delicious breakfast, a hearty lunch, or a sumptuous dinner, we have something for everyone. [...] Our menu is filled with a selection of traditional Ethiopian specialties, each handcrafted with care by our talented female chef. From the spicy and flavorful lamb tibs, to the mouth-watering kitfo, we use only the freshest and highest quality ingredients to create dishes that are sure to tantalize your taste buds. And of course, no meal is complete without a cup of rich and flavorful Ethiopian coffee.\n\nFeatures\n\nMeal types\n\nLunch, Dinner\n\nLocation\n\nMission Bay [...] \n## Reviews\n### Such great food! Don’t miss out!\nI spent a lot of my childhood visiting family in San Francisco, and those trips left me with a soft spot for the city. Between picnics in Mission Dolores Park, hopping on ferries across the Bay, and eating some of the best dim sum in the U.S., I got to see a side of the city many visitors don’t always notice.\n\nBy Noah Cortez\n\nBest nearby\n\nWe rank these hotels, restaurants, and attractions by balancing reviews from our members with how close they are to this location.\n### https://www.tripadvisor.com/Restaurant_Review-g60713-d368759-Reviews-Cafe_Ethiopia-San",
+          "ms": 3220,
+          "input_tokens": 4487,
+          "output_tokens": 269,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Cafe Ethiopia",
+                "website": "http://www.oasiscafesf.com",
+                "phone": "415-723-1955",
+                "address": "878 Valencia St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://theinfatuation.com/san-francisco/reviews/cafe-ethiopia",
+                "judgments": [
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Ethiopian\"",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/cafe-ethiopia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "House of Tadu Ethiopian Kitchen",
+                "website": null,
+                "phone": "(415) 655-9344",
+                "address": "1130 4th St San Francisco, CA 94158 United States",
+                "in_area": false,
+                "source_url": "https://house-of-tadu-ethiopian-kitchen.res-menu.net",
+                "judgments": [
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Ethiopian cuisine\"",
+                    "source_url": "https://house-of-tadu-ethiopian-kitchen.res-menu.net",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "House of Tadu Ethiopian Kitchen",
+          "dropped": "not placed in the requested area"
+        }
+      ],
+      "output": {
+        "Cafe Ethiopia": {
+          "cuisine": "match"
+        }
+      },
+      "ms": 3221
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T20:12:47.780+00:00",
+      "input": {
+        "web_restaurants_with_site": [
+          "Cafe Ethiopia"
+        ],
+        "web_restaurants_with_address": [
+          "Cafe Ethiopia"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "878 Valencia St, San Francisco, CA 94110",
+          "results": [
+            "878 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1050
+        },
+        {
+          "type": "tool",
+          "tool": "website_check",
+          "url": "http://www.oasiscafesf.com",
+          "status": "ok"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Cafe Ethiopia",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 1,
+        "dropped": [],
+        "located": {
+          "Cafe Ethiopia": "Mission"
+        }
+      },
+      "ms": 2170
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T20:12:49.952+00:00",
+      "input": {
+        "candidates": 1,
+        "hard_requirements": [
+          "cuisine"
+        ]
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": [
+          "Cafe Ethiopia"
+        ],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T20:12:49.955+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 1
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Cafe Ethiopia",
+          "overall": 83,
+          "fit": 98,
+          "trust": 30,
+          "factors": {
+            "requirements": 100,
+            "nearby": 92,
+            "verified": 30
+          },
+          "penalties": []
+        }
+      ],
+      "ms": 0
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": false,
+        "detail": "report problems: ['no report']"
+      },
+      "pipeline_complete": {
+        "pass": false,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[83]"
+      }
+    },
+    "passed": 7,
+    "total": 9,
+    "picks": 1,
+    "from_kb": 0,
+    "from_web": 1,
+    "origins": [
+      "web"
+    ],
+    "seconds": 12.6,
+    "model_calls": 2,
+    "tokens": 5145
+  }
+}

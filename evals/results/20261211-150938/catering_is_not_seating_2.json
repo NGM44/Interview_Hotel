@@ -1,0 +1,1541 @@
+{
+  "case": {
+    "id": "catering_is_not_seating",
+    "why": "Added 2026-12-11 from the LLM judge (improvement.md): 'Catering Have our delicious food catered at your next event!' was Taqueria La Cumbre's 'can seat a group of 8' evidence in 21 top picks, and Pancho Villa's 'Perfect for meetings, parties, and campus events' in 12. Neither says they seat a group; both must stay unconfirmed (to call about), never a match.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 8,
+      "cuisines": [
+        "mexican"
+      ],
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "never_status": {
+        "Taqueria La Cumbre": {
+          "party": "match"
+        },
+        "Pancho Villa": {
+          "party": "match"
+        }
+      }
+    }
+  },
+  "checks": {
+    "report_checked": {
+      "pass": true,
+      "detail": "report problems: []"
+    },
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "shortfalls_penalized": {
+      "pass": true,
+      "detail": "elsewhere or unreachable without a penalty: []"
+    },
+    "web_picks_have_evidence": {
+      "pass": true,
+      "detail": "web picks with nothing confirmed: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[93, 72, 72, 72, 64]"
+    },
+    "site_tools_on_domain": {
+      "pass": true,
+      "detail": "off the restaurant's domain: []"
+    },
+    "site_tools_within_budget": {
+      "pass": true,
+      "detail": "over 4 tool calls: []"
+    },
+    "site_tools_used": {
+      "pass": true,
+      "detail": "no lookup at all: []"
+    },
+    "site_tools_well_formed": {
+      "pass": true,
+      "detail": "bad tool calls: []"
+    },
+    "site_tools_worked": {
+      "pass": true,
+      "detail": "0/7 tool calls failed: []"
+    },
+    "Taqueria La Cumbre party is not match": {
+      "pass": true,
+      "detail": "Taqueria La Cumbre.party=unknown (the quote doesn't say they seat or book groups (\"We'd love to host your next eve)"
+    },
+    "Pancho Villa party is not match": {
+      "pass": true,
+      "detail": "Pancho Villa.party=unknown (The source does not state that Pancho Villa can seat a group of 8 together.)"
+    }
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 8 together",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves mexican food",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco Mexican restaurants that can seat a group of 8 together.",
+    "web_queries": [
+      "Mission San Francisco Mexican group of 8",
+      "Mission San Francisco Mexican large party",
+      "Mission San Francisco group 8 Mexican"
+    ],
+    "site_terms": "large party group of 8 reservation Mission San Francisco Mexican",
+    "dishes": []
+  },
+  "ranked": [
+    {
+      "key": "lolosf.com",
+      "origin": "kb",
+      "id": "osm-node-3881392635",
+      "name": "Loló",
+      "website": "https://www.lolosf.com/",
+      "phone": "+1 415-643-5656",
+      "address": "974 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.757371,
+      "lon": -122.4213131,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/3881392635",
+        "https://www.lolosf.com/",
+        "https://www.lolosf.com/dine-in",
+        "https://www.lolosf.com/reservations",
+        "http://www.lolosf.com",
+        "https://www.lolosf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 86,
+          "evidence": "\"for event inquiries, private dining or large group reservations please contact us:\"",
+          "source_url": "https://www.lolosf.com/reservations",
+          "basis": "quoted"
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"offers non-traditional and uniquely inspired Mexican food\"",
+          "source_url": "http://www.lolosf.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 93,
+        "nearby": 85,
+        "verified": 100
+      },
+      "distance_km": 0.86,
+      "fit": 91,
+      "trust": 100,
+      "penalties": [],
+      "overall": 93,
+      "rank": 1
+    },
+    {
+      "key": "sfpanchovilla.com",
+      "origin": "kb",
+      "id": "osm-node-418513730",
+      "name": "Pancho Villa",
+      "website": "https://www.sfpanchovilla.com/",
+      "phone": "+1 415-864-8840",
+      "address": "3071 16th Street, San Francisco, CA",
+      "lat": 37.7648614,
+      "lon": -122.4210768,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/418513730",
+        "https://www.sfpanchovilla.com/",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com/blank-1",
+        "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+        "https://www.sfpanchovilla.com/our-menu",
+        "https://www.sfpanchovilla.com",
+        "https://sfpanchovilla.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not state that Pancho Villa can seat a group of 8 together.",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"REAL MISSION FLAVOR\"",
+          "source_url": "https://www.sfpanchovilla.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.15,
+      "fit": 64,
+      "trust": 100,
+      "penalties": [],
+      "overall": 72,
+      "rank": 2
+    },
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/private-events",
+        "https://www.tlctaco.com/private-events-venue/rent-out-the-san-mateo-restaurant",
+        "https://www.tlctaco.com/menus"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "the quote doesn't say they seat or book groups (\"We'd love to host your next event at La Cumbre!\")",
+          "source_url": "https://www.tlctaco.com/private-events",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Taqueria La Cumbre is a Mexican food restaurant\"",
+          "source_url": "https://www.tlctaco.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 64,
+      "trust": 100,
+      "penalties": [],
+      "overall": 72,
+      "rank": 3
+    },
+    {
+      "key": "taqueriaelbuensabor.com",
+      "origin": "kb",
+      "id": "osm-node-4163759705",
+      "name": "Taqueria El Buen Sabor",
+      "website": "https://www.taqueriaelbuensabor.com",
+      "phone": "+1 415-552-8816",
+      "address": "699 Valencia Street, San Francisco, CA",
+      "lat": 37.761816,
+      "lon": -122.4214482,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4163759705",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+        "https://www.taqueriaelbuensabor.com",
+        "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether a group of 8 can be seated together.",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"authentic Mexican taqueria and restaurant\"",
+          "source_url": "https://www.taqueriaelbuensabor.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.4,
+      "fit": 64,
+      "trust": 100,
+      "penalties": [],
+      "overall": 72,
+      "rank": 4
+    },
+    {
+      "key": "lasantanecadelamission.com",
+      "origin": "kb",
+      "id": "osm-node-11806415060",
+      "name": "La Santaneca de la Mission",
+      "website": "https://lasantanecadelamission.com/",
+      "phone": "+1 415-285-2131",
+      "address": "2815 Mission Street, San Francisco, CA",
+      "lat": 37.7519469,
+      "lon": -122.4182593,
+      "coverage": "website",
+      "price": "$",
+      "sources": [
+        "https://www.openstreetmap.org/node/11806415060",
+        "https://lasantanecadelamission.com/",
+        "https://lasantanecadelamission.com/menu/",
+        "https://lasantanecadelamission.com",
+        "https://lasantanecadelamission.com/about",
+        "https://lasantanecadelamission.com/location"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "“Group dining” does not specifically state that a group of 8 can be seated together.",
+          "source_url": "https://lasantanecadelamission.com/",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"Mexican Salvadorian restaurant\"",
+          "source_url": "https://lasantanecadelamission.com/",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 50,
+        "nearby": 62,
+        "verified": 100
+      },
+      "distance_km": 1.45,
+      "fit": 53,
+      "trust": 100,
+      "penalties": [],
+      "overall": 64,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Loló fits your 8-person Mexican dinner",
+    "top_pick": "Loló",
+    "paragraphs": [
+      "Loló is the best first pick for your group because it’s in the Mission, serves Mexican food, and is already confirmed to seat a group of 8 together. That means it matches both of your must-haves without any extra checking. ",
+      "Pick Pancho Villa instead if you want a lower listed price, since it’s marked $. But you’d still need to call and ask whether it can seat all 8 together. The same goes for Taqueria El Buen Sabor and La Santaneca de la Mission: both serve Mexican food, both are in the Mission, both are listed at $, and both still need confirmation on group seating.",
+      "Taqueria La Cumbre is the other fallback if you want a Mexican spot in the Mission and don’t mind a $$ price level. It also still needs a quick call to confirm seating for 8. For your group, Loló saves you that extra question."
+    ],
+    "words": 156
+  },
+  "excluded": [],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T09:50:59.921+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 8,
+          "cuisines": [
+            "mexican"
+          ],
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 240,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":8,\"cuisines\":[\"mexican\"],\"diets\":[],\"allergies\":[]}\nHoliday: none\nRequirements to search for:\n- can seat a group of 8 together\n- serves mexican food",
+          "ms": 2520,
+          "input_tokens": 489,
+          "output_tokens": 74,
+          "output": {
+            "summary": "Find Mission, San Francisco Mexican restaurants that can seat a group of 8 together.",
+            "web_queries": [
+              "Mission San Francisco Mexican group of 8",
+              "Mission San Francisco Mexican large party",
+              "Mission San Francisco group 8 Mexican"
+            ],
+            "site_terms": "large party group of 8 reservation Mission San Francisco Mexican",
+            "dishes": []
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 8 together",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves mexican food",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco Mexican restaurants that can seat a group of 8 together.",
+        "web_queries": [
+          "Mission San Francisco Mexican group of 8",
+          "Mission San Francisco Mexican large party",
+          "Mission San Francisco group 8 Mexican"
+        ],
+        "site_terms": "large party group of 8 reservation Mission San Francisco Mexican",
+        "dishes": []
+      },
+      "ms": 2521
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T09:51:02.443+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "mexican"
+        ],
+        "budget": null,
+        "diets": null,
+        "party_size": 8,
+        "dishes": []
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "mexican"
+            ],
+            "max_price": null,
+            "diets": [],
+            "party_size": 8,
+            "text": null,
+            "dishes": []
+          },
+          "matched": 32,
+          "fully_verified": 1,
+          "with_dish": 0
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [
+          "La Santaneca de la Mission",
+          "Loló",
+          "Taqueria El Buen Sabor",
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "El Tepa",
+          "Gallardo's",
+          "Taqueria Los Altos"
+        ],
+        "matched": 32,
+        "fully_verified": 1
+      },
+      "ms": 3
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T09:51:02.447+00:00",
+      "input": {
+        "restaurants": [
+          "La Santaneca de la Mission",
+          "Loló",
+          "Taqueria El Buen Sabor",
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "El Tepa",
+          "Gallardo's",
+          "Taqueria Los Altos"
+        ],
+        "terms": "large party group of 8 reservation Mission San Francisco Mexican",
+        "max_tool_calls": 4
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 225,
+          "input": "Restaurant: La Santaneca de la Mission\nWebsite: lasantanecadelamission.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] serves mexican food\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2036,
+          "input_tokens": 496,
+          "output_tokens": 26,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party seating 8 mexican menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party seating 8 mexican menu",
+          "include_domains": [
+            "lasantanecadelamission.com"
+          ],
+          "ms": 1995,
+          "results": [
+            "https://lasantanecadelamission.com",
+            "https://lasantanecadelamission.com/about",
+            "https://lasantanecadelamission.com/location"
+          ],
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 4510,
+          "input_tokens": 1248,
+          "output_tokens": 37,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it serves Mexican-Salvadoran food, which confirms Mexican food; it does not say whether a group of 8 can be seated together."
+          },
+          "restaurant": "osm-node-11806415060"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 151,
+          "input": "Restaurant: Loló\nWebsite: lolosf.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] serves mexican food\n\nStill to check: group_size",
+          "ms": 2086,
+          "input_tokens": 474,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "lolosf.com"
+          ],
+          "ms": 1939,
+          "results": [
+            "https://www.lolosf.com/reservations",
+            "http://www.lolosf.com",
+            "https://www.lolosf.com"
+          ],
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2521,
+          "input_tokens": 974,
+          "output_tokens": 35,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says Loló serves Mexican food and accepts large group reservation inquiries, but it does not confirm that a group of 8 can be seated together."
+          },
+          "restaurant": "osm-node-3881392635"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 182,
+          "input": "Restaurant: Taqueria El Buen Sabor\nWebsite: taqueriaelbuensabor.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] serves mexican food\n\nStill to check: group_size",
+          "ms": 2236,
+          "input_tokens": 495,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"large party seating group of 8\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "large party seating group of 8",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 3436,
+          "results": [],
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 3063,
+          "input_tokens": 551,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"menu mexican food\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "menu mexican food",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 294,
+          "results": [
+            "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+            "https://www.taqueriaelbuensabor.com",
+            "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+          ],
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 3963,
+          "input_tokens": 1534,
+          "output_tokens": 27,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it serves Mexican food; it does not say whether a group of 8 can be seated together."
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 166,
+          "input": "Restaurant: Taqueria La Cumbre\nWebsite: tlctaco.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] serves mexican food\n\nStill to check: group_size",
+          "ms": 2128,
+          "input_tokens": 478,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 317,
+          "results": [
+            "https://www.tlctaco.com/private-events",
+            "https://www.tlctaco.com/private-events-venue/rent-out-the-san-mateo-restaurant",
+            "https://www.tlctaco.com/menus"
+          ],
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2624,
+          "input_tokens": 1422,
+          "output_tokens": 43,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says Taqueria La Cumbre offers Mexican food and has private-event options that can accommodate groups larger than 8; it does not explicitly confirm a standard table for 8 together."
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 166,
+          "input": "Restaurant: Pancho Villa\nWebsite: sfpanchovilla.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] serves mexican food\n\nStill to check: group_size",
+          "ms": 1945,
+          "input_tokens": 483,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 503,
+          "results": [
+            "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026"
+          ],
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2452,
+          "input_tokens": 1323,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"mexican food\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "mexican food",
+          "include_domains": [
+            "sfpanchovilla.com"
+          ],
+          "ms": 1105,
+          "results": [
+            "https://www.sfpanchovilla.com/our-menu",
+            "https://www.sfpanchovilla.com",
+            "https://sfpanchovilla.com"
+          ],
+          "restaurant": "osm-node-418513730"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2448,
+          "input_tokens": 2518,
+          "output_tokens": 38,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says Pancho Villa serves Mexican food and has a menu, including large trays; it does not clearly say whether a group of 8 can be seated together."
+          },
+          "restaurant": "osm-node-418513730"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "La Santaneca de la Mission",
+          "id": "osm-node-11806415060",
+          "domain": "lasantanecadelamission.com",
+          "how": "tools",
+          "tool_calls": 1,
+          "answer": "The site says it serves Mexican-Salvadoran food, which confirms Mexican food; it does not say whether a group of 8 can be seated together."
+        },
+        {
+          "restaurant": "Loló",
+          "id": "osm-node-3881392635",
+          "domain": "lolosf.com",
+          "how": "tools",
+          "tool_calls": 1,
+          "answer": "The site says Loló serves Mexican food and accepts large group reservation inquiries, but it does not confirm that a group of 8 can be seated together."
+        },
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "id": "osm-node-4163759705",
+          "domain": "taqueriaelbuensabor.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says it serves Mexican food; it does not say whether a group of 8 can be seated together."
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "id": "osm-node-4818955821",
+          "domain": "tlctaco.com",
+          "how": "tools",
+          "tool_calls": 1,
+          "answer": "The site says Taqueria La Cumbre offers Mexican food and has private-event options that can accommodate groups larger than 8; it does not explicitly confirm a standard table for 8 together."
+        },
+        {
+          "restaurant": "Pancho Villa",
+          "id": "osm-node-418513730",
+          "domain": "sfpanchovilla.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says Pancho Villa serves Mexican food and has a menu, including large trays; it does not clearly say whether a group of 8 can be seated together."
+        }
+      ],
+      "output": {
+        "osm-node-11806415060": [
+          "https://lasantanecadelamission.com",
+          "https://lasantanecadelamission.com/about",
+          "https://lasantanecadelamission.com/location"
+        ],
+        "osm-node-3881392635": [
+          "https://www.lolosf.com/reservations",
+          "http://www.lolosf.com",
+          "https://www.lolosf.com"
+        ],
+        "osm-node-4163759705": [
+          "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens",
+          "https://www.taqueriaelbuensabor.com",
+          "https://www.taqueriaelbuensabor.com/mexican-food-delivery-san-francisco"
+        ],
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/private-events",
+          "https://www.tlctaco.com/private-events-venue/rent-out-the-san-mateo-restaurant",
+          "https://www.tlctaco.com/menus"
+        ],
+        "osm-node-418513730": [
+          "https://www.sfpanchovilla.com/our-menu?menu=updated-menu-2026",
+          "https://www.sfpanchovilla.com/our-menu",
+          "https://www.sfpanchovilla.com",
+          "https://sfpanchovilla.com"
+        ]
+      },
+      "ms": 12998
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T09:51:15.446+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco Mexican group of 8",
+          "Mission San Francisco Mexican large party",
+          "Mission San Francisco group 8 Mexican"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Mexican group of 8",
+          "include_domains": null,
+          "ms": 1038,
+          "results": [
+            "https://zippicks.com/san-francisco/mission/best-mexican",
+            "https://en.wikipedia.org/wiki/Mission%20San%20Francisco%20de%20As%C3%ADs",
+            "http://www.foundsf.org/Franciscan_Dawn_at_Mission_San_Francisco",
+            "https://owiki.org/wiki/Mission_San_Francisco_de_As%C3%ADs",
+            "https://www.californiafrontier.net/tag/mission-san-francisco-solano/feed"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Mexican large party",
+          "include_domains": null,
+          "ms": 906,
+          "results": [
+            "https://www.youtube.com/watch?v=DXJqZDiiPJQ",
+            "https://www.youtube.com/watch?v=txfUIJsJkO0",
+            "https://dothebay.com/events/2025/5/24/carnaval-san-francisco-2025-tickets",
+            "https://sfstandard.com/2024/05/26/photos-carnaval-parade-fills-thrills-san-franciscos-mission-district",
+            "https://allevents.in/san-francisco/discover-sf-carnaval-mission-sf/100001989630596674"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco group 8 Mexican",
+          "include_domains": null,
+          "ms": 1025,
+          "results": [
+            "https://zippicks.com/san-francisco/mission/best-mexican",
+            "https://theinfatuation.com/san-francisco/reviews/chuys-fiestas",
+            "https://www.theinfatuation.com/san-francisco/guides/best-aguas-frescas-san-francisco",
+            "https://www.sfexaminer.com/news/on-guard-8-000-latinos-displaced-from-mission-group-says/article_c5a9815a-6f49-525e-a1ce-3dcef66c2eed.html",
+            "https://tavily.com/knowledge/company/p2KHm8vx90W1"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://zippicks.com/san-francisco/mission/best-mexican",
+        "https://en.wikipedia.org/wiki/Mission%20San%20Francisco%20de%20As%C3%ADs",
+        "http://www.foundsf.org/Franciscan_Dawn_at_Mission_San_Francisco",
+        "https://owiki.org/wiki/Mission_San_Francisco_de_As%C3%ADs",
+        "https://www.californiafrontier.net/tag/mission-san-francisco-solano/feed",
+        "https://www.youtube.com/watch?v=DXJqZDiiPJQ",
+        "https://www.youtube.com/watch?v=txfUIJsJkO0",
+        "https://dothebay.com/events/2025/5/24/carnaval-san-francisco-2025-tickets",
+        "https://sfstandard.com/2024/05/26/photos-carnaval-parade-fills-thrills-san-franciscos-mission-district",
+        "https://allevents.in/san-francisco/discover-sf-carnaval-mission-sf/100001989630596674",
+        "https://theinfatuation.com/san-francisco/reviews/chuys-fiestas",
+        "https://www.theinfatuation.com/san-francisco/guides/best-aguas-frescas-san-francisco",
+        "https://www.sfexaminer.com/news/on-guard-8-000-latinos-displaced-from-mission-group-says/article_c5a9815a-6f49-525e-a1ce-3dcef66c2eed.html",
+        "https://tavily.com/knowledge/company/p2KHm8vx90W1"
+      ],
+      "ms": 2970
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T09:51:18.417+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 14681,
+          "input": "Group: 8 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [cuisine] serves mexican food (hard)\n\nSearch results:\n### https://zippicks.com/san-francisco/mission/best-mexican\nTitle: Best Mexican Restaurants in Mission, San Francisco (February 2026) | ZipPicks\nSign In\n\n# Best Mexican Restaurants in Mission\n\n35 hand-picked restaurants, critic-reviewed and ranked\n\nLast Updated: February 2026\n\nSave\n\nOur Top Pick\n\nLa Taqueria\n\nRiceless burritos finished 'dorado' for a crisped tortilla.\n\n## Notable Picks\n\n#1  La Taqueria\n\n8.9\n\n$ Mission Mexican, Tacos\n\nVibes:  Family Friendly Favorites   Quick Bites Champions   Hidden Gems Heaven   Group Dining Gatherings [...] Vibes:  Comfort Food Classics   Quick Bites Champions   Group Dining Gatherings\n\nA taqueria specializing in artisanal tacos, offering a variety of meats and inventive toppings, all served on house-made tortillas.\n\nMust-Try Dishes: Carne Asada Taco, Suadero Taco, Pineapple Pork Taco\n\nWhat Makes it Special: Artisanal tacos with unique meats and fresh, handmade tortillas.\n\nView Full Review →\n\n#3  Pancho Villa Taqueria\n\n8.6\n\n$ Mission Mexican, Burritos [...] #8  Taqueria Cancún\n\n8.3\n\n$ Mission Mexican, Tacos\n\nVibes:  Late Night Legends   Quick Bites Champions   Comfort Food Classics   Group Dining Gatherings\n\nHigh-energy taqueria pouring out saucy super burritos and late-night plates. Salsas skew tangy and herbaceous, cutting through big, comforting builds.\n\nMust-Try Dishes: Al pastor super burrito (mojado), Lengua taco, Carne asada nachos\n\nWhat Makes it Special: Saucy “mojado” burritos and zippy salsa verde late-night.\n\nView Full Review →\n### https://en.wikipedia.org/wiki/Mission%20San%20Francisco%20de%20As%C3%ADs\nTitle: Mission San Francisco de Asís - Wikipedia\n# Mission San Francisco de Asís\nNickname\"Mission Dolores\"\\\\\n\nFounded byFrancisco Palóu; Junípero Serra\n\nFounding OrderSixth\\\n\nMilitary districtFourth\\\n\nNative tribeOhloneCosteño\n\nNative place name\n\nChutchui\\\n\nBaptisms6,898\\\n\nMarriages2,043\n\nBurials11,000= 5,000 (Europeans/Americans), 6,000 (Indians)\\\n\nSecularized1834\\\n\nReturned to the Church\n\n1857\\\n\nGoverning bodyRoman Catholic Archdiocese of San Francisco\n\nCurrent useParish Church\n\nDesignated1972\n\nReference no.#72000251 [...] \n## History\n### 1800 to 1848\nNew regulations under the Mexican Secularization Act of 1833 forced the missions in 1834 to start selling their vast commercial properties.\\ In practical terms, this meant that each mission could only own its church, its priests residence and small plots of land surrounding the church for gardens. The Mission San Francisco sold most of its property in 1836.\\ By 1842, only eight Native Americans were still residing there.\\\n\n### 1848 to 1900\n\n\\[edit]\n### http://www.foundsf.org/Franciscan_Dawn_at_Mission_San_Francisco\nTitle: Franciscan Dawn at Mission San Francisco - FoundSF\nThe eight Huchuin men, possibly tribal ambassadors, took out rattles and began singing what Santa Maria believed to be sacred songs with tears in their eyes. At the conclusion, they handed the Franciscan priest the rattles and indicated he should sing as well. In response Santa Maria sang the beloved Spanish hymn, Alabado. Nineteen years later, four of these men would be baptized at Mission Dolores.\n### https://owiki.org/wiki/Mission_San_Francisco_de_As%C3%ADs\nTitle: Mission San Francisco de Asís ::: Open WIKI\n# Mission San Francisco de Asís\n## History\n### 1800 to 1848\nWith the end of the Mexican War of Independence in 1821, the newly independent Mexico took control of Alta California. Relations were strained between the new Mexican Government and the Franciscan overseers of the California missions. Supplies were scarce and over 5,000 Native Americans had died from disease and other causes at the Mission San Francisco. The Mexican Government decided to free the Native Americans who were under mission guardianship and give them mission lands. [...] New regulations under the Mexican Secularization Act of 1833 forced the missions in 1834 to start selling their vast commercial properties. In practical terms, this meant that each mission could only own its church, its priests residence and small plots of land surrounding the church for gardens. The Mission San Francisco sold most of its property in 1836. By 1842, only eight Native Americans were still residing there.\n### https://www.californiafrontier.net/tag/mission-san-francisco-solano/feed\nTitle: Mission San Francisco Solano - The California Frontier Project\nA Mission Under Mexican Rule Mission San Francisco Solano was the only California mission established after Mexico gained independence from Spain in 1821. After the mission’s founding in 1823, no new missions were built in Alta California. Revolutionary History: The Mission and the Bear Flag Revolt The mission church faces the plaza that became the center of the Bear Flag Revolt of 1846. There, a group of American settlers took Gen. Mariano G. [...] His goal was to keep the Russians from moving any further south than Bodega Bay and to incorporate local Indian tribes into the Mexican republic. Solano seems to have excelled in his military duties and numerous native troops were put under his command. According to his widow, Isadora Filomena, Solano commanded 8,000 warriors, “armed with flint daggers, flint lances and flint arrows” (Testimonios, p.11). It was even said that Solano was commissioned a captain in the Mexican army.\n### https://www.youtube.com/watch?v=DXJqZDiiPJQ\nTitle: 1970s Mission, San Francisco, Chicano Street Party, Dancing, Mexican\n# 1970s Mission, San Francisco, Chicano Street Party, Dancing, Mexican\nFrom the Kinolibrary Archive Film collections. To order the clip clean and high res or to find out more visit  Clip ref XR30\n\n1970s Mission, San Francisco, Chicano Street Party, Dancing, Mexican\n- Author: Kinolibrary\n- Channel: \n- Published: 2016-09-01\n- View count: 7,259 views [...] \n\n## Transcript\n[Music]",
+          "ms": 3493,
+          "input_tokens": 4680,
+          "output_tokens": 226,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Chuy's Fiestas",
+                "website": "https://theinfatuation.com/san-francisco/reviews/chuys-fiestas",
+                "phone": "(415) 872-9222",
+                "address": "2341 C Folsom St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://theinfatuation.com/san-francisco/reviews/chuys-fiestas",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 93,
+                    "evidence": "“Perfect for\n\nBig GroupsBreakfastCasual Dinners”",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/chuys-fiestas",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Mexican”",
+                    "source_url": "https://theinfatuation.com/san-francisco/reviews/chuys-fiestas",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 26288,
+          "input": "Group: 8 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [cuisine] serves mexican food (hard)\n\nRestaurants:\n### id: osm-node-11806415060\nKnowledge-base record: {\"name\": \"La Santaneca de la Mission\", \"cuisines\": [\"mexican\"], \"description\": \"Salvadoran restaurant in San Francisco with takeout and dine-in. The site says it serves breakfast through dinner and is closed Wednesdays.\", \"price_level\": {\"value\": \"$\", \"basis\": \"median of 5 main-course prices on the menu\"}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"different style of ordering and menu delivering\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"\\\"Group dining\\\"\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"unknown\", \"evidence\": null}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Rice and beans\", \"Chopped salad\", \"Pupusas\", \"Salsa Picante\", \"Breakfast\", \"soup\"], \"hours\": {\"osm\": \"Th-Tu 08:30-20:00\", \"osm_checked\": \"2025-12-18\", \"website_text\": \"Mon – Tue Today 8:30 AM – 8 PM Wed Today Closed Thu – Sun Today 8:30 AM – 8 PM\", \"website_checked\": \"2026-12-11\"}, \"website\": \"https://lasantanecadelamission.com/\"}\nOwn-site page https://lasantanecadelamission.com: > \"A different style of ordering and menu delivering this Mexican Salvadorian restaurant is definitely a place for authentic styles of breakfast from Latin American culture and American fusions.\"\n\nLa Santaneca De La Mission\n\n## Why 703 reviews mention the wait\n\nRated 4.2 out of 5 across 703 Google reviews. [...] > \"A different style of ordering and menu delivering this Mexican Salvadorian restaurant is definitely a place for authentic styles of breakfast from Latin American culture and American fusions.\"\n\n> \"As we walked to an old neighborhood familiar with my host and friend Mauricio, we shared anecdotal stories of growing up in the Mission…\" [...] > \"We were actually trying to go to another place down the road which was closed and saw a queue outside this place so we stood in the queue to see what the big deal was. The food was amazing. Very simple and wholesome…\"\n\n## Hours & location\n\n### Address\n\n2815 Mission StSan Francisco, CA 94110\n\nTakeout and dine-in\n\n### Phone\n\n415-285-2131\nOwn-site page https://lasantanecadelamission.com/about: Mexican Salvadorian restaurant is definitely a place for authentic styles of breakfast from Latin American culture and American fusions. Phone 415-285-2131.\nOwn-site page https://lasantanecadelamission.com/location: La Santaneca De La Mission\n\nSalvadoran restaurant\n\nCall Us Now\n\nLa Santaneca De La Mission · San Francisco\n\n# Location & Hours\n\n### Address\n\n2815 Mission StSan Francisco, CA 94110\n\n### Phone\n\n415-285-2131\n\nGet directionsCall\n* Dine-in\n* Takeout [...] \n\n## Hours\n|  |  |\n| --- | --- |\n| MondayToday | 8:30 AM – 8 PM |\n| TuesdayToday | 8:30 AM – 8 PM |\n| WednesdayToday | Closed |\n| ThursdayToday | 8:30 AM – 8 PM |\n| FridayToday | 8:30 AM – 8 PM |\n| SaturdayToday | 8:30 AM – 8 PM |\n| SundayToday | 8:30 AM – 8 PM | [...] \nListed hours. Holidays can differ, so call if you’re unsure.\n\nOpen in Google Maps\n\n## Arrival and timing\n\nWednesday closures, breakfast rush timing, and when to call ahead.\n\nWhere is La Santaneca De La Mission located?\n\nLa Santaneca De La Mission is at 2815 Mission St, San Francisco, CA 94110, United States.\n\nWhat are the current hours?\n\nLa Santaneca De La Mission’s listed hours: Mon – Tue 8:30 AM – 8 PM; Thu – Sun 8:30 AM – 8 PM; closed Wed. Holiday hours can differ.\n\n### id: osm-node-3881392635\nKnowledge-base record: {\"name\": \"Loló\", \"cuisines\": [\"mexican\", \"californian\"], \"description\": \"Jaliscan-Californian inspired restaurant in San Francisco’s Mission District offering non-traditional, uniquely inspired Mexican food with indoor and outdoor dining.\", \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"casual_sit_down\", \"evidence\": \"OPEN FOR indoor and OUTDOOR DINING\"}, \"good_for_groups\": {\"value\": \"unknown\", \"evidence\": null}, \"takes_reservations\": {\"value\": \"yes\", \"evidence\": \"RESERVATIONS\"}, \"dietary\": {\"vegetarian\": {\"level\": \"unknown\", \"evidence\": null}, \"vegan\": {\"level\": \"unknown\", \"evidence\": null}, \"gluten_free\": {\"level\": \"unknown\", \"evidence\": null}, \"halal\": {\"level\": \"unknown\", \"evidence\": null}}, \"allergen_notes\": null, \"menu_highlights\": [\"Guacamole and Chips\", \"Fish and Shrimp Ceviche\", \"House Empanadas\", \"Chicken Tinga Tostadas\", \"Fried Avocado Taco\", \"‘Al Pastor’ Cauliflower Tacos\", \"Beef Birria Quesadillas\", \"Carne Asada with Queso Fundido\"], \"hours\": {\"osm\": \"Mo-Th 17:00-21:30; Fr-Sa 17:00-22:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": \", Tu 16:00-21:00, We 16:00-21:00, Th 16:00-21:00, Fr 16:00-22:00, Sa 16:00-22:00,\", \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.lolosf.com/\"}\nOwn-site page https://www.lolosf.com/reservations: # RESERVATIONS\nWE ARE OPEN FOR INDOOR & OUTDOOR DINING,  \nAND We accept reservations UP TO one month in advance!  \nTables cannot be combined and split parties may not be seated NEXT to one another.  \nWALK-INS ALWAYS WELCOME. SALUD!\n\nfor event inquiries, private dining or large group reservations please contact us:\n\nlolosfevents@gmail.com\nOwn-site page http://www.lolosf.com: # JALISCAN-CALIFORNIAN INSPIRED CUISINE IN THE HEART OF SAN FRANCISCO’S MISSION DISTRICT\nIN THE HEART OF SAN FRANCISCO’S MISSION DISTRICT\n\nOPEN FOR indoor and OUTDOOR DINING\n\nLoló is a family-owned restaurant that offers non-traditional and uniquely inspired Mexican food, utilizing local ingredients. Through the use of color, music and great food, coupled with the vision of one of Mexico’s most creative designers, Loló invites people to experience Mexican culture and cuisine, reimagined. [...] Lolo-Hands-07.png Lolo-Photos+Design-3.png L",
+          "ms": 6647,
+          "input_tokens": 8366,
+          "output_tokens": 901,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-11806415060",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "“Group dining” does not specifically state that a group of 8 can be seated together.",
+                    "source_url": "https://lasantanecadelamission.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Mexican Salvadorian restaurant\"",
+                    "source_url": "https://lasantanecadelamission.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3881392635",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 86,
+                    "evidence": "\"for event inquiries, private dining or large group reservations please contact us:\"",
+                    "source_url": "https://www.lolosf.com/reservations",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"offers non-traditional and uniquely inspired Mexican food\"",
+                    "source_url": "http://www.lolosf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4163759705",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether a group of 8 can be seated together.",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"authentic Mexican taqueria and restaurant\"",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 92,
+                    "evidence": "\"We'd love to host your next event at La Cumbre!\"",
+                    "source_url": "https://www.tlctaco.com/private-events",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Taqueria La Cumbre is a Mexican food restaurant\"",
+                    "source_url": "https://www.tlctaco.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-418513730",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state that Pancho Villa can seat a group of 8 together.",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"REAL MISSION FLAVOR\"",
+                    "source_url": "https://www.sfpanchovilla.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2494567991",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Good For Groups\n\n  Yes\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"serving Mexican food\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2594294765",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention seating a group of 8 together.",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"serving breakfast all day and Mexican home cooking\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2626607881",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Good for groups\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"serving Mexican food\"",
+                    "source_url": null,
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Chuy's Fiestas",
+          "website_rejected": "https://theinfatuation.com/san-francisco/reviews/chuys-fiestas",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "party",
+          "was": "match",
+          "now": "unknown",
+          "why": "quote not about the requirement: the quote doesn't say they seat or book groups"
+        },
+        {
+          "restaurant": "El Tepa",
+          "requirement": "party",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        }
+      ],
+      "output": {
+        "La Santaneca de la Mission": {
+          "party": "unknown",
+          "cuisine": "match"
+        },
+        "Loló": {
+          "party": "match",
+          "cuisine": "match"
+        },
+        "Taqueria El Buen Sabor": {
+          "party": "unknown",
+          "cuisine": "match"
+        },
+        "Taqueria La Cumbre": {
+          "party": "unknown",
+          "cuisine": "match"
+        },
+        "Pancho Villa": {
+          "party": "unknown",
+          "cuisine": "match"
+        },
+        "El Tepa": {
+          "party": "match",
+          "cuisine": "match"
+        },
+        "Gallardo's": {
+          "party": "unknown",
+          "cuisine": "match"
+        },
+        "Taqueria Los Altos": {
+          "party": "match",
+          "cuisine": "match"
+        },
+        "Chuy's Fiestas": {
+          "party": "match",
+          "cuisine": "match"
+        }
+      },
+      "ms": 6650
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T09:51:25.068+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Chuy's Fiestas"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2341 C Folsom St, San Francisco, CA 94110",
+          "results": [
+            "2341 FOLSOM ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1180
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Chuy's Fiestas",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 9,
+        "dropped": [],
+        "located": {
+          "Chuy's Fiestas": "Mission"
+        }
+      },
+      "ms": 1182
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T09:51:26.251+00:00",
+      "input": {
+        "candidates": 9,
+        "hard_requirements": [
+          "cuisine",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": [
+          "La Santaneca de la Mission",
+          "Loló",
+          "Taqueria El Buen Sabor",
+          "Taqueria La Cumbre",
+          "Pancho Villa",
+          "El Tepa",
+          "Gallardo's",
+          "Taqueria Los Altos",
+          "Chuy's Fiestas"
+        ],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T09:51:26.252+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 9
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "El Tepa",
+            "Taqueria Los Altos",
+            "Chuy's Fiestas",
+            "Gallardo's"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Loló",
+          "overall": 93,
+          "fit": 91,
+          "trust": 100,
+          "factors": {
+            "requirements": 93,
+            "nearby": 85,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Pancho Villa",
+          "overall": 72,
+          "fit": 64,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Taqueria La Cumbre",
+          "overall": 72,
+          "fit": 64,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Taqueria El Buen Sabor",
+          "overall": 72,
+          "fit": 64,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "La Santaneca de la Mission",
+          "overall": 64,
+          "fit": 53,
+          "trust": 100,
+          "factors": {
+            "requirements": 50,
+            "nearby": 62,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "El Tepa",
+          "overall": 62,
+          "fit": 91,
+          "trust": 80,
+          "factors": {
+            "requirements": 88,
+            "nearby": 100,
+            "verified": 80
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 7,
+          "name": "Taqueria Los Altos",
+          "overall": 59,
+          "fit": 85,
+          "trust": 80,
+          "factors": {
+            "requirements": 95,
+            "nearby": 61,
+            "verified": 80
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 8,
+          "name": "Chuy's Fiestas",
+          "overall": 52,
+          "fit": 95,
+          "trust": 0,
+          "factors": {
+            "requirements": 96,
+            "nearby": 92,
+            "verified": 0
+          },
+          "penalties": [
+            "no website"
+          ]
+        },
+        {
+          "rank": 9,
+          "name": "Gallardo's",
+          "overall": 48,
+          "fit": 64,
+          "trust": 80,
+          "factors": {
+            "requirements": 50,
+            "nearby": 100,
+            "verified": 80
+          },
+          "penalties": [
+            "no website"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T09:51:26.253+00:00",
+      "input": {
+        "top": [
+          "Loló",
+          "Pancho Villa",
+          "Taqueria La Cumbre",
+          "Taqueria El Buen Sabor",
+          "La Santaneca de la Mission"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 1160,
+          "input": "Group: 8 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; serves mexican food\n\nThe places, best first:\n\n1. Loló — in Mission\n   confirmed: can seat a group of 8 together (\"for event inquiries, private dining or large group reservations please contact us:\"); serves mexican food (\"offers non-traditional and uniquely inspired Mexican food\")\n   still to confirm: nothing\n\n2. Pancho Villa — in Mission\n   confirmed: serves mexican food (\"REAL MISSION FLAVOR\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\n3. Taqueria La Cumbre — in Mission\n   confirmed: serves mexican food (\"Taqueria La Cumbre is a Mexican food restaurant\")\n   still to confirm: can seat a group of 8 together\n   price level: $$\n\n4. Taqueria El Buen Sabor — in Mission\n   confirmed: serves mexican food (\"authentic Mexican taqueria and restaurant\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\n5. La Santaneca de la Mission — in Mission\n   confirmed: serves mexican food (\"Mexican Salvadorian restaurant\")\n   still to confirm: can seat a group of 8 together\n   price level: $",
+          "ms": 3524,
+          "input_tokens": 813,
+          "output_tokens": 216,
+          "output": {
+            "headline": "Loló fits your 8-person Mexican dinner",
+            "top_pick": "Loló",
+            "paragraphs": [
+              "Loló is the best first pick for your group because it’s in the Mission, serves Mexican food, and is already confirmed to seat a group of 8 together. That means it matches both of your must-haves without any extra checking. ",
+              "Pick Pancho Villa instead if you want a lower listed price, since it’s marked $. But you’d still need to call and ask whether it can seat all 8 together. The same goes for Taqueria El Buen Sabor and La Santaneca de la Mission: both serve Mexican food, both are in the Mission, both are listed at $, and both still need confirmation on group seating.",
+              "Taqueria La Cumbre is the other fallback if you want a Mexican spot in the Mission and don’t mind a $$ price level. It also still needs a quick call to confirm seating for 8. For your group, Loló saves you that extra question."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Loló fits your 8-person Mexican dinner",
+        "top_pick": "Loló",
+        "paragraphs": [
+          "Loló is the best first pick for your group because it’s in the Mission, serves Mexican food, and is already confirmed to seat a group of 8 together. That means it matches both of your must-haves without any extra checking. ",
+          "Pick Pancho Villa instead if you want a lower listed price, since it’s marked $. But you’d still need to call and ask whether it can seat all 8 together. The same goes for Taqueria El Buen Sabor and La Santaneca de la Mission: both serve Mexican food, both are in the Mission, both are listed at $, and both still need confirmation on group seating.",
+          "Taqueria La Cumbre is the other fallback if you want a Mexican spot in the Mission and don’t mind a $$ price level. It also still needs a quick call to confirm seating for 8. For your group, Loló saves you that extra question."
+        ],
+        "words": 156
+      },
+      "ms": 3525
+    }
+  ]
+}

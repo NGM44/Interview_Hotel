@@ -1,0 +1,703 @@
+{
+  "run_id": "20261211-014335-393",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": 37.765,
+    "near_lon": -122.4194,
+    "near_label": "16th St Mission BART",
+    "party_size": 6,
+    "cuisines": [
+      "dim sum"
+    ],
+    "diets": [],
+    "allergies": [],
+    "budget": null,
+    "style": null,
+    "date": null,
+    "time": null
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 6 together",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves dim sum food",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco dim sum restaurants that can seat a party of 6 together.",
+    "web_queries": [
+      "Mission San Francisco dim sum group of 6",
+      "Mission San Francisco dim sum 6 people",
+      "Mission San Francisco large party dim sum"
+    ],
+    "site_terms": "Mission San Francisco dim sum large party group of 6 reservations"
+  },
+  "ranked": [
+    {
+      "key": "name:bao",
+      "origin": "web",
+      "id": null,
+      "name": "Bao",
+      "website": null,
+      "phone": null,
+      "address": "Mission SF",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether Bao can seat a group of 6 together.",
+          "source_url": "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 98,
+          "evidence": "“Bao, a dim sum haven”",
+          "source_url": "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us",
+          "basis": "quoted"
+        }
+      },
+      "area": null,
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 49,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 35,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "location unknown",
+          "factor": 0.8
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 13,
+      "rank": 1
+    },
+    {
+      "key": "name:mission",
+      "origin": "web",
+      "id": null,
+      "name": "Mission",
+      "website": null,
+      "phone": null,
+      "address": "Mission",
+      "lat": null,
+      "lon": null,
+      "coverage": "web_only",
+      "sources": [
+        "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not say whether this Mission dim sum restaurant can seat a group of 6 together.",
+          "source_url": "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco",
+          "basis": null
+        },
+        "cuisine": {
+          "status": "match",
+          "score": 97,
+          "evidence": "“Price Range: $$In a beloved Cantonese tradition, friends, family, and community often meet over ‘one tea and two bites’ (一盅兩件). Neighborhood teahouses like ours offer”",
+          "source_url": "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco",
+          "basis": "quoted"
+        }
+      },
+      "area": null,
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 48,
+        "nearby": 0,
+        "verified": 0
+      },
+      "distance_km": null,
+      "fit": 34,
+      "trust": 0,
+      "penalties": [
+        {
+          "why": "location unknown",
+          "factor": 0.8
+        },
+        {
+          "why": "no website",
+          "factor": 0.7
+        },
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 13,
+      "rank": 2
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Mission Chinese Food",
+      "stage": "checker",
+      "reasons": [
+        "cuisine: “the Mission gave the world Danny Bowien's genre-bending Mission Chinese Food.”"
+      ]
+    }
+  ],
+  "notes": [
+    "The knowledge base has no restaurant in Mission matching this request."
+  ],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-10T20:13:24.376+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": 37.765,
+          "near_lon": -122.4194,
+          "near_label": "16th St Mission BART",
+          "party_size": 6,
+          "cuisines": [
+            "dim sum"
+          ],
+          "diets": [],
+          "allergies": [],
+          "budget": null,
+          "style": null,
+          "date": null,
+          "time": null
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 276,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"near_label\":\"16th St Mission BART\",\"party_size\":6,\"cuisines\":[\"dim sum\"],\"diets\":[],\"allergies\":[]}\nHoliday: none\nRequirements to search for:\n- can seat a group of 6 together\n- serves dim sum food",
+          "ms": 2557,
+          "input_tokens": 338,
+          "output_tokens": 75,
+          "output": {
+            "summary": "Find Mission, San Francisco dim sum restaurants that can seat a party of 6 together.",
+            "web_queries": [
+              "Mission San Francisco dim sum group of 6",
+              "Mission San Francisco dim sum 6 people",
+              "Mission San Francisco large party dim sum"
+            ],
+            "site_terms": "Mission San Francisco dim sum large party group of 6 reservations"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 6 together",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves dim sum food",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco dim sum restaurants that can seat a party of 6 together.",
+        "web_queries": [
+          "Mission San Francisco dim sum group of 6",
+          "Mission San Francisco dim sum 6 people",
+          "Mission San Francisco large party dim sum"
+        ],
+        "site_terms": "Mission San Francisco dim sum large party group of 6 reservations"
+      },
+      "ms": 2557
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-10T20:13:26.935+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "dim sum"
+        ],
+        "budget": null,
+        "diets": [],
+        "party_size": 6
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "dim sum"
+            ],
+            "max_price": null,
+            "diets": [],
+            "party_size": 6,
+            "text": null
+          },
+          "matched": 0,
+          "fully_verified": 0
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "candidates": [],
+        "matched": 0,
+        "fully_verified": 0
+      },
+      "ms": 3
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-10T20:13:26.940+00:00",
+      "input": {
+        "restaurants": [],
+        "terms": "Mission San Francisco dim sum large party group of 6 reservations"
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {},
+      "ms": 0
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-10T20:13:26.941+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco dim sum group of 6",
+          "Mission San Francisco dim sum 6 people",
+          "Mission San Francisco large party dim sum"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco dim sum group of 6",
+          "include_domains": null,
+          "ms": 320,
+          "results": [
+            "https://restaurantsforkings.com/cuisine/chinese/san-francisco",
+            "https://travel.yahoo.com/guides/articles/6-best-dim-sum-restaurants-121500648.html",
+            "https://www.chowhound.com/2181703/best-dim-sum-restaurants-san-francisco",
+            "https://www.aol.com/articles/6-best-dim-sum-restaurants-121500000.html",
+            "https://www.menupix.com/sf/nc/108/85/Mission-District-Dim-Sum-Restaurants"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco dim sum 6 people",
+          "include_domains": null,
+          "ms": 831,
+          "results": [
+            "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco",
+            "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us",
+            "https://www.eatingwithedmund.com/blog/the-best-dim-sum-in-san-francisco",
+            "https://www.menupix.com/sf/nc/108/85/Mission-District-Dim-Sum-Restaurants",
+            "https://www.sftourismtips.com/dim-sum-san-francisco.html"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco large party dim sum",
+          "include_domains": null,
+          "ms": 932,
+          "results": [
+            "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us",
+            "https://sf.funcheap.com/sfs-45-all-you-can-eat-dim-sum-party-chinatown",
+            "https://www.opentable.com/cuisine/best-dim-sum-restaurants-chinatown-ca",
+            "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco",
+            "https://www.takewalks.com/blog/dim-sum-san-francisco"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://restaurantsforkings.com/cuisine/chinese/san-francisco",
+        "https://travel.yahoo.com/guides/articles/6-best-dim-sum-restaurants-121500648.html",
+        "https://www.chowhound.com/2181703/best-dim-sum-restaurants-san-francisco",
+        "https://www.aol.com/articles/6-best-dim-sum-restaurants-121500000.html",
+        "https://www.menupix.com/sf/nc/108/85/Mission-District-Dim-Sum-Restaurants",
+        "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco",
+        "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us",
+        "https://www.eatingwithedmund.com/blog/the-best-dim-sum-in-san-francisco",
+        "https://www.sftourismtips.com/dim-sum-san-francisco.html",
+        "https://sf.funcheap.com/sfs-45-all-you-can-eat-dim-sum-party-chinatown",
+        "https://www.opentable.com/cuisine/best-dim-sum-restaurants-chinatown-ca",
+        "https://www.takewalks.com/blog/dim-sum-san-francisco"
+      ],
+      "ms": 2083
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-10T20:13:29.026+00:00",
+      "input": {
+        "kb_candidates": 0,
+        "web_pages": 12
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 14029,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [cuisine] serves dim sum food (hard)\n\nSearch results:\n### https://restaurantsforkings.com/cuisine/chinese/san-francisco\nTitle: Best Chinese Restaurants in San Francisco 2026\n# Best Chinese Restaurants in San Francisco 2026\n## 5.Mission Chinese Food\nWalk in or book a group; the kung pao pastrami, the thrice-cooked bacon, the mapo tofu, the salt-cod fried rice, a cold beer.\n\n## 6.Yank Sing\n\nDim sum · Rincon Center (101 Spear St) & Stevenson St · Open since 1958 · Pushcart service\n\nThe 1958 dim sum institution still pushing carts, go for the Shanghai soup dumplings and the Peking duck off the trolley.\n\nYank Sing, open since 1958 and run by the Chan family across three generations, is the benchmark dim sum house in San Francisco. [...] \n## How San Francisco eats Chinese\nBeyond downtown, the Richmond and Sunset districts hold some of the city's best Cantonese and dim sum, and the Mission gave the world Danny Bowien's genre-bending Mission Chinese Food. The range, from pushcart dim sum to a Michelin tasting menu, is wider than almost any city in the country.\n\nA few mechanics.\n### https://travel.yahoo.com/guides/articles/6-best-dim-sum-restaurants-121500648.html\nTitle: 6 Best Dim Sum Restaurants In San Francisco\n# 6 Best Dim Sum Restaurants In San Francisco\nFrom classic Cantonese-American institutions that have been dishing out dumplings for decades to newer age spots bringing a fresh energy and modern flair to the craft, here are six of the best dim sum restaurants in San Francisco.\n\nRead more: 8 Chain Restaurants With The Best Pot Roast, Hands Down\n\n## 1. Yank Sing\n\nA photo of Yank Sing's dining room in San Francisco\n\nA photo of Yank Sing's dining room in San Francisco - Yank Sing [...] The clatter of the waitresses tossing their tongs back into their bain maries, the woody, aromatic smell of the bamboo steamers, the endless chatter filling the dining rooms — the atmosphere was perfect, but the food was even better.\n\nMy first bite was the turnip cake — a savory Chinese rice cake made from daikon radish, dried shrimp, scallions, shiitake mushrooms, and Chinese sausage — and it was quite possibly one of the best bites I had the whole meal. [...] With its unique chewy texture and its delicate, shrimpy, umami flavor, it was nearly impossible for me to reach for more than just one. Alongside the turnip cake, I tried the crab claws, har gow, and most importantly, the Peking duck. Served straight from the rolling carts, featuring crispy, golden brown skin with tender meat served with fluffy steamed buns, scallions, and hoisin sauce — each bite was pure bliss.\n### https://www.chowhound.com/2181703/best-dim-sum-restaurants-san-francisco\nTitle: 6 Best Dim Sum Restaurants In San Francisco\n# 6 Best Dim Sum Restaurants In San Francisco\nWhile we do have a fairly decent dim sum scene in LA, nothing truly compares to San Francisco's decades-old history and culinary tradition when it comes to dim sum.\n\nAcross the city, you can find everything from high-end banquet-style restaurants bustling with rolling carts and round tables filled with families enjoying succulent xiao long bao to casual neighborhood spots well-loved by locals for its handmade sui mai. [...] Now that I call San Francisco home full-time and regularly spend a day eating throughout the city, I am blessed to have all of these wonderful dim sum restaurants at my fingertips — and let me tell you, I've made it my mission to explore every dim sum destination this food-obsessed city has to offer. [...] From classic Cantonese-American institutions that have been dishing out dumplings for decades to newer age spots bringing a fresh energy and modern flair to the craft, here are six of the best dim sum restaurants in San Francisco.\n\n## 1. Yank Sing\n\nI am forever indebted to Yank Sing for giving me (or gifting me) my very first dim sum experience.\n### https://www.aol.com/articles/6-best-dim-sum-restaurants-121500000.html\nTitle: 6 Best Dim Sum Restaurants In San Francisco - AOL\n# 6 Best Dim Sum Restaurants In San Francisco\nChowhound\n\nTysen Ling\n\n0\n\nGrowing up in Los Angeles, there are a wide range of places that people head to on their holiday vacations — it could be anywhere from Cabo to Hong Kong, but there's one city my family and I went to time and time again, and that's the wonderful city of San Francisco. If you grew up in a foodie family as I did, trips to the Golden City always meant one thing: dim sum and lots of it. [...] From classic Cantonese-American institutions that have been dishing out dumplings for decades to newer age spots bringing a fresh energy and modern flair to the craft, here are six of the best dim sum restaurants in San Francisco.\n\nRead more: 8 Chain Restaurants With The Best Pot Roast, Hands Down\n\n## 1. Yank Sing\n\nI am forever indebted to Yank Sing for giving me (or gifting me) my very first dim sum experience. [...] \n## 2. City View Restaurant\n(415) 398-2838\n\n33 Walter U Lum Pl, San Francisco, CA 94108\n\n## 3. HK Lounge Bistro\n\nLooking for a dim sum restaurant that has a bit more of a modern atmosphere? HK Lounge Bistro in SOMA (South of Market) is your spot. Located right on Folsom Street in the hea\n### https://www.menupix.com/sf/nc/108/85/Mission-District-Dim-Sum-Restaurants\nTitle: Mission District, CA Dim Sum Restaurants - Menus and Reviews - MenuPix San Francisco\n# Mission District Dim Sum Restaurants\n* All Cuisines\n* African (7)\n* American (120)\n* American New (38)\n* Argentinean (1)\n* Asian (6)\n* Asian Fusion (28)\n* Bagels (10)\n* Bakery (60)\n* Bar (96)\n* Bar Food (39)\n* Barbecue (15)\n* Belgian (1)\n* Bistro (5)\n* Bodega (3)\n* Breakfast (67)\n* Breweries (6)\n* British (1)\n* Brunch (59)\n* Bubble Tea (4)\n* Burgers (47)\n* Burmese (3)\n* Cafe (65)\n* Cajun (8)\n* Californian (9)\n* Cambodian (1)\n* Cantonese (1) [...] \n* Caribbean (3)\n* Catering (30)\n* Cheesesteaks (5)\n* Chicken (1",
+          "ms": 5215,
+          "input_tokens": 4413,
+          "output_tokens": 798,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Mission Chinese Food",
+                "website": null,
+                "phone": null,
+                "address": "Mission",
+                "in_area": true,
+                "source_url": "https://restaurantsforkings.com/cuisine/chinese/san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 76,
+                    "evidence": "“Walk in or book a group;”",
+                    "source_url": "https://restaurantsforkings.com/cuisine/chinese/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "mismatch",
+                    "score": 100,
+                    "evidence": "“the Mission gave the world Danny Bowien's genre-bending Mission Chinese Food.”",
+                    "source_url": "https://restaurantsforkings.com/cuisine/chinese/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Bao",
+                "website": null,
+                "phone": null,
+                "address": "Mission SF",
+                "in_area": true,
+                "source_url": "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether Bao can seat a group of 6 together.",
+                    "source_url": "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 98,
+                    "evidence": "“Bao, a dim sum haven”",
+                    "source_url": "https://www.lemon8-app.com/experience/best-michelin-starred-dim-sum-in-california?region=us",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Mission",
+                "website": null,
+                "phone": null,
+                "address": "Mission",
+                "in_area": true,
+                "source_url": "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether this Mission dim sum restaurant can seat a group of 6 together.",
+                    "source_url": "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 97,
+                    "evidence": "“Price Range: $$In a beloved Cantonese tradition, friends, family, and community often meet over ‘one tea and two bites’ (一盅兩件). Neighborhood teahouses like ours offer”",
+                    "source_url": "https://usmenuguide.com/places/category/dim-sum-restaurants/united-states/california/san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Delicious Dim Sum",
+                "website": null,
+                "phone": null,
+                "address": "752 Jackson Street",
+                "in_area": false,
+                "source_url": "https://www.sftourismtips.com/dim-sum-san-francisco.html",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether Delicious Dim Sum can seat a group of 6 together.",
+                    "source_url": "https://www.sftourismtips.com/dim-sum-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "cuisine",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“This is my favorite place to grab dim sum in San Francisco.”",
+                    "source_url": "https://www.sftourismtips.com/dim-sum-san-francisco.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Delicious Dim Sum",
+          "dropped": "not placed in the requested area"
+        }
+      ],
+      "output": {
+        "Mission Chinese Food": {
+          "party": "match",
+          "cuisine": "mismatch"
+        },
+        "Bao": {
+          "party": "unknown",
+          "cuisine": "match"
+        },
+        "Mission": {
+          "party": "unknown",
+          "cuisine": "match"
+        }
+      },
+      "ms": 5217
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-10T20:13:34.245+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Mission Chinese Food",
+          "Bao",
+          "Mission"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission, San Francisco, CA",
+          "results": [],
+          "ms": 1121
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission, San Francisco, CA",
+          "results": [],
+          "ms": 1120
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Mission SF, San Francisco, CA",
+          "results": [],
+          "ms": 1141
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "kept": 3,
+        "dropped": [],
+        "located": {
+          "Mission Chinese Food": null,
+          "Bao": null,
+          "Mission": null
+        }
+      },
+      "ms": 1143
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-10T20:13:35.390+00:00",
+      "input": {
+        "candidates": 3,
+        "hard_requirements": [
+          "cuisine",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "excluded": "Mission Chinese Food",
+          "reasons": [
+            "cuisine: “the Mission gave the world Danny Bowien's genre-bending Mission Chinese Food.”"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Bao",
+          "Mission"
+        ],
+        "excluded": [
+          "Mission Chinese Food"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-10T20:13:35.392+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 2
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Bao",
+          "overall": 13,
+          "fit": 35,
+          "trust": 0,
+          "factors": {
+            "requirements": 49,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 2,
+          "name": "Mission",
+          "overall": 13,
+          "fit": 34,
+          "trust": 0,
+          "factors": {
+            "requirements": 48,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": false,
+        "detail": "report problems: ['no report']"
+      },
+      "pipeline_complete": {
+        "pass": false,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[13, 13]"
+      }
+    },
+    "passed": 7,
+    "total": 9,
+    "picks": 2,
+    "from_kb": 0,
+    "from_web": 2,
+    "origins": [
+      "web",
+      "web"
+    ],
+    "seconds": 11.0,
+    "model_calls": 2,
+    "tokens": 5624
+  }
+}

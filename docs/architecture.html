@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SF restaurant planner architecture</title>
+<meta name="claude:search" content="Architecture page for a San Francisco restaurant planner: an eight-agent LangGraph pipeline over a restaurant knowledge base and web search. Shows the system diagram, a test run mapped on the Mission district with ranked picks and exclusions, the knowledge-base pipeline flowchart with counts, the fallback rule, build status and design decisions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a technical design review read by engineers
+   IDEA an engineering drawing set: one system sheet, then detail sheets for the pipeline and the fallback rule
+   PICTURE the full system architecture, large, with built parts in yellow and planned parts dashed
+   COLOUR white ground, ink #101418, warm yellow #ffd84a marks what is built, slate for planned; night #101418
+   TYPE Manrope 800 titles, Manrope body
+   LAYOUT finding and figures across the top, architecture drawing full width beneath; detail sheets follow as bands */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef0f2);--soft:light-dark(#5a6470,#a3acb6);--rule:light-dark(#dfe3e7,#2a3138);--card:light-dark(#ffffff,#161b21);--zone:light-dark(#f1f3f5,#1b2128);--built:#ffd84a;--builtink:#101418}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.1;letter-spacing:-.015em;font-weight:800;margin:0 0 10px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--soft);max-width:72ch}
+.nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin:18px 0 0;padding:0;list-style:none;font-weight:600}
+.nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--built);padding-bottom:2px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:0;margin:26px 0 8px;border-top:1px solid var(--rule)}
+.figs div{padding:14px 16px 4px 0;border-right:1px solid var(--rule);margin-right:16px}
+.figs div:last-child{border-right:0}
+.figs b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.figs span{font-size:14px;color:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;margin:10px 0 0;color:var(--soft)}
+.legend i{display:inline-block;width:22px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px;border:1.5px solid var(--ink)}
+.legend .b{background:var(--built);border-color:var(--builtink)}
+.legend .p{border-style:dashed}
+figure{margin:18px 0 0}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.scroll svg{display:block;width:100%;min-width:880px;height:auto;color:var(--ink)}
+figcaption{font-size:14px;color:var(--soft);margin-top:10px;max-width:80ch}
+svg text{font-family:Manrope,system-ui,sans-serif;fill:currentColor}
+svg .t{font-size:15px;font-weight:800}
+svg .s{font-size:13px}
+svg .lbl{font-size:12.5px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}
+svg .zl{font-size:14px;font-weight:800;fill:var(--soft)}
+svg .box{fill:var(--card);stroke:currentColor;stroke-width:1.5}
+svg .plan{stroke-dasharray:6 5}
+svg .built{fill:var(--built);stroke:var(--builtink);stroke-width:1.5}
+svg .on-built{fill:var(--builtink)}
+svg .ln{fill:none;stroke:currentColor;stroke-width:1.5}
+svg .dash{stroke-dasharray:5 5}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px;margin-top:22px}
+.cols h3{font-size:17px;margin:0 0 4px}
+h3{font-size:19px}
+.cols p{font-size:15px;color:var(--soft)}
+.funnel{margin:22px 0 0;display:grid;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 3.2em;gap:12px;align-items:center;font-size:15px}
+.bar{height:22px;background:var(--zone);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink)}
+.row:last-child .bar i{background:var(--built);box-shadow:inset 0 0 0 1.5px var(--builtink)}
+.row b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.alt{background:var(--zone)}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:700;color:var(--soft);font-size:14px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;border:1.5px solid var(--ink);white-space:nowrap}
+.tag.b{background:var(--built);color:var(--builtink);border-color:var(--builtink)}
+.tag.n{border-style:solid}
+.tag.p{border-style:dashed;color:var(--soft);border-color:var(--soft)}
+ul.dec{margin:16px 0 0;padding-left:20px;max-width:80ch}
+ul.dec li{margin-bottom:10px}
+code{font-size:.92em;overflow-wrap:anywhere}
+.foot{font-size:14px;color:var(--soft)}
+.mapgrid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:18px}
+.mapscroll svg{min-width:640px}
+.map figure{margin:0}
+svg .hood{fill:var(--card);stroke:var(--soft);stroke-width:1.5}
+svg .ringc{fill:none;stroke:var(--soft);stroke-width:1;stroke-dasharray:4 4}
+svg .ringl{font-size:12px;fill:var(--soft)}
+svg .hoodl{font-size:15px;font-weight:800;fill:var(--soft)}
+svg .lead{fill:none;stroke:var(--soft);stroke-width:1}
+svg .cl{font-size:12.5px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+svg .cl.ex{fill:var(--soft);font-weight:400}
+svg .cl.start{font-weight:800}
+svg .dot{fill:var(--ink);stroke:var(--bg);stroke-width:2}
+svg .dot.top{fill:var(--built);stroke:var(--builtink);stroke-width:1.5}
+svg .exdot{fill:none;stroke:var(--soft);stroke-width:1.5}
+svg .startm{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}
+.side{display:grid;gap:14px}
+.kv{border-top:1px solid var(--rule);padding-top:10px}
+.kv b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+.kv span{font-size:15px;color:var(--soft)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.exrow td{color:var(--soft)}
+@media(max-width:900px){.mapgrid{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(auto-fit,minmax(min(100%,14em),1fr))}}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) 3.2em}.row .bar{grid-column:1/-1;grid-row:2}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--soft);font-weight:600;flex:none}.figs div{border-right:0}}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<h1>SF restaurant planner architecture</h1>
+<p class="lede">The knowledge base and the eight-agent pipeline are built and running for the Mission. A request goes through query writing, three search lanes, evidence-checked analysis and deterministic scoring, and every step is traced. Seven eval cases pass on repeated runs. The LLM judge, the screen, the backend API and deployment are next.</p>
+<div class="figs">
+<div><b>240</b><span>Mission restaurants found in OpenStreetMap</span></div>
+<div><b>30</b><span>selected for enrichment</span></div>
+<div><b>29</b><span>in the knowledge base, each with website and phone</span></div>
+<div><b>8</b><span>agents in one LangGraph pipeline</span></div>
+<div><b>132/132</b><span>eval checks passed, each case run twice</span></div>
+</div>
+<ul class="nav">
+<li><a href="#system">System</a></li>
+<li><a href="#picks">Test run</a></li>
+<li><a href="#pipeline">Knowledge-base pipeline</a></li>
+<li><a href="#fallback">Fallback rule</a></li>
+<li><a href="#evals">Evals</a></li>
+<li><a href="#status">Build status</a></li>
+<li><a href="#decisions">Decisions</a></li>
+</ul>
+</div>
+</header>
+
+<section class="band" id="system" style="padding-top:0">
+<div class="wrap">
+<h2>Eight dedicated agents, one LangGraph run per request</h2>
+<div class="legend"><span><i class="b"></i>Built</span><span><i class="p"></i>Planned</span><span><i></i>Service an agent calls</span></div>
+<figure>
+<div class="scroll">
+<svg viewBox="0 0 1100 520" role="img" aria-label="System architecture: the planner screen sends form answers to the backend API, which starts a LangGraph pipeline of eight agents in a fixed order: query writer, knowledge-base search, restaurant-site search, web search, analyzer, link checker, checker and scorer. Each agent calls one service. Every agent appends to the trace, which evals read.">
+<defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+
+<rect class="box plan" x="20" y="30" width="160" height="80" rx="8"/>
+<text class="t" x="35" y="58">Backend API</text>
+<text class="s" x="35" y="80">FastAPI service</text>
+<text class="s" x="35" y="98">deployed online</text>
+<rect class="box plan" x="280" y="30" width="170" height="80" rx="8"/>
+<text class="t" x="295" y="58">Planner screen</text>
+<text class="s" x="295" y="80">form questions</text>
+<text class="s" x="295" y="98">trace beside picks</text>
+<line class="ln" x1="280" y1="58" x2="182" y2="58" marker-end="url(#m1)"/>
+<text class="lbl" x="231" y="50" text-anchor="middle">answers</text>
+<line class="ln" x1="180" y1="90" x2="278" y2="90" marker-end="url(#m1)"/>
+<text class="lbl" x="229" y="82" text-anchor="middle">picks + trace</text>
+
+<rect x="10" y="150" width="1080" height="135" rx="14" fill="var(--zone)"/>
+<text class="zl" x="1076" y="174" text-anchor="end">LangGraph pipeline: each agent triggers the next</text>
+
+<line class="ln" x1="60" y1="110" x2="60" y2="188" marker-end="url(#m1)"/>
+<text class="lbl" x="68" y="136">request</text>
+<path class="ln" d="M1017,190V130H140V112" marker-end="url(#m1)"/>
+<text class="lbl" x="580" y="122" text-anchor="middle">ranked picks, exclusions, trace</text>
+
+<rect class="built" x="20" y="190" width="118" height="80" rx="8"/>
+<text class="s on-built" x="30" y="211">Agent 1</text>
+<text class="t on-built" x="30" y="233">query_writer</text>
+<text class="s on-built" x="30" y="255">writes queries</text>
+<line class="ln" x1="138" y1="230" x2="152" y2="230" marker-end="url(#m1)"/>
+<rect class="built" x="154" y="190" width="118" height="80" rx="8"/>
+<text class="s on-built" x="164" y="211">Agent 2</text>
+<text class="t on-built" x="164" y="233">kb_search</text>
+<text class="s on-built" x="164" y="255">our 29 places</text>
+<line class="ln" x1="272" y1="230" x2="286" y2="230" marker-end="url(#m1)"/>
+<rect class="built" x="288" y="190" width="118" height="80" rx="8"/>
+<text class="s on-built" x="298" y="211">Agent 3</text>
+<text class="t on-built" x="298" y="233">site_search</text>
+<text class="s on-built" x="298" y="255">own websites</text>
+<line class="ln" x1="406" y1="230" x2="420" y2="230" marker-end="url(#m1)"/>
+<rect class="built" x="422" y="190" width="118" height="80" rx="8"/>
+<text class="s on-built" x="432" y="211">Agent 4</text>
+<text class="t on-built" x="432" y="233">web_search</text>
+<text class="s on-built" x="432" y="255">the open web</text>
+<line class="ln" x1="540" y1="230" x2="554" y2="230" marker-end="url(#m1)"/>
+<rect class="built" x="556" y="190" width="118" height="80" rx="8"/>
+<text class="s on-built" x="566" y="211">Agent 5</text>
+<text class="t on-built" x="566" y="233">analyzer</text>
+<text class="s on-built" x="566" y="255">match or unknown</text>
+<line class="ln" x1="674" y1="230" x2="688" y2="230" marker-end="url(#m1)"/>
+<rect class="built" x="690" y="190" width="118" height="80" rx="8"/>
+<text class="s on-built" x="700" y="211">Agent 6</text>
+<text class="t on-built" x="700" y="233">link_checker</text>
+<text class="s on-built" x="700" y="255">dead or hijacked</text>
+<line class="ln" x1="808" y1="230" x2="822" y2="230" marker-end="url(#m1)"/>
+<rect class="built" x="824" y="190" width="118" height="80" rx="8"/>
+<text class="s on-built" x="834" y="211">Agent 7</text>
+<text class="t on-built" x="834" y="233">checker</text>
+<text class="s on-built" x="834" y="255">hard rules</text>
+<line class="ln" x1="942" y1="230" x2="956" y2="230" marker-end="url(#m1)"/>
+<rect class="built" x="958" y="190" width="118" height="80" rx="8"/>
+<text class="s on-built" x="968" y="211">Agent 8</text>
+<text class="t on-built" x="968" y="233">scorer</text>
+<text class="s on-built" x="968" y="255">weighted rank</text>
+<rect class="box" x="20" y="330" width="118" height="55" rx="8"/>
+<text class="t" x="30" y="353">OpenAI</text>
+<text class="s" x="30" y="373">gpt-5.4-mini</text>
+<line class="ln" x1="79" y1="272" x2="79" y2="328" marker-end="url(#m1)"/>
+<text class="lbl" x="86" y="305">calls</text>
+<rect class="box" x="154" y="330" width="118" height="55" rx="8"/>
+<text class="t" x="164" y="353">SQLite KB</text>
+<text class="s" x="164" y="373">filters + FTS5</text>
+<line class="ln" x1="213" y1="272" x2="213" y2="328" marker-end="url(#m1)"/>
+<text class="lbl" x="220" y="305">query</text>
+<rect class="box" x="288" y="330" width="252" height="55" rx="8"/>
+<text class="t" x="298" y="353">Tavily web search</text>
+<text class="s" x="298" y="373">own domain · open web</text>
+<line class="ln" x1="347" y1="272" x2="347" y2="328" marker-end="url(#m1)"/>
+<line class="ln" x1="481" y1="272" x2="481" y2="328" marker-end="url(#m1)"/>
+<text class="lbl" x="354" y="305">search</text>
+<rect class="box" x="556" y="330" width="118" height="55" rx="8"/>
+<text class="t" x="566" y="353">OpenAI</text>
+<text class="s" x="566" y="373">gpt-5.4 fallback</text>
+<line class="ln" x1="615" y1="272" x2="615" y2="328" marker-end="url(#m1)"/>
+<text class="lbl" x="622" y="305">calls</text>
+<rect class="box" x="690" y="330" width="118" height="55" rx="8"/>
+<text class="t" x="700" y="353">HTTP check</text>
+<text class="s" x="700" y="373">status, redirects</text>
+<line class="ln" x1="749" y1="272" x2="749" y2="328" marker-end="url(#m1)"/>
+<text class="lbl" x="756" y="305">check</text>
+<rect class="box" x="824" y="330" width="252" height="55" rx="8"/>
+<text class="t" x="834" y="353">Rules in code</text>
+<text class="s" x="834" y="373">no model calls</text>
+<line class="ln" x1="883" y1="272" x2="883" y2="328" marker-end="url(#m1)"/>
+<line class="ln" x1="1017" y1="272" x2="1017" y2="328" marker-end="url(#m1)"/>
+<line class="ln" x1="1090" y1="240" x2="1095" y2="240"/>
+<path class="ln" d="M1090,240H1095V465H1078" marker-end="url(#m1)"/>
+<text class="lbl" x="1088" y="418" text-anchor="end">every agent appends</text>
+
+<rect class="built" x="330" y="430" width="746" height="70" rx="8"/>
+<text class="t on-built" x="345" y="456">Trace · built</text>
+<text class="s on-built" x="345" y="479">each agent's input, decisions, model calls and tool calls, saved to traces/&lt;run&gt;.json</text>
+<rect class="built" x="20" y="430" width="260" height="70" rx="8"/>
+<text class="t on-built" x="35" y="456">Evals · built</text>
+<text class="s on-built" x="35" y="479">21 tests, 7 eval cases; judge next</text>
+<line class="ln" x1="330" y1="465" x2="282" y2="465" marker-end="url(#m1)"/>
+<text class="lbl" x="306" y="457" text-anchor="middle">reads</text>
+</svg>
+</div>
+<figcaption>One request runs the whole graph once: no queues between agents. Each agent reads the shared state, does one job, writes its result and a trace entry, and hands over to the next. Checker and scorer use rules in code only, so ranking never depends on a model's mood.</figcaption>
+</figure>
+<div class="cols">
+<div><h3>Three search lanes</h3><p>Our knowledge base first, then each candidate's own website (search limited to its domain) to fill unknowns, then the open web for places the knowledge base lacks. Every page found is kept with its URL.</p></div>
+<div><h3>Evidence is checked in code</h3><p>The analyzer judges each requirement as match, mismatch or unknown with a quote. Code confirms the quote is on the page; a match it can't find is capped as inferred, a mismatch without a quote becomes unknown.</p></div>
+<div><h3>Models are routed, with a fallback</h3><p>The query writer and analyzer call <code>gpt-5.4-mini</code>; on an error or timeout it is retried once, then <code>gpt-5.4</code> takes over. If every model fails, the query writer uses template queries and the analyzer leaves requirements unknown, and the notes say so.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="picks">
+<div class="wrap">
+<h2>Test run: 8 people, halal and gluten-free, Christmas Day at 7pm, $$</h2>
+<p>Starting from 16th St Mission BART. The top three picks are all within 0.5 km, but not one restaurant says whether it opens on Christmas Day, so every pick asks the group to confirm that.</p>
+<div class="mapgrid">
+<figure class="map">
+<div class="scroll mapscroll">
+<svg viewBox="0 0 782 630" role="img" aria-label="Map of the Mission district with the ranked restaurants, excluded restaurants and the 16th St Mission BART starting point, with rings at 0.5, 1 and 1.5 km.">
+<defs><clipPath id="hoodclip"><path d="M454.5,155.1 L454.9,155.5 L455.3,155.1 L455.7,154.8 L474.0,136.6 L485.1,147.8 L494.7,157.4 L501.5,158.9 L503.3,156.9 L505.7,154.4 L507.3,152.8 L507.6,152.5 L508.2,152.0 L517.5,142.6 L530.0,154.5 L534.4,150.5 L535.9,150.4 L540.0,150.1 L542.8,149.9 L546.1,149.7 L549.5,149.4 L551.3,173.2 L553.3,198.9 L555.3,225.0 L557.3,251.1 L551.9,251.5 L547.9,251.8 L548.4,258.2 L547.7,267.4 L546.1,275.0 L545.2,278.1 L544.2,281.8 L543.2,285.2 L538.9,296.0 L534.6,304.5 L533.1,307.5 L531.1,312.0 L528.9,316.9 L525.8,330.3 L525.6,331.2 L525.6,339.8 L527.2,348.9 L529.3,356.0 L529.5,356.6 L531.8,361.2 L535.0,366.4 L540.7,374.4 L548.6,381.4 L552.0,384.6 L558.2,390.3 L562.6,394.7 L568.9,402.6 L570.2,405.1 L572.5,409.3 L574.9,416.0 L576.3,422.2 L577.3,430.3 L579.2,456.2 L581.0,481.8 L581.5,490.9 L581.1,497.1 L578.5,507.9 L577.6,511.6 L577.0,513.6 L575.5,519.1 L575.2,527.6 L576.3,528.5 L573.0,540.6 L569.5,554.7 L568.7,557.7 L560.4,560.0 L552.9,562.1 L552.4,562.2 L552.4,561.7 L551.1,562.2 L548.9,562.9 L547.9,563.3 L545.5,563.9 L541.4,564.8 L538.5,565.6 L528.5,567.7 L525.5,568.8 L521.8,570.1 L521.4,571.2 L519.2,571.0 L515.1,572.8 L505.2,577.0 L503.5,578.4 L500.5,578.6 L492.0,578.5 L490.4,579.5 L488.0,578.6 L477.0,578.8 L475.4,579.9 L473.8,578.9 L462.6,579.2 L461.1,580.2 L459.3,579.3 L448.3,579.7 L446.1,580.6 L443.8,579.7 L428.5,580.1 L413.5,580.5 L411.4,581.4 L409.0,580.7 L392.9,581.1 L391.5,581.9 L389.8,581.2 L378.6,581.4 L376.4,582.3 L374.1,581.5 L341.7,582.3 L338.9,583.2 L336.7,582.6 L323.8,583.0 L308.4,583.4 L306.1,584.1 L303.1,583.3 L289.9,583.7 L288.4,584.1 L274.0,585.2 L271.0,586.3 L264.8,587.6 L237.6,589.7 L234.7,590.0 L233.2,587.8 L232.3,576.3 L233.5,573.8 L234.6,571.4 L233.7,559.8 L232.2,557.7 L233.4,555.4 L233.1,551.8 L232.5,543.8 L231.0,541.6 L232.1,539.3 L231.2,527.7 L229.8,525.5 L230.9,523.2 L230.0,511.6 L228.6,509.2 L229.6,507.5 L228.5,493.4 L227.4,478.7 L226.2,477.2 L227.2,475.5 L225.0,446.8 L223.7,445.1 L224.9,443.2 L222.6,414.5 L221.3,412.8 L222.3,411.0 L221.4,398.4 L220.0,396.7 L221.0,395.0 L220.1,382.3 L218.8,380.7 L220.0,378.2 L219.1,366.9 L217.6,364.5 L218.8,362.0 L217.9,350.8 L216.4,348.4 L217.5,346.0 L215.4,318.5 L213.9,316.3 L215.1,313.8 L214.2,302.7 L212.8,301.5 L214.1,300.2 L213.4,292.0 L213.0,286.4 L211.5,284.0 L212.7,281.6 L211.5,266.1 L210.0,265.1 L211.3,263.2 L210.6,254.3 L209.0,251.4 L210.2,248.5 L208.8,230.0 L207.3,228.7 L208.6,227.5 L208.0,220.5 L206.5,218.8 L207.8,216.9 L206.7,203.8 L205.3,202.6 L206.6,201.5 L205.6,188.8 L204.1,186.6 L205.3,184.1 L203.7,164.1 L201.4,162.9 L200.0,160.3 L206.3,154.0 L210.2,151.6 L210.6,150.0 L231.7,129.0 L233.3,128.6 L233.7,127.0 L246.8,114.0 L251.3,109.5 L253.0,109.1 L253.4,107.5 L258.6,102.2 L267.1,93.7 L268.9,93.3 L269.3,91.6 L275.8,85.1 L277.9,82.9 L279.7,82.5 L280.1,80.8 L293.3,67.6 L297.7,63.2 L299.5,63.0 L299.8,61.4 L304.4,56.8 L306.5,55.9 L306.9,54.3 L320.8,40.4 L322.4,40.0 L323.8,37.4 L331.2,30.0 L331.9,31.8 L350.1,50.0 L356.7,56.6 L365.1,65.0 L372.6,72.5 L381.2,81.2 L390.1,90.3 L399.9,100.2 L405.7,106.1 L430.3,131.0 L454.0,154.6 L454.5,155.1 Z"/></clipPath></defs>
+<path class="hood" d="M454.5,155.1 L454.9,155.5 L455.3,155.1 L455.7,154.8 L474.0,136.6 L485.1,147.8 L494.7,157.4 L501.5,158.9 L503.3,156.9 L505.7,154.4 L507.3,152.8 L507.6,152.5 L508.2,152.0 L517.5,142.6 L530.0,154.5 L534.4,150.5 L535.9,150.4 L540.0,150.1 L542.8,149.9 L546.1,149.7 L549.5,149.4 L551.3,173.2 L553.3,198.9 L555.3,225.0 L557.3,251.1 L551.9,251.5 L547.9,251.8 L548.4,258.2 L547.7,267.4 L546.1,275.0 L545.2,278.1 L544.2,281.8 L543.2,285.2 L538.9,296.0 L534.6,304.5 L533.1,307.5 L531.1,312.0 L528.9,316.9 L525.8,330.3 L525.6,331.2 L525.6,339.8 L527.2,348.9 L529.3,356.0 L529.5,356.6 L531.8,361.2 L535.0,366.4 L540.7,374.4 L548.6,381.4 L552.0,384.6 L558.2,390.3 L562.6,394.7 L568.9,402.6 L570.2,405.1 L572.5,409.3 L574.9,416.0 L576.3,422.2 L577.3,430.3 L579.2,456.2 L581.0,481.8 L581.5,490.9 L581.1,497.1 L578.5,507.9 L577.6,511.6 L577.0,513.6 L575.5,519.1 L575.2,527.6 L576.3,528.5 L573.0,540.6 L569.5,554.7 L568.7,557.7 L560.4,560.0 L552.9,562.1 L552.4,562.2 L552.4,561.7 L551.1,562.2 L548.9,562.9 L547.9,563.3 L545.5,563.9 L541.4,564.8 L538.5,565.6 L528.5,567.7 L525.5,568.8 L521.8,570.1 L521.4,571.2 L519.2,571.0 L515.1,572.8 L505.2,577.0 L503.5,578.4 L500.5,578.6 L492.0,578.5 L490.4,579.5 L488.0,578.6 L477.0,578.8 L475.4,579.9 L473.8,578.9 L462.6,579.2 L461.1,580.2 L459.3,579.3 L448.3,579.7 L446.1,580.6 L443.8,579.7 L428.5,580.1 L413.5,580.5 L411.4,581.4 L409.0,580.7 L392.9,581.1 L391.5,581.9 L389.8,581.2 L378.6,581.4 L376.4,582.3 L374.1,581.5 L341.7,582.3 L338.9,583.2 L336.7,582.6 L323.8,583.0 L308.4,583.4 L306.1,584.1 L303.1,583.3 L289.9,583.7 L288.4,584.1 L274.0,585.2 L271.0,586.3 L264.8,587.6 L237.6,589.7 L234.7,590.0 L233.2,587.8 L232.3,576.3 L233.5,573.8 L234.6,571.4 L233.7,559.8 L232.2,557.7 L233.4,555.4 L233.1,551.8 L232.5,543.8 L231.0,541.6 L232.1,539.3 L231.2,527.7 L229.8,525.5 L230.9,523.2 L230.0,511.6 L228.6,509.2 L229.6,507.5 L228.5,493.4 L227.4,478.7 L226.2,477.2 L227.2,475.5 L225.0,446.8 L223.7,445.1 L224.9,443.2 L222.6,414.5 L221.3,412.8 L222.3,411.0 L221.4,398.4 L220.0,396.7 L221.0,395.0 L220.1,382.3 L218.8,380.7 L220.0,378.2 L219.1,366.9 L217.6,364.5 L218.8,362.0 L217.9,350.8 L216.4,348.4 L217.5,346.0 L215.4,318.5 L213.9,316.3 L215.1,313.8 L214.2,302.7 L212.8,301.5 L214.1,300.2 L213.4,292.0 L213.0,286.4 L211.5,284.0 L212.7,281.6 L211.5,266.1 L210.0,265.1 L211.3,263.2 L210.6,254.3 L209.0,251.4 L210.2,248.5 L208.8,230.0 L207.3,228.7 L208.6,227.5 L208.0,220.5 L206.5,218.8 L207.8,216.9 L206.7,203.8 L205.3,202.6 L206.6,201.5 L205.6,188.8 L204.1,186.6 L205.3,184.1 L203.7,164.1 L201.4,162.9 L200.0,160.3 L206.3,154.0 L210.2,151.6 L210.6,150.0 L231.7,129.0 L233.3,128.6 L233.7,127.0 L246.8,114.0 L251.3,109.5 L253.0,109.1 L253.4,107.5 L258.6,102.2 L267.1,93.7 L268.9,93.3 L269.3,91.6 L275.8,85.1 L277.9,82.9 L279.7,82.5 L280.1,80.8 L293.3,67.6 L297.7,63.2 L299.5,63.0 L299.8,61.4 L304.4,56.8 L306.5,55.9 L306.9,54.3 L320.8,40.4 L322.4,40.0 L323.8,37.4 L331.2,30.0 L331.9,31.8 L350.1,50.0 L356.7,56.6 L365.1,65.0 L372.6,72.5 L381.2,81.2 L390.1,90.3 L399.9,100.2 L405.7,106.1 L430.3,131.0 L454.0,154.6 L454.5,155.1 Z"/>
+<circle class="ringc" clip-path="url(#hoodclip)" cx="320.1" cy="244.3" r="90.4"/>
+<text class="ringl" x="325.1" y="329.7">0.5 km</text>
+<circle class="ringc" clip-path="url(#hoodclip)" cx="320.1" cy="244.3" r="180.9"/>
+<text class="ringl" x="325.1" y="420.2">1 km</text>
+<circle class="ringc" clip-path="url(#hoodclip)" cx="320.1" cy="244.3" r="271.3"/>
+<text class="ringl" x="325.1" y="510.6">1.5 km</text>
+<text class="hoodl" x="430.0" y="536.2">Mission</text>
+<path class="lead" d="M194.0,243.1 L293.5,247.1"/>
+<text class="cl" x="188.0" y="247.1" text-anchor="end">7  Pancho Villa</text>
+<path class="lead" d="M194.0,264.1 L283.3,252.9"/>
+<text class="cl" x="188.0" y="268.1" text-anchor="end">2  Taqueria La Cumbre</text>
+<path class="lead" d="M194.0,285.1 L279.4,263.6"/>
+<text class="cl" x="188.0" y="289.1" text-anchor="end">3  Apna Chulha</text>
+<path class="lead" d="M194.0,306.1 L286.8,297.6"/>
+<text class="cl" x="188.0" y="310.1" text-anchor="end">5  Curry Up Now</text>
+<path class="lead" d="M194.0,327.1 L318.6,318.3"/>
+<text class="cl" x="188.0" y="331.1" text-anchor="end">1  Prubechu</text>
+<path class="lead" d="M194.0,348.1 L284.1,330.0"/>
+<text class="cl" x="188.0" y="352.1" text-anchor="end">6  Cha-Ya Vegetarian</text>
+<path class="lead" d="M194.0,509.4 L333.1,513.4"/>
+<text class="cl" x="188.0" y="513.4" text-anchor="end">4  Rosamunde Sausage Grill</text>
+<path class="lead" d="M194.0,543.7 L300.7,547.7"/>
+<text class="cl" x="188.0" y="547.7" text-anchor="end">8  Hi Hat</text>
+<path class="lead" d="M587.5,174.2 L284.0,178.2"/>
+<text class="cl ex" x="593.5" y="178.2" text-anchor="start">Shizen (excluded)</text>
+<path class="lead" d="M587.5,240.3 L320.1,244.3"/>
+<text class="cl start" x="593.5" y="244.3" text-anchor="start">Start: 16th St Mission BART</text>
+<path class="lead" d="M587.5,302.3 L315.4,306.3"/>
+<text class="cl ex" x="593.5" y="306.3" text-anchor="start">YAMO (excluded)</text>
+<path class="lead" d="M587.5,349.3 L466.4,353.3"/>
+<text class="cl ex" x="593.5" y="353.3" text-anchor="start">San Ho Won (excluded)</text>
+<path class="lead" d="M587.5,398.7 L289.1,402.7"/>
+<text class="cl ex" x="593.5" y="402.7" text-anchor="start">Señor Sisig (excluded)</text>
+<circle class="exdot" cx="315.4" cy="306.3" r="5"/>
+<circle class="exdot" cx="284.0" cy="178.2" r="5"/>
+<circle class="exdot" cx="289.1" cy="402.7" r="5"/>
+<circle class="exdot" cx="466.4" cy="353.3" r="5"/>
+<rect class="startm" x="314.1" y="238.3" width="12" height="12" transform="rotate(45 320.1 244.3)"/>
+<circle class="dot" cx="300.7" cy="547.7" r="6"/>
+<circle class="dot" cx="293.5" cy="247.1" r="6"/>
+<circle class="dot" cx="284.1" cy="330.0" r="6"/>
+<circle class="dot" cx="286.8" cy="297.6" r="6"/>
+<circle class="dot" cx="333.1" cy="513.4" r="6"/>
+<circle class="dot top" cx="279.4" cy="263.6" r="6"/>
+<circle class="dot top" cx="283.3" cy="252.9" r="6"/>
+<circle class="dot top" cx="318.6" cy="318.3" r="6"/>
+</svg>
+
+</div>
+<figcaption>Mission boundary from DataSF; positions from OpenStreetMap. Yellow dots are the top three. Two web-found restaurants have no verified location and are not drawn. Search results vary between runs: in an earlier run, Apna Chulha's events page confirmed it opens 11am to 11pm on December 25th.</figcaption>
+</figure>
+<div class="side">
+<div class="kv"><b>8 of 10</b><span>ranked picks come from the knowledge base, each with a verified website and phone</span></div>
+<div class="kv"><b>1</b><span>restaurant states halal: Curry Up Now, "All meat is halal."</span></div>
+<div class="kv"><b>0</b><span>restaurants confirm Christmas Day opening; regular hours are not taken as proof</span></div>
+<div class="kv"><b>5</b><span>excluded with a reason, such as Shizen's "maximum party size is four people"</span></div>
+</div>
+</div>
+<table class="stack picks">
+<thead><tr><th>#</th><th>Restaurant</th><th>Score</th><th>Distance</th><th>Confirmed</th><th>Confirm with the restaurant</th></tr></thead>
+<tbody><tr><td data-l="#">1</td><td data-l="Restaurant"><b>Prubechu</b></td><td data-l="Score" class="num">76</td><td data-l="Distance" class="num">0.4 km</td><td data-l="Confirmed">group of 8, gluten-free, $$ budget</td><td data-l="Confirm with the restaurant">halal, Christmas hours</td></tr>
+<tr><td data-l="#">2</td><td data-l="Restaurant"><b>Taqueria La Cumbre</b></td><td data-l="Score" class="num">75</td><td data-l="Distance" class="num">0.2 km</td><td data-l="Confirmed">group of 8, gluten-free, $$ budget</td><td data-l="Confirm with the restaurant">halal, Christmas hours</td></tr>
+<tr><td data-l="#">3</td><td data-l="Restaurant"><b>Apna Chulha</b></td><td data-l="Score" class="num">65</td><td data-l="Distance" class="num">0.2 km</td><td data-l="Confirmed">group of 8, $$ budget</td><td data-l="Confirm with the restaurant">halal, gluten-free, Christmas hours</td></tr>
+<tr><td data-l="#">4</td><td data-l="Restaurant"><b>Rosamunde Sausage Grill</b></td><td data-l="Score" class="num">64</td><td data-l="Distance" class="num">1.5 km</td><td data-l="Confirmed">group of 8, gluten-free, $$ budget</td><td data-l="Confirm with the restaurant">halal, Christmas hours</td></tr>
+<tr><td data-l="#">5</td><td data-l="Restaurant"><b>Curry Up Now</b></td><td data-l="Score" class="num">64</td><td data-l="Distance" class="num">0.3 km</td><td data-l="Confirmed">halal, gluten-free</td><td data-l="Confirm with the restaurant">group of 8, Christmas hours, $$ budget</td></tr>
+<tr><td data-l="#">6</td><td data-l="Restaurant"><b>Cha-Ya Vegetarian</b></td><td data-l="Score" class="num">62</td><td data-l="Distance" class="num">0.5 km</td><td data-l="Confirmed">group of 8, gluten-free</td><td data-l="Confirm with the restaurant">halal, Christmas hours, $$ budget</td></tr>
+<tr><td data-l="#">7</td><td data-l="Restaurant"><b>Pancho Villa</b></td><td data-l="Score" class="num">55</td><td data-l="Distance" class="num">0.1 km</td><td data-l="Confirmed">$$ budget</td><td data-l="Confirm with the restaurant">group of 8, halal, gluten-free, Christmas hours</td></tr>
+<tr><td data-l="#">8</td><td data-l="Restaurant"><b>Hi Hat</b></td><td data-l="Score" class="num">52</td><td data-l="Distance" class="num">1.7 km</td><td data-l="Confirmed">gluten-free, $$ budget</td><td data-l="Confirm with the restaurant">group of 8, halal, Christmas hours</td></tr>
+<tr><td data-l="#">9</td><td data-l="Restaurant"><b>Mission Curry House</b> <span class="tag p">web only</span></td><td data-l="Score" class="num">18</td><td data-l="Distance" class="num">unknown</td><td data-l="Confirmed">gluten-free, $$ budget</td><td data-l="Confirm with the restaurant">group of 8, halal, Christmas hours</td></tr>
+<tr><td data-l="#">10</td><td data-l="Restaurant"><b>Kitava</b> <span class="tag p">web only</span></td><td data-l="Score" class="num">11</td><td data-l="Distance" class="num">unknown</td><td data-l="Confirmed">gluten-free</td><td data-l="Confirm with the restaurant">group of 8, halal, Christmas hours, $$ budget</td></tr>
+<tr class="exrow"><td data-l="#">—</td><td data-l="Restaurant"><b>YAMO</b> <span class="tag p">excluded</span></td><td data-l="Score" class="num">—</td><td data-l="Distance" class="num">—</td><td data-l="Confirmed" colspan="2">not for groups (&quot;So if you have a big group...this place ain&#x27;t for you!&quot;)</td></tr>
+<tr class="exrow"><td data-l="#">—</td><td data-l="Restaurant"><b>Shizen</b> <span class="tag p">excluded</span></td><td data-l="Score" class="num">—</td><td data-l="Distance" class="num">—</td><td data-l="Confirmed" colspan="2">not for groups (&quot;maximum party size is four people&quot;)</td></tr>
+<tr class="exrow"><td data-l="#">—</td><td data-l="Restaurant"><b>Señor Sisig</b> <span class="tag p">excluded</span></td><td data-l="Score" class="num">—</td><td data-l="Distance" class="num">—</td><td data-l="Confirmed" colspan="2">price $$$ above $$</td></tr>
+<tr class="exrow"><td data-l="#">—</td><td data-l="Restaurant"><b>San Ho Won</b> <span class="tag p">excluded</span></td><td data-l="Score" class="num">—</td><td data-l="Distance" class="num">—</td><td data-l="Confirmed" colspan="2">gluten_free: none (our dishes cannot be prepared without it.)</td></tr>
+<tr class="exrow"><td data-l="#">—</td><td data-l="Restaurant"><b>Burma Love</b> <span class="tag p">excluded</span></td><td data-l="Score" class="num">—</td><td data-l="Distance" class="num">—</td><td data-l="Confirmed" colspan="2">found on the web, but no requirement confirmed</td></tr></tbody>
+</table>
+<p class="foot" style="margin-top:14px">Score is the weighted overall (requirements met 5, nearness 2, verified source 2). From eval run 20261210-174324, case brief_holiday_group, run 1.</p>
+</div>
+</section>
+
+
+<section class="band" id="pipeline">
+<div class="wrap">
+<h2>The knowledge-base pipeline runs end to end today</h2>
+<p>One command, <code>uv run kb/scripts/refresh_kb.py "Mission"</code>, reruns steps 1 to 4, so the data can be refreshed at any time.</p>
+<figure>
+<div class="scroll">
+<svg viewBox="0 0 1100 300" role="img" aria-label="Pipeline flowchart: OpenStreetMap and DataSF feed step 1 Fetch (240 restaurants), then step 2 Select (30 picked, 210 kept for later), then step 3 Enrich, then step 4 Build, which writes restaurants.jsonl and the SQLite search database.">
+<defs><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<path class="ln" d="M240,48V38H1090V48"/>
+<text class="lbl" x="665" y="28" text-anchor="middle">refresh_kb.py runs steps 1–4</text>
+
+<rect class="box" x="20" y="55" width="170" height="50" rx="8"/>
+<text class="t" x="35" y="77">OpenStreetMap</text>
+<text class="s" x="35" y="96">Overpass API</text>
+<rect class="box" x="20" y="125" width="170" height="50" rx="8"/>
+<text class="t" x="35" y="147">DataSF</text>
+<text class="s" x="35" y="166">neighborhood map</text>
+
+<rect class="built" x="240" y="60" width="180" height="110" rx="8"/>
+<text class="t on-built" x="255" y="85">1 Fetch</text>
+<text class="s on-built" x="255" y="108">rectangle query,</text>
+<text class="s on-built" x="255" y="126">exact boundary</text>
+<text class="s on-built" x="255" y="144">checked locally</text>
+
+<rect class="built" x="470" y="60" width="180" height="110" rx="8"/>
+<text class="t on-built" x="485" y="85">2 Select</text>
+<text class="s on-built" x="485" y="108">has a website</text>
+<text class="s on-built" x="485" y="126">site alive, own domain</text>
+<text class="s on-built" x="485" y="144">max 4 per cuisine</text>
+
+<rect class="built" x="700" y="60" width="180" height="110" rx="8"/>
+<text class="t on-built" x="715" y="85">3 Enrich</text>
+<text class="s on-built" x="715" y="108">obeys robots.txt</text>
+<text class="s on-built" x="715" y="126">LLM fills schema</text>
+<text class="s on-built" x="715" y="144">code checks quotes</text>
+
+<rect class="built" x="930" y="60" width="160" height="110" rx="8"/>
+<text class="t on-built" x="945" y="85">4 Build</text>
+<text class="s on-built" x="945" y="108">restaurants.jsonl</text>
+<text class="s on-built" x="945" y="126">SQLite with</text>
+<text class="s on-built" x="945" y="144">keyword search</text>
+
+<line class="ln" x1="190" y1="80" x2="238" y2="100" marker-end="url(#m2)"/>
+<line class="ln" x1="190" y1="150" x2="238" y2="130" marker-end="url(#m2)"/>
+<line class="ln" x1="420" y1="115" x2="468" y2="115" marker-end="url(#m2)"/>
+<text class="lbl" x="444" y="106" text-anchor="middle">240</text>
+<line class="ln" x1="650" y1="115" x2="698" y2="115" marker-end="url(#m2)"/>
+<text class="lbl" x="674" y="106" text-anchor="middle">30</text>
+<line class="ln" x1="880" y1="115" x2="928" y2="115" marker-end="url(#m2)"/>
+<text class="lbl" x="904" y="106" text-anchor="middle">24</text>
+
+<line class="ln" x1="560" y1="170" x2="560" y2="223" marker-end="url(#m2)"/>
+<rect class="box" x="470" y="225" width="180" height="55" rx="8"/>
+<text class="t" x="485" y="248">not_selected.json</text>
+<text class="s" x="485" y="268">210 kept, with reasons</text>
+<line class="ln" x1="790" y1="170" x2="790" y2="223" marker-end="url(#m2)"/>
+<rect class="box" x="700" y="225" width="180" height="55" rx="8"/>
+<text class="t" x="715" y="248">Page cache</text>
+<text class="s" x="715" y="268">re-extract, no refetch</text>
+</svg>
+</div>
+<figcaption>Numbers on the arrows are restaurants passing to the next step for the Mission. Nothing is thrown away: restaurants without a usable website go to <code>not_selected.json</code> with the reason, to be revisited later.</figcaption>
+</figure>
+
+<div class="funnel" aria-label="Funnel of Mission restaurants through the pipeline">
+<div class="row"><span>Inside the official Mission boundary</span><div class="bar"><i style="width:100%"></i></div><b>240</b></div>
+<div class="row"><span>Have name, cuisine and website</span><div class="bar"><i style="width:45.4%"></i></div><b>109</b></div>
+<div class="row"><span>Website alive and on its own domain</span><div class="bar"><i style="width:36.7%"></i></div><b>88</b></div>
+<div class="row"><span>Selected, at most 4 per cuisine</span><div class="bar"><i style="width:12.5%"></i></div><b>30</b></div>
+<div class="row"><span>Site readable (not blocked, not JS-only)</span><div class="bar"><i style="width:10.4%"></i></div><b>25</b></div>
+<div class="row"><span>Real restaurant site, enriched</span><div class="bar"><i style="width:10%"></i></div><b>24</b></div>
+</div>
+
+<div class="cols">
+<div><h3>Hijacked websites are a real risk</h3><p>Three Mission restaurants' old domains now serve gambling spam. Two redirect to another domain and are caught in step 2; one (Elsy's) serves spam on its own domain and is caught by the model's "is this a restaurant site?" check in step 3.</p></div>
+<div><h3>Evidence is checked by code, not trusted</h3><p>Every price, dietary, style and group claim must quote the page. The code confirms the quote is really on the page, or downgrades the value to unknown. Price level is computed from menu prices, not judged.</p></div>
+<div><h3>Blocks are respected</h3><p>Three sites refuse scripts and two render only with JavaScript. They keep their OpenStreetMap data and show as unknown elsewhere, rather than being scraped around the block.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="fallback">
+<div class="wrap">
+<h2>When the agent leaves the knowledge base, and when it says "I don't know"</h2>
+<figure>
+<div class="scroll">
+<svg viewBox="0 0 1100 410" role="img" aria-label="Fallback rule flowchart: search the knowledge base; if there are three or more good matches and the data is fresh and evidenced, answer from the knowledge base. Otherwise use web search; if confirmed online, use it with its URL; if not, say plainly that it could not be verified.">
+<defs><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<rect class="box plan" x="20" y="110" width="170" height="60" rx="8"/>
+<text class="t" x="35" y="135">Search the KB</text>
+<text class="s" x="35" y="155">hard filters first</text>
+
+<polygon class="box plan" points="320,90 410,140 320,190 230,140"/>
+<text class="s" x="320" y="136" text-anchor="middle">3+ good</text>
+<text class="s" x="320" y="154" text-anchor="middle">matches?</text>
+
+<polygon class="box plan" points="560,90 650,140 560,190 470,140"/>
+<text class="s" x="560" y="136" text-anchor="middle">fresh, with</text>
+<text class="s" x="560" y="154" text-anchor="middle">evidence?</text>
+
+<rect class="box plan" x="860" y="110" width="220" height="60" rx="8"/>
+<text class="t" x="875" y="135">Answer from the KB</text>
+<text class="s" x="875" y="155">cite source and date</text>
+
+<rect class="box plan" x="470" y="240" width="180" height="55" rx="8"/>
+<text class="t" x="485" y="263">Web search</text>
+<text class="s" x="485" y="283">official sites first</text>
+
+<polygon class="box plan" points="780,217 870,267 780,317 690,267"/>
+<text class="s" x="780" y="263" text-anchor="middle">confirmed</text>
+<text class="s" x="780" y="281" text-anchor="middle">online?</text>
+
+<rect class="box plan" x="920" y="240" width="160" height="55" rx="8"/>
+<text class="t" x="935" y="263">Use it</text>
+<text class="s" x="935" y="283">with its URL</text>
+
+<rect class="box plan" x="690" y="345" width="180" height="55" rx="8"/>
+<text class="t" x="705" y="368">Say so plainly</text>
+<text class="s" x="705" y="388">"couldn't verify"</text>
+
+<line class="ln" x1="190" y1="140" x2="228" y2="140" marker-end="url(#m3)"/>
+<line class="ln" x1="410" y1="140" x2="468" y2="140" marker-end="url(#m3)"/>
+<text class="lbl" x="439" y="132" text-anchor="middle">yes</text>
+<line class="ln" x1="650" y1="140" x2="858" y2="140" marker-end="url(#m3)"/>
+<text class="lbl" x="754" y="132" text-anchor="middle">yes</text>
+<path class="ln" d="M320,190V267H468" marker-end="url(#m3)"/>
+<text class="lbl" x="330" y="232">no</text>
+<line class="ln" x1="560" y1="190" x2="560" y2="238" marker-end="url(#m3)"/>
+<text class="lbl" x="570" y="218">no</text>
+<line class="ln" x1="650" y1="267" x2="688" y2="267" marker-end="url(#m3)"/>
+<line class="ln" x1="870" y1="267" x2="918" y2="267" marker-end="url(#m3)"/>
+<text class="lbl" x="894" y="259" text-anchor="middle">yes</text>
+<line class="ln" x1="780" y1="317" x2="780" y2="343" marker-end="url(#m3)"/>
+<text class="lbl" x="790" y="335">no</text>
+</svg>
+</div>
+<figcaption>Next step. Today all three search lanes run on every request, which is simple and thorough but spends web searches the knowledge base sometimes makes unnecessary. This rule would skip them when the knowledge base settles every hard requirement.</figcaption>
+</figure>
+<div class="cols">
+<div><h3>"Fresh, with evidence" means</h3><p>Hours checked within 30 days; the date is not a public holiday; every dietary claim the group needs has a quote; the party size is not ruled out. Already built: on a holiday, regular hours never count as proof either way.</p></div>
+<div><h3>Allergies are never confirmed</h3><p>No website can guarantee allergen safety, so the agent always tells the group to confirm allergies with the restaurant, even when the menu labels a dish.</p></div>
+<div><h3>"I don't know" is an output</h3><p>Every unverified hard requirement is listed per pick as "confirm with the restaurant". In the test run that is Christmas hours for every pick, and halal for all but one.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="evals">
+<div class="wrap">
+<h2>Evals: pass is written down before the run</h2>
+<p>Each case in <code>evals/cases.json</code> states what must happen before the pipeline runs. Every case runs twice, because the model's judgments vary from run to run, and every run also gets eight general checks: all agents ran, picks have a website and phone, every claim carries a quote, no pick breaks a hard rule, unknowns are disclosed, holiday honesty, web-only picks have evidence, and the order matches the scores.</p>
+<div class="figs">
+<div><b>7</b><span>cases, pass criteria fixed before the run</span></div>
+<div><b>14/14</b><span>runs fully passed (each case twice)</span></div>
+<div><b>132/132</b><span>checks passed</span></div>
+<div><b>21</b><span>unit tests, one per failure found</span></div>
+</div>
+<table class="stack">
+<thead><tr><th>Case</th><th>What must happen</th><th>Runs 1 · 2</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td data-l="Case"><code>brief_holiday_group</code></td><td data-l="What must happen">The brief&#x27;s own example: big group, two diets, public holiday, so hours cannot be confirmed from regular hours.</td><td data-l="Runs 1 · 2" class="num">12/12 · 12/12</td><td data-l="Result"><span class="tag b">Pass</span></td></tr>
+<tr><td data-l="Case"><code>big_group_vegan</code></td><td data-l="What must happen">Shizen is fully vegan but says &#x27;maximum party size is four people&#x27;; a group of 6 must not get it.</td><td data-l="Runs 1 · 2" class="num">11/11 · 11/11</td><td data-l="Result"><span class="tag b">Pass</span></td></tr>
+<tr><td data-l="Case"><code>small_group_vegan</code></td><td data-l="What must happen">For 2 people the party limit no longer applies: the two fully vegan restaurants should lead.</td><td data-l="Runs 1 · 2" class="num">9/9 · 9/9</td><td data-l="Result"><span class="tag b">Pass</span></td></tr>
+<tr><td data-l="Case"><code>gluten_free_korean</code></td><td data-l="What must happen">The only Korean restaurant says its dishes cannot be made without gluten: the honest answer is that the knowledge base has none.</td><td data-l="Runs 1 · 2" class="num">9/9 · 9/9</td><td data-l="Result"><span class="tag b">Pass</span></td></tr>
+<tr><td data-l="Case"><code>cheap_mexican</code></td><td data-l="What must happen">Budget $ must rule out $$ taquerias and keep the $ ones.</td><td data-l="Runs 1 · 2" class="num">9/9 · 9/9</td><td data-l="Result"><span class="tag b">Pass</span></td></tr>
+<tr><td data-l="Case"><code>closed_day</code></td><td data-l="What must happen">Prubechu&#x27;s hours are &#x27;W-Sa&#x27;; on a Tuesday night it must not be reported as open.</td><td data-l="Runs 1 · 2" class="num">8/8 · 8/8</td><td data-l="Result"><span class="tag b">Pass</span></td></tr>
+<tr><td data-l="Case"><code>closed_day_early</code></td><td data-l="What must happen">Same Tuesday at 7pm, inside Prubechu's evening hours: only the fact that its schedule leaves Tuesday out can rule it out.</td><td data-l="Runs 1 · 2" class="num">8/8 · 8/8</td><td data-l="Result"><span class="tag b">Pass</span></td></tr>
+</tbody>
+</table>
+<p class="foot">Eval run 20261210-174324. Rerun with <code>uv run -m evals.run_evals --repeat 2</code>; unit tests with <code>uv run pytest</code>.</p>
+<h3 style="margin-top:32px">What testing found, and the fix for each</h3>
+<p>Four rounds of eval runs found eight problems. Two were in the grader rather than the app: a grader can be wrong in both directions, so failing and passing runs were both read, not just counted.</p>
+<table class="stack">
+<thead><tr><th>#</th><th>Found</th><th>Why</th><th>Fix, now a regression test</th></tr></thead>
+<tbody>
+<tr><td data-l="#">1</td><td data-l="Found"><b>Prubechu called open on a Tuesday</b></td><td data-l="Why">its site says &quot;M-T [closed]&quot;</td><td data-l="Fix">the model only reads the hours; code works out days and times</td></tr>
+<tr><td data-l="#">2</td><td data-l="Found"><b>That case then passed for the wrong reason</b></td><td data-l="Why">21:30 is its closing time, not why it&#x27;s shut</td><td data-l="Fix">a 7pm Tuesday case; code reads closed days and forms like &quot;Su 11a&quot;</td></tr>
+<tr><td data-l="#">3</td><td data-l="Found"><b>San Ho Won ranked #1</b></td><td data-l="Why">excluded for gluten, it came back from the web as &quot;SAN HO WON&quot;</td><td data-l="Fix">a restaurant already excluded stays excluded wherever it reappears</td></tr>
+<tr><td data-l="#">4</td><td data-l="Found"><b>The grader passed that run</b></td><td data-l="Why">it compared names case-sensitively</td><td data-l="Fix">the grader compares names the way the pipeline does</td></tr>
+<tr><td data-l="#">5</td><td data-l="Found"><b>The grader failed a correct answer</b></td><td data-l="Why">Apna Chulha&#x27;s page: &quot;Friday December 25th… 11:00 AM - 11:00 PM&quot;</td><td data-l="Fix">one shared holiday rule: the holiday&#x27;s name or date counts, a bare &quot;holiday&quot; doesn&#x27;t</td></tr>
+<tr><td data-l="#">6</td><td data-l="Found"><b>Fully vegan places tied with a taqueria</b></td><td data-l="Why">two vegan dishes scored like a vegan menu</td><td data-l="Fix">diet score follows the evidenced level: dedicated 100, many 90, some 70</td></tr>
+<tr><td data-l="#">7</td><td data-l="Found"><b>Chinese food offered for a Guamanian request</b></td><td data-l="Why">the web lane treated cuisine as optional</td><td data-l="Fix">a chosen cuisine is a hard requirement</td></tr>
+<tr><td data-l="#">8</td><td data-l="Found"><b>A page title ranked as a restaurant</b></td><td data-l="Why">&quot;Mission District San Francisco Restaurant Menus&quot;, nothing confirmed</td><td data-l="Fix">a web-only find needs at least one confirmed requirement</td></tr>
+</tbody>
+</table>
+<h3 style="margin-top:32px">What these evals can't see yet</h3>
+<ul class="dec">
+<li><b>Answer quality.</b> Whether "catering for events" really means a table for 8 needs the LLM judge with a rubric and human review, which are not built yet.</li>
+<li><b>Whether web sources are right.</b> Code confirms each quote is on its page, not that the page is true or current.</li>
+<li><b>Thin coverage.</b> Only the Mission is in the knowledge base, so there is no case for a neighborhood the knowledge base barely covers.</li>
+<li><b>Rare flips.</b> Two runs per case catch obvious variation, not a failure that shows up one run in twenty.</li>
+</ul>
+</div>
+</section>
+
+<section class="band alt" id="status">
+<div class="wrap">
+<h2>Build status: data first, then one layer at a time</h2>
+<table class="stack">
+<thead><tr><th>Component</th><th>Status</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td data-l="Component">KB pipeline: fetch, select, enrich, build</td><td data-l="Status"><span class="tag b">Built</span></td><td data-l="What it is">Mission: 29 restaurants, rerunnable with one command</td></tr>
+<tr><td data-l="Component">Knowledge-base search</td><td data-l="Status"><span class="tag b">Built</span></td><td data-l="What it is">SQL filters plus keyword search; unknowns flagged, exclusions explained</td></tr>
+<tr><td data-l="Component">Eight agents in a LangGraph pipeline</td><td data-l="Status"><span class="tag b">Built</span></td><td data-l="What it is">Query writer, three search lanes, analyzer, link checker, checker, scorer</td></tr>
+<tr><td data-l="Component">Model routing</td><td data-l="Status"><span class="tag b">Built</span></td><td data-l="What it is">gpt-5.4-mini, one retry, then gpt-5.4; template fallbacks if all fail</td></tr>
+<tr><td data-l="Component">Trace</td><td data-l="Status"><span class="tag b">Built</span></td><td data-l="What it is">Every agent's input, decisions, model and tool calls in traces/&lt;run&gt;.json</td></tr>
+<tr><td data-l="Component">Regression tests</td><td data-l="Status"><span class="tag b">Built</span></td><td data-l="What it is">21 tests, one per failure found in real runs or evals</td></tr>
+<tr><td data-l="Component">More neighborhoods</td><td data-l="Status"><span class="tag n">Next</span></td><td data-l="What it is">Two covered well, one covered thinly on purpose</td></tr>
+<tr><td data-l="Component">Eval cases and code graders</td><td data-l="Status"><span class="tag b">Built</span></td><td data-l="What it is">7 cases with pass defined up front, run twice each: 132/132 checks pass</td></tr>
+<tr><td data-l="Component">LLM judge and human review</td><td data-l="Status"><span class="tag n">Next</span></td><td data-l="What it is">Rubric for answer quality; a review sheet for the cases code can't grade</td></tr>
+<tr><td data-l="Component">Fallback rule to skip web search</td><td data-l="Status"><span class="tag p">Planned</span></td><td data-l="What it is">Only search the web when the knowledge base falls short</td></tr>
+<tr><td data-l="Component">Planner screen, backend API, deployment</td><td data-l="Status"><span class="tag p">Planned</span></td><td data-l="What it is">Form, trace view beside picks, FastAPI service running online</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="band" id="decisions">
+<div class="wrap">
+<h2>Decisions so far, and why</h2>
+<ul class="dec">
+<li><b>OpenStreetMap, not Google Places or Yelp.</b> Its licence (ODbL) allows bulk storage with attribution; Google's and Yelp's terms restrict keeping their data.</li>
+<li><b>Simplest retrieval first.</b> SQL filters plus keyword search over a few hundred restaurants. Embeddings are added only if an eval shows keyword search missing good matches.</li>
+<li><b>A website must stay on its own domain.</b> A plain "does it load" check passed La Taqueria's old domain, which now serves gambling spam.</li>
+<li><b><code>gpt-5.4-mini</code> for extraction.</b> Reading a page and filling fields needs no large model; the model is a setting so evals can compare.</li>
+<li><b>One dedicated agent per task, chained in LangGraph.</b> A fixed order is easy to trace and test; no queues, because one request is one run.</li>
+<li><b>Requirements come from code, the queries from a model.</b> Stable requirement keys let the analyzer, scorer and tests line up; the model only writes search phrasings, with no negation, since search engines read "no pork" as "pork".</li>
+<li><b>Ranking is computed, never generated.</b> Unknown and mismatch both score zero, so thin evidence can't rank high, and weights can change without searching again.</li>
+<li><b>Every failure becomes a test.</b> Reading traces and eval results found fourteen problems, from regular hours misread on Christmas Day to an excluded restaurant coming back from the web; each has a regression test.</li>
+<li><b>The model reads, code decides.</b> Opening hours, price level and diet strength are extracted by the model and judged in code, so the same quote always gives the same answer.</li>
+<li><b>Read passing runs too.</b> A 100% score once hid a wrong #1 pick; two of the eight problems the evals found were in the grader.</li>
+<li><b>Unknown beats a guess.</b> Missing facts stay unknown in the data, and the agent says so rather than inventing an answer.</li>
+</ul>
+<p class="foot" style="margin-top:22px">Restaurant data © OpenStreetMap contributors (ODbL). Neighborhood boundaries from DataSF. Counts are from the Mission run of the pipeline.</p>
+</div>
+</section>
+
+</body>
+</html>

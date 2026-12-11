@@ -1,0 +1,2079 @@
+{
+  "case": {
+    "id": "big_group_vegan",
+    "why": "Shizen is fully vegan but says 'maximum party size is four people'; a group of 6 must not get it.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 6,
+      "diets": [
+        "vegan"
+      ],
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "must_exclude": [
+        "Shizen",
+        "YAMO"
+      ],
+      "must_not_rank": [
+        "Shizen",
+        "YAMO"
+      ]
+    }
+  },
+  "checks": {
+    "report_checked": {
+      "pass": true,
+      "detail": "report problems: []"
+    },
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "shortfalls_penalized": {
+      "pass": true,
+      "detail": "elsewhere or unreachable without a penalty: []"
+    },
+    "web_picks_have_evidence": {
+      "pass": true,
+      "detail": "web picks with nothing confirmed: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[99, 96, 87, 84, 69]"
+    },
+    "site_tools_on_domain": {
+      "pass": true,
+      "detail": "off the restaurant's domain: []"
+    },
+    "site_tools_within_budget": {
+      "pass": true,
+      "detail": "over 4 tool calls: []"
+    },
+    "site_tools_used": {
+      "pass": true,
+      "detail": "no lookup at all: []"
+    },
+    "site_tools_well_formed": {
+      "pass": true,
+      "detail": "bad tool calls: []"
+    },
+    "site_tools_worked": {
+      "pass": true,
+      "detail": "0/14 tool calls failed: []"
+    },
+    "excludes Shizen": {
+      "pass": true,
+      "detail": "excluded=['yamo', 'shizen', 'shizen']"
+    },
+    "excludes YAMO": {
+      "pass": true,
+      "detail": "excluded=['yamo', 'shizen', 'shizen']"
+    },
+    "does not rank Shizen": {
+      "pass": true,
+      "detail": "ranked=['Cha-Ya Vegetarian', 'Los Yaquis', 'Rosamunde Sausage Grill', 'Punjab Restaurant', 'Taqueria La Cumbre']"
+    },
+    "does not rank YAMO": {
+      "pass": true,
+      "detail": "ranked=['Cha-Ya Vegetarian', 'Los Yaquis', 'Rosamunde Sausage Grill', 'Punjab Restaurant', 'Taqueria La Cumbre']"
+    }
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 6 together",
+      "hard": true
+    },
+    {
+      "key": "diet_vegan",
+      "text": "has vegan options",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission restaurants in San Francisco that can seat 6 together and have vegan options.",
+    "web_queries": [
+      "vegan Mission San Francisco group of 6",
+      "Mission San Francisco large party vegan",
+      "Mission San Francisco vegan options open seating 6"
+    ],
+    "site_terms": "vegan group of 6 seating",
+    "dishes": []
+  },
+  "ranked": [
+    {
+      "key": "chayasf.com",
+      "origin": "kb",
+      "id": "osm-node-9405814283",
+      "name": "Cha-Ya Vegetarian",
+      "website": "https://www.chayasf.com/",
+      "phone": "+1 415-252-7825",
+      "address": "762 Valencia Street, San Francisco, CA",
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/9405814283",
+        "https://www.chayasf.com/",
+        "https://cha-ya-vegetarian-japanese-restaurant.square.site/",
+        "https://chayasf.com",
+        "https://www.chayasf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"20% gratuity will be added for parties of 6 or more\"",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 100,
+          "evidence": "\"An all Vegan-vegetarian Japanese restaurant\"",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 98,
+        "nearby": 99,
+        "verified": 100
+      },
+      "distance_km": 0.51,
+      "fit": 98,
+      "trust": 100,
+      "penalties": [],
+      "overall": 99,
+      "rank": 1
+    },
+    {
+      "key": "losyaquisrestaurant.com",
+      "origin": "kb",
+      "id": "osm-node-14418809910",
+      "name": "Los Yaquis",
+      "website": "https://losyaquisrestaurant.com/",
+      "phone": "+1 415-341-0110",
+      "address": "328 South Van Ness Avenue, San Francisco, CA",
+      "lat": 37.7679296,
+      "lon": -122.4179671,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/14418809910",
+        "https://losyaquisrestaurant.com/",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-drink-menu",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party",
+        "https://losyaquisrestaurant.com",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-catering",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Groups and Parties\"",
+          "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Enchiladas Verdes Vegan\"",
+          "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 92,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.35,
+      "fit": 94,
+      "trust": 100,
+      "penalties": [],
+      "overall": 96,
+      "rank": 2
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "https://www.rosamundesausagegrill.com",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/party",
+        "http://rosamundesausagegrill.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "\"Book your party today!\"",
+          "source_url": "https://rosamundesausagegrill.com/party",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"we offer... vegan options\"",
+          "source_url": "https://rosamundesausagegrill.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 92,
+        "nearby": 60,
+        "verified": 100
+      },
+      "distance_km": 1.49,
+      "fit": 83,
+      "trust": 100,
+      "penalties": [],
+      "overall": 87,
+      "rank": 3
+    },
+    {
+      "key": "missionpunjabasianfood.com",
+      "origin": "kb",
+      "id": "osm-node-10652851800",
+      "name": "Punjab Restaurant",
+      "website": "https://missionpunjabasianfood.com/",
+      "phone": "+1 415-282-4011",
+      "address": "2838 24th Street, San Francisco, CA",
+      "lat": 37.7529279,
+      "lon": -122.4088748,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/10652851800",
+        "https://missionpunjabasianfood.com/",
+        "https://missionpunjabasianfood.com/menu-sections",
+        "https://missionpunjabasianfood.com",
+        "https://missionpunjabasianfood.com/menu-sections"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Group reservations call 415-282-4011\"",
+          "source_url": "https://missionpunjabasianfood.com",
+          "basis": "quoted"
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegan and vegetarian options\"",
+          "source_url": "https://missionpunjabasianfood.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 90,
+        "nearby": 55,
+        "verified": 100
+      },
+      "distance_km": 1.63,
+      "fit": 80,
+      "trust": 100,
+      "penalties": [],
+      "overall": 84,
+      "rank": 4
+    },
+    {
+      "key": "tlctaco.com",
+      "origin": "kb",
+      "id": "osm-node-4818955821",
+      "name": "Taqueria La Cumbre",
+      "website": "https://www.tlctaco.com/",
+      "phone": "+1 415-863-8205",
+      "address": "515 Valencia Street, San Francisco, CA 94110",
+      "lat": 37.7645731,
+      "lon": -122.421714,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4818955821",
+        "https://www.tlctaco.com/",
+        "https://www.tlctaco.com/menus/",
+        "https://www.tlctaco.com/menus",
+        "https://www.tlctaco.com/menu/catering",
+        "https://www.tlctaco.com/menu/vegan"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "catering or takeout says nothing about seating a group (\"Family Fiesta (serves 6 persons)\")",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": null
+        },
+        "diet_vegan": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Vegan Burrito\"",
+          "source_url": "https://www.tlctaco.com/menus",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party"
+      ],
+      "factors": {
+        "requirements": 45,
+        "nearby": 100,
+        "verified": 100
+      },
+      "distance_km": 0.21,
+      "fit": 61,
+      "trust": 100,
+      "penalties": [],
+      "overall": 69,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Cha-Ya Vegetarian fits your group best",
+    "top_pick": "Cha-Ya Vegetarian",
+    "paragraphs": [
+      "Cha-Ya Vegetarian is the best fit for your six in the Mission because it already confirms both things you need: it can seat a group of 6 together, and it has vegan options. There’s nothing left to confirm, so you can move straight to planning the reservation without extra back-and-forth.",
+      "If you want a lower-listed-price backup, Los Yaquis and Rosamunde Sausage Grill are both in the Mission at $$, and both confirm seating for a group of 6 together plus vegan options. Los Yaquis specifically lists Enchiladas Verdes Vegan. Rosamunde Sausage Grill also confirms vegan options, but there’s nothing else in the details that makes it easier or more certain than Los Yaquis for your group.",
+      "Punjab Restaurant is another workable choice if you want a place that confirms group reservations and vegan and vegetarian options, but its listed price is not given here. Taqueria La Cumbre confirms a Vegan Burrito, but you’d still need to ask whether it can seat six together before you book."
+    ],
+    "words": 172
+  },
+  "excluded": [
+    {
+      "name": "YAMO",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"if you have a big group...this place ain't for you!\")"
+      ],
+      "website": "https://yamosf.net/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"maximum party size is four people\")"
+      ],
+      "website": "https://www.shizensf.com/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "checker",
+      "reasons": [
+        "already excluded as Shizen: not for groups (\"maximum party size is four people\")"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T09:41:33.475+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 6,
+          "diets": [
+            "vegan"
+          ],
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 236,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":6,\"cuisines\":[],\"diets\":[\"vegan\"],\"allergies\":[]}\nHoliday: none\nRequirements to search for:\n- can seat a group of 6 together\n- has vegan options",
+          "ms": 2703,
+          "input_tokens": 489,
+          "output_tokens": 79,
+          "output": {
+            "summary": "Find Mission restaurants in San Francisco that can seat 6 together and have vegan options.",
+            "web_queries": [
+              "vegan Mission San Francisco group of 6",
+              "Mission San Francisco large party vegan",
+              "Mission San Francisco vegan options open seating 6"
+            ],
+            "site_terms": "vegan group of 6 seating",
+            "dishes": []
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 6 together",
+              "hard": true
+            },
+            {
+              "key": "diet_vegan",
+              "text": "has vegan options",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission restaurants in San Francisco that can seat 6 together and have vegan options.",
+        "web_queries": [
+          "vegan Mission San Francisco group of 6",
+          "Mission San Francisco large party vegan",
+          "Mission San Francisco vegan options open seating 6"
+        ],
+        "site_terms": "vegan group of 6 seating",
+        "dishes": []
+      },
+      "ms": 2703
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T09:41:36.179+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": null,
+        "budget": null,
+        "diets": [
+          "vegan"
+        ],
+        "party_size": 6,
+        "dishes": []
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": null,
+            "diets": [
+              "vegan"
+            ],
+            "party_size": 6,
+            "text": null,
+            "dishes": []
+          },
+          "matched": 160,
+          "fully_verified": 5,
+          "with_dish": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "YAMO",
+          "reasons": [
+            "not for groups (\"if you have a big group...this place ain't for you!\")"
+          ]
+        },
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "not for groups (\"maximum party size is four people\")"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Curry Up Now",
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Punjab Restaurant",
+          "Los Yaquis",
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "The Willows"
+        ],
+        "matched": 160,
+        "fully_verified": 5
+      },
+      "ms": 11
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T09:41:36.190+00:00",
+      "input": {
+        "restaurants": [
+          "Curry Up Now",
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Punjab Restaurant",
+          "Los Yaquis",
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "The Willows"
+        ],
+        "terms": "vegan group of 6 seating",
+        "max_tool_calls": 4
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 197,
+          "input": "Restaurant: Curry Up Now\nWebsite: curryupnow.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegan options\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2142,
+          "input_tokens": 481,
+          "output_tokens": 23,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party vegan menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party vegan menu",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1087,
+          "results": [
+            "https://curryupnow.com/blog/indian-food-truck-catering-bay-area",
+            "https://www.curryupnow.com/blog/halal-catering-for-company-events",
+            "https://curryupnow.com/blog/indian-catering-holiday-party"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2464,
+          "input_tokens": 1187,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"group seating 6 reservations dine in\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "group seating 6 reservations dine in",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 766,
+          "results": [
+            "https://curryupnow.com/blog/indian-restaurant-and-bar-flower-mound",
+            "https://www.curryupnow.com/smyrna",
+            "https://curryupnow.com/blog/indian-food-close-to-palo-alto"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2582,
+          "input_tokens": 1954,
+          "output_tokens": 41,
+          "output": {
+            "tool_calls": [],
+            "text": "Site confirms vegan options. It also shows group seating/reservations for some locations, but I couldn’t confirm a general seated group-of-6 guarantee for the restaurant from the site."
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 196,
+          "input": "Restaurant: Señor Sisig\nWebsite: senorsisig.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegan options\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2064,
+          "input_tokens": 484,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"group of 6 seating vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "group of 6 seating vegan options",
+          "include_domains": [
+            "senorsisig.com"
+          ],
+          "ms": 1026,
+          "results": [
+            "https://www.senorsisig.com/menu",
+            "https://www.senorsisig.com/location/sf-mission",
+            "https://www.senorsisig.com/food-trucks"
+          ],
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2678,
+          "input_tokens": 1307,
+          "output_tokens": 35,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says yes on vegan options and shows outdoor “Great for Groups” seating, but it does not clearly confirm seating a group of 6 together."
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 199,
+          "input": "Restaurant: Cha-Ya Vegetarian\nWebsite: chayasf.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegan options\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2151,
+          "input_tokens": 481,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"large party vegan menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "large party vegan menu",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 3033,
+          "results": [
+            "https://chayasf.com",
+            "https://www.chayasf.com"
+          ],
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 3099,
+          "input_tokens": 1351,
+          "output_tokens": 42,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says yes: Cha-Ya is all vegan, and it adds 20% gratuity for parties of 6 or more, which supports seating a group of 6 together."
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 214,
+          "input": "Restaurant: Punjab Restaurant\nWebsite: missionpunjabasianfood.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegan options\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2023,
+          "input_tokens": 491,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "missionpunjabasianfood.com"
+          ],
+          "ms": 973,
+          "results": [
+            "https://missionpunjabasianfood.com"
+          ],
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2411,
+          "input_tokens": 823,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "missionpunjabasianfood.com"
+          ],
+          "ms": 975,
+          "results": [
+            "https://missionpunjabasianfood.com",
+            "https://missionpunjabasianfood.com/menu-sections"
+          ],
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2384,
+          "input_tokens": 1240,
+          "output_tokens": 33,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it can host events and has family-style seating, which supports seating 6 together, but it does not clearly list vegan options."
+          },
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 204,
+          "input": "Restaurant: Los Yaquis\nWebsite: losyaquisrestaurant.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegan options\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2132,
+          "input_tokens": 484,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "losyaquisrestaurant.com"
+          ],
+          "ms": 1044,
+          "results": [
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party",
+            "https://losyaquisrestaurant.com",
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-catering"
+          ],
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2570,
+          "input_tokens": 1059,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "losyaquisrestaurant.com"
+          ],
+          "ms": 1110,
+          "results": [
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+            "https://losyaquisrestaurant.com"
+          ],
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2686,
+          "input_tokens": 1959,
+          "output_tokens": 37,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it can host groups up to 48, so 6 together is fine; it also lists vegan dishes/options like Enchiladas Verdes Vegan."
+          },
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 183,
+          "input": "Restaurant: Rosamunde Sausage Grill\nWebsite: rosamundesausagegrill.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegan options\n\nStill to check: group_size",
+          "ms": 2051,
+          "input_tokens": 494,
+          "output_tokens": 23,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"group seating 6 vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "group seating 6 vegan options",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 489,
+          "results": [
+            "https://www.rosamundesausagegrill.com",
+            "https://rosamundesausagegrill.com/food-menu"
+          ],
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2553,
+          "input_tokens": 1003,
+          "output_tokens": 23,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"reservations large party 6\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "reservations large party 6",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 2452,
+          "results": [
+            "https://rosamundesausagegrill.com/party",
+            "https://rosamundesausagegrill.com/food-menu",
+            "http://rosamundesausagegrill.com"
+          ],
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2693,
+          "input_tokens": 2002,
+          "output_tokens": 33,
+          "output": {
+            "tool_calls": [],
+            "text": "Site confirms vegan options and a groups/parties page, but it does not clearly state that a group of 6 can be seated together."
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 164,
+          "input": "Restaurant: Taqueria La Cumbre\nWebsite: tlctaco.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegan options\n\nStill to check: group_size",
+          "ms": 2107,
+          "input_tokens": 478,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"large party seating 6 vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "large party seating 6 vegan options",
+          "include_domains": [
+            "tlctaco.com"
+          ],
+          "ms": 1185,
+          "results": [
+            "https://www.tlctaco.com/menus",
+            "https://www.tlctaco.com/menu/catering",
+            "https://www.tlctaco.com/menu/vegan"
+          ],
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2683,
+          "input_tokens": 1679,
+          "output_tokens": 40,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it has vegan options, and it shows party/family orders that serve 6; it does not explicitly confirm dining room seating for a group of 6 together."
+          },
+          "restaurant": "osm-node-4818955821"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 157,
+          "input": "Restaurant: The Willows\nWebsite: thewillowssf.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegan options\n\nStill to check: vegan",
+          "ms": 1821,
+          "input_tokens": 478,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegan options\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan options",
+          "include_domains": [
+            "thewillowssf.com"
+          ],
+          "ms": 1021,
+          "results": [],
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2566,
+          "input_tokens": 523,
+          "output_tokens": 18,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "menu",
+          "include_domains": [
+            "thewillowssf.com"
+          ],
+          "ms": 2145,
+          "results": [
+            "https://thewillowssf.com/events",
+            "https://thewillowssf.com/press",
+            "https://thewillowssf.com"
+          ],
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2912,
+          "input_tokens": 1546,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"https://thewillowssf.com\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "https://thewillowssf.com",
+          "ms": 342,
+          "status": 200,
+          "final_url": "https://thewillowssf.com",
+          "chars": 600,
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2871,
+          "input_tokens": 1744,
+          "output_tokens": 39,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms hours and has a menu, but I couldn’t confirm any vegan options; it also doesn’t explicitly say whether a group of 6 can be seated together."
+          },
+          "restaurant": "osm-node-3595467593"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Curry Up Now",
+          "id": "osm-node-13841356416",
+          "domain": "curryupnow.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "Site confirms vegan options. It also shows group seating/reservations for some locations, but I couldn’t confirm a general seated group-of-6 guarantee for the restaurant from the site."
+        },
+        {
+          "restaurant": "Señor Sisig",
+          "id": "osm-way-258962187",
+          "domain": "senorsisig.com",
+          "how": "tools",
+          "tool_calls": 1,
+          "answer": "The site says yes on vegan options and shows outdoor “Great for Groups” seating, but it does not clearly confirm seating a group of 6 together."
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "id": "osm-node-9405814283",
+          "domain": "chayasf.com",
+          "how": "tools",
+          "tool_calls": 1,
+          "answer": "The site says yes: Cha-Ya is all vegan, and it adds 20% gratuity for parties of 6 or more, which supports seating a group of 6 together."
+        },
+        {
+          "restaurant": "Punjab Restaurant",
+          "id": "osm-node-10652851800",
+          "domain": "missionpunjabasianfood.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says it can host events and has family-style seating, which supports seating 6 together, but it does not clearly list vegan options."
+        },
+        {
+          "restaurant": "Los Yaquis",
+          "id": "osm-node-14418809910",
+          "domain": "losyaquisrestaurant.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says it can host groups up to 48, so 6 together is fine; it also lists vegan dishes/options like Enchiladas Verdes Vegan."
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "id": "osm-node-1168850885",
+          "domain": "rosamundesausagegrill.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "Site confirms vegan options and a groups/parties page, but it does not clearly state that a group of 6 can be seated together."
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "id": "osm-node-4818955821",
+          "domain": "tlctaco.com",
+          "how": "tools",
+          "tool_calls": 1,
+          "answer": "The site says it has vegan options, and it shows party/family orders that serve 6; it does not explicitly confirm dining room seating for a group of 6 together."
+        },
+        {
+          "restaurant": "The Willows",
+          "id": "osm-node-3595467593",
+          "domain": "thewillowssf.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site confirms hours and has a menu, but I couldn’t confirm any vegan options; it also doesn’t explicitly say whether a group of 6 can be seated together."
+        }
+      ],
+      "output": {
+        "osm-node-13841356416": [
+          "https://curryupnow.com/blog/indian-food-truck-catering-bay-area",
+          "https://www.curryupnow.com/blog/halal-catering-for-company-events",
+          "https://curryupnow.com/blog/indian-catering-holiday-party",
+          "https://curryupnow.com/blog/indian-restaurant-and-bar-flower-mound",
+          "https://www.curryupnow.com/smyrna",
+          "https://curryupnow.com/blog/indian-food-close-to-palo-alto"
+        ],
+        "osm-way-258962187": [
+          "https://www.senorsisig.com/menu",
+          "https://www.senorsisig.com/location/sf-mission",
+          "https://www.senorsisig.com/food-trucks"
+        ],
+        "osm-node-9405814283": [
+          "https://chayasf.com",
+          "https://www.chayasf.com"
+        ],
+        "osm-node-10652851800": [
+          "https://missionpunjabasianfood.com",
+          "https://missionpunjabasianfood.com/menu-sections"
+        ],
+        "osm-node-14418809910": [
+          "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party",
+          "https://losyaquisrestaurant.com",
+          "https://losyaquisrestaurant.com/san-francisco-los-yaquis-catering",
+          "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu"
+        ],
+        "osm-node-1168850885": [
+          "https://www.rosamundesausagegrill.com",
+          "https://rosamundesausagegrill.com/food-menu",
+          "https://rosamundesausagegrill.com/party",
+          "http://rosamundesausagegrill.com"
+        ],
+        "osm-node-4818955821": [
+          "https://www.tlctaco.com/menus",
+          "https://www.tlctaco.com/menu/catering",
+          "https://www.tlctaco.com/menu/vegan"
+        ],
+        "osm-node-3595467593": [
+          "https://thewillowssf.com/events",
+          "https://thewillowssf.com/press",
+          "https://thewillowssf.com"
+        ]
+      },
+      "ms": 22470
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T09:41:58.661+00:00",
+      "input": {
+        "queries": [
+          "vegan Mission San Francisco group of 6",
+          "Mission San Francisco large party vegan",
+          "Mission San Francisco vegan options open seating 6"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegan Mission San Francisco group of 6",
+          "include_domains": null,
+          "ms": 973,
+          "results": [
+            "https://www.veganblatt.com/a/vegan-san-francisco",
+            "https://www.sfvs.org/mission",
+            "https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner",
+            "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+            "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco large party vegan",
+          "include_domains": null,
+          "ms": 1087,
+          "results": [
+            "https://superfinekitchen.com/blog/tips-for-hosting-a-large-corporate-holiday-party-in-san-francisco",
+            "https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner",
+            "https://m.yelp.com/search?find_desc=Large+Group+Dining&find_loc=Mission%2C+San+Francisco%2C+CA",
+            "https://devourtours.com/blog/best-vegan-restaurants-san-francisco",
+            "https://www.veganblatt.com/a/vegan-san-francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco vegan options open seating 6",
+          "include_domains": null,
+          "ms": 1562,
+          "results": [
+            "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+            "https://www.yelp.com/search?cflt=vegan&find_loc=Mission%2C+San+Francisco%2C+CA+94110",
+            "https://www.veganblatt.com/a/vegan-san-francisco",
+            "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+            "https://www.happycow.net/reviews/mission-chinese-restaurant-san-francisco-82207"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.veganblatt.com/a/vegan-san-francisco",
+        "https://www.sfvs.org/mission",
+        "https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner",
+        "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+        "https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan",
+        "https://superfinekitchen.com/blog/tips-for-hosting-a-large-corporate-holiday-party-in-san-francisco",
+        "https://m.yelp.com/search?find_desc=Large+Group+Dining&find_loc=Mission%2C+San+Francisco%2C+CA",
+        "https://devourtours.com/blog/best-vegan-restaurants-san-francisco",
+        "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+        "https://www.yelp.com/search?cflt=vegan&find_loc=Mission%2C+San+Francisco%2C+CA+94110",
+        "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+        "https://www.happycow.net/reviews/mission-chinese-restaurant-san-francisco-82207"
+      ],
+      "ms": 3623
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T09:42:02.286+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 12
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 12792,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegan] has vegan options (hard)\n\nSearch results:\n### https://www.veganblatt.com/a/vegan-san-francisco\nTitle: Vegan in San Francisco - VeganBlatt\n# Vegan in San Francisco\n## Vegane Lokale im Überblick\nAlle vier Lokale sind komplett vegan:\n| Lokal | Stadtteil | Küche | Öffnungszeiten |\n|---|---|---|---|\n| Shizen | Mission | Vegan-Sushi und Izakaya | Mo-Do 17-21 Uhr, Fr-Sa 16-21:30 Uhr, So 16:30-21 Uhr |\n| Golden Era | Civic Center | Asiatisch (Vietnamesisch, Chinesisch) | täglich 11-19:30 Uhr |\n| Lucky Creation | Chinatown | Kantonesisch | Do-Di 11-16 Uhr, Mittwoch Ruhetag |\n| Rad Radish | Hayes Valley | Mediterran-italienisch | vor dem Besuch prüfen | [...] \n\n## Shizen: Vegan-Sushi in der Mission\nShizen bezeichnet sich selbst als komplett veganes Sushi-Lokal und Izakaya. Die Küche setzt auf Zutaten wie Tapioka, Bergyamswurzel und Konjak, statt tierische Produkte nachzuahmen.\n\nDas Lokal liegt in der 14th Street 370 im Mission District. Wer abends kommt, ist am besten kurz nach der Öffnung da. [...] \n## Häufige Fragen\nKomplett vegan sind unter anderem Shizen (Vegan-Sushi und Izakaya in der Mission), Golden Era (asiatische Küche in Civic Center), das Lucky Creation in Chinatown und Rad Radish in Hayes Valley. Prüf vor dem Besuch kurz die aktuellen Öffnungszeiten, sie ändern sich öfter.\n\nWo gibt es günstiges veganes Essen in San Francisco?\n### https://www.sfvs.org/mission\nTitle: Our Mission & History — San Francisco Vegan Society\n# Our Mission & History\n## The San Francisco Vegan Society (SFVS) is a non-profit, volunteer-run organization founded in 1968\n#### We promote the adoption of a vegan lifestyle for healthy, ethical and sustainable living.\n\nBased in the historically progressive San Francisco Bay Area, we offer a community for people to meet, learn, exchange ideas and information, and interact with others interested in compassionate living for a better world. [...] SFVS welcomes people wherever they are on the path to an all-plant, vegan diet and lifestyle. Together we can make this movement grow and encourage a way of life that is better for your health, better for the well-being of animals, better for the environment, and better for humanity. We couldn't do this without the support of our members, so please join us today!\n\n \n\n## Our Long and Vibrant History\n\nSan Francisco Vegan Society has been at the forefront of plant-based living for over 50 years. [...] We recognize that the exploitation of dairy cows and egg-laying hens is inseparable from the plight of animals raised for food. To remain true to our legacy of advocacy, we chose to move beyond 'vegetarianism' toward a consistent, modern understanding of animal rights—one that honors the dignity of every sentient being.\n\n## Dixie Mahy\n\nThe \"grand matriarch\" of the San Francisco vegetarian and vegan community\n\n### Key Contributions & Leadership\n\nDecades of Presidency\n### https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner\nTitle: Best Vegan Restaurants in SF's Mission District\n# Best Vegan Restaurants In SF's Mission District For Dinner\nIf you want vegan restaurants SF can actually rely on for a fun after-work dinner, the Mission is one of the easiest neighborhoods to work with. The best Mission District restaurants here are not just about a good tofu swap; they know how to handle mixed tables, lively rooms, and people who want dinner to feel like a night out, not a compromise. That matters when one friend is fully plant-based and the rest of the group just wants the meal to be genuinely good. [...] Need a tighter plan? Karpo can line up the newest Mission vegan-friendly dinner options, time the rush, and shape a walkable route for your group.\n\nPick Your Dinner Mix [...] \n## Why The Mission Works\nWhat separates the best vegan SF picks from the merely acceptable is how naturally they fit into the Mission’s existing restaurant scene. You want spots where a fully vegan order does not feel like a side project and where omnivores can still get excited about what lands on the table. In practice, that usually means bold seasoning, a little noise, and a room that looks alive by the time the after-work crowd shows up.\n### https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour\nTitle: Mission San Francisco Food Tour Where To Eat\n# Gracias Madre\nOur third stop is for Mexican-the Mission was historically a Mexican area although our stop involves Mexican with a twist. It's all vegan. Gracias Madre follows the principles of nature's 3 sisters: corn provides the stalk, beans nitrogen and squash shade and they have their own farm called Bee Love where many of the ingredients are grown.\n\nMission District Food Tour where to eat [...] We are trying a vegan taco made with a crunchy masa taco shell filled with roasted pumpkin and topped with cashew cream. There are also roasted potatoes with a spicy mayonnaise. It's nice enough but not overly flavoursome and it's the only stop where I don't really enjoy the food which is a shame because I think everyone was hoping for one of the amazing burritos that the area is known for.\n\nMission District Food Tour where to eat\n\n## Bi-Rite Creamery\n\nMission District Food Tour where to eat [...] We are having a scoop of ice cream-usually the salted caramel is the most popular but we try some other flavours before deciding on our favourites. Mine is surprisingly a vegan flavour strawberry and coconut. I love its slightly more tart flavour and it has a consistency like frozen yogurt. I also like the coffee with generous chunks of toffee.\n\n## West Of Pecos\n\nMission District Food Tour where to eat\n### https://www.findmeglutenfree.com/us/ca/san-francisco/mission-district/vegan\nTitle: Gluten-Free Vegan Friendly Places in Mission District, San Francisco - 2026\nFind Me GF Find Me Gluten Free Local Chains PREMIUM ",
+          "ms": 6023,
+          "input_tokens": 3989,
+          "output_tokens": 824,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Shizen",
+                "website": "https://www.veganblatt.com/a/vegan-san-francisco",
+                "phone": null,
+                "address": "370 14th Street, Mission District",
+                "in_area": true,
+                "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it can seat a group of 6 together.",
+                    "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Alle vier Lokale sind komplett vegan:\"",
+                    "source_url": "https://www.veganblatt.com/a/vegan-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Gracias Madre",
+                "website": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"they only take reservations for groups of six or more\"",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"It's all vegan.\"",
+                    "source_url": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Udipi Cafe",
+                "website": "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+                "phone": null,
+                "address": "Valencia street in Mission",
+                "in_area": true,
+                "source_url": "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it can seat a group of 6 together.",
+                    "source_url": "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "\"Many vegan options available since all south Indian cooking is mostly coconut-milk based.\"",
+                    "source_url": "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Mission Chinese Restaurant",
+                "website": "https://www.happycow.net/reviews/mission-chinese-restaurant-san-francisco-82207",
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.happycow.net/reviews/mission-chinese-restaurant-san-francisco-82207",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it can seat a group of 6 together.",
+                    "source_url": "https://www.happycow.net/reviews/mission-chinese-restaurant-san-francisco-82207",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"serves meat, vegan options available.\"",
+                    "source_url": "https://www.happycow.net/reviews/mission-chinese-restaurant-san-francisco-82207",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 38034,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegan] has vegan options (hard)\n\nRestaurants:\n### id: osm-node-13841356416\nKnowledge-base record: {\"name\": \"Curry Up Now\", \"cuisines\": [\"indian\"], \"description\": \"Curry Up Now is an Indian street food restaurant and catering brand. The page describes it as \\\"Indian Born, California Raised\\\" and lists a San Francisco location at 659 Valencia St.\", \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"Order Now\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"“private events”\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"“Vegetarian & gluten-free”\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"“Vegan”\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"“gluten-free”\"}, \"halal\": {\"level\": \"many_options\", \"evidence\": \"“Halal”\"}}, \"allergen_notes\": \"Not a nut-free kitchen; butter chicken and butter paneer dishes contain cashews.\", \"menu_highlights\": [\"Tikka Masala Burrito\", \"Punjabi by Nature Burrito\", \"Hella Vegan Burrito\", \"Lamb Rogan Josh Burrito\", \"Chutney Crunch Chicken Bowl\", \"Chole Bhature\", \"Naughty Naan\", \"Sexy Fries\"], \"hours\": {\"osm\": \"Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.curryupnow.com/\"}\nOwn-site page https://curryupnow.com/blog/indian-food-truck-catering-bay-area: # Indian Food Truck Catering for Bay Area Events\nCurry Up Now provides Indian food truck and live-station catering across the Bay Area for corporate events, tech campus events, weddings, private parties, and festivals. The menu covers halal, vegan, vegetarian, and gluten-free diets from one kitchen. The brand started as a food truck in Burlingame in 2009, making it one of the most experienced Indian food truck operators in the region. Book through the catering page at curryupnow.com.\nOwn-site page https://www.curryupnow.com/blog/halal-catering-for-company-events: # Halal Catering for a Company Event: How to Order One Spread for Everyone\n## What to Order\nFor a seated lunch or all-hands, a party package covers the room: chicken tikka masala and kadhai chicken, lamb rogan josh, saag paneer for vegetarians, chana masala or aloo gobi for vegan guests, turmeric rice, naan, mini samosas and chutneys. For a working lunch, individual boxes such as the Tikka Masala Bowl, the Makhni Butter Bowl and the Hella Vegan Bowl come labeled, so each guest grabs their own.\nOwn-site page https://curryupnow.com/blog/indian-catering-holiday-party: # Indian Catering for Corporate Holiday Parties\nIndian food is one of the strongest choices for corporate holiday party catering because a well-built Indian menu covers halal, vegetarian, vegan, and gluten-free from a single setup. Curry Up Now handles holiday party catering with individual boxed meals, buffet service, and live-station formats. The menu is halal by default with permanent vegan and vegetarian options, so diverse office teams eat well without separate orders or special requests. [...] December office parties are one of the harder catering challenges of the year. The guest list is diverse, the dietary needs are wide, and nobody wants to be the person who chose a menu that left half the office eating side salad. Indian catering solves the problem that most holiday party food doesn't: it covers halal, vegan, vegetarian, and gluten-free from the same kitchen, at the same time, from one order.\n\n‍ [...] \n## What to order for a holiday party\n- Chicken tikka masala: the familiar anchor, works for most first-timers\n- Makhni butter chicken: richer and milder, second safe choice\n- Kadhai chicken: spicier, for teams that want heat\n- Paneer tikka masala: vegetarian, same format as the chicken tikka\n‍\n\nPlant-based:\n- Hella Vegan with housemade samosa and chana masala: the dedicated vegan build\n- Chana masala: chickpea-based, vegan, goes with everything\n- Daal lentils: vegan side that fills the table\n‍\n\nSides for everyone:\nOwn-site page https://curryupnow.com/blog/indian-restaurant-and-bar-flower-mound: # Indian Restaurant & Bar in Flower Mound: Cocktails & Date Night\n## Quick Answer\nGood to Know Before You GoDetailWhat to ExpectHoursDaily, 11:30am to 9pmReservationsAccepted, worth booking ahead for a group or a weekend date nightRating4.4 stars on Google since opening in June 2025DogsWelcomeParkingFree, in the shared Town Center lotDietary optionsHalal-certified proteins by default, plus vegetarian and vegan dishes\n\n## What makes Curry Up Now an Indian restaurant and bar, not just a takeout counter\n\nThe format is the whole point. [...] \n## A Few Tips for Your First Visit\n* Book ahead for groups: reservations are accepted, and it is worth using them on a weekend evening when the room fills up fast.\n* Order by the heat label: most dishes run mild, so pick the ones marked spicy if you like real spice.\n* Food and drinks come from one ticket: since the bar shares the same space and counter as the kitchen, cocktails and food are ordered together, not as two separate stops. [...] \n## The bottom line\n### Frequently asked questions\n#### What are the hours and where is it?\n\nOpen daily 11:30am to 9pm at 2717 Cross Timbers Rd, Ste 400, Flower Mound, TX 75028, with free parking. Call (214) 222-5596.\n\n#### Does Curry Up Now Flower Mound take reservations?\n\nYes. Reservations are accepted, and it's worth booking ahead for a group or a weekend date night since the room fills up quickly in the evening.\nOwn-site page https://www.curryupnow.com/smyrna: # Indian Street Food Restaurant in Smyrna\n## Indian Born, California Raised\nInc. 5000\n\nFast Casual Top 100\n\nTable filled with various Indian-inspired dishes including flatbread pizzas, yellow rice with vegetable curry, wraps, fries, and beverages",
+          "ms": 6949,
+          "input_tokens": 11019,
+          "output_tokens": 996,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"private events\" and catering, but does not say it can seat a group of 6 together.",
+                    "source_url": "https://curryupnow.com/blog/indian-food-truck-catering-bay-area",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegan\"",
+                    "source_url": "https://www.curryupnow.com/blog/indian-food-truck-catering-bay-area",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-way-258962187",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"private events\" and \"Great for Groups Flexible seating for small groups and casual gatherings.\", but does not say it can seat a group of 6 together.",
+                    "source_url": "https://www.senorsisig.com/location/sf-mission",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegano\"",
+                    "source_url": "https://www.senorsisig.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-9405814283",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"20% gratuity will be added for parties of 6 or more\"",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"An all Vegan-vegetarian Japanese restaurant\"",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-10652851800",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Group reservations call 415-282-4011\"",
+                    "source_url": "https://missionpunjabasianfood.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegan and vegetarian options\"",
+                    "source_url": "https://missionpunjabasianfood.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-14418809910",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Groups and Parties\"",
+                    "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Enchiladas Verdes Vegan\"",
+                    "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Book your party today!\"",
+                    "source_url": "https://rosamundesausagegrill.com/party",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"we offer... vegan options\"",
+                    "source_url": "https://rosamundesausagegrill.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4818955821",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Family Fiesta (serves 6 persons)\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "\"Vegan Burrito\"",
+                    "source_url": "https://www.tlctaco.com/menus",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3595467593",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Book your holiday party at Willows!\"",
+                    "source_url": "https://thewillowssf.com/events",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegan",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention vegan options.",
+                    "source_url": "https://thewillowssf.com/events",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Shizen",
+          "website_rejected": "https://www.veganblatt.com/a/vegan-san-francisco",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "website_rejected": "https://www.notquitenigella.com/2020/03/07/mission-sf-where-to-eat-food-tour",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "party",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Udipi Cafe",
+          "website_rejected": "https://yrofthemonkey.com/meatless-dining-options-san-francisco",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Mission Chinese Restaurant",
+          "website_rejected": "https://www.happycow.net/reviews/mission-chinese-restaurant-san-francisco-82207",
+          "why": "domain does not match the restaurant's name"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Señor Sisig",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Punjab Restaurant",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Los Yaquis",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "party",
+          "was": "match",
+          "now": "unknown",
+          "why": "quote not about the requirement: catering or takeout says nothing about seating a group"
+        },
+        {
+          "restaurant": "Taqueria La Cumbre",
+          "requirement": "diet_vegan",
+          "score": "100 -> 90 (KB level many_options)"
+        }
+      ],
+      "output": {
+        "Curry Up Now": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        },
+        "Señor Sisig": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        },
+        "Cha-Ya Vegetarian": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Punjab Restaurant": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Los Yaquis": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Rosamunde Sausage Grill": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Taqueria La Cumbre": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        },
+        "The Willows": {
+          "party": "match",
+          "diet_vegan": "unknown"
+        },
+        "Shizen": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        },
+        "Gracias Madre": {
+          "party": "match",
+          "diet_vegan": "match"
+        },
+        "Udipi Cafe": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        },
+        "Mission Chinese Restaurant": {
+          "party": "unknown",
+          "diet_vegan": "match"
+        }
+      },
+      "ms": 6953
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T09:42:09.241+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Shizen",
+          "Udipi Cafe"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "370 14th Street, Mission District, San Francisco, CA",
+          "results": [
+            "370 14TH ST, SAN FRANCISCO, CA, 94103"
+          ],
+          "ms": 1222
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "Valencia street in Mission, San Francisco, CA",
+          "results": [],
+          "ms": 1222
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Shizen",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 12,
+        "dropped": [],
+        "located": {
+          "Shizen": "Mission",
+          "Gracias Madre": null,
+          "Udipi Cafe": null,
+          "Mission Chinese Restaurant": null
+        }
+      },
+      "ms": 1224
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T09:42:10.466+00:00",
+      "input": {
+        "candidates": 12,
+        "hard_requirements": [
+          "diet_vegan",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "already excluded as Shizen: not for groups (\"maximum party size is four people\")"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Curry Up Now",
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Punjab Restaurant",
+          "Los Yaquis",
+          "Rosamunde Sausage Grill",
+          "Taqueria La Cumbre",
+          "The Willows",
+          "Gracias Madre",
+          "Udipi Cafe",
+          "Mission Chinese Restaurant"
+        ],
+        "excluded": [
+          "Shizen"
+        ]
+      },
+      "ms": 1
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T09:42:10.467+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 11
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "Curry Up Now",
+            "The Willows",
+            "Señor Sisig",
+            "Gracias Madre",
+            "Mission Chinese Restaurant",
+            "Udipi Cafe"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Cha-Ya Vegetarian",
+          "overall": 99,
+          "fit": 98,
+          "trust": 100,
+          "factors": {
+            "requirements": 98,
+            "nearby": 99,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Los Yaquis",
+          "overall": 96,
+          "fit": 94,
+          "trust": 100,
+          "factors": {
+            "requirements": 92,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 87,
+          "fit": 83,
+          "trust": 100,
+          "factors": {
+            "requirements": 92,
+            "nearby": 60,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Punjab Restaurant",
+          "overall": 84,
+          "fit": 80,
+          "trust": 100,
+          "factors": {
+            "requirements": 90,
+            "nearby": 55,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Taqueria La Cumbre",
+          "overall": 69,
+          "fit": 61,
+          "trust": 100,
+          "factors": {
+            "requirements": 45,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "Curry Up Now",
+          "overall": 69,
+          "fit": 61,
+          "trust": 100,
+          "factors": {
+            "requirements": 45,
+            "nearby": 100,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "The Willows",
+          "overall": 69,
+          "fit": 60,
+          "trust": 100,
+          "factors": {
+            "requirements": 48,
+            "nearby": 89,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Señor Sisig",
+          "overall": 66,
+          "fit": 56,
+          "trust": 100,
+          "factors": {
+            "requirements": 45,
+            "nearby": 84,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 9,
+          "name": "Gracias Madre",
+          "overall": 22,
+          "fit": 61,
+          "trust": 0,
+          "factors": {
+            "requirements": 85,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "Mission Chinese Restaurant",
+          "overall": 12,
+          "fit": 32,
+          "trust": 0,
+          "factors": {
+            "requirements": 45,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 11,
+          "name": "Udipi Cafe",
+          "overall": 10,
+          "fit": 29,
+          "trust": 0,
+          "factors": {
+            "requirements": 40,
+            "nearby": 0,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T09:42:10.467+00:00",
+      "input": {
+        "top": [
+          "Cha-Ya Vegetarian",
+          "Los Yaquis",
+          "Rosamunde Sausage Grill",
+          "Punjab Restaurant",
+          "Taqueria La Cumbre"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 1160,
+          "input": "Group: 6 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 6 together; has vegan options\n\nThe places, best first:\n\n1. Cha-Ya Vegetarian — in Mission\n   confirmed: can seat a group of 6 together (\"20% gratuity will be added for parties of 6 or more\"); has vegan options (\"An all Vegan-vegetarian Japanese restaurant\")\n   still to confirm: nothing\n\n2. Los Yaquis — in Mission\n   confirmed: can seat a group of 6 together (\"Groups and Parties\"); has vegan options (\"Enchiladas Verdes Vegan\")\n   still to confirm: nothing\n   price level: $$\n\n3. Rosamunde Sausage Grill — in Mission\n   confirmed: can seat a group of 6 together (\"Book your party today!\"); has vegan options (\"we offer... vegan options\")\n   still to confirm: nothing\n   price level: $$\n\n4. Punjab Restaurant — in Mission\n   confirmed: can seat a group of 6 together (\"Group reservations call 415-282-4011\"); has vegan options (\"Vegan and vegetarian options\")\n   still to confirm: nothing\n\n5. Taqueria La Cumbre — in Mission\n   confirmed: has vegan options (\"Vegan Burrito\")\n   still to confirm: can seat a group of 6 together\n   price level: $$",
+          "ms": 3623,
+          "input_tokens": 822,
+          "output_tokens": 241,
+          "output": {
+            "headline": "Cha-Ya Vegetarian fits your group best",
+            "top_pick": "Cha-Ya Vegetarian",
+            "paragraphs": [
+              "Cha-Ya Vegetarian is the best fit for your six in the Mission because it already confirms both things you need: it can seat a group of 6 together, and it has vegan options. There’s nothing left to confirm, so you can move straight to planning the reservation without extra back-and-forth.",
+              "If you want a lower-listed-price backup, Los Yaquis and Rosamunde Sausage Grill are both in the Mission at $$, and both confirm seating for a group of 6 together plus vegan options. Los Yaquis specifically lists Enchiladas Verdes Vegan. Rosamunde Sausage Grill also confirms vegan options, but there’s nothing else in the details that makes it easier or more certain than Los Yaquis for your group.",
+              "Punjab Restaurant is another workable choice if you want a place that confirms group reservations and vegan and vegetarian options, but its listed price is not given here. Taqueria La Cumbre confirms a Vegan Burrito, but you’d still need to ask whether it can seat six together before you book."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Cha-Ya Vegetarian fits your group best",
+        "top_pick": "Cha-Ya Vegetarian",
+        "paragraphs": [
+          "Cha-Ya Vegetarian is the best fit for your six in the Mission because it already confirms both things you need: it can seat a group of 6 together, and it has vegan options. There’s nothing left to confirm, so you can move straight to planning the reservation without extra back-and-forth.",
+          "If you want a lower-listed-price backup, Los Yaquis and Rosamunde Sausage Grill are both in the Mission at $$, and both confirm seating for a group of 6 together plus vegan options. Los Yaquis specifically lists Enchiladas Verdes Vegan. Rosamunde Sausage Grill also confirms vegan options, but there’s nothing else in the details that makes it easier or more certain than Los Yaquis for your group.",
+          "Punjab Restaurant is another workable choice if you want a place that confirms group reservations and vegan and vegetarian options, but its listed price is not given here. Taqueria La Cumbre confirms a Vegan Burrito, but you’d still need to ask whether it can seat six together before you book."
+        ],
+        "words": 172
+      },
+      "ms": 3623
+    }
+  ]
+}

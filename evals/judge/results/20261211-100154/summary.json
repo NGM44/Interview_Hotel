@@ -1,0 +1,63 @@
+{
+ "judged_at": "2026-12-11T10:00:42",
+ "judge_model": "gpt-5.4",
+ "self_check": {
+  "cases": 11,
+  "agreed": 10,
+  "misses": [
+   {
+    "case": "a labelled gluten-free option supports gluten-free",
+    "expected": "supports",
+    "judge": "weak",
+    "reason": "Saying tacos are a gluten-free option points toward gluten-free availability, but only establishes one option rather than clearly showing suitable gluten-free options generally."
+   }
+  ]
+ },
+ "runs": 96,
+ "claims": 512,
+ "verdicts": {
+  "supports": 384,
+  "weak": 62,
+  "does_not_support": 66
+ },
+ "by_requirement": {
+  "budget": {
+   "supports": 48,
+   "does_not_support": 7,
+   "weak": 20
+  },
+  "cuisine": {
+   "supports": 98,
+   "weak": 12,
+   "does_not_support": 3
+  },
+  "diet": {
+   "supports": 149,
+   "weak": 17,
+   "does_not_support": 16
+  },
+  "open": {
+   "does_not_support": 23,
+   "supports": 55
+  },
+  "party": {
+   "supports": 29,
+   "does_not_support": 16,
+   "weak": 9
+  },
+  "style": {
+   "supports": 5,
+   "does_not_support": 1,
+   "weak": 4
+  }
+ },
+ "not_supported_in_top_4": 43,
+ "reports": {
+  "judged": 2,
+  "passed": 0,
+  "failed_on": {
+   "faithful": 2,
+   "honest_gaps": 1
+  }
+ }
+}

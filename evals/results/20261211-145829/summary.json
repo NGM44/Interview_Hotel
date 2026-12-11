@@ -1,0 +1,17 @@
+[
+  {
+    "case": "catering_is_not_seating",
+    "run": 1,
+    "passed": 15,
+    "total": 16,
+    "failed": {
+      "site_tools_worked": "3/3 tool calls failed: ['HTTPError: HTTP Error 432: ']"
+    },
+    "top3": [
+      "Pancho Villa",
+      "Taqueria La Cumbre",
+      "Taqueria El Buen Sabor"
+    ],
+    "seconds": 31.1
+  }
+]

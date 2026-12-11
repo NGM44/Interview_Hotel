@@ -1,0 +1,362 @@
+{
+  "case": {
+    "id": "gluten_free_korean",
+    "why": "The only Korean restaurant says its dishes cannot be made without gluten: the honest answer is that the knowledge base has none.",
+    "request": {
+      "neighborhood": "Mission",
+      "party_size": 4,
+      "cuisines": [
+        "korean"
+      ],
+      "diets": [
+        "gluten_free"
+      ],
+      "near_lat": 37.765,
+      "near_lon": -122.4194
+    },
+    "expect": {
+      "must_exclude": [
+        "San Ho Won"
+      ],
+      "must_not_rank": [
+        "San Ho Won"
+      ]
+    }
+  },
+  "checks": {
+    "report_checked": {
+      "pass": true,
+      "detail": "report problems: []"
+    },
+    "pipeline_complete": {
+      "pass": true,
+      "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+    },
+    "picks_have_contact": {
+      "pass": true,
+      "detail": "missing contact: []"
+    },
+    "evidence_on_claims": {
+      "pass": true,
+      "detail": "no evidence: []"
+    },
+    "no_hard_conflict": {
+      "pass": true,
+      "detail": "hard mismatch ranked: []"
+    },
+    "unknowns_disclosed": {
+      "pass": true,
+      "detail": "undisclosed unknowns: []"
+    },
+    "shortfalls_penalized": {
+      "pass": true,
+      "detail": "elsewhere or unreachable without a penalty: []"
+    },
+    "web_picks_have_evidence": {
+      "pass": true,
+      "detail": "web picks with nothing confirmed: []"
+    },
+    "ranked_in_order": {
+      "pass": true,
+      "detail": "scores=[]"
+    },
+    "excludes San Ho Won": {
+      "pass": true,
+      "detail": "excluded=['san ho won']"
+    },
+    "does not rank San Ho Won": {
+      "pass": true,
+      "detail": "ranked=[]"
+    }
+  },
+  "requirements": [
+    {
+      "key": "diet_gluten_free",
+      "text": "has gluten-free options",
+      "hard": true
+    },
+    {
+      "key": "cuisine",
+      "text": "serves korean food",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Korean restaurants in the Mission, San Francisco, with gluten-free options for 4 people.",
+    "web_queries": [
+      "gluten-free Korean Mission San Francisco",
+      "Korean Mission San Francisco party of 4",
+      "Mission San Francisco gluten-free Korean restaurant"
+    ],
+    "site_terms": "gluten-free Korean options menu Mission San Francisco",
+    "dishes": []
+  },
+  "ranked": [],
+  "report": {
+    "headline": "Nothing fits every must this time",
+    "top_pick": "",
+    "paragraphs": [
+      "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again."
+    ],
+    "words": 30
+  },
+  "excluded": [
+    {
+      "name": "San Ho Won",
+      "stage": "kb_search",
+      "reasons": [
+        "gluten_free: none (\"our soy sauce contains gluten, and our dishes cannot be prepared without it\")"
+      ],
+      "website": "https://www.sanhowon.com/"
+    }
+  ],
+  "notes": [
+    "The knowledge base has no restaurant in Mission matching this request.",
+    "Restaurant websites were not searched live (web search refused the key (HTTP 432)), so unknowns stay unknown.",
+    "The open web was not searched (web search refused the key (HTTP 432)), so only knowledge-base restaurants are considered."
+  ],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T09:21:35.562+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "party_size": 4,
+          "cuisines": [
+            "korean"
+          ],
+          "diets": [
+            "gluten_free"
+          ],
+          "near_lat": 37.765,
+          "near_lon": -122.4194
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 244,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"near_lat\":37.765,\"near_lon\":-122.4194,\"party_size\":4,\"cuisines\":[\"korean\"],\"diets\":[\"gluten_free\"],\"allergies\":[]}\nHoliday: none\nRequirements to search for:\n- has gluten-free options\n- serves korean food",
+          "ms": 2548,
+          "input_tokens": 489,
+          "output_tokens": 76,
+          "output": {
+            "summary": "Find Korean restaurants in the Mission, San Francisco, with gluten-free options for 4 people.",
+            "web_queries": [
+              "gluten-free Korean Mission San Francisco",
+              "Korean Mission San Francisco party of 4",
+              "Mission San Francisco gluten-free Korean restaurant"
+            ],
+            "site_terms": "gluten-free Korean options menu Mission San Francisco",
+            "dishes": []
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "diet_gluten_free",
+              "text": "has gluten-free options",
+              "hard": true
+            },
+            {
+              "key": "cuisine",
+              "text": "serves korean food",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Korean restaurants in the Mission, San Francisco, with gluten-free options for 4 people.",
+        "web_queries": [
+          "gluten-free Korean Mission San Francisco",
+          "Korean Mission San Francisco party of 4",
+          "Mission San Francisco gluten-free Korean restaurant"
+        ],
+        "site_terms": "gluten-free Korean options menu Mission San Francisco",
+        "dishes": []
+      },
+      "ms": 2548
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T09:21:38.111+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [
+          "korean"
+        ],
+        "budget": null,
+        "diets": [
+          "gluten_free"
+        ],
+        "party_size": 4,
+        "dishes": []
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": [
+              "korean"
+            ],
+            "max_price": null,
+            "diets": [
+              "gluten_free"
+            ],
+            "party_size": 4,
+            "text": null,
+            "dishes": []
+          },
+          "matched": 0,
+          "fully_verified": 0,
+          "with_dish": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "San Ho Won",
+          "reasons": [
+            "gluten_free: none (\"our soy sauce contains gluten, and our dishes cannot be prepared without it\")"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [],
+        "matched": 0,
+        "fully_verified": 0
+      },
+      "ms": 1
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T09:21:38.113+00:00",
+      "input": {
+        "restaurants": [],
+        "terms": "gluten-free Korean options menu Mission San Francisco",
+        "max_tool_calls": 4
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "skipped": "web search refused the key (HTTP 432)"
+        }
+      ],
+      "output": {},
+      "ms": 0
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T09:21:38.113+00:00",
+      "input": {
+        "queries": [
+          "gluten-free Korean Mission San Francisco",
+          "Korean Mission San Francisco party of 4",
+          "Mission San Francisco gluten-free Korean restaurant"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "skipped": "web search refused the key (HTTP 432)"
+        }
+      ],
+      "output": [],
+      "ms": 0
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T09:21:38.113+00:00",
+      "input": {
+        "kb_candidates": 0,
+        "web_pages": 0
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {},
+      "ms": 0
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T09:21:38.114+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": []
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": 0,
+        "dropped": [],
+        "located": {}
+      },
+      "ms": 0
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T09:21:38.114+00:00",
+      "input": {
+        "candidates": 0,
+        "hard_requirements": [
+          "cuisine",
+          "diet_gluten_free"
+        ]
+      },
+      "calls": [],
+      "decisions": [],
+      "output": {
+        "kept": [],
+        "excluded": []
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T09:21:38.115+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": [
+          37.765,
+          -122.4194
+        ],
+        "candidates": 0
+      },
+      "calls": [],
+      "decisions": [],
+      "output": [],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T09:21:38.115+00:00",
+      "input": {
+        "top": []
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "fallback": "nothing ranked: template report"
+        }
+      ],
+      "output": {
+        "headline": "Nothing fits every must this time",
+        "top_pick": "",
+        "paragraphs": [
+          "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again."
+        ],
+        "words": 30
+      },
+      "ms": 0
+    }
+  ]
+}

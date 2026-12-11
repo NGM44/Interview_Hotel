@@ -1,0 +1,100 @@
+{
+ "judged_at": "2026-12-11T14:15:17",
+ "judge_model": "gpt-5.4",
+ "self_check": {
+  "cases": 14,
+  "agreed": 14,
+  "misses": []
+ },
+ "runs": 116,
+ "claims": 585,
+ "verdicts": {
+  "supports": 466,
+  "weak": 59,
+  "does_not_support": 60
+ },
+ "by_requirement": {
+  "budget": {
+   "supports": 57,
+   "does_not_support": 13,
+   "weak": 14
+  },
+  "cuisine": {
+   "supports": 122,
+   "weak": 6,
+   "does_not_support": 3
+  },
+  "diet": {
+   "supports": 170,
+   "weak": 16,
+   "does_not_support": 14
+  },
+  "dish": {
+   "supports": 3,
+   "weak": 1
+  },
+  "open": {
+   "does_not_support": 9,
+   "supports": 76,
+   "weak": 4
+  },
+  "party": {
+   "supports": 30,
+   "weak": 15,
+   "does_not_support": 20
+  },
+  "style": {
+   "supports": 8,
+   "does_not_support": 1,
+   "weak": 3
+  }
+ },
+ "not_supported_in_top_4": 45,
+ "latest_eval_run": {
+  "folder": "evals/results/20261211-140729",
+  "claims": 8,
+  "verdicts": {
+   "supports": 4,
+   "weak": 2,
+   "does_not_support": 2
+  },
+  "not_supported": [
+   {
+    "restaurant": "Pancho Villa",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "weak",
+    "evidence": "\"Perfect for meetings, parties, and campus events.\"",
+    "reason": "Mentioning parties and events suggests group use, but it does not clearly state they can seat 8 together in the restaurant."
+   },
+   {
+    "restaurant": "Curry Up Now",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "does_not_support",
+    "evidence": "\"weddings, office lunches, birthday celebrations\"",
+    "reason": "This quote mentions occasions like weddings and office lunches but does not state in-restaurant seating for a group of 8."
+   },
+   {
+    "restaurant": "Prubechu",
+    "requirement": "has gluten-free options",
+    "verdict": "weak",
+    "evidence": "\"gf - gluten-free\"",
+    "reason": "The quote defines “gf” as gluten-free but does not itself show any actual dish or option marked gluten-free."
+   },
+   {
+    "restaurant": "Apna Chulha",
+    "requirement": "can seat a group of 8 together",
+    "verdict": "does_not_support",
+    "evidence": "“we have the perfect options to choose from. Cater your birthday party, holiday party, corporate events, wedding festivities and more!”",
+    "reason": "The quote is about catering events, and catering does not establish that the restaurant can seat a group of 8 together."
+   }
+  ]
+ },
+ "reports": {
+  "judged": 22,
+  "passed": 4,
+  "failed_on": {
+   "faithful": 18,
+   "honest_gaps": 2
+  }
+ }
+}
