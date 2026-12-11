@@ -1,0 +1,24 @@
+[
+  {
+    "case": "brief_holiday_thin",
+    "run": 1,
+    "passed": 13,
+    "total": 13,
+    "failed": {},
+    "top3": [
+      "Komaaj Pila Bazaar"
+    ],
+    "seconds": 32.4
+  },
+  {
+    "case": "brief_holiday_thin",
+    "run": 2,
+    "passed": 13,
+    "total": 13,
+    "failed": {},
+    "top3": [
+      "Outer Orbit"
+    ],
+    "seconds": 26.6
+  }
+]

@@ -24,7 +24,7 @@ Tool checks (site_search, the agent whose model calls tools; see tool_checks):
   site_tools_worked         at least one tool call returned something. Every Tavily call failed (HTTP 432,
                             credits used up) in runs 20261211-124149 to -140554 while every other check passed.
 Case checks: as written in cases.json (must_exclude, must_not_exclude, must_not_rank, any_in_top,
-top_pick_within_km, never_status, dishes_include, dishes_none).
+top_pick_within_km, never_status, dishes_include, dishes_none, kb_has_none, went_to_web, says_unverified).
 
 Usage: uv run -m evals.run_evals [--case ID] [--repeat N]
 Results: evals/results/<run>/ (one trace per case and run, plus summary.json)
@@ -155,6 +155,26 @@ def case_checks(res: dict, expect: dict) -> dict[str, tuple[bool, str]]:
         out[f"picks dish {want}"] = (any(dish_words(want) <= dish_words(d) for d in picked), f"dishes={picked}")
     if expect.get("dishes_none"):
         out["picks no dish"] = (not picked, f"dishes={picked}")
+    # The brief's thin-coverage case (brief_holiday_thin): the answer has to come from the live web,
+    # and what it can't confirm has to be said, not guessed.
+    if expect.get("kb_has_none"):
+        kb_picks = [x["name"] for x in res["ranked"] if x["origin"] == "kb"]
+        noted = any("knowledge base has no restaurant" in s for s in res.get("notes") or [])
+        out["says the knowledge base has none"] = (noted and not kb_picks, f"noted={noted} kb_picks={kb_picks}")
+    if expect.get("went_to_web"):
+        web = next((t for t in res["trace"] if t["agent"] == "web_search"), {})
+        pages = web.get("output") or []
+        out["went to the live web"] = (bool(pages), f"{len(pages)} pages, decisions={web.get('decisions')}")
+    if expect.get("says_unverified"):
+        rep = res.get("report") or {}
+        text = " ".join([rep.get("headline") or "", *(rep.get("paragraphs") or [])]).lower()
+        doubtful = [x["name"] for x in res["ranked"] if x["to_confirm"]]
+        if res["ranked"]:
+            ok = not doubtful or any(w in text for w in ("call", "confirm", "ask", "check"))
+            why = f"picks with things to confirm={doubtful}, report={text[:160]!r}"
+        else:  # nothing found: the person must be told so, not shown an empty page
+            ok, why = bool(res.get("notes")), f"no picks, notes={res.get('notes')}"
+        out["says plainly what it couldn't verify"] = (ok, why)
     for name, rules in expect.get("never_status", {}).items():
         pick = next((x for x in res["ranked"] if n(x["name"]) == n(name)), None)
         for key, status in rules.items():

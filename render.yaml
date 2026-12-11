@@ -1,0 +1,17 @@
+# Render blueprint: one web service built from the Dockerfile.
+# In Render: New > Blueprint > pick this repo, then paste OPEN_API_KEY and TAVILY_KEY when asked.
+services:
+  - type: web
+    name: sf-restaurant-planner
+    runtime: docker
+    plan: free
+    region: oregon            # closest to San Francisco
+    healthCheckPath: /api/health
+    autoDeploy: true          # every push to the branch redeploys
+    envVars:
+      - key: PUBLIC_DEMO
+        value: "1"
+      - key: OPEN_API_KEY
+        sync: false           # secret: entered in the Render dashboard, never in git
+      - key: TAVILY_KEY
+        sync: false

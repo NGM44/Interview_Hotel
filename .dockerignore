@@ -1,0 +1,19 @@
+# Secrets never go into the image: pass them at run time (--env-file .env, or the host's secret settings).
+.env
+.env.*
+
+.git
+.venv
+**/__pycache__
+**/*.pyc
+.DS_Store
+.pytest_cache
+
+frontend/node_modules
+frontend/dist
+
+# Rebuilt inside the image, or a local cache only.
+kb/data/kb.sqlite
+kb/data/pages
+
+*.pdf

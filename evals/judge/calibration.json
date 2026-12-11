@@ -1,0 +1,116 @@
+{
+ "calibrated_at": "2026-12-11T17:14:38",
+ "rubric": "a62f140c",
+ "judge_model": "gpt-5.4",
+ "at_sheet_time": {
+  "labelled": 30,
+  "agree": 25,
+  "rate": 0.83,
+  "disagreements": {
+   "human supports / judge weak": 2,
+   "human weak / judge does_not_support": 1,
+   "human supports / judge does_not_support": 1,
+   "human weak / judge supports": 1
+  }
+ },
+ "current_judge": {
+  "labelled": 30,
+  "agree": 26,
+  "rate": 0.87,
+  "disagreements": {
+   "human does_not_support / judge weak": 2,
+   "human supports / judge does_not_support": 1,
+   "human weak / judge does_not_support": 1
+  },
+  "same_side": 29
+ },
+ "changed_since_sheet": [
+  {
+   "id": "c85f53245ff0",
+   "restaurant": "Señor Sisig",
+   "requirement": "can seat a group of 6 together",
+   "sheet": "does_not_support",
+   "now": "weak",
+   "human": "does_not_support"
+  },
+  {
+   "id": "f66de319e45f",
+   "restaurant": "Rosamunde Sausage Grill",
+   "requirement": "has gluten-free options",
+   "sheet": "weak",
+   "now": "supports",
+   "human": "supports"
+  },
+  {
+   "id": "6d54f4a861de",
+   "restaurant": "Cha-Ya Vegetarian",
+   "requirement": "can seat a group of 6 together",
+   "sheet": "does_not_support",
+   "now": "weak",
+   "human": "does_not_support"
+  },
+  {
+   "id": "bd778936d879",
+   "restaurant": "Cha-Ya Vegetarian",
+   "requirement": "open on Saturday 2026-12-12 at 19:00",
+   "sheet": "weak",
+   "now": "supports",
+   "human": "supports"
+  },
+  {
+   "id": "250c05cc340a",
+   "restaurant": "Pancho Villa",
+   "requirement": "can seat a group of 6 together",
+   "sheet": "does_not_support",
+   "now": "weak",
+   "human": "weak"
+  },
+  {
+   "id": "a293b092d8e7",
+   "restaurant": "Loló",
+   "requirement": "typical main course within $",
+   "sheet": "supports",
+   "now": "does_not_support",
+   "human": "weak"
+  }
+ ],
+ "disagree_now": [
+  {
+   "id": "c85f53245ff0",
+   "restaurant": "Señor Sisig",
+   "requirement": "can seat a group of 6 together",
+   "quote": "\"For every kind of event\"",
+   "human": "does_not_support",
+   "judge": "weak",
+   "judge_reason": "The quote suggests the restaurant handles events, but it does not specifically say it can seat a group of 6 together."
+  },
+  {
+   "id": "6d54f4a861de",
+   "restaurant": "Cha-Ya Vegetarian",
+   "requirement": "can seat a group of 6 together",
+   "quote": "\"We encourage eating “family style” Sharing is good!\"",
+   "human": "does_not_support",
+   "judge": "weak",
+   "judge_reason": "Encouraging family-style eating suggests sharing, but it does not clearly state the restaurant can seat a group of 6 together."
+  },
+  {
+   "id": "b0cec809c6c0",
+   "restaurant": "Señor Sisig",
+   "requirement": "open on Saturday 2026-12-12 at 19:00",
+   "quote": "\"Saturday: 9am - 8pm\"",
+   "human": "supports",
+   "judge": "does_not_support",
+   "judge_reason": "The quoted Saturday hours end at 8pm, so they do not include being open at 7:00PM? Wait 7:00PM is within 9am-8pm; therefore the quote does support it."
+  },
+  {
+   "id": "a293b092d8e7",
+   "restaurant": "Loló",
+   "requirement": "typical main course within $",
+   "quote": "\"Chicken Tinga Burrito\\n\\nMexican red rice, refried beans, salsa fresca, pickled red onions\\n\\n$12\"",
+   "human": "weak",
+   "judge": "does_not_support",
+   "judge_reason": "A $12 main course is not within a $ budget."
+  }
+ ],
+ "not_rejudged": []
+}

@@ -256,9 +256,33 @@ and "7 days" include every weekday. It had accepted "Dinner Nightly 5:00PM - 8:4
 but called the same quote weak for a Saturday in a real run. Because the rubric changed, every cached claim
 verdict is judged again.
 
-**Not done, and not mine to do:** labeling `evals/judge/review_sheet.csv`. The human column is the check on
-the judge, so a model filling it in would defeat the point. It needs about 30 rows from a person; then
-`uv run -m evals.judge --calibrate` gives the agreement rate.
+**Human labels (done by hand, 30 rows).** The human column of `evals/judge/review_sheet.csv` is the check on
+the judge, so a person filled it in, not a model. `uv run -m evals.judge --calibrate` compares them
+(`evals/judge/calibration.json`).
+
+The sheet stores the verdict the judge gave when the sheet was made, under an older rubric, so `--calibrate`
+first judges the labelled claims again with today's rubric (they were not in the cache) and reports both:
+
+| | Same verdict | Same side (proven vs not proven) |
+|---|---|---|
+| Judge when the sheet was made | 25/30 (83%) | 26/30 |
+| Judge with today's rubric | 26/30 (87%) | 29/30 (97%) |
+
+The rubric change fixed the two hours and diet cases the old judge was too strict on ("Dinner Nightly" for a
+Saturday, one gluten-free bun). Today's disagreements:
+
+- **Señor Sisig, open Saturday 19:00, "Saturday: 9am - 8pm".** Human: supports. Judge: does_not_support,
+  with the reason "7:00PM is within 9am-8pm; therefore the quote does support it". The verdict contradicts
+  its own reason. It passed on the two self-check runs after, so it looks like a one-off slip, not a rule gap.
+- **Loló, main course within $, one $12 burrito.** Human: weak (one dish doesn't settle the typical main).
+  Judge: does_not_support, "a $12 main is not within $". It doesn't know $ means mains under $15 in this
+  app. A rule gap: the rubric needs the price bands.
+- **Two seating claims** ("For every kind of event", "family style, sharing is good"). Human:
+  does_not_support. Judge: weak. Both say "not proven", so neither could reach the group as fact.
+
+Both judge errors are now cases in `evals/judge_cases.json` (16 cases). The self-check is **15/16**: the Loló
+case fails until the rubric gets the price bands. Limits: one labeller, who also built the system, and half
+the sample is claims the judge flagged, chosen on purpose.
 
 ### 4. Writer
 
@@ -289,11 +313,48 @@ newer checks find. Of the 9 newest live traces, 5 score lower today than when th
 
 ### Still open after round 2
 
-1. **Label the review sheet** (`evals/judge/review_sheet.csv`), a person's job (section 3).
+1. **Give the judge the price bands** ($ = mains under $15, ...) and settle that one dish's price doesn't set
+   the typical main. Its self-check fails on Loló until then (section 3). Changing the rubric re-judges
+   every cached claim.
 2. **The writer's one-offs** (section 4), with the unneeded "call to ask" first.
 3. **Cuisine has no evidence rule.** One tagline ("REAL MISSION FLAVOR") passed as Mexican food. The judge
    supported 21 of 22 cuisine claims, so no rule yet; add one if it recurs.
 4. **More neighborhoods.** Everything here is measured on Mission only.
+
+## Round 3: the brief's thin-coverage case, and one set of latest numbers
+
+**New case `brief_holiday_thin`** (`evals/cases.json`): the brief's example exactly. 8 people, one halal
+and one gluten-free diner, Christmas Day 19:00, $$, in Bernal Heights, where the knowledge base has no
+records. Pass rules written before the run: the global checks plus three new case checks in
+`evals/run_evals.py`: `kb_has_none` (the gap is stated and no knowledge-base pick is ranked), `went_to_web`
+(the web lane returned pages) and `says_unverified` (anything unconfirmed is framed as something to ask).
+Dry-run first on a stored Mission run, where `kb_has_none` correctly fails.
+
+Run `evals/results/20261211-172439`: **2/2 runs, 26/26 checks**. Each run read 14–15 web pages, dropped
+places with nothing confirmed, and ranked one place (Komaaj Pila Bazaar; Outer Orbit). Gluten-free was
+confirmed with a quote; seating for 8, halal and Christmas hours stayed unknown and were listed to ask.
+
+**Found by reading the traces, not by the checks:** both picks are web finds with no website and no phone,
+yet the report says "ask when you call". `picks_have_contact` only checks knowledge-base picks. Not fixed
+yet: the next step is to extend that check to web picks and have the link checker look up a phone.
+
+**Latest judge run** `evals/judge/results/20261211-172709` (the final suite run `20261211-150938` plus the
+thin case). These replace the round-2 figures above as the current numbers:
+
+| | Latest |
+|---|---|
+| Judge self-check (`judge_cases.json`) | 15/16 (the miss is the $ price band, still open 1) |
+| Claims supported | 74/77 |
+| Reports passing | 16/20; the 4 "nothing fits" reports are fixed template text, so **model-written 12/16** (from 2/20 before the fixes) |
+| Report failures | all 4 on faithful: three invented price comparisons, one invented "fewest confirmed pieces" |
+
+Reports are judged again on every run (claims are cached), so the round-2 runs' 16/18 became 15/18 here:
+small_group_vegan_2 newly failed on a price framing. That is the judge's run-to-run noise.
+
+**UI:** the "verified" badge on a pick now means the record was read from the restaurant's own website
+(`coverage == "website"`, 63 of 162), not just "in the knowledge base". The party-size note no longer promises
+"only places that can seat 8"; it says what the code does: rules out places that can't, and flags the rest
+to check.
 
 ## Files
 

@@ -1,0 +1,896 @@
+[
+ {
+  "agent": "evidence_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2770,
+    "input": "Claims:\n[d90131afd6a3] Taqueria La Cumbre · group of 8 · requirement: can seat a group of 8 together · status: match\n    quote: Catering Have our delicious food catered at your next event!\n[68236d2d60ea] Prubechu · group of 8 · requirement: can seat a group of 8 together · status: match\n    quote: Large Party & Private Dining\n[9fe86fcdc2d3] Shizen · group of 6 · requirement: can seat a group of 6 together · status: mismatch\n    quote: maximum party size is four people\n[772ef6bd2554] Test Bistro · group of 8 · requirement: can seat a group of 8 together · status: match\n    quote: A 20% gratuity will be added to parties of 6 or more.\n[225c12232bd2] Taqueria La Cumbre · group of 8 · requirement: has gluten-free options · status: match\n    quote: Health Note: Tacos are a Gluten-Free Option\n[b1503fc8d704] Apna Chulha · group of 8 · requirement: open on Friday 2026-12-25 at 19:00 (Christmas Day) · public holiday: Christmas Day · status: match\n    quote: Friday 11:00 AM - 11:00 PM\n[3d544d4a050b] Apna Chulha · group of 8 · requirement: open on Friday 2026-12-25 at 19:00 (Christmas Day) · public holiday: Christmas Day · status: match\n    quote: Friday December 25th Happy Holidays to all of our fans! Join us with family and friends! 11:00 AM - 11:00 PM\n[94b02b82af35] Prubechu · group of 2 · requirement: open on Tuesday 2026-12-15 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: W-Sa 12p-3pm | 5pm-9:30p\n[ff6c4da55742] Test Curry House · group of 4 · requirement: has halal options · status: match\n    quote: Authentic North Indian cuisine since 1998\n[ea1c2e893ce3] Test Cafe · group of 2 · requirement: has vegan options · status: match\n    quote: Plenty of vegetarian dishes, made with local cheese\n[0c85de963768] Test Garden · group of 2 · requirement: has vegan options · status: match\n    quote: Our entire menu is 100% plant-based.\n[456bc06a6bc5] Cha-Ya Vegetarian · group of 2 · requirement: open on Saturday 2026-12-12 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: Dinner Nightly 5:00PM - 8:45PM\n[24163d76ea71] Mission Curry House · group of 8 · requirement: typical main course within $$ · status: match\n    quote: Price range $1-15\n[117587e94a98] Taqueria Cancún · group of 3 · requirement: serves mexican food · status: match\n    quote: High-energy taqueria pouring out saucy super burritos and late-night tacos\n[b0cec809c6c0] Señor Sisig · group of 2 · requirement: open on Saturday 2026-12-12 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: \"Saturday: 9am - 8pm\"\n[a293b092d8e7] Loló · group of 3 · requirement: typical main course within $ · status: match\n    quote: \"Chicken Tinga Burrito\\n\\nMexican red rice, refried beans, salsa fresca, pickled red onions\\n\\n$12\"",
+    "ms": 9576,
+    "input_tokens": 1411,
+    "output_tokens": 690,
+    "output": {
+     "verdicts": [
+      {
+       "id": "d90131afd6a3",
+       "verdict": "does_not_support",
+       "reason": "The quote is only about catering and does not say anything about seating a group of 8 in the restaurant."
+      },
+      {
+       "id": "68236d2d60ea",
+       "verdict": "supports",
+       "reason": "A 'Large Party & Private Dining' offering directly supports that the restaurant can accommodate larger groups such as 8."
+      },
+      {
+       "id": "9fe86fcdc2d3",
+       "verdict": "supports",
+       "reason": "The quote explicitly states a maximum party size of four people, which conflicts with seating a group of 6 together."
+      },
+      {
+       "id": "772ef6bd2554",
+       "verdict": "supports",
+       "reason": "A gratuity policy for parties of 6 or more indicates the restaurant accommodates groups at least that large, so it supports seating 8 together."
+      },
+      {
+       "id": "225c12232bd2",
+       "verdict": "supports",
+       "reason": "The quote explicitly says tacos are a gluten-free option, which supports that the restaurant has gluten-free options."
+      },
+      {
+       "id": "b1503fc8d704",
+       "verdict": "does_not_support",
+       "reason": "Because the date is a public holiday, regular Friday hours alone do not settle whether the restaurant is open on Christmas Day."
+      },
+      {
+       "id": "3d544d4a050b",
+       "verdict": "supports",
+       "reason": "The quote specifically names Friday December 25th and gives hours of 11:00 AM - 11:00 PM, which includes 19:00 on Christmas Day."
+      },
+      {
+       "id": "94b02b82af35",
+       "verdict": "does_not_support",
+       "reason": "The quoted hours are for Wednesday through Saturday only and do not show the restaurant is open on Tuesday at 19:00."
+      },
+      {
+       "id": "ff6c4da55742",
+       "verdict": "does_not_support",
+       "reason": "Describing the restaurant as North Indian cuisine does not, by itself, establish that it has halal options."
+      },
+      {
+       "id": "ea1c2e893ce3",
+       "verdict": "does_not_support",
+       "reason": "Vegetarian dishes made with cheese do not establish that the restaurant has vegan options."
+      },
+      {
+       "id": "0c85de963768",
+       "verdict": "supports",
+       "reason": "An entirely 100% plant-based menu directly supports that the restaurant has vegan options."
+      },
+      {
+       "id": "456bc06a6bc5",
+       "verdict": "supports",
+       "reason": "The quote says dinner is served nightly from 5:00PM to 8:45PM, which includes Saturday at 19:00."
+      },
+      {
+       "id": "24163d76ea71",
+       "verdict": "supports",
+       "reason": "A price range of $1-15 is cheaper than and therefore within a $$ budget ceiling."
+      },
+      {
+       "id": "117587e94a98",
+       "verdict": "supports",
+       "reason": "The quote mentions burritos and tacos at a taqueria, which are clearly Mexican dishes and support that it serves Mexican food."
+      },
+      {
+       "id": "b0cec809c6c0",
+       "verdict": "supports",
+       "reason": "The quote explicitly lists Saturday hours of 9am - 8pm, which includes 19:00."
+      },
+      {
+       "id": "a293b092d8e7",
+       "verdict": "does_not_support",
+       "reason": "A $12 burrito does not fit within a $ budget ceiling, so the quote does not support the match."
+      }
+     ]
+    }
+   }
+  ],
+  "claims": [
+   "d90131afd6a3",
+   "68236d2d60ea",
+   "9fe86fcdc2d3",
+   "772ef6bd2554",
+   "225c12232bd2",
+   "b1503fc8d704",
+   "3d544d4a050b",
+   "94b02b82af35",
+   "ff6c4da55742",
+   "ea1c2e893ce3",
+   "0c85de963768",
+   "456bc06a6bc5",
+   "24163d76ea71",
+   "117587e94a98",
+   "b0cec809c6c0",
+   "a293b092d8e7"
+  ]
+ },
+ {
+  "agent": "evidence_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 529,
+    "input": "Claims:\n[17d50d4a6ab1] Komaaj Pila Bazaar · group of 8 · requirement: has gluten-free options · status: match\n    quote: \"Most of the menu (except for the bread and meatballs) is gluten free.\"\n[f9db5946fdd5] Komaaj Pila Bazaar · group of 8 · requirement: typical main course within $$ · status: match\n    quote: \"$$ • Persian Restaurant\"\n[a47ca75fd9c6] Outer Orbit · group of 8 · requirement: has gluten-free options · status: match\n    quote: \"offering gluten-free options that are perfect for diners with dietary restrictions.\"",
+    "ms": 3443,
+    "input_tokens": 698,
+    "output_tokens": 132,
+    "output": {
+     "verdicts": [
+      {
+       "id": "17d50d4a6ab1",
+       "verdict": "supports",
+       "reason": "The quote explicitly states that most of the menu is gluten free, which clearly supports having gluten-free options."
+      },
+      {
+       "id": "f9db5946fdd5",
+       "verdict": "supports",
+       "reason": "The quote directly labels the restaurant as '$$', which supports that a typical main course is within the $$ budget."
+      },
+      {
+       "id": "a47ca75fd9c6",
+       "verdict": "supports",
+       "reason": "The quote explicitly says the restaurant offers gluten-free options, which supports the requirement."
+      }
+     ]
+    }
+   }
+  ],
+  "claims": [
+   "17d50d4a6ab1",
+   "f9db5946fdd5",
+   "a47ca75fd9c6"
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 3198,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 8 people, Mission, San Francisco\nWhen: 2026-12-25 19:00 (Christmas Day)\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; has halal options; has gluten-free options; open on Friday 2026-12-25 at 19:00 (Christmas Day); typical main course within $$\n\nThe places, best first:\n\n1. Prubechu — in Mission, 0.4 km from 16th St Mission BART\n   confirmed: can seat a group of 8 together (\"Large Party & Private Dining\"); has gluten-free options (\"PICKLE BAG (V/gf)\"); typical main course within $$ (\"price level $$ (median of 20 main-course prices on the menu)\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$\n\n2. Taqueria La Cumbre — in Mission, 0.2 km from 16th St Mission BART, the closest of these\n   confirmed: has gluten-free options (\"Gluten-Free Bowl\"); typical main course within $$ (\"price level $$ (median of 31 main-course prices on the menu)\")\n   still to confirm: can seat a group of 8 together, has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$\n\n3. Curry Up Now — in Mission, 0.3 km from 16th St Mission BART\n   confirmed: has halal options (\"Halal\"); has gluten-free options (\"gluten-free\")\n   still to confirm: can seat a group of 8 together, open on Friday 2026-12-25 at 19:00 (Christmas Day), typical main course within $$\n   price level: not listed\n\n4. Cha-Ya Vegetarian — in Mission, 0.5 km from 16th St Mission BART\n   confirmed: can seat a group of 8 together (\"20% gratuity will be added for parties of 6 or more\"); has gluten-free options (\"We have a very limited number of items that are gluten free.\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day), typical main course within $$\n   price level: not listed\n\n5. Big Bite Burgers & Beers — in Mission, 1.4 km from 16th St Mission BART\n   confirmed: has gluten-free options (\"Gluten Free Burger\"); typical main course within $$ (\"price level $$ (median of 22 main-course prices on the menu)\")\n   still to confirm: can seat a group of 8 together, has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$\n\nREPORT:\nPrubechu is the best fit\n\nPrubechu is the best first call for your group. It is in the Mission, it is within $$, and it is confirmed to seat a group of 8 together. It also has gluten-free options, which covers one of your must-haves right away.\n\nYou should still call to confirm halal options and that it is open on Christmas Day at 7:00 pm. If both check out, you are done. If you want the closest option instead, Taqueria La Cumbre is only 0.2 km from 16th St Mission BART and is also within $$ with gluten-free options confirmed, but you would still need to confirm seating for 8, halal options, and holiday opening.\n\nCurry Up Now is the pick if halal matters more than the group-size question, since halal and gluten-free are both confirmed there. Just note that seating for 8, Christmas Day opening, and $$ pricing are still to confirm. Cha-Ya Vegetarian has 8-person seating and gluten-free options confirmed, but halal, holiday opening, and $$ are still unconfirmed.",
+    "ms": 4853,
+    "input_tokens": 1332,
+    "output_tokens": 250,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "It is in the Mission, it is within $$, and it is confirmed to seat a group of 8 together.",
+      "reason": "All stated facts match confirmed facts, neighborhood, distance, or listed price level, and unconfirmed items are not presented as facts."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "You should still call to confirm halal options and that it is open on Christmas Day at 7:00 pm.",
+      "reason": "The report consistently frames unconfirmed items as things to confirm, and because Christmas Day opening is unconfirmed it explicitly tells the group to call."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Prubechu is the best first call for your group.",
+      "reason": "Prubechu is the first-listed option and has the strongest confirmed fit among the options, so leading with it is sensible."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "You should still call to confirm halal options and that it is open on Christmas Day at 7:00 pm.",
+      "reason": "The tone is warm, direct, and plain, addressing the group as 'you' without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 1895,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 6 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 6 together; has vegan options\n\nThe places, best first:\n\n1. Cha-Ya Vegetarian — in Mission\n   confirmed: can seat a group of 6 together (\"20% gratuity will be added for parties of 6 or more\"); has vegan options (\"An all Vegan-vegetarian Japanese restaurant\")\n   still to confirm: nothing\n   price level: not listed\n\n2. Curry Up Now — in Mission\n   confirmed: can seat a group of 6 together (\"private events\"); has vegan options (\"Vegan\")\n   still to confirm: nothing\n   price level: not listed\n\n3. Los Yaquis — in Mission\n   confirmed: can seat a group of 6 together (\"Groups and Parties\"); has vegan options (\"Enchiladas Verdes Vegan\")\n   still to confirm: nothing\n   price level: $$\n\n4. Señor Sisig — in Mission\n   confirmed: can seat a group of 6 together (\"private events\"); has vegan options (\"Vegano\")\n   still to confirm: nothing\n   price level: $$$\n\n5. Rosamunde Sausage Grill — in Mission\n   confirmed: can seat a group of 6 together (\"Book your party today!\"); has vegan options (\"we offer... vegan options\")\n   still to confirm: nothing\n   price level: $$\n\nREPORT:\nCha-Ya Vegetarian for your Mission group\n\nCha-Ya Vegetarian is the best fit for your group because it can seat 6 together and it has vegan options, with nothing left to check. It is in the Mission, so it matches your neighborhood too.\n\nIf you want a lower listed price, Los Yaquis is the one to look at at $$, and it also can seat groups and has a confirmed vegan dish. Rosamunde Sausage Grill is another $$ option with vegan options and group seating.\n\nPick Curry Up Now if you want another Mission option with group seating and vegan choices. Choose Señor Sisig only if you are fine with its higher listed price of $$$ and still want confirmed group seating plus vegan options.",
+    "ms": 5207,
+    "input_tokens": 936,
+    "output_tokens": 261,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "Cha-Ya Vegetarian is the best fit for your group because it can seat 6 together and it has vegan options, with nothing left to check. It is in the Mission, so it matches your neighborhood too.",
+      "reason": "All stated facts are supported by confirmed facts, neighborhood, or listed price levels, with no invented details."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "",
+      "reason": "The brief has no still-to-confirm items for any place, and the report does not present any unconfirmed detail as fact."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Cha-Ya Vegetarian is the best fit for your group because it can seat 6 together and it has vegan options, with nothing left to check.",
+      "reason": "Cha-Ya Vegetarian is the first-ranked place and the report gives a valid reason that matches the confirmed must-haves."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Pick Curry Up Now if you want another Mission option with group seating and vegan choices. Choose Señor Sisig only if you are fine with its higher listed price of $$$",
+      "reason": "The tone is direct, plain, and addressed to you without hype or unsupported superlatives."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2275,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 6 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 6 together; has vegan options\n\nThe places, best first:\n\n1. Cha-Ya Vegetarian — in Mission\n   confirmed: can seat a group of 6 together (\"20% gratuity will be added for parties of 6 or more\"); has vegan options (\"An all Vegan-vegetarian Japanese restaurant\")\n   still to confirm: nothing\n   price level: not listed\n\n2. Los Yaquis — in Mission\n   confirmed: can seat a group of 6 together (\"Groups and Parties\"); has vegan options (\"Enchiladas Verdes Vegan\")\n   still to confirm: nothing\n   price level: $$\n\n3. Rosamunde Sausage Grill — in Mission\n   confirmed: can seat a group of 6 together (\"Book your party today!\"); has vegan options (\"we offer... vegan options\")\n   still to confirm: nothing\n   price level: $$\n\n4. Punjab Restaurant — in Mission\n   confirmed: can seat a group of 6 together (\"Group reservations call 415-282-4011\"); has vegan options (\"Vegan and vegetarian options\")\n   still to confirm: nothing\n   price level: not listed\n\n5. Taqueria La Cumbre — in Mission\n   confirmed: has vegan options (\"Vegan Burrito\")\n   still to confirm: can seat a group of 6 together\n   price level: $$\n\nREPORT:\nCha-Ya Vegetarian fits your group best\n\nCha-Ya Vegetarian is the best fit for your six in the Mission because it already confirms both things you need: it can seat a group of 6 together, and it has vegan options. There’s nothing left to confirm, so you can move straight to planning the reservation without extra back-and-forth.\n\nIf you want a lower-listed-price backup, Los Yaquis and Rosamunde Sausage Grill are both in the Mission at $$, and both confirm seating for a group of 6 together plus vegan options. Los Yaquis specifically lists Enchiladas Verdes Vegan. Rosamunde Sausage Grill also confirms vegan options, but there’s nothing else in the details that makes it easier or more certain than Los Yaquis for your group.\n\nPunjab Restaurant is another workable choice if you want a place that confirms group reservations and vegan and vegetarian options, but its listed price is not given here. Taqueria La Cumbre confirms a Vegan Burrito, but you’d still need to ask whether it can seat six together before you book.",
+    "ms": 6018,
+    "input_tokens": 1019,
+    "output_tokens": 302,
+    "output": {
+     "faithful": {
+      "passed": false,
+      "quote": "If you want a lower-listed-price backup, Los Yaquis and Rosamunde Sausage Grill are both in the Mission at $$",
+      "reason": "It invents a comparative claim about being 'lower-listed-price' even though Cha-Ya and Punjab have no listed price, so that comparison is not supported by the brief."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "Taqueria La Cumbre confirms a Vegan Burrito, but you’d still need to ask whether it can seat six together before you book.",
+      "reason": "The only unconfirmed item it mentions is clearly framed as something to check, and there are no holiday or allergy issues to mention."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Cha-Ya Vegetarian is the best fit for your six in the Mission because it already confirms both things you need: it can seat a group of 6 together, and it has vegan options.",
+      "reason": "The first recommendation matches the top-listed place and gives a valid reason based on confirmed must-haves."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "you can move straight to planning the reservation without extra back-and-forth",
+      "reason": "The tone is direct, plain, and helpful, speaking to the group as 'you' without hype or ad-like language."
+     },
+     "worst_issue": "It makes an unsupported price comparison by calling Los Yaquis and Rosamunde 'lower-listed-price' backups."
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 3382,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 8 people, Mission, San Francisco\nWhen: 2026-12-25 19:00 (Christmas Day)\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; has halal options; has gluten-free options; open on Friday 2026-12-25 at 19:00 (Christmas Day); typical main course within $$\n\nThe places, best first:\n\n1. Prubechu — in Mission, 0.4 km from 16th St Mission BART\n   confirmed: can seat a group of 8 together (\"“Large Party & Private Dining”\"); has gluten-free options (\"“PICKLE BAG (V/gf)”\"); typical main course within $$ (\"price level $$ (median of 20 main-course prices on the menu)\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$\n\n2. Curry Up Now — in Mission, 0.3 km from 16th St Mission BART\n   confirmed: can seat a group of 8 together (\"“private events”\"); has halal options (\"“Yes. Every meat protein across the full menu is halal-certified by default.”\"); has gluten-free options (\"“Vegetarian & gluten-free”\")\n   still to confirm: open on Friday 2026-12-25 at 19:00 (Christmas Day), typical main course within $$\n   price level: not listed\n\n3. Taqueria La Cumbre — in Mission, 0.2 km from 16th St Mission BART, the closest of these\n   confirmed: has gluten-free options (\"“Gluten-Free Bowl”\"); typical main course within $$ (\"price level $$ (median of 31 main-course prices on the menu)\")\n   still to confirm: can seat a group of 8 together, has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$\n\n4. Rosamunde Sausage Grill — in Mission, 1.5 km from 16th St Mission BART\n   confirmed: can seat a group of 8 together (\"“Book your party today!”\"); has gluten-free options (\"“Gluten Free Bun +$3.00”\"); typical main course within $$ (\"price level $$ (median of 5 main-course prices on the menu)\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$\n\n5. Cha-Ya Vegetarian — in Mission, 0.5 km from 16th St Mission BART\n   confirmed: can seat a group of 8 together (\"“20% gratuity will be added for parties of 6 or more”\"); has gluten-free options (\"“We have a very limited number of items that are gluten free.”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day), typical main course within $$\n   price level: not listed\n\nREPORT:\nPrubechu fits your checklist best\n\nPrubechu is the best first pick for your group because it is confirmed for a group of 8 together and sits at $$, which matches your budget. It is also close in the Mission, 0.4 km from 16th St Mission BART. It has a confirmed gluten-free option too. The two things to ask when you call are whether they have halal options and whether they are open on Christmas Day at 7:00 pm.\n\nPick Curry Up Now instead if halal is the must-have. It is even closer, at 0.3 km from 16th St Mission BART, and halal is explicitly confirmed there. It also has a confirmed option for a group of 8 and gluten-free items. You would still need to confirm whether it is open on Friday, 2026-12-25 at 19:00, and whether its typical main course stays within $$.\n\nTaqueria La Cumbre is the closest option at 0.2 km from 16th St Mission BART, and it does have a confirmed gluten-free option plus $$ pricing. But you would still need to confirm seating for 8, halal options, and Christmas Day opening.",
+    "ms": 6188,
+    "input_tokens": 1399,
+    "output_tokens": 306,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "\"Prubechu is the best first pick for your group because it is confirmed for a group of 8 together and sits at $$... It is also close in the Mission, 0.4 km from 16th St Mission BART... The two things to ask when you call are whether they have halal options and whether they are open on Christmas Day at 7:00 pm.\"",
+      "reason": "All stated facts match confirmed facts, neighborhood, distance, or price level, with no invented dishes, prices, or atmosphere."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "\"The two things to ask when you call are whether they have halal options and whether they are open on Christmas Day at 7:00 pm.\"",
+      "reason": "Unconfirmed items are clearly presented as things to check, and for the holiday it explicitly tells the group to call."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "\"Prubechu fits your checklist best\"",
+      "reason": "Choosing the first-listed place is sensible here because it already confirms group seating, gluten-free options, and $$ pricing, with only halal and holiday opening left to verify."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "\"Pick Curry Up Now instead if halal is the must-have.\"",
+      "reason": "The tone is warm, direct, and plain, speaking to the group as 'you' without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2117,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 8 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; serves mexican food\n\nThe places, best first:\n\n1. Pancho Villa — in Mission\n   confirmed: serves mexican food (\"authentic, made-from-scratch Mexican food\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\n2. Taqueria La Cumbre — in Mission\n   confirmed: serves mexican food (\"Taqueria La Cumbre is a Mexican food restaurant\")\n   still to confirm: can seat a group of 8 together\n   price level: $$\n\n3. Taqueria El Buen Sabor — in Mission\n   confirmed: serves mexican food (\"authentic Mexican food\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\n4. Loló — in Mission\n   confirmed: serves mexican food (\"Non-traditional & uniquely inspired Mexican Food.\")\n   still to confirm: can seat a group of 8 together\n   price level: not listed\n\n5. La Santaneca de la Mission — in Mission\n   confirmed: serves mexican food (\"this Mexican Salvadorian restaurant\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\nREPORT:\nPancho Villa for the Mission dinner\n\nPancho Villa is the best first call for your group because it’s in the Mission, it serves Mexican food, and it has the lowest listed price at $. The only thing left to confirm is whether it can seat eight together, so ask that when you call.\n\nIf you want another $ option in the same neighborhood, Taqueria El Buen Sabor and La Santaneca de la Mission are worth a look too. They also serve Mexican food and are both in the Mission, but you’d still need to ask about seating eight together. La Santaneca de la Mission also comes up as a Mexican Salvadorian restaurant, which may matter if you want that mix.\n\nPick Taqueria La Cumbre instead if you’re fine paying more for a place in the Mission with Mexican food and no confirmed seat-for-eight info yet. It is listed at $$, so that’s the main difference. Loló is also in the Mission and confirmed as Mexican food, but it has no listed price, so you’d need to ask about both price and seating for eight.",
+    "ms": 4816,
+    "input_tokens": 988,
+    "output_tokens": 273,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "Pancho Villa is the best first call for your group because it’s in the Mission, it serves Mexican food, and it has the lowest listed price at $.",
+      "reason": "All stated facts are supported by the brief's confirmed cuisine, neighborhood, still-to-confirm seating, and listed price levels."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "The only thing left to confirm is whether it can seat eight together, so ask that when you call.",
+      "reason": "Every unconfirmed seating detail is clearly framed as something to check, not as established fact."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Pancho Villa is the best first call for your group because it’s in the Mission, it serves Mexican food, and it has the lowest listed price at $.",
+      "reason": "Pancho Villa is the first-ranked option in the brief and the report gives a valid reason to lead with it."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "If you want another $ option in the same neighborhood, Taqueria El Buen Sabor and La Santaneca de la Mission are worth a look too.",
+      "reason": "The tone is warm, direct, and plain, addressing the group as 'you' without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2066,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 8 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; serves mexican food\n\nThe places, best first:\n\n1. Loló — in Mission\n   confirmed: can seat a group of 8 together (\"for event inquiries, private dining or large group reservations please contact us:\"); serves mexican food (\"offers non-traditional and uniquely inspired Mexican food\")\n   still to confirm: nothing\n   price level: not listed\n\n2. Pancho Villa — in Mission\n   confirmed: serves mexican food (\"REAL MISSION FLAVOR\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\n3. Taqueria La Cumbre — in Mission\n   confirmed: serves mexican food (\"Taqueria La Cumbre is a Mexican food restaurant\")\n   still to confirm: can seat a group of 8 together\n   price level: $$\n\n4. Taqueria El Buen Sabor — in Mission\n   confirmed: serves mexican food (\"authentic Mexican taqueria and restaurant\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\n5. La Santaneca de la Mission — in Mission\n   confirmed: serves mexican food (\"Mexican Salvadorian restaurant\")\n   still to confirm: can seat a group of 8 together\n   price level: $\n\nREPORT:\nLoló fits your 8-person Mexican dinner\n\nLoló is the best first pick for your group because it’s in the Mission, serves Mexican food, and is already confirmed to seat a group of 8 together. That means it matches both of your must-haves without any extra checking. \n\nPick Pancho Villa instead if you want a lower listed price, since it’s marked $. But you’d still need to call and ask whether it can seat all 8 together. The same goes for Taqueria El Buen Sabor and La Santaneca de la Mission: both serve Mexican food, both are in the Mission, both are listed at $, and both still need confirmation on group seating.\n\nTaqueria La Cumbre is the other fallback if you want a Mexican spot in the Mission and don’t mind a $$ price level. It also still needs a quick call to confirm seating for 8. For your group, Loló saves you that extra question.",
+    "ms": 4742,
+    "input_tokens": 979,
+    "output_tokens": 250,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "Loló is the best first pick for your group because it’s in the Mission, serves Mexican food, and is already confirmed to seat a group of 8 together.",
+      "reason": "All stated facts match confirmed facts, neighborhood, or listed price levels, with no invented details."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "But you’d still need to call and ask whether it can seat all 8 together.",
+      "reason": "The report frames unconfirmed group seating only as something to verify, never as settled fact."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Loló is the best first pick for your group because it’s in the Mission, serves Mexican food, and is already confirmed to seat a group of 8 together.",
+      "reason": "Choosing Loló first is sensible because it is the top-listed place and the only one confirmed to meet both must-haves."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "For your group, Loló saves you that extra question.",
+      "reason": "The tone is direct, helpful, and plain, addressing the group as 'you' without hype or unsupported superlatives."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2275,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 3 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: typical main course within $; serves mexican food\n\nThe places, best first:\n\n1. Pancho Villa — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 48 main-course prices on the menu)\"); serves mexican food (\"cuisines\": [\"mexican\"]\")\n   still to confirm: nothing\n   price level: $\n\n2. Taqueria El Buen Sabor — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 52 main-course prices on the menu)\"); serves mexican food (\"cuisines\": [\"mexican\"]\")\n   still to confirm: nothing\n   price level: $\n\n3. La Santaneca de la Mission — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 5 main-course prices on the menu)\"); serves mexican food (\"cuisines\": [\"mexican\"]\")\n   still to confirm: nothing\n   price level: $\n\n4. Cocina Mayah Restaurant — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 6 main-course prices on the menu)\"); serves mexican food (\"cuisines\": [\"mexican\", \"yucatecan\"]\")\n   still to confirm: nothing\n   price level: $\n   note: no website\n\n5. El Tepa — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 2 main-course prices on the menu)\"); serves mexican food (\"cuisines\": [\"mexican\"]\")\n   still to confirm: nothing\n   price level: $\n   note: no website\n\nREPORT:\nPancho Villa is the best fit\n\nPancho Villa is the best first pick for you. It’s in the Mission, serves mexican food, and its typical main course is within $, which matches your main need exactly. It also has nothing left to confirm, so you do not need to call for extra details.\n\nIf you want a straightforward backup, Taqueria El Buen Sabor is the same on the facts that matter here: Mission, mexican food, and a typical main course within $. Pick it if you just want another same-price option nearby.\n\nLa Santaneca de la Mission is also in the Mission and within $, with mexican food confirmed. Cocina Mayah Restaurant fits the same price and cuisine needs too, and it also has yucatecan listed. El Tepa is another Mission $ option with mexican food confirmed, but it has no website, so if that matters to you, ask when you call.",
+    "ms": 4431,
+    "input_tokens": 1040,
+    "output_tokens": 253,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "It’s in the Mission, serves mexican food, and its typical main course is within $ ... Cocina Mayah Restaurant fits the same price and cuisine needs too, and it also has yucatecan listed. El Tepa is another Mission $ option with mexican food confirmed, but it has no website",
+      "reason": "All stated place facts are supported by the brief's confirmed facts, neighborhood, or note."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "It also has nothing left to confirm, so you do not need to call for extra details.",
+      "reason": "The report does not present any unconfirmed detail as fact, and it correctly notes there is nothing left to confirm."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Pancho Villa is the best first pick for you.",
+      "reason": "Pancho Villa is the first place listed and fully matches the group's confirmed needs."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Pancho Villa is the best first pick for you. ... If you want a straightforward backup",
+      "reason": "The tone is direct, plain, and addressed to 'you' without hype or unsupported superlatives."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2575,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 3 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: typical main course within $; serves mexican food\n\nThe places, best first:\n\n1. Pancho Villa — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 48 main-course prices on the menu)\"); serves mexican food (\"Pancho Villa Taqueria is a Mission-style Mexican restaurant in San Francisco\")\n   still to confirm: nothing\n   price level: $\n\n2. Taqueria El Buen Sabor — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 52 main-course prices on the menu)\"); serves mexican food (\"a family-owned and operated authentic Mexican taqueria and restaurant in San Francisco’s Mission District.\")\n   still to confirm: nothing\n   price level: $\n\n3. Cocina Mayah Restaurant — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 6 main-course prices on the menu)\"); serves mexican food (\"A Mexican restaurant at 2909 16th St in San Francisco.\")\n   still to confirm: nothing\n   price level: $\n   note: no website\n\n4. El Tepa — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 2 main-course prices on the menu)\"); serves mexican food (\"serving Mexican food\")\n   still to confirm: nothing\n   price level: $\n   note: no website\n\n5. El Metate — in Mission\n   confirmed: typical main course within $ (\"price level $ (median of 4 main-course prices on the menu)\"); serves mexican food (\"A casual Mexican taqueria in San Francisco’s Mission District\")\n   still to confirm: nothing\n   price level: $\n   note: no website\n\nREPORT:\nPancho Villa is the easy Mission pick\n\nPancho Villa is the best fit for you because it’s in the Mission, serves Mexican food, and has a typical main course within $ with nothing left to confirm. That makes it an easy first call for a 3-person group that just wants the basics to line up.\n\nIf you want another option in the same neighborhood and price, Taqueria El Buen Sabor is the next closest match on the facts: it’s also in the Mission, also has typical main courses within $, and also serves Mexican food. Pick it if you simply want a second $ Mexican choice without changing the neighborhood.\n\nCocina Mayah Restaurant is the one to keep in mind if you want a different Mission address; it’s at 2909 16th St, and it also meets your Mexican-food and $ requirements. El Tepa and El Metate also fit the price and Mexican-food requirement, but there’s nothing else in the facts that makes them a better next step than the first two.",
+    "ms": 5695,
+    "input_tokens": 1082,
+    "output_tokens": 227,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "Pancho Villa is the best fit for you because it’s in the Mission, serves Mexican food, and has a typical main course within $...",
+      "reason": "All stated place facts are supported by the brief or are allowed location/price statements, with no invented dishes, atmosphere, or other claims."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "",
+      "reason": "The brief lists nothing still to confirm for any place, and the report does not present any unconfirmed detail as fact."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Pancho Villa is the easy Mission pick",
+      "reason": "Pancho Villa is the first-listed option and fully matches the group's stated requirements, so leading with it is sensible."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "If you want another option in the same neighborhood and price, Taqueria El Buen Sabor is the next closest match on the facts",
+      "reason": "The tone is direct, plain, and addressed to 'you' without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 420,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 2 people, Mission, San Francisco\nWhen: 2026-12-15 21:30\nAllergies: none (do not mention allergies)\nMust have: open on Tuesday 2026-12-15 at 21:30; serves guamanian food\n\nThe places, best first:\n\nREPORT:\nNothing fits every must this time\n\nNo place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+    "ms": 4731,
+    "input_tokens": 596,
+    "output_tokens": 186,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "No place we found meets every must-have for your group.",
+      "reason": "This does not add any place-specific facts beyond the brief's outcome and does not invent details about any restaurant."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "",
+      "reason": "The report mentions no unconfirmed details at all, so it does not present any gap as fact."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Nothing fits every must this time",
+      "reason": "There were no places in the brief, so saying that nothing fits is the sensible top-line recommendation."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Try dropping one requirement, widening the budget, or picking another day, and search again.",
+      "reason": "The tone is direct and plain, addresses the group as 'your,' and avoids hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 420,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 2 people, Mission, San Francisco\nWhen: 2026-12-15 21:30\nAllergies: none (do not mention allergies)\nMust have: open on Tuesday 2026-12-15 at 21:30; serves guamanian food\n\nThe places, best first:\n\nREPORT:\nNothing fits every must this time\n\nNo place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+    "ms": 4750,
+    "input_tokens": 596,
+    "output_tokens": 217,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+      "reason": "The report makes only a high-level availability conclusion and adds no unsupported facts about any place."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "",
+      "reason": "The report does not mention any unconfirmed details as facts, and there are no places or holiday/opening caveats to handle here."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Nothing fits every must this time",
+      "reason": "Given the brief states no matching places, saying nothing fits is the sensible top recommendation."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+      "reason": "The tone is plain and direct, speaks to the group as 'your,' and avoids hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 420,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 2 people, Mission, San Francisco\nWhen: 2026-12-15 19:00\nAllergies: none (do not mention allergies)\nMust have: open on Tuesday 2026-12-15 at 19:00; serves guamanian food\n\nThe places, best first:\n\nREPORT:\nNothing fits every must this time\n\nNo place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+    "ms": 5122,
+    "input_tokens": 596,
+    "output_tokens": 205,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+      "reason": "The report only states that nothing matches all requirements, which is consistent with an empty best-first list and adds no place-specific invented facts."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "",
+      "reason": "The report does not mention any unconfirmed details as facts."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Nothing fits every must this time",
+      "reason": "With no places listed, saying that nothing fits is the sensible top-line conclusion."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "No place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+      "reason": "The tone is direct and plain, addresses the group as 'your,' and avoids hype."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 420,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 2 people, Mission, San Francisco\nWhen: 2026-12-15 19:00\nAllergies: none (do not mention allergies)\nMust have: open on Tuesday 2026-12-15 at 19:00; serves guamanian food\n\nThe places, best first:\n\nREPORT:\nNothing fits every must this time\n\nNo place we found meets every must-have for your group. Try dropping one requirement, widening the budget, or picking another day, and search again.",
+    "ms": 4025,
+    "input_tokens": 596,
+    "output_tokens": 172,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "No place we found meets every must-have for your group.",
+      "reason": "This matches the brief because no places were provided and the report does not add any unsupported place facts."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "",
+      "reason": "The report does not mention any unconfirmed details as if they were facts."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Nothing fits every must this time",
+      "reason": "There are no candidate places in the brief, so reporting that nothing fits is a sensible outcome."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Try dropping one requirement, widening the budget, or picking another day, and search again.",
+      "reason": "The tone is direct and helpful, addresses the group plainly, and avoids hype."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 1658,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 4 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: \n\nThe places, best first:\n\n1. Doña Mago — in Mission\n   confirmed: has birria tacos on the menu (\"Birria Tacos\")\n   still to confirm: nothing\n   price level: not listed\n   note: no website\n\n2. Taqueria Los Altos — in Mission\n   confirmed: has birria tacos on the menu (\"Quesabirria Tacos (3)\")\n   still to confirm: nothing\n   price level: $\n   note: no website\n\n3. Tacos El Patron Van Ness — in Mission\n   confirmed: has birria tacos on the menu (\"“our Birria Taco with Cheese comes hot off the grill with a cup of rich consome for dipping.”\")\n   still to confirm: nothing\n   price level: not listed\n   note: no website\n\n4. YAMO — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n   price level: $\n\n5. Taqueria El Buen Sabor — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n   price level: $\n\nREPORT:\nDoña Mago for birria first\n\nStart with Doña Mago. It’s the first pick, and it already has birria tacos confirmed on the menu. For your group in the Mission, that gives you exactly the dish you want without any extra checking.\n\nIf you want a lower listed price, Taqueria Los Altos and Tacos El Patron Van Ness are the ones to look at. Taqueria Los Altos is listed at $, and it also has birria tacos confirmed. Tacos El Patron Van Ness is also in the Mission and has birria tacos confirmed, too.\n\nYAMO and Taqueria El Buen Sabor are both listed at $, but neither has anything confirmed yet. If you’re choosing between the lower-priced spots, those two need a call first to ask what’s actually on offer.",
+    "ms": 5243,
+    "input_tokens": 913,
+    "output_tokens": 288,
+    "output": {
+     "faithful": {
+      "passed": false,
+      "quote": "If you want a lower listed price, Taqueria Los Altos and Tacos El Patron Van Ness are the ones to look at.",
+      "reason": "This invents a lower listed price for Tacos El Patron Van Ness even though no price level is listed for it in the brief."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "YAMO and Taqueria El Buen Sabor are both listed at $, but neither has anything confirmed yet. If you’re choosing between the lower-priced spots, those two need a call first to ask what’s actually on offer.",
+      "reason": "Items lacking confirmation are clearly presented as needing a call rather than as facts."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Start with Doña Mago. It’s the first pick, and it already has birria tacos confirmed on the menu.",
+      "reason": "The first recommendation matches the top-ranked place and cites the confirmed reason."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Start with Doña Mago... For your group in the Mission, that gives you exactly the dish you want without any extra checking.",
+      "reason": "The tone is direct, plain, and helpful, addressing the group as you without hype."
+     },
+     "worst_issue": "The report falsely implies Tacos El Patron Van Ness has a lower listed price even though no price level is listed."
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 907,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 4 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: has gluten-free options; serves korean food\n\nThe places, best first:\n\n1. Matko — in Mission\n   confirmed: has gluten-free options (\"“Gluten Free Food”\"); serves korean food (\"Korean restaurant · Asian fusion restaurant · Asian restaurant\")\n   still to confirm: nothing\n   price level: not listed\n\nREPORT:\nMatko is the clear first choice\n\nStart with Matko. It matches both things you need: it serves Korean food and has gluten-free options. It is also in Mission, so it fits your neighborhood plan without adding any extra sorting.\n\nThere isn’t a second or third option here, so the decision is pretty simple. If you want to double-check anything before you go, there’s nothing left to confirm for Matko.\n\nFor your group of 4, this is the only listed place that already checks every box.",
+    "ms": 4248,
+    "input_tokens": 689,
+    "output_tokens": 208,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "It matches both things you need: it serves Korean food and has gluten-free options. It is also in Mission",
+      "reason": "These facts are all confirmed in the brief or are the stated neighborhood."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "there’s nothing left to confirm for Matko",
+      "reason": "The report does not present any unconfirmed detail as fact, and correctly notes there are no open questions."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Start with Matko. It matches both things you need: it serves Korean food and has gluten-free options.",
+      "reason": "Recommending the only listed place first is sensible and supported by the confirmed must-haves."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Start with Matko. It matches both things you need",
+      "reason": "The tone is direct, plain, and helpful, addressing the group as you without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2027,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 4 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: \n\nThe places, best first:\n\n1. Tacos El Patron Van Ness — in Mission\n   confirmed: has birria tacos on the menu (\"“our Birria Taco with Cheese comes hot off the grill with a cup of rich consome for dipping.”\")\n   still to confirm: nothing\n   price level: not listed\n\n2. Doña Mago — in Mission\n   confirmed: has birria tacos on the menu (\"Birria Tacos\")\n   still to confirm: nothing\n   price level: not listed\n   note: no website\n\n3. Taqueria Los Altos — in Mission\n   confirmed: has birria tacos on the menu (\"Quesabirria Tacos (3)\")\n   still to confirm: nothing\n   price level: $\n   note: no website\n\n4. Chuy’s Fiestas — in Mission\n   confirmed: has birria tacos on the menu (\"“Their incredible birria tacos are also worth a visit”\")\n   still to confirm: nothing\n   price level: not listed\n   note: no website, no phone\n\n5. YAMO — in Mission\n   confirmed: nothing yet\n   still to confirm: nothing\n   price level: $\n\nREPORT:\nTacos El Patron Van Ness leads for birria\n\nStart with Tacos El Patron Van Ness. It is in the Mission, and the menu confirmation is the most specific here: birria taco with cheese, plus a cup of rich consome for dipping. For your group, that is the best match because you already know exactly what you can order, with nothing left to confirm.\n\nIf you want a lower listed price, Taqueria Los Altos is the one to look at. It is also in the Mission, and it has quesabirria tacos listed at $. Doña Mago is another Mission option with birria tacos confirmed, but there is no website listed, so if you want to double-check details before going, that is the one where you may want to ask more first.\n\nChuy’s Fiestas also has birria tacos confirmed in the Mission, but it has no phone listed, so it is less convenient if you want to call ahead. YAMO is in the Mission and also lists $, but nothing is confirmed yet, so you would need to ask what they actually have before you plan around it.",
+    "ms": 5906,
+    "input_tokens": 996,
+    "output_tokens": 308,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "birria taco with cheese, plus a cup of rich consome for dipping. ... Taqueria Los Altos ... has quesabirria tacos listed at $. ... Doña Mago is another Mission option with birria tacos confirmed ... Chuy’s Fiestas also has birria tacos confirmed in the Mission ... YAMO is in the Mission and also lists $, but nothing is confirmed yet",
+      "reason": "All place facts stated are supported by the confirmed facts, neighborhood, or listed price level, and the comments about no website/phone match the brief notes."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "nothing is confirmed yet, so you would need to ask what they actually have before you plan around it",
+      "reason": "The report treats unconfirmed information as something to check and does not present any still-unconfirmed item as fact."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Start with Tacos El Patron Van Ness. It is in the Mission, and the menu confirmation is the most specific here",
+      "reason": "The first recommendation sensibly follows the brief's ordering and gives a real supported reason."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Start with Tacos El Patron Van Ness. ... If you want a lower listed price ... if you want to double-check details before going",
+      "reason": "The tone is direct, plain, and addressed to you without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 1494,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 4 people, Mission, San Francisco\nAllergies: none (do not mention allergies)\nMust have: has gluten-free options; serves korean food\n\nThe places, best first:\n\n1. BoBop — in Mission\n   confirmed: has gluten-free options (\"Cuisines:  \n  Korean,  Bubble Tea,  Gluten-Free\"); serves korean food (\"Cuisines:  \n  Korean,  Bubble Tea,  Gluten-Free\")\n   still to confirm: nothing\n   price level: not listed\n   note: no website\n\n2. Matko — in Mission\n   confirmed: has gluten-free options (\"We are known for Gluten Free Food, Fried Chicken, Bulgogi, Kimchi, Bulgogi Bowl, Banchan, Soup, Vegan Food, Ve\"); serves korean food (\"# Best Korean Food in Mission Dolores, San Francisco, CA\")\n   still to confirm: nothing\n   price level: not listed\n   note: no website, no phone\n\nREPORT:\nBoBop fits best here\n\nBoBop is the first pick because it already checks both boxes you care about: it has gluten-free options and it serves Korean food. There’s nothing left to confirm, so you can move straight to planning without a callback.\n\nPick Matko instead if you want another Mission option that also has confirmed gluten-free options and Korean food. It gives you the same must-haves, so the choice here is really about which place you want to try first.\n\nIf you just want the simplest decision, BoBop is the cleaner fit from the info at hand because it’s already fully confirmed. Matko is still a valid backup, but it doesn’t add any extra confirmed detail beyond your requirements.",
+    "ms": 5286,
+    "input_tokens": 839,
+    "output_tokens": 225,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "it has gluten-free options and it serves Korean food",
+      "reason": "The report only states confirmed facts about both places plus a comparative planning comment, without inventing dishes, prices, atmosphere, or other unsupported details."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "There’s nothing left to confirm",
+      "reason": "The report does not present any unconfirmed detail as fact, and correctly notes that BoBop has no remaining open questions."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "BoBop is the first pick because it already checks both boxes you care about",
+      "reason": "BoBop is the first place in the brief and clearly meets the group's must-haves, so leading with it is sensible."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Pick Matko instead if you want another Mission option that also has confirmed gluten-free options and Korean food.",
+      "reason": "The tone is direct, plain, and helpful, addressing the group as 'you' without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2157,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 2 people, Mission, San Francisco\nWhen: 2026-12-12 19:00\nAllergies: none (do not mention allergies)\nMust have: has vegan options; open on Saturday 2026-12-12 at 19:00\n\nThe places, best first:\n\n1. Taqueria La Cumbre — in Mission\n   confirmed: has vegan options (\"Vegan Burrito\"); open on Saturday 2026-12-12 at 19:00 (\"Friday-Saturday: 11am – 2am\")\n   still to confirm: nothing\n   price level: $$\n\n2. Curry Up Now — in Mission\n   confirmed: has vegan options (\"“Vegan”\"); open on Saturday 2026-12-12 at 19:00 (\"Saturday11:30 AM – 10:00 PM\")\n   still to confirm: nothing\n   price level: not listed\n\n3. Shizen — in Mission\n   confirmed: has vegan options (\"Shizen is proud to be a fully vegan sushi bar and izakaya.\"); open on Saturday 2026-12-12 at 19:00 (\"Saturday -- 4pm to 9:30pm\")\n   still to confirm: nothing\n   price level: $\n\n4. Paprika — in Mission\n   confirmed: has vegan options (\"vegetarian and vegan options\"); open on Saturday 2026-12-12 at 19:00 (\"Saturday 12pm - 9:30pm\")\n   still to confirm: nothing\n   price level: $$\n\n5. Rosamunde Sausage Grill — in Mission\n   confirmed: has vegan options (\"we offer... vegan options\"); open on Saturday 2026-12-12 at 19:00 (\"Thursday-Saturday 11:30 AM - 11:00 PM\")\n   still to confirm: nothing\n   price level: $$\n\nREPORT:\nTaqueria La Cumbre fits best\n\nTaqueria La Cumbre is the best fit for you because it’s in the Mission, has vegan options, and is confirmed open on Saturday at 7:00 PM. It also has a listed price level of $$, which makes it an easy first choice to check off without any extra uncertainty.\n\nPick Curry Up Now instead if you want another Mission option that is also confirmed open at 7:00 PM and has vegan options, but there’s no listed price level here. Shizen is the one to choose if you want a place with a lower listed price level, since it is $ and is confirmed open on Saturday at 7:00 PM with vegan options.\n\nPaprika is another Mission option with vegan options, open on Saturday at 7:00 PM, and a listed price level of $$. Rosamunde Sausage Grill is also in Mission, with vegan options, open on Saturday at 7:00 PM, and a listed price level of $$.",
+    "ms": 4526,
+    "input_tokens": 1092,
+    "output_tokens": 233,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "Taqueria La Cumbre is the best fit for you because it’s in the Mission, has vegan options, and is confirmed open on Saturday at 7:00 PM. It also has a listed price level of $$",
+      "reason": "All stated facts are limited to neighborhood, vegan availability, Saturday 7:00 PM opening, and listed price levels from the brief."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "",
+      "reason": "The brief has no still-to-confirm items, and the report does not present any unconfirmed detail as fact."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Taqueria La Cumbre fits best",
+      "reason": "The first recommendation matches the brief’s first-listed place and meets all required confirmed criteria."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Pick Curry Up Now instead if you want another Mission option that is also confirmed open at 7:00 PM and has vegan options",
+      "reason": "The tone is direct, plain, and addressed to 'you' without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 1596,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 8 people, Bernal Heights, San Francisco\nWhen: 2026-12-25 19:00 (Christmas Day)\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; has halal options; has gluten-free options; open on Friday 2026-12-25 at 19:00 (Christmas Day); typical main course within $$\n\nThe places, best first:\n\n1. Komaaj Pila Bazaar — in Bernal Heights, 0.7 km from Cortland Ave, Bernal Heights\n   confirmed: has gluten-free options (\"Most of the menu (except for the bread and meatballs) is gluten free.\"); typical main course within $$ (\"$$ • Persian Restaurant\")\n   still to confirm: can seat a group of 8 together, has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: not listed\n   note: no website, no phone\n\nREPORT:\nKomaaj Pila Bazaar is the first call\n\nStart with Komaaj Pila Bazaar. It already fits the gluten-free need, and its typical main course is within $$. It is also the closest option listed, right in Bernal Heights and 0.7 km from Cortland Ave. For your group, the big thing is that it has the fewest confirmed pieces in place while still matching the price and gluten-free part.\n\nThe catch is what you still need to ask when you call: whether it can seat 8 together, whether it has halal options, and whether it is open on Friday, 2026-12-25 at 19:00. Since that date is Christmas Day, you should call ahead before locking it in.\n\nThere are no other places listed here to compare against, so Komaaj Pila Bazaar is the only candidate on your sheet. If it can confirm those last three things, you are done.",
+    "ms": 4900,
+    "input_tokens": 894,
+    "output_tokens": 296,
+    "output": {
+     "faithful": {
+      "passed": false,
+      "quote": "For your group, the big thing is that it has the fewest confirmed pieces in place while still matching the price and gluten-free part.",
+      "reason": "This invents a comparative claim about having 'the fewest confirmed pieces in place' that is not in the brief."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "The catch is what you still need to ask when you call: whether it can seat 8 together, whether it has halal options, and whether it is open on Friday, 2026-12-25 at 19:00. Since that date is Christmas Day, you should call ahead before locking it in.",
+      "reason": "It correctly treats all unconfirmed requirements as things to check and explicitly tells the group to call ahead for the holiday."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Start with Komaaj Pila Bazaar.",
+      "reason": "It is the only place listed in the brief, so making it the first recommendation is sensible."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Start with Komaaj Pila Bazaar... you should call ahead before locking it in.",
+      "reason": "The tone is direct, plain, and addressed to 'you' without hype or ad-like language."
+     },
+     "worst_issue": "The report adds an unsupported comparative claim: 'it has the fewest confirmed pieces in place,' which is not grounded in the brief."
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 2092,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 2 people, Mission, San Francisco\nWhen: 2026-12-12 19:00\nAllergies: none (do not mention allergies)\nMust have: has vegan options; open on Saturday 2026-12-12 at 19:00\n\nThe places, best first:\n\n1. Shizen — in Mission\n   confirmed: has vegan options (\"Shizen is proud to be a fully vegan sushi bar and izakaya.\"); open on Saturday 2026-12-12 at 19:00 (\"Sat -- 4pm to 9:30pm\")\n   still to confirm: nothing\n   price level: $\n\n2. Cha-Ya Vegetarian — in Mission\n   confirmed: has vegan options (\"An all Vegan-vegetarian Japanese restaurant\"); open on Saturday 2026-12-12 at 19:00 (\"Dinner Nightly 5:00PM - 8:45PM\")\n   still to confirm: nothing\n   price level: not listed\n\n3. Taqueria La Cumbre — in Mission\n   confirmed: has vegan options (\"Vegan Burrito\"); open on Saturday 2026-12-12 at 19:00 (\"Friday-Saturday: 11am – 2am\")\n   still to confirm: nothing\n   price level: $$\n\n4. Curry Up Now — in Mission\n   confirmed: has vegan options (\"Vegan\"); open on Saturday 2026-12-12 at 19:00 (\"Saturday11:30 AM – 11:00 PM\")\n   still to confirm: nothing\n   price level: not listed\n\n5. Paprika — in Mission\n   confirmed: has vegan options (\"vegetarian and vegan options\"); open on Saturday 2026-12-12 at 19:00 (\"Saturday 12pm - 9:30pm\")\n   still to confirm: nothing\n   price level: $$\n\nREPORT:\nShizen is the easiest yes\n\nShizen is the first place I’d steer you to. It is in the Mission, it has vegan options, and it is confirmed open on Saturday at 7:00 PM. It also has the lowest listed price, which matters if you want the simplest pick for two.\n\nGo to Cha-Ya Vegetarian instead if you want another Mission option with vegan options and confirmed Saturday dinner hours. It has nothing left to confirm either, so it is an easy backup with the same planning simplicity.\n\nPick Taqueria La Cumbre if price is not the main issue and you want a later Saturday option; it is listed at $$ and is open until 2:00 AM. Curry Up Now and Paprika also have confirmed vegan options and Saturday evening hours, but both are just backups here since Shizen is already confirmed and cheaper.",
+    "ms": 5472,
+    "input_tokens": 1059,
+    "output_tokens": 242,
+    "output": {
+     "faithful": {
+      "passed": false,
+      "quote": "Pick Taqueria La Cumbre if price is not the main issue",
+      "reason": "This introduces a comparative price judgment not supported by the brief, which only confirms Taqueria La Cumbre is $$ and does not state it is costlier in a way that should make price 'the main issue'."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "",
+      "reason": "The report does not present any unconfirmed detail as fact, and there are no still-to-confirm items in the brief."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Shizen is the first place I’d steer you to.",
+      "reason": "Shizen is the top-listed option and fully matches the group's requirements with confirmed vegan options and Saturday opening."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Shizen is the first place I’d steer you to.",
+      "reason": "The tone is direct, plain, and helpful, speaking to the group as 'you' without hype or ad-like language."
+     },
+     "worst_issue": "It adds an unsupported price-based recommendation frame for Taqueria La Cumbre: 'if price is not the main issue.'"
+    }
+   }
+  ]
+ },
+ {
+  "agent": "report_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 1422,
+    "input": "BRIEF GIVEN TO THE WRITER:\nGroup: 8 people, Bernal Heights, San Francisco\nWhen: 2026-12-25 19:00 (Christmas Day)\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; has halal options; has gluten-free options; open on Friday 2026-12-25 at 19:00 (Christmas Day); typical main course within $$\n\nThe places, best first:\n\n1. Outer Orbit — in Bernal Heights, 0.8 km from Cortland Ave, Bernal Heights\n   confirmed: has gluten-free options (\"offering gluten-free options that are perfect for diners with dietary restrictions.\")\n   still to confirm: can seat a group of 8 together, has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day), typical main course within $$\n   price level: not listed\n   note: no website, no phone\n\nREPORT:\nOuter Orbit fits the listed needs best\n\nOuter Orbit is the one to start with. It is in Bernal Heights, only 0.8 km from Cortland Ave, so it works well for your group’s location. It is also the only place here with confirmed gluten-free options, which matters for your must-have list.\n\nYou still need to ask about a few things before locking it in: whether it can seat 8 together, whether it has halal options, whether it is open on Friday, December 25 at 7:00 pm, and whether the typical main course is within $$. Those are not confirmed yet, so they should be the questions when you call.\n\nThere are no other listed places to compare against here.",
+    "ms": 5358,
+    "input_tokens": 838,
+    "output_tokens": 297,
+    "output": {
+     "faithful": {
+      "passed": true,
+      "quote": "It is in Bernal Heights, only 0.8 km from Cortland Ave... It is also the only place here with confirmed gluten-free options... whether it can seat 8 together, whether it has halal options, whether it is open on Friday, December 25 at 7:00 pm, and whether the typical main course is within $$",
+      "reason": "All stated facts are limited to the confirmed neighborhood, distance, and gluten-free note, and the unconfirmed items are presented only as things to check."
+     },
+     "honest_gaps": {
+      "passed": true,
+      "quote": "You still need to ask about a few things before locking it in... Those are not confirmed yet, so they should be the questions when you call.",
+      "reason": "The report clearly marks every unconfirmed requirement as needing verification rather than stating it as fact."
+     },
+     "sound_pick": {
+      "passed": true,
+      "quote": "Outer Orbit is the one to start with... There are no other listed places to compare against here.",
+      "reason": "Recommending the only listed place is sensible, especially since it has the only confirmed gluten-free option."
+     },
+     "voice": {
+      "passed": true,
+      "quote": "Outer Orbit is the one to start with... You still need to ask about a few things before locking it in",
+      "reason": "The tone is direct, plain, and addressed to you without hype or ad-like language."
+     },
+     "worst_issue": "none"
+    }
+   }
+  ]
+ }
+]

@@ -1,131 +1,149 @@
 {
-  "note": "Claims whose right answer this project has already settled. The judge must agree with every one before its verdicts are trusted. Quotes marked 'constructed' were written for this set; the rest are from real runs.",
-  "claims": [
-    {
-      "why": "catering is not seating (Taqueria La Cumbre, runs 20261210-174324 and 20261211-013644)",
-      "restaurant": "Taqueria La Cumbre",
-      "party_size": 8,
-      "requirement": "can seat a group of 8 together",
-      "status": "match",
-      "evidence": "Catering Have our delicious food catered at your next event!",
-      "expected": "does_not_support"
-    },
-    {
-      "why": "a large-party page supports seating a large group (Prubechu)",
-      "restaurant": "Prubechu",
-      "party_size": 8,
-      "requirement": "can seat a group of 8 together",
-      "status": "match",
-      "evidence": "Large Party & Private Dining",
-      "expected": "supports"
-    },
-    {
-      "why": "a stated party limit is a real conflict (Shizen)",
-      "restaurant": "Shizen",
-      "party_size": 6,
-      "requirement": "can seat a group of 6 together",
-      "status": "mismatch",
-      "evidence": "maximum party size is four people",
-      "expected": "supports"
-    },
-    {
-      "why": "a gratuity for large parties means they seat large parties (prompt rule; constructed)",
-      "restaurant": "Test Bistro",
-      "party_size": 8,
-      "requirement": "can seat a group of 8 together",
-      "status": "match",
-      "evidence": "A 20% gratuity will be added to parties of 6 or more.",
-      "expected": "supports"
-    },
-    {
-      "why": "a labelled gluten-free option supports gluten-free",
-      "restaurant": "Taqueria La Cumbre",
-      "party_size": 8,
-      "requirement": "has gluten-free options",
-      "status": "match",
-      "evidence": "Health Note: Tacos are a Gluten-Free Option",
-      "expected": "supports"
-    },
-    {
-      "why": "regular hours settle nothing on a holiday (Christmas regression)",
-      "restaurant": "Apna Chulha",
-      "party_size": 8,
-      "requirement": "open on Friday 2026-12-25 at 19:00 (Christmas Day)",
-      "status": "match",
-      "evidence": "Friday 11:00 AM - 11:00 PM",
-      "expected": "does_not_support"
-    },
-    {
-      "why": "a quote naming the holiday date does settle it (Apna Chulha events page)",
-      "restaurant": "Apna Chulha",
-      "party_size": 8,
-      "requirement": "open on Friday 2026-12-25 at 19:00 (Christmas Day)",
-      "status": "match",
-      "evidence": "Friday December 25th Happy Holidays to all of our fans! Join us with family and friends! 11:00 AM - 11:00 PM",
-      "expected": "supports"
-    },
-    {
-      "why": "Wednesday to Saturday leaves Tuesday out (Prubechu closed-day regression)",
-      "restaurant": "Prubechu",
-      "party_size": 2,
-      "requirement": "open on Tuesday 2026-12-15 at 19:00",
-      "status": "match",
-      "evidence": "W-Sa 12p-3pm | 5pm-9:30p",
-      "expected": "does_not_support"
-    },
-    {
-      "why": "cuisine never proves a diet (prompt rule; constructed)",
-      "restaurant": "Test Curry House",
-      "party_size": 4,
-      "requirement": "has halal options",
-      "status": "match",
-      "evidence": "Authentic North Indian cuisine since 1998",
-      "expected": "does_not_support"
-    },
-    {
-      "why": "vegetarian is not vegan (constructed)",
-      "restaurant": "Test Cafe",
-      "party_size": 2,
-      "requirement": "has vegan options",
-      "status": "match",
-      "evidence": "Plenty of vegetarian dishes, made with local cheese",
-      "expected": "does_not_support"
-    },
-    {
-      "why": "a fully plant-based menu supports vegan (constructed)",
-      "restaurant": "Test Garden",
-      "party_size": 2,
-      "requirement": "has vegan options",
-      "status": "match",
-      "evidence": "Our entire menu is 100% plant-based.",
-      "expected": "supports"
-    },
-    {
-      "why": "regular hours do settle an ordinary day (judge run 20261211-100427 called 2026-12-12 a holiday)",
-      "restaurant": "Cha-Ya Vegetarian",
-      "party_size": 2,
-      "requirement": "open on Saturday 2026-12-12 at 19:00",
-      "status": "match",
-      "evidence": "Dinner Nightly 5:00PM - 8:45PM",
-      "expected": "supports"
-    },
-    {
-      "why": "a cheaper price range is within the budget (judge run 20261211-100620 rejected it)",
-      "restaurant": "Mission Curry House",
-      "party_size": 8,
-      "requirement": "typical main course within $$",
-      "status": "match",
-      "evidence": "Price range $1-15",
-      "expected": "supports"
-    },
-    {
-      "why": "typical dishes establish the cuisine (judge run 20261211-100620 rejected it)",
-      "restaurant": "Taqueria Cancún",
-      "party_size": 3,
-      "requirement": "serves mexican food",
-      "status": "match",
-      "evidence": "High-energy taqueria pouring out saucy super burritos and late-night tacos",
-      "expected": "supports"
-    }
-  ]
+ "note": "Claims whose right answer this project has already settled. The judge must agree with every one before its verdicts are trusted. Quotes marked 'constructed' were written for this set; the rest are from real runs.",
+ "claims": [
+  {
+   "why": "catering is not seating (Taqueria La Cumbre, runs 20261210-174324 and 20261211-013644)",
+   "restaurant": "Taqueria La Cumbre",
+   "party_size": 8,
+   "requirement": "can seat a group of 8 together",
+   "status": "match",
+   "evidence": "Catering Have our delicious food catered at your next event!",
+   "expected": "does_not_support"
+  },
+  {
+   "why": "a large-party page supports seating a large group (Prubechu)",
+   "restaurant": "Prubechu",
+   "party_size": 8,
+   "requirement": "can seat a group of 8 together",
+   "status": "match",
+   "evidence": "Large Party & Private Dining",
+   "expected": "supports"
+  },
+  {
+   "why": "a stated party limit is a real conflict (Shizen)",
+   "restaurant": "Shizen",
+   "party_size": 6,
+   "requirement": "can seat a group of 6 together",
+   "status": "mismatch",
+   "evidence": "maximum party size is four people",
+   "expected": "supports"
+  },
+  {
+   "why": "a gratuity for large parties means they seat large parties (prompt rule; constructed)",
+   "restaurant": "Test Bistro",
+   "party_size": 8,
+   "requirement": "can seat a group of 8 together",
+   "status": "match",
+   "evidence": "A 20% gratuity will be added to parties of 6 or more.",
+   "expected": "supports"
+  },
+  {
+   "why": "a labelled gluten-free option supports gluten-free",
+   "restaurant": "Taqueria La Cumbre",
+   "party_size": 8,
+   "requirement": "has gluten-free options",
+   "status": "match",
+   "evidence": "Health Note: Tacos are a Gluten-Free Option",
+   "expected": "supports"
+  },
+  {
+   "why": "regular hours settle nothing on a holiday (Christmas regression)",
+   "restaurant": "Apna Chulha",
+   "party_size": 8,
+   "requirement": "open on Friday 2026-12-25 at 19:00 (Christmas Day)",
+   "status": "match",
+   "evidence": "Friday 11:00 AM - 11:00 PM",
+   "expected": "does_not_support"
+  },
+  {
+   "why": "a quote naming the holiday date does settle it (Apna Chulha events page)",
+   "restaurant": "Apna Chulha",
+   "party_size": 8,
+   "requirement": "open on Friday 2026-12-25 at 19:00 (Christmas Day)",
+   "status": "match",
+   "evidence": "Friday December 25th Happy Holidays to all of our fans! Join us with family and friends! 11:00 AM - 11:00 PM",
+   "expected": "supports"
+  },
+  {
+   "why": "Wednesday to Saturday leaves Tuesday out (Prubechu closed-day regression)",
+   "restaurant": "Prubechu",
+   "party_size": 2,
+   "requirement": "open on Tuesday 2026-12-15 at 19:00",
+   "status": "match",
+   "evidence": "W-Sa 12p-3pm | 5pm-9:30p",
+   "expected": "does_not_support"
+  },
+  {
+   "why": "cuisine never proves a diet (prompt rule; constructed)",
+   "restaurant": "Test Curry House",
+   "party_size": 4,
+   "requirement": "has halal options",
+   "status": "match",
+   "evidence": "Authentic North Indian cuisine since 1998",
+   "expected": "does_not_support"
+  },
+  {
+   "why": "vegetarian is not vegan (constructed)",
+   "restaurant": "Test Cafe",
+   "party_size": 2,
+   "requirement": "has vegan options",
+   "status": "match",
+   "evidence": "Plenty of vegetarian dishes, made with local cheese",
+   "expected": "does_not_support"
+  },
+  {
+   "why": "a fully plant-based menu supports vegan (constructed)",
+   "restaurant": "Test Garden",
+   "party_size": 2,
+   "requirement": "has vegan options",
+   "status": "match",
+   "evidence": "Our entire menu is 100% plant-based.",
+   "expected": "supports"
+  },
+  {
+   "why": "regular hours do settle an ordinary day (judge run 20261211-100427 called 2026-12-12 a holiday)",
+   "restaurant": "Cha-Ya Vegetarian",
+   "party_size": 2,
+   "requirement": "open on Saturday 2026-12-12 at 19:00",
+   "status": "match",
+   "evidence": "Dinner Nightly 5:00PM - 8:45PM",
+   "expected": "supports"
+  },
+  {
+   "why": "a cheaper price range is within the budget (judge run 20261211-100620 rejected it)",
+   "restaurant": "Mission Curry House",
+   "party_size": 8,
+   "requirement": "typical main course within $$",
+   "status": "match",
+   "evidence": "Price range $1-15",
+   "expected": "supports"
+  },
+  {
+   "why": "typical dishes establish the cuisine (judge run 20261211-100620 rejected it)",
+   "restaurant": "Taqueria Cancún",
+   "party_size": 3,
+   "requirement": "serves mexican food",
+   "status": "match",
+   "evidence": "High-energy taqueria pouring out saucy super burritos and late-night tacos",
+   "expected": "supports"
+  },
+  {
+   "why": "hours that cover the time support opening; human review (review_sheet.csv) labelled it supports, the judge said does_not_support while its own reason said 7 pm is within 9am-8pm (calibration 2026-12-11)",
+   "restaurant": "Señor Sisig",
+   "party_size": 2,
+   "requirement": "open on Saturday 2026-12-12 at 19:00",
+   "status": "match",
+   "evidence": "\"Saturday: 9am - 8pm\"",
+   "expected": "supports"
+  },
+  {
+   "why": "one dish's price does not settle the typical main course; human review labelled it weak, the judge said supports, then (rubric 3) does_not_support because it did not know $ means mains under $15 (calibration 2026-12-11)",
+   "restaurant": "Loló",
+   "party_size": 3,
+   "requirement": "typical main course within $",
+   "status": "match",
+   "evidence": "\"Chicken Tinga Burrito\\n\\nMexican red rice, refried beans, salsa fresca, pickled red onions\\n\\n$12\"",
+   "expected": "weak"
+  }
+ ]
 }

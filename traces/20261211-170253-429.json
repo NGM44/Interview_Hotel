@@ -1,0 +1,2617 @@
+{
+  "run_id": "20261211-170253-429",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": null,
+    "near_lon": null,
+    "near_label": null,
+    "party_size": 8,
+    "cuisines": [],
+    "diets": [
+      "halal"
+    ],
+    "allergies": [],
+    "budget": null,
+    "style": null,
+    "note": null,
+    "date": "2026-12-25",
+    "time": "19:00"
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 8 together",
+      "hard": true
+    },
+    {
+      "key": "diet_halal",
+      "text": "has halal options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Friday 2026-12-25 at 19:00 (Christmas Day)",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission, San Francisco restaurants that can seat 8 together, offer halal options, and are open on Christmas Day at 7:00 PM.",
+    "web_queries": [
+      "Mission San Francisco halal group of 8",
+      "Mission San Francisco 8 people halal restaurant",
+      "Mission San Francisco Christmas Day open halal"
+    ],
+    "site_terms": "halal Christmas Day group of 8",
+    "dishes": []
+  },
+  "ranked": [
+    {
+      "key": "senorsisig.com",
+      "origin": "kb",
+      "id": "osm-way-258962187",
+      "name": "Señor Sisig",
+      "website": "https://www.senorsisig.com/",
+      "phone": "+1 855-747-4455",
+      "address": "990 Valencia Street, San Francisco, CA",
+      "lat": 37.7571348,
+      "lon": -122.4213507,
+      "coverage": "website",
+      "price": "$$$",
+      "sources": [
+        "https://www.openstreetmap.org/way/258962187",
+        "https://www.senorsisig.com/",
+        "https://www.senorsisig.com/menu/",
+        "https://www.senorsisig.com/food-trucks/",
+        "https://www.senorsisig.com/location/sf-thrive-city",
+        "https://www.senorsisig.com/location/oakland",
+        "https://www.senorsisig.com/location/sf-ferry-building",
+        "https://www.senorsisig.com/menu",
+        "https://www.senorsisig.com",
+        "https://www.senorsisig.com/private-events",
+        "https://www.senorsisig.com/food-trucks",
+        "https://www.senorsisig.com/private-events/sf-ferry-building"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“Our Mission location can accommodate up to 70 guests.”",
+          "source_url": "https://www.senorsisig.com/private-events",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://www.senorsisig.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives hours for other locations and regular hours, but does not state the Mission location hours on Christmas Day.",
+          "source_url": "https://www.senorsisig.com/location/sf-thrive-city",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 33,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 33,
+      "trust": 100,
+      "penalties": [],
+      "overall": 52,
+      "rank": 1
+    },
+    {
+      "key": "chayasf.com",
+      "origin": "kb",
+      "id": "osm-node-9405814283",
+      "name": "Cha-Ya Vegetarian",
+      "website": "https://www.chayasf.com/",
+      "phone": "+1 415-252-7825",
+      "address": "762 Valencia Street, San Francisco, CA",
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/9405814283",
+        "https://www.chayasf.com/",
+        "https://cha-ya-vegetarian-japanese-restaurant.square.site/",
+        "https://chayasf.com",
+        "https://www.chayasf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“20% gratuity will be added for parties of 6 or more”",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://www.chayasf.com",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+          "source_url": "https://www.chayasf.com",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 33,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 33,
+      "trust": 100,
+      "penalties": [],
+      "overall": 52,
+      "rank": 2
+    },
+    {
+      "key": "prubechu.com",
+      "origin": "kb",
+      "id": "osm-node-4148116889",
+      "name": "Prubechu",
+      "website": "https://www.prubechu.com/",
+      "phone": "+1 415-853-0671",
+      "address": "2224 Mission Street, San Francisco, CA",
+      "lat": 37.7613271,
+      "lon": -122.4194967,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/4148116889",
+        "https://www.prubechu.com/",
+        "https://www.prubechu.com/resy",
+        "https://www.prubechu.com/links",
+        "https://www.prubechu.com/weddings",
+        "https://www.prubechu.com/eventsbyprubechu"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“Large Party & Private Dining”",
+          "source_url": "https://www.prubechu.com/resy",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://www.prubechu.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+          "source_url": "https://www.prubechu.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 33,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 33,
+      "trust": 100,
+      "penalties": [],
+      "overall": 52,
+      "rank": 3
+    },
+    {
+      "key": "themorris-sf.com",
+      "origin": "kb",
+      "id": "osm-node-4574293103",
+      "name": "The Morris",
+      "website": "https://themorris-sf.com/",
+      "phone": "+1 415-612-8480",
+      "address": "2501 Mariposa Street, San Francisco, CA",
+      "lat": 37.7629624,
+      "lon": -122.4085307,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/4574293103",
+        "https://themorris-sf.com/",
+        "http://themorris-sf.com",
+        "http://www.themorris-sf.com",
+        "https://themorris-sf.com",
+        "https://www.themorris-sf.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“Interested in booking a large party (7+)”",
+          "source_url": "https://themorris-sf.com/",
+          "basis": "quoted"
+        },
+        "diet_halal": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source does not mention halal options.",
+          "source_url": "https://themorris-sf.com/",
+          "basis": null
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+          "source_url": "https://themorris-sf.com/",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "diet_halal",
+        "open"
+      ],
+      "factors": {
+        "requirements": 33,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 33,
+      "trust": 100,
+      "penalties": [],
+      "overall": 52,
+      "rank": 4
+    },
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+        "https://www.curryupnow.com/blog/best-indian-food-near-me",
+        "https://www.curryupnow.com/blog/indian-street-food-restaurant-in-flower-mound-tx",
+        "https://www.curryupnow.com/san-mateo",
+        "https://www.curryupnow.com/smyrna",
+        "https://www.curryupnow.com/blog/halal-catering-san-jose",
+        "https://www.curryupnow.com/blog/the-indian-restaurant-durham",
+        "https://www.curryupnow.com/blog/halal-indian-food-lewisville-tx",
+        "https://www.curryupnow.com/blog/indian-food-truck-catering-bay-area"
+      ],
+      "judgments": {
+        "party": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source says “private events” and “Order Now”, but does not say it can seat a group of 8 together.",
+          "source_url": "https://www.curryupnow.com/",
+          "basis": null
+        },
+        "diet_halal": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Yes. Every meat protein across the full menu is halal-certified by default.”",
+          "source_url": "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "unknown",
+          "score": 0,
+          "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+          "source_url": "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+          "basis": null
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [
+        "party",
+        "open"
+      ],
+      "factors": {
+        "requirements": 30,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 30,
+      "trust": 100,
+      "penalties": [],
+      "overall": 50,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Señor Sisig leads for your group",
+    "top_pick": "Señor Sisig",
+    "paragraphs": [
+      "Señor Sisig is the best first call for your group because it can seat 8 together, and it has a listed price level of $$$. It’s also in Mission, which keeps things simple for you. The catch is that halal options and Christmas Day opening still need to be confirmed, so ask both when you call.",
+      "Prubechu is the next one to check if you want another place that confirms large-party seating. It is also in Mission, and it has a listed price level of $$. Cha-Ya Vegetarian and The Morris also confirm group seating, but their price levels are not listed, so they are less useful if you want to compare cost up front.",
+      "Curry Up Now is the only place that already confirms halal options. But it still needs to be checked for seating 8 together and for opening at 7:00 PM on Christmas Day, so it is the backup if halal is your first filter and you do not mind confirming the rest."
+    ],
+    "words": 172
+  },
+  "excluded": [
+    {
+      "name": "YAMO",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"if you have a big group...this place ain't for you!\")"
+      ],
+      "website": "https://yamosf.net/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"maximum party size is four people\")"
+      ],
+      "website": "https://www.shizensf.com/"
+    },
+    {
+      "name": "Penny Roma",
+      "stage": "checker",
+      "reasons": [
+        "found on the web, but no requirement confirmed"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T11:32:00.519+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": null,
+          "near_lon": null,
+          "near_label": null,
+          "party_size": 8,
+          "cuisines": [],
+          "diets": [
+            "halal"
+          ],
+          "allergies": [],
+          "budget": null,
+          "style": null,
+          "note": null,
+          "date": "2026-12-25",
+          "time": "19:00"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 294,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"party_size\":8,\"cuisines\":[],\"diets\":[\"halal\"],\"allergies\":[],\"date\":\"2026-12-25\",\"time\":\"19:00\"}\nHoliday: Christmas Day\nRequirements to search for:\n- can seat a group of 8 together\n- has halal options\n- open on Friday 2026-12-25 at 19:00 (Christmas Day)",
+          "ms": 4773,
+          "input_tokens": 510,
+          "output_tokens": 86,
+          "output": {
+            "summary": "Find Mission, San Francisco restaurants that can seat 8 together, offer halal options, and are open on Christmas Day at 7:00 PM.",
+            "web_queries": [
+              "Mission San Francisco halal group of 8",
+              "Mission San Francisco 8 people halal restaurant",
+              "Mission San Francisco Christmas Day open halal"
+            ],
+            "site_terms": "halal Christmas Day group of 8",
+            "dishes": []
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 8 together",
+              "hard": true
+            },
+            {
+              "key": "diet_halal",
+              "text": "has halal options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Friday 2026-12-25 at 19:00 (Christmas Day)",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission, San Francisco restaurants that can seat 8 together, offer halal options, and are open on Christmas Day at 7:00 PM.",
+        "web_queries": [
+          "Mission San Francisco halal group of 8",
+          "Mission San Francisco 8 people halal restaurant",
+          "Mission San Francisco Christmas Day open halal"
+        ],
+        "site_terms": "halal Christmas Day group of 8",
+        "dishes": []
+      },
+      "ms": 4773
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T11:32:05.294+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [],
+        "budget": null,
+        "diets": [
+          "halal"
+        ],
+        "party_size": 8,
+        "dishes": []
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": null,
+            "diets": [
+              "halal"
+            ],
+            "party_size": 8,
+            "text": null,
+            "dishes": []
+          },
+          "matched": 160,
+          "fully_verified": 1,
+          "with_dish": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "YAMO",
+          "reasons": [
+            "not for groups (\"if you have a big group...this place ain't for you!\")"
+          ]
+        },
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "not for groups (\"maximum party size is four people\")"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Curry Up Now",
+          "Señor Sisig",
+          "The Willows",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Foreign Cinema",
+          "The Morris",
+          "Jade Cafe"
+        ],
+        "matched": 160,
+        "fully_verified": 1
+      },
+      "ms": 6
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T11:32:05.301+00:00",
+      "input": {
+        "restaurants": [
+          "Curry Up Now",
+          "Señor Sisig",
+          "The Willows",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Foreign Cinema",
+          "The Morris",
+          "Jade Cafe"
+        ],
+        "terms": "halal Christmas Day group of 8",
+        "max_tool_calls": 4
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 257,
+          "input": "Restaurant: Curry Up Now\nWebsite: curryupnow.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has halal options\n- [hard] open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 4318,
+          "input_tokens": 504,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas Day hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas Day hours",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1093,
+          "results": [
+            "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+            "https://www.curryupnow.com/blog/best-indian-food-near-me",
+            "https://www.curryupnow.com/blog/indian-street-food-restaurant-in-flower-mound-tx"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 4059,
+          "input_tokens": 1526,
+          "output_tokens": 23,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"halal group dining 8\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal group dining 8",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1229,
+          "results": [
+            "https://www.curryupnow.com/san-mateo",
+            "https://www.curryupnow.com/smyrna",
+            "https://www.curryupnow.com/blog/halal-catering-san-jose"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2357,
+          "input_tokens": 2235,
+          "output_tokens": 28,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas Day open Friday 2026-12-25\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas Day open Friday 2026-12-25",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1109,
+          "results": [
+            "https://www.curryupnow.com/san-mateo",
+            "https://www.curryupnow.com/blog/the-indian-restaurant-durham",
+            "https://www.curryupnow.com/blog/halal-indian-food-lewisville-tx"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2403,
+          "input_tokens": 3277,
+          "output_tokens": 23,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"large party 8 private events\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "large party 8 private events",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1010,
+          "results": [
+            "https://www.curryupnow.com/smyrna",
+            "https://www.curryupnow.com/blog/indian-food-truck-catering-bay-area",
+            "https://www.curryupnow.com/san-mateo"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 215,
+          "input": "Restaurant: Señor Sisig\nWebsite: senorsisig.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has halal options\n- [hard] open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nStill to check: halal",
+          "ms": 2044,
+          "input_tokens": 501,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas Day hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas Day hours",
+          "include_domains": [
+            "senorsisig.com"
+          ],
+          "ms": 480,
+          "results": [
+            "https://www.senorsisig.com/location/sf-thrive-city",
+            "https://www.senorsisig.com/location/oakland",
+            "https://www.senorsisig.com/location/sf-ferry-building"
+          ],
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2434,
+          "input_tokens": 797,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"halal\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal",
+          "include_domains": [
+            "senorsisig.com"
+          ],
+          "ms": 1029,
+          "results": [
+            "https://www.senorsisig.com/menu",
+            "https://www.senorsisig.com"
+          ],
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2441,
+          "input_tokens": 1469,
+          "output_tokens": 23,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private event large party 8\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private event large party 8",
+          "include_domains": [
+            "senorsisig.com"
+          ],
+          "ms": 607,
+          "results": [
+            "https://www.senorsisig.com/private-events",
+            "https://www.senorsisig.com/food-trucks",
+            "https://www.senorsisig.com/private-events/sf-ferry-building"
+          ],
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2748,
+          "input_tokens": 2209,
+          "output_tokens": 60,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it can host groups of 8 and larger private events, and it has private-event spaces that fit 40+ guests; it does not mention halal, and I did not find Christmas Day hours for 2026-12-25 at 19:00."
+          },
+          "restaurant": "osm-way-258962187"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 217,
+          "input": "Restaurant: The Willows\nWebsite: thewillowssf.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has halal options\n- [hard] open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nStill to check: halal",
+          "ms": 2054,
+          "input_tokens": 501,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"halal\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal",
+          "include_domains": [
+            "thewillowssf.com"
+          ],
+          "ms": 932,
+          "results": [],
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2555,
+          "input_tokens": 544,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas hours",
+          "include_domains": [
+            "thewillowssf.com"
+          ],
+          "ms": 1033,
+          "results": [],
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2551,
+          "input_tokens": 587,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours holiday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours holiday",
+          "include_domains": [
+            "thewillowssf.com"
+          ],
+          "ms": 1309,
+          "results": [
+            "https://thewillowssf.com/events",
+            "https://thewillowssf.com",
+            "https://www.thewillowssf.com"
+          ],
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2433,
+          "input_tokens": 1403,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "thewillowssf.com"
+          ],
+          "ms": 4769,
+          "results": [
+            "https://thewillowssf.com/events",
+            "https://thewillowssf.com"
+          ],
+          "restaurant": "osm-node-3595467593"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 218,
+          "input": "Restaurant: Cha-Ya Vegetarian\nWebsite: chayasf.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has halal options\n- [hard] open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nStill to check: halal",
+          "ms": 4667,
+          "input_tokens": 498,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"halal\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 1789,
+          "results": [],
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2382,
+          "input_tokens": 540,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas hours",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 483,
+          "results": [
+            "https://chayasf.com",
+            "https://www.chayasf.com"
+          ],
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2511,
+          "input_tokens": 1526,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 867,
+          "results": [],
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2842,
+          "input_tokens": 1572,
+          "output_tokens": 67,
+          "output": {
+            "tool_calls": [],
+            "text": "Site confirms Cha-Ya is open Fridays from 5:00–8:45/9:00 PM and mentions seating/family-style dining for parties of 6+, so 8 together seems plausible but not explicitly guaranteed; it does not mention halal options, and it does not give special Christmas Day hours."
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 210,
+          "input": "Restaurant: Prubechu\nWebsite: prubechu.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has halal options\n- [hard] open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nStill to check: halal",
+          "ms": 4463,
+          "input_tokens": 497,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"halal\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 2822,
+          "results": [],
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2510,
+          "input_tokens": 539,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"large party private dining\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "large party private dining",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 1096,
+          "results": [
+            "https://www.prubechu.com/resy",
+            "https://www.prubechu.com/links",
+            "https://www.prubechu.com/weddings"
+          ],
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 3421,
+          "input_tokens": 1005,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"holiday hours Christmas Day\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "holiday hours Christmas Day",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 1026,
+          "results": [
+            "https://www.prubechu.com/eventsbyprubechu",
+            "https://www.prubechu.com/weddings",
+            "https://www.prubechu.com/resy"
+          ],
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2736,
+          "input_tokens": 1625,
+          "output_tokens": 53,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it can seat groups of 8 (reservations up to 8 guests); it does not mention halal options, and I could not confirm Christmas Day hours for Friday 2026-12-25 at 19:00."
+          },
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 221,
+          "input": "Restaurant: Foreign Cinema\nWebsite: foreigncinema.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has halal options\n- [hard] open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nStill to check: halal",
+          "ms": 4489,
+          "input_tokens": 496,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"halal\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2338837948"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal",
+          "include_domains": [
+            "foreigncinema.com"
+          ],
+          "ms": 1002,
+          "results": [
+            "https://foreigncinema.com"
+          ],
+          "restaurant": "osm-node-2338837948"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2388,
+          "input_tokens": 767,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas Day hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-2338837948"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas Day hours",
+          "include_domains": [
+            "foreigncinema.com"
+          ],
+          "ms": 1223,
+          "results": [
+            "https://foreigncinema.com",
+            "https://foreigncinema.com/reservation",
+            "https://foreigncinema.com/location-hours"
+          ],
+          "restaurant": "osm-node-2338837948"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2707,
+          "input_tokens": 1581,
+          "output_tokens": 50,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it can accommodate groups up to 10, so 8 together is fine; it says Friday 2026-12-25 is closed for the holiday; I could not find any halal options on the site."
+          },
+          "restaurant": "osm-node-2338837948"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 216,
+          "input": "Restaurant: The Morris\nWebsite: themorris-sf.com\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has halal options\n- [hard] open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nStill to check: halal",
+          "ms": 2005,
+          "input_tokens": 500,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"halal\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4574293103"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal",
+          "include_domains": [
+            "themorris-sf.com"
+          ],
+          "ms": 3385,
+          "results": [],
+          "restaurant": "osm-node-4574293103"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2409,
+          "input_tokens": 543,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"large party private dining\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4574293103"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "large party private dining",
+          "include_domains": [
+            "themorris-sf.com"
+          ],
+          "ms": 483,
+          "results": [
+            "http://themorris-sf.com",
+            "http://www.themorris-sf.com",
+            "https://themorris-sf.com"
+          ],
+          "restaurant": "osm-node-4574293103"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2509,
+          "input_tokens": 1637,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas Day hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4574293103"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas Day hours",
+          "include_domains": [
+            "themorris-sf.com"
+          ],
+          "ms": 612,
+          "results": [
+            "https://www.themorris-sf.com"
+          ],
+          "restaurant": "osm-node-4574293103"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2845,
+          "input_tokens": 2016,
+          "output_tokens": 56,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says The Morris can handle groups of 7+ and private events, but it does not say a group of 8 can be seated together, says nothing about halal options, and does not confirm Christmas Day 2026 at 19:00."
+          },
+          "restaurant": "osm-node-4574293103"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 213,
+          "input": "Restaurant: Jade Cafe\nWebsite: jadecafesf.net\n\nThe group needs:\n- [hard] can seat a group of 8 together\n- [hard] has halal options\n- [hard] open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nStill to check: halal",
+          "ms": 2177,
+          "input_tokens": 500,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"halal\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4628137433"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "halal",
+          "include_domains": [
+            "jadecafesf.net"
+          ],
+          "ms": 3429,
+          "results": [],
+          "restaurant": "osm-node-4628137433"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2533,
+          "input_tokens": 543,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Christmas hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4628137433"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Christmas hours",
+          "include_domains": [
+            "jadecafesf.net"
+          ],
+          "ms": 1137,
+          "results": [
+            "https://jadecafesf.net"
+          ],
+          "restaurant": "osm-node-4628137433"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2343,
+          "input_tokens": 608,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"https://jadecafesf.net\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4628137433"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "https://jadecafesf.net",
+          "ms": 1040,
+          "status": 200,
+          "final_url": "https://jadecafesf.net",
+          "chars": 1600,
+          "restaurant": "osm-node-4628137433"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2718,
+          "input_tokens": 1030,
+          "output_tokens": 40,
+          "output": {
+            "tool_calls": [],
+            "text": "Site says it has space for large parties and is open Fri 2026-12-25 at 19:00 by its listed hours; it does not mention halal options."
+          },
+          "restaurant": "osm-node-4628137433"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Curry Up Now",
+          "id": "osm-node-13841356416",
+          "domain": "curryupnow.com",
+          "how": "tools",
+          "tool_calls": 4,
+          "answer": "(stopped: tool budget used up)"
+        },
+        {
+          "restaurant": "Señor Sisig",
+          "id": "osm-way-258962187",
+          "domain": "senorsisig.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site says it can host groups of 8 and larger private events, and it has private-event spaces that fit 40+ guests; it does not mention halal, and I did not find Christmas Day hours for 2026-12-25 at 19:00."
+        },
+        {
+          "restaurant": "The Willows",
+          "id": "osm-node-3595467593",
+          "domain": "thewillowssf.com",
+          "how": "tools",
+          "tool_calls": 4,
+          "answer": "(stopped: tool budget used up)"
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "id": "osm-node-9405814283",
+          "domain": "chayasf.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "Site confirms Cha-Ya is open Fridays from 5:00–8:45/9:00 PM and mentions seating/family-style dining for parties of 6+, so 8 together seems plausible but not explicitly guaranteed; it does not mention halal options, and it does not give special Christmas Day hours."
+        },
+        {
+          "restaurant": "Prubechu",
+          "id": "osm-node-4148116889",
+          "domain": "prubechu.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site says it can seat groups of 8 (reservations up to 8 guests); it does not mention halal options, and I could not confirm Christmas Day hours for Friday 2026-12-25 at 19:00."
+        },
+        {
+          "restaurant": "Foreign Cinema",
+          "id": "osm-node-2338837948",
+          "domain": "foreigncinema.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says it can accommodate groups up to 10, so 8 together is fine; it says Friday 2026-12-25 is closed for the holiday; I could not find any halal options on the site."
+        },
+        {
+          "restaurant": "The Morris",
+          "id": "osm-node-4574293103",
+          "domain": "themorris-sf.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site says The Morris can handle groups of 7+ and private events, but it does not say a group of 8 can be seated together, says nothing about halal options, and does not confirm Christmas Day 2026 at 19:00."
+        },
+        {
+          "restaurant": "Jade Cafe",
+          "id": "osm-node-4628137433",
+          "domain": "jadecafesf.net",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "Site says it has space for large parties and is open Fri 2026-12-25 at 19:00 by its listed hours; it does not mention halal options."
+        }
+      ],
+      "output": {
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+          "https://www.curryupnow.com/blog/best-indian-food-near-me",
+          "https://www.curryupnow.com/blog/indian-street-food-restaurant-in-flower-mound-tx",
+          "https://www.curryupnow.com/san-mateo",
+          "https://www.curryupnow.com/smyrna",
+          "https://www.curryupnow.com/blog/halal-catering-san-jose",
+          "https://www.curryupnow.com/blog/the-indian-restaurant-durham",
+          "https://www.curryupnow.com/blog/halal-indian-food-lewisville-tx",
+          "https://www.curryupnow.com/blog/indian-food-truck-catering-bay-area"
+        ],
+        "osm-way-258962187": [
+          "https://www.senorsisig.com/location/sf-thrive-city",
+          "https://www.senorsisig.com/location/oakland",
+          "https://www.senorsisig.com/location/sf-ferry-building",
+          "https://www.senorsisig.com/menu",
+          "https://www.senorsisig.com",
+          "https://www.senorsisig.com/private-events",
+          "https://www.senorsisig.com/food-trucks",
+          "https://www.senorsisig.com/private-events/sf-ferry-building"
+        ],
+        "osm-node-3595467593": [
+          "https://thewillowssf.com/events",
+          "https://thewillowssf.com",
+          "https://www.thewillowssf.com"
+        ],
+        "osm-node-9405814283": [
+          "https://chayasf.com",
+          "https://www.chayasf.com"
+        ],
+        "osm-node-4148116889": [
+          "https://www.prubechu.com/resy",
+          "https://www.prubechu.com/links",
+          "https://www.prubechu.com/weddings",
+          "https://www.prubechu.com/eventsbyprubechu"
+        ],
+        "osm-node-2338837948": [
+          "https://foreigncinema.com",
+          "https://foreigncinema.com/reservation",
+          "https://foreigncinema.com/location-hours"
+        ],
+        "osm-node-4574293103": [
+          "http://themorris-sf.com",
+          "http://www.themorris-sf.com",
+          "https://themorris-sf.com",
+          "https://www.themorris-sf.com"
+        ],
+        "osm-node-4628137433": [
+          "https://jadecafesf.net"
+        ]
+      },
+      "ms": 28788
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T11:32:34.091+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco halal group of 8",
+          "Mission San Francisco 8 people halal restaurant",
+          "Mission San Francisco Christmas Day open halal"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco halal group of 8",
+          "include_domains": null,
+          "ms": 896,
+          "results": [
+            "https://m.yelp.com/search?find_desc=Halal+Catering&find_loc=San+Francisco+Conservatory+of+Music%2C+San+Francisco%2C+CA",
+            "https://gigglegrubs.com/halal-food-san-francisco",
+            "https://www.mapquest.com/us/california/halal-mission-food-center-514309072",
+            "https://missionlocal.org/2024/07/halal",
+            "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco 8 people halal restaurant",
+          "include_domains": null,
+          "ms": 852,
+          "results": [
+            "https://gigglegrubs.com/halal-food-san-francisco",
+            "https://en.halalguide.me/san-francisko/restoran/tuba-restaurant-grill",
+            "https://m.yelp.com/search?find_desc=Halal+Catering&find_loc=San+Francisco+Conservatory+of+Music%2C+San+Francisco%2C+CA",
+            "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+            "https://www.quora.com/Are-there-any-halal-restaurants-in-San-Francisco"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Christmas Day open halal",
+          "include_domains": null,
+          "ms": 1576,
+          "results": [
+            "https://marksrealtygroup.com/blog/the-best-san-francisco-restaurants-open-on-christmas-day",
+            "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+            "https://www.theinfatuation.com/san-francisco/guides/where-to-have-christmas-dinner-in-sf",
+            "https://www.overheresf.com/whats-open-closed-on-christmas-day-in-sf-2025-guide",
+            "https://gigglegrubs.com/halal-food-san-francisco"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://m.yelp.com/search?find_desc=Halal+Catering&find_loc=San+Francisco+Conservatory+of+Music%2C+San+Francisco%2C+CA",
+        "https://gigglegrubs.com/halal-food-san-francisco",
+        "https://www.mapquest.com/us/california/halal-mission-food-center-514309072",
+        "https://missionlocal.org/2024/07/halal",
+        "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+        "https://en.halalguide.me/san-francisko/restoran/tuba-restaurant-grill",
+        "https://www.quora.com/Are-there-any-halal-restaurants-in-San-Francisco",
+        "https://marksrealtygroup.com/blog/the-best-san-francisco-restaurants-open-on-christmas-day",
+        "https://sfstandard.com/2023/12/24/san-francisco-christmas-day-things-to-do",
+        "https://www.theinfatuation.com/san-francisco/guides/where-to-have-christmas-dinner-in-sf",
+        "https://www.overheresf.com/whats-open-closed-on-christmas-day-in-sf-2025-guide"
+      ],
+      "ms": 3325
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T11:32:37.418+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 11
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 13025,
+          "input": "Group: 8 people, neighborhood Mission, holiday: Christmas Day\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_halal] has halal options (hard)\n- [open] open on Friday 2026-12-25 at 19:00 (Christmas Day) (hard)\n\nSearch results:\n### https://m.yelp.com/search?find_desc=Halal+Catering&find_loc=San+Francisco+Conservatory+of+Music%2C+San+Francisco%2C+CA\nTitle: TOP 10 BEST Halal Catering near 50 Oak St, San Francisco, CA - Updated 2025 - Yelp\n# Best Halal Catering near 50 Oak St, San Francisco, CA\n* ### Old Jerusalem Restaurant\n4.2 (1.3k reviews)\n\n  Mission$$Closed until 11:00 AM\n\n  Family-owned & operated\n\n  Large group friendly\n  + Halal-friendly\n\"Insane food, massive portions. The mansaf was delicious with the yogurt sauce. Qudsia was very fragrant and super good with the pitas. Service is warm...\" more\n\n  Order\n* ## All \"halal catering\" results near me in San Francisco, California - December 2025\n* ### 1. Mashallah Halal Food Pakistani Restaurant [...] \n\"My family hired Lahore di Khushboo to cater a party, and it was one of the best decisions we ever...\" more\n* ### 8. Mezze and Mooore\n4.7 (295 reviews)\n\n  Mission$$Closed until 11:30 AM\n  + 0.6 Miles\n  + Halal-friendly\n\"Delicious. Bright halal food to liven up the day! The Halloumi plate was exquisite!!!\" more\n\n  Order\n* ### 9. Sofiya\n4.7 (96 reviews)\n\n  Lower Nob HillClosed until 11:00 AM\n  + 0.9 Miles\n  + Halal-friendly\n### https://gigglegrubs.com/halal-food-san-francisco\nTitle: Halal Food in San Francisco: Best Spots (2026)\nQuick Answer: The best halal food in San Francisco clusters in the Tenderloin (Pakistani kabobs), the Mission (Reem’s Arab bakery, halal trucks), the Richmond (Afghan kebabs), and near Chinatown (halal Chinese at Old Mandarin Islamic). Expect dinner plates in the $15–$30 range, budget gems under $20, and quieter halal options near tourist hubs like Union Square and Fisherman’s Wharf. [...] \n# Where Can You Find Halal Food in San Francisco?\nThe Mission District brings the more artisanal side of the scene: an acclaimed Arab bakery, halal food trucks parked on busy corners, and a few fusion experiments. The Richmond District (Inner and Outer Richmond along Geary and Clement) leans Afghan, Persian, and Chinese — the western half of the city quietly has some of the best kebabs around. [...] \n# What Are the Best Halal Restaurants in San Francisco?\n## Senor Sisig — Filipino-Mexican halal food truck\n| Neighborhood | Restaurant | Cuisine | Price | Why go |\n|---|---|---|---|---|\n| Chinatown edge | Old Mandarin Islamic Restaurant | Chinese (halal) | $$ | Rare halal Chinese — hand-pulled noodles, cumin lamb |\n| Mission | Reem’s California | Arab bakery | $$ | Wood-fired mana’eesh; breakfast of champions |\n| Tenderloin | Lahore Karahi | Pakistani | $ | Proper karahi + seekh kabobs, best value downtown |\n### https://www.mapquest.com/us/california/halal-mission-food-center-514309072\nTitle: Halal Mission Food Center - CLOSED, 2366 Mission St, San Francisco, CA 94110, US - MapQuest\n# Halal Mission Food Center\n## Photos\nHalal Mission Food Center is a local establishment in San Francisco, CA that specializes in providing halal food options to the community.\n\nWith a focus on offering a variety of halal dishes, the center aims to cater to individuals seeking halal-certified meals in a convenient setting.\n\nGenerated from their business information\n\nAdvertisement\n\n## Reviews\n\nyelp logo\n\n(1) [...] \n\nI like that this grocery store was open late. They don't sell alcohol here but there are different kinds of snacks, fruits, and drinks.\nWorkers were okay. Ambiance was okay. Prices were okay...\n\nYes, MapQuest has an app\n\nNo printouts. Just live voice directions.\n\n## Top Collections Near San Francisco\n\nWoman-Owned Restaurants in San Francisco, CA\n\nWoman-Owned Restaurants in San Francisco, CA\n\n7 places\n\nFree Things to Do in San Francisco, CA\n\nFree Things to Do in San Francisco, CA\n\n8 places [...] \n\nFree Museums in San Francisco, CA\n\nFree Museums in San Francisco, CA\n\n9 places\n\nBest Restaurants in Fremont\n\nBest Restaurants in Fremont\n\n3 places\n\nTop Things to Do in Fremont\n\nTop Things to Do in Fremont\n\n4 places\n\nBest Family-Friendly Activities in Fremont\n\nBest Family-Friendly Activities in Fremont\n\n7 places\n\nBest Neighborhoods in Fremont\n\nBest Neighborhoods in Fremont\n\n9 places\n\nBest Day Trips from Fremont\n\nBest Day Trips from Fremont\n\n10 places\n### https://missionlocal.org/2024/07/halal\nTitle: New restaurant joins halal cluster on 16th Street\nTwo of the area’s halal restaurants near Valencia Street have been open for more than 25 years: Al-Hambra, also known as Lahore Karahi, at 3086 16th St., and Truly Mediterranean at 3109 16th St.\n\nAijaz Ghani, now 65, drove a cab for a decade after immigrating to San Francisco from Pakistan in 1988. He remembers there only being two other Pakistani restaurants, both in the Tenderloin, when he opened Lahore Karahi in 1999. Ghani said he was drawn to the Mission by its multicultural community. [...] Although the Mission might not have the largest Arab community in San Francisco — organizers at the Arab Resource & Organizing Center think the Tenderloin does — there is a 100-year history of Arab businesses around San Francisco, they said. Seventeen-year-old AROC intern Helena Awward notes that her own family operates a corner store.\n### https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca\nTitle: Old Jerusalem | Halal Middle Eastern in San Francisco, CA — Zabihah\nOld Jerusalem\n\nreviewed by 13 neighbors\n\nOld Jerusalem logo\n\n# Old Jerusalem\n\n2966 Mission Street, San Francisco, CA\n\nYour saved places follow you to the app when you sign in.\n\nGet the app\n\n## Halal summary\n\nRestaurant states it serves halal food.\n\n## HalalRank\n\nScore reflects the halal details on this listing; no extra evidence on file yet. [...] \n\n## About Old Jerusalem\nInside Old Jerusalem, you feel like you are in the old city. Our food, especiall",
+          "ms": 7419,
+          "input_tokens": 4087,
+          "output_tokens": 1197,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Old Jerusalem",
+                "website": null,
+                "phone": null,
+                "address": "2966 Mission Street, San Francisco, CA",
+                "in_area": true,
+                "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 78,
+                    "evidence": "\"Catering services offered throughout the Bay Area (ask for Mohammed).\"",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Restaurant states it serves halal food.\"",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says \"We are open 7 days a week\" but does not give Christmas Day or Friday 19:00 hours.",
+                    "source_url": "https://www.zabihah.com/restaurants/ca4f2092-7767-11ef-95ae-6045bdeb9f57/old-jerusalem-san-francisco-ca",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Tuba Restaurant & Grill",
+                "website": null,
+                "phone": null,
+                "address": "1007 Guerrero Street, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://en.halalguide.me/san-francisko/restoran/tuba-restaurant-grill",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No statement about seating or booking a group of 8 together.",
+                    "source_url": "https://en.halalguide.me/san-francisko/restoran/tuba-restaurant-grill",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 86,
+                    "evidence": "\"Tuba Restaurant and Grill opened in January 2010 in the heart of the Mission\" and the page labels it a halal restaurant, with \"Алкоголь Запрещён\".",
+                    "source_url": "https://en.halalguide.me/san-francisko/restoran/tuba-restaurant-grill",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No Christmas Day or Friday hours are provided.",
+                    "source_url": "https://en.halalguide.me/san-francisko/restoran/tuba-restaurant-grill",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Lahore Karahi",
+                "website": null,
+                "phone": null,
+                "address": "3086 16th St., San Francisco",
+                "in_area": true,
+                "source_url": "https://missionlocal.org/2024/07/halal",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No statement about seating or booking a group of 8 together.",
+                    "source_url": "https://missionlocal.org/2024/07/halal",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 84,
+                    "evidence": "\"Two of the area’s halal restaurants near Valencia Street have been open for more than 25 years: Al-Hambra, also known as Lahore Karahi, at 3086 16th St.\",",
+                    "source_url": "https://missionlocal.org/2024/07/halal",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says it \"have been open for more than 25 years\" but does not give Christmas Day or Friday 19:00 hours.",
+                    "source_url": "https://missionlocal.org/2024/07/halal",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Penny Roma",
+                "website": null,
+                "phone": null,
+                "address": "3000 20th St., San Francisco, California 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/where-to-have-christmas-dinner-in-sf",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No statement about seating or booking a group of 8 together.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/where-to-have-christmas-dinner-in-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "No halal options are mentioned.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/where-to-have-christmas-dinner-in-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "It says only \"For Christmas Eve\" and gives no Christmas Day Friday 19:00 hours.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/where-to-have-christmas-dinner-in-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 41727,
+          "input": "Group: 8 people, neighborhood Mission, holiday: Christmas Day\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 8 together (hard)\n- [diet_halal] has halal options (hard)\n- [open] open on Friday 2026-12-25 at 19:00 (Christmas Day) (hard)\n\nRestaurants:\n### id: osm-node-13841356416\nKnowledge-base record: {\"name\": \"Curry Up Now\", \"cuisines\": [\"indian\"], \"description\": \"Curry Up Now is an Indian street food restaurant and catering brand. The page describes it as \\\"Indian Born, California Raised\\\" and lists a San Francisco location at 659 Valencia St.\", \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"Order Now\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"“private events”\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"“Vegetarian & gluten-free”\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"“Vegan”\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"“gluten-free”\"}, \"halal\": {\"level\": \"many_options\", \"evidence\": \"“Halal”\"}}, \"allergen_notes\": \"Not a nut-free kitchen; butter chicken and butter paneer dishes contain cashews.\", \"menu_highlights\": [\"Tikka Masala Burrito\", \"Punjabi by Nature Burrito\", \"Hella Vegan Burrito\", \"Lamb Rogan Josh Burrito\", \"Chutney Crunch Chicken Bowl\", \"Chole Bhature\", \"Naughty Naan\", \"Sexy Fries\"], \"hours\": {\"osm\": \"Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.curryupnow.com/\"}\nOwn-site page https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia: # Indian Restaurant in Atlanta Georgia: What Curry Up Now at Madison Yards Gets Right\nHours: Sun to Thu 11:30am to 9pm, Fri to Sat until 10pm. [...] \n## Catering and Group Dining: What the Atlanta Location Handles\n### Location, Parking, and Practical Details\nBest time to walk in without a wait: weekdays after 2pm or right at the 11:30am open. The 12:15pm to 1:30pm window is the peak weekday rush. Order ahead at order.thanx.com/curryupnow to skip the line. Delivery is ordered the same way. All locations are on the locations page. [...] \n### Frequently Asked Questions\n#### Is Curry Up Now Atlanta halal-certified?\n\nYes. Every meat protein across the full menu is halal-certified by default. No separate halal section or special request required.\n\n#### What are the hours for Curry Up Now Madison Yards?\n\nSun to Thu 11:30am to 9pm, Fri and Sat 11:30am to 10pm. Closed on select major holidays.\nOwn-site page https://www.curryupnow.com/blog/best-indian-food-near-me: # The Best Indian Food Near Me: A Real Guide to Finding Great Flavors and Why Flower Mound Is Having a Moment\n## Indian Street Food in Flower Mound: What Opened in 2025\nThe location is women-led. Khajuria and her partners bring backgrounds in nursing and information technology to a food business, and that thoughtfulness shows in how the space runs. The kitchen is organized. The service is attentive. Every plate arrives correctly.\n\nHours are 11:30am to 9pm daily. Dine-in is set up for everything from solo lunches to larger groups. Pickup, takeout, and catering are all available. Phone: (214) 222-5596. [...] \n## How to Find Curry Up Now Near You\nThe locations page lists every location. The Flower Mound address is 2717 Cross Timbers Rd, Suite 400. Open daily, 11:30am to 9pm.\n\nSign up for the Rewards program to earn points toward free items on every visit. It takes under two minutes and the benefits add up quickly for anyone making Curry Up Now a regular spot. [...] \n## FAQs\nWhat are the hours for Curry Up Now Flower Mound? The Flower Mound location is open daily from 11:30am to 9pm. Dine-in, pickup, and takeout are all available. Check the Offers page for current deals before you order.\n\nReady to try it? Find your nearest location or order online from Flower Mound for dine-in, pickup, or delivery. Use code FLOMO5OFF for five dollars off orders over twenty-five dollars.\n\n‍\nOwn-site page https://www.curryupnow.com/blog/indian-street-food-restaurant-in-flower-mound-tx: Flower Mound opened in a family-oriented community near Lakeside DFW and Grapevine Lake. With a strong suburban base and growing dining scene, it quickly became a neighborhood staple.\n\nNetflix\n\nBon Appetit\n\nForbes\n\nEater\n\nFood & Wine\n\nInc. 5000\n\nFast Casual Top 100\n\nFind Us\n\nCurry Up Now Indian Restaurant\n\n2717 Cross Timbers Rd suite 400, Flower Mound,  \nTX 75028, United States\n\nHours\n\nFeatures\n\nPickup\n\nDelivery\n\nDine In\n\nCatering\n\nPrivate Events\n\nParking [...] Black lentils and kidney beans, slow-cooked for hours and hours with butter, cream, ginger and garlic. Because some things just can't be rushed.\n\nJuicy chicken boti kabab, straight off the grill and sizzling over onions. House chutney on the side. Comes in hot.\n\nTwo giant, golden, flaky samosas packed with potatoes and peas. Chutneys for dunking. No tiny samosas here. [...] Let's Do This\n\nFill this out. We'll send you a custom quote and menu recommendation within 2 hours.\n\nIndian street food. All meat halal. Order direct and save. Open daily in Flower Mound.\nOwn-site page https://www.curryupnow.com/san-mateo: Got Questions?\n\nCurry Up Now in San Mateo serves Indian street food including tikka masala burritos, naughty naan, deconstructed samosas, thalis, and kathi rolls. Located on B Street in downtown San Mateo near Caltrain, it is a popular spot for quick meals and group orders. All meats at Curry Up Now are halal.\n\nYes. Delivery is available to Burlingame, Belmont, Foster City, Redwood City, Hillsborough, and Millbrae, with typical drive times shown in the delivery coverage list for this location.\nOwn-site page https://www.curryupnow.com/smyrna: # Indian Street Food Restaurant in Smyrna\n## Frequently Asked Questions\n### Is Curry Up Now halal?\nAll meat is halal, bought from certified halal suppliers.\n\n### Does Curry Up Now offer catering in Smyrna?\n",
+          "ms": 8406,
+          "input_tokens": 11615,
+          "output_tokens": 1531,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “private events” and “Order Now”, but does not say it can seat a group of 8 together.",
+                    "source_url": "https://www.curryupnow.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Yes. Every meat protein across the full menu is halal-certified by default.”",
+                    "source_url": "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+                    "source_url": "https://www.curryupnow.com/blog/indian-restaurant-in-atlanta-georgia",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-way-258962187",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Our Mission location can accommodate up to 70 guests.”",
+                    "source_url": "https://www.senorsisig.com/private-events",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.senorsisig.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives hours for other locations and regular hours, but does not state the Mission location hours on Christmas Day.",
+                    "source_url": "https://www.senorsisig.com/location/sf-thrive-city",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3595467593",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “Bring a team of up to six,” which is not enough to confirm seating a group of 8 together.",
+                    "source_url": "https://thewillowssf.com/events",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://thewillowssf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+                    "source_url": "https://thewillowssf.com/events",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-9405814283",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“20% gratuity will be added for parties of 6 or more”",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4148116889",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Large Party & Private Dining”",
+                    "source_url": "https://www.prubechu.com/resy",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://www.prubechu.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+                    "source_url": "https://www.prubechu.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-2338837948",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “We can accommodate groups up to 10,” but does not specifically state seating a group of 8 together.",
+                    "source_url": "https://foreigncinema.com/reservation",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://foreigncinema.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+                    "source_url": "https://foreigncinema.com/reservation",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4574293103",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 100,
+                    "evidence": "“Interested in booking a large party (7+)”",
+                    "source_url": "https://themorris-sf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://themorris-sf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+                    "source_url": "https://themorris-sf.com/",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4628137433",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source says “We offer large party platters for all types of catering demands,” but does not say it can seat a group of 8 together.",
+                    "source_url": "https://jadecafesf.net",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_halal",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not mention halal options.",
+                    "source_url": "https://jadecafesf.net",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source gives regular weekly hours, but because the date is Christmas Day, regular weekly hours prove nothing either way; no Christmas Day hours are stated.",
+                    "source_url": "https://jadecafesf.net",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Old Jerusalem",
+          "requirement": "party",
+          "was": "match",
+          "now": "unknown",
+          "why": "quote not about the requirement: catering or takeout says nothing about seating a group"
+        },
+        {
+          "restaurant": "Tuba Restaurant & Grill",
+          "requirement": "diet_halal",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_halal",
+          "score": "100 -> 90 (KB level many_options)"
+        }
+      ],
+      "output": {
+        "Curry Up Now": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "open": "unknown"
+        },
+        "Señor Sisig": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        },
+        "The Willows": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        },
+        "Cha-Ya Vegetarian": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        },
+        "Prubechu": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        },
+        "Foreign Cinema": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        },
+        "The Morris": {
+          "party": "match",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        },
+        "Jade Cafe": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        },
+        "Old Jerusalem": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "open": "unknown"
+        },
+        "Tuba Restaurant & Grill": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "open": "unknown"
+        },
+        "Lahore Karahi": {
+          "party": "unknown",
+          "diet_halal": "match",
+          "open": "unknown"
+        },
+        "Penny Roma": {
+          "party": "unknown",
+          "diet_halal": "unknown",
+          "open": "unknown"
+        }
+      },
+      "ms": 8411
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T11:32:45.832+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Old Jerusalem",
+          "Tuba Restaurant & Grill",
+          "Lahore Karahi",
+          "Penny Roma"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "3086 16th St., San Francisco",
+          "results": [
+            "3086 16TH ST, SAN FRANCISCO, CA, 94103"
+          ],
+          "ms": 1044
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "2966 Mission Street, San Francisco, CA",
+          "results": [
+            "2966 MISSION ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1076
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "1007 Guerrero Street, San Francisco, CA 94110",
+          "results": [
+            "1007 GUERRERO ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1080
+        },
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "3000 20th St., San Francisco, California 94110",
+          "results": [
+            "3000 20TH ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1115
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Old Jerusalem",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Tuba Restaurant & Grill",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Lahore Karahi",
+          "located": "Mission"
+        },
+        {
+          "restaurant": "Penny Roma",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 12,
+        "dropped": [],
+        "located": {
+          "Old Jerusalem": "Mission",
+          "Tuba Restaurant & Grill": "Mission",
+          "Lahore Karahi": "Mission",
+          "Penny Roma": "Mission"
+        }
+      },
+      "ms": 1140
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T11:32:46.972+00:00",
+      "input": {
+        "candidates": 12,
+        "hard_requirements": [
+          "diet_halal",
+          "open",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "excluded": "Penny Roma",
+          "reasons": [
+            "found on the web, but no requirement confirmed"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Curry Up Now",
+          "Señor Sisig",
+          "The Willows",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Foreign Cinema",
+          "The Morris",
+          "Jade Cafe",
+          "Old Jerusalem",
+          "Tuba Restaurant & Grill",
+          "Lahore Karahi"
+        ],
+        "excluded": [
+          "Penny Roma"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T11:32:46.973+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": null,
+        "candidates": 11
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "The Willows",
+            "Foreign Cinema",
+            "Jade Cafe",
+            "Old Jerusalem",
+            "Lahore Karahi",
+            "Tuba Restaurant & Grill"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Señor Sisig",
+          "overall": 52,
+          "fit": 33,
+          "trust": 100,
+          "factors": {
+            "requirements": 33,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Cha-Ya Vegetarian",
+          "overall": 52,
+          "fit": 33,
+          "trust": 100,
+          "factors": {
+            "requirements": 33,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Prubechu",
+          "overall": 52,
+          "fit": 33,
+          "trust": 100,
+          "factors": {
+            "requirements": 33,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "The Morris",
+          "overall": 52,
+          "fit": 33,
+          "trust": 100,
+          "factors": {
+            "requirements": 33,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Curry Up Now",
+          "overall": 50,
+          "fit": 30,
+          "trust": 100,
+          "factors": {
+            "requirements": 30,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 6,
+          "name": "The Willows",
+          "overall": 29,
+          "fit": 0,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Foreign Cinema",
+          "overall": 29,
+          "fit": 0,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Jade Cafe",
+          "overall": 29,
+          "fit": 0,
+          "trust": 100,
+          "factors": {
+            "requirements": 0,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 9,
+          "name": "Old Jerusalem",
+          "overall": 14,
+          "fit": 32,
+          "trust": 0,
+          "factors": {
+            "requirements": 32,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "Lahore Karahi",
+          "overall": 12,
+          "fit": 28,
+          "trust": 0,
+          "factors": {
+            "requirements": 28,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 11,
+          "name": "Tuba Restaurant & Grill",
+          "overall": 11,
+          "fit": 25,
+          "trust": 0,
+          "factors": {
+            "requirements": 25,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T11:32:46.974+00:00",
+      "input": {
+        "top": [
+          "Señor Sisig",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "The Morris",
+          "Curry Up Now"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 1489,
+          "input": "Group: 8 people, Mission, San Francisco\nWhen: 2026-12-25 19:00 (Christmas Day)\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; has halal options; open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nThe places, best first:\n\n1. Señor Sisig — in Mission\n   confirmed: can seat a group of 8 together (\"“Our Mission location can accommodate up to 70 guests.”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$$\n\n2. Cha-Ya Vegetarian — in Mission\n   confirmed: can seat a group of 8 together (\"“20% gratuity will be added for parties of 6 or more”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: not listed\n\n3. Prubechu — in Mission\n   confirmed: can seat a group of 8 together (\"“Large Party & Private Dining”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$\n\n4. The Morris — in Mission\n   confirmed: can seat a group of 8 together (\"“Interested in booking a large party (7+)”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: not listed\n\n5. Curry Up Now — in Mission\n   confirmed: has halal options (\"“Yes. Every meat protein across the full menu is halal-certified by default.”\")\n   still to confirm: can seat a group of 8 together, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: not listed",
+          "ms": 3334,
+          "input_tokens": 984,
+          "output_tokens": 222,
+          "output": {
+            "headline": "Señor Sisig leads for your group",
+            "top_pick": "Señor Sisig",
+            "paragraphs": [
+              "Señor Sisig is the best first call for your group because it can seat 8 together, and it has a listed price level of $$$. It’s also in Mission, which keeps things simple for you. The catch is that halal options and Christmas Day opening still need to be confirmed, so ask both when you call.",
+              "If you want a lower listed price, Prubechu is the one to check next at $$. It also confirms large-party seating. Cha-Ya Vegetarian and The Morris both confirm group seating too, but their price levels are not listed, so they are less useful if you want to compare cost up front.",
+              "Curry Up Now is the only place that already confirms halal options. But it still needs to be checked for seating 8 together and for opening at 7:00 PM on Christmas Day, so it is the backup if halal is your first filter and you do not mind confirming the rest."
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 2617,
+          "input": "Group: 8 people, Mission, San Francisco\nWhen: 2026-12-25 19:00 (Christmas Day)\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 8 together; has halal options; open on Friday 2026-12-25 at 19:00 (Christmas Day)\n\nThe places, best first:\n\n1. Señor Sisig — in Mission\n   confirmed: can seat a group of 8 together (\"“Our Mission location can accommodate up to 70 guests.”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$$\n\n2. Cha-Ya Vegetarian — in Mission\n   confirmed: can seat a group of 8 together (\"“20% gratuity will be added for parties of 6 or more”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: not listed\n\n3. Prubechu — in Mission\n   confirmed: can seat a group of 8 together (\"“Large Party & Private Dining”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: $$\n\n4. The Morris — in Mission\n   confirmed: can seat a group of 8 together (\"“Interested in booking a large party (7+)”\")\n   still to confirm: has halal options, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: not listed\n\n5. Curry Up Now — in Mission\n   confirmed: has halal options (\"“Yes. Every meat protein across the full menu is halal-certified by default.”\")\n   still to confirm: can seat a group of 8 together, open on Friday 2026-12-25 at 19:00 (Christmas Day)\n   price level: not listed\n\nYour last draft:\nSeñor Sisig leads for your group\n\nSeñor Sisig is the best first call for your group because it can seat 8 together, and it has a listed price level of $$$. It’s also in Mission, which keeps things simple for you. The catch is that halal options and Christmas Day opening still need to be confirmed, so ask both when you call.\n\nIf you want a lower listed price, Prubechu is the one to check next at $$. It also confirms large-party seating. Cha-Ya Vegetarian and The Morris both confirm group seating too, but their price levels are not listed, so they are less useful if you want to compare cost up front.\n\nCurry Up Now is the only place that already confirms halal options. But it still needs to be checked for seating 8 together and for opening at 7:00 PM on Christmas Day, so it is the backup if halal is your first filter and you do not mind confirming the rest.\n\nIt broke these rules: compares prices, but Cha-Ya Vegetarian, The Morris, Curry Up Now has no listed price: remove \"If you want a lower listed price, Prubechu is the one to check next at $$.\". Keep the draft and change only what breaks them.",
+          "ms": 3118,
+          "input_tokens": 1244,
+          "output_tokens": 242,
+          "output": {
+            "headline": "Señor Sisig leads for your group",
+            "top_pick": "Señor Sisig",
+            "paragraphs": [
+              "Señor Sisig is the best first call for your group because it can seat 8 together, and it has a listed price level of $$$. It’s also in Mission, which keeps things simple for you. The catch is that halal options and Christmas Day opening still need to be confirmed, so ask both when you call.",
+              "Prubechu is the next one to check if you want another place that confirms large-party seating. It is also in Mission, and it has a listed price level of $$. That gives you a lower listed price than Señor Sisig. Cha-Ya Vegetarian and The Morris also confirm group seating, but their price levels are not listed, so they are less useful if you want to compare cost up front.",
+              "Curry Up Now is the only place that already confirms halal options. But it still needs to be checked for seating 8 together and for opening at 7:00 PM on Christmas Day, so it is the backup if halal is your first filter and you do not mind confirming the rest."
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "rewrite": [
+            "compares prices, but Cha-Ya Vegetarian, The Morris, Curry Up Now has no listed price: remove \"If you want a lower listed price, Prubechu is the one to check next at $$.\""
+          ]
+        },
+        {
+          "dropped": "price comparison sentences"
+        }
+      ],
+      "output": {
+        "headline": "Señor Sisig leads for your group",
+        "top_pick": "Señor Sisig",
+        "paragraphs": [
+          "Señor Sisig is the best first call for your group because it can seat 8 together, and it has a listed price level of $$$. It’s also in Mission, which keeps things simple for you. The catch is that halal options and Christmas Day opening still need to be confirmed, so ask both when you call.",
+          "Prubechu is the next one to check if you want another place that confirms large-party seating. It is also in Mission, and it has a listed price level of $$. Cha-Ya Vegetarian and The Morris also confirm group seating, but their price levels are not listed, so they are less useful if you want to compare cost up front.",
+          "Curry Up Now is the only place that already confirms halal options. But it still needs to be checked for seating 8 together and for opening at 7:00 PM on Christmas Day, so it is the backup if halal is your first filter and you do not mind confirming the rest."
+        ],
+        "words": 172
+      },
+      "ms": 6455
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": true,
+        "detail": "report problems: []"
+      },
+      "pipeline_complete": {
+        "pass": true,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": true,
+        "detail": "missing contact: []"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "holiday_honesty": {
+        "pass": true,
+        "detail": "open on Christmas Day without holiday evidence: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[52, 52, 52, 52, 50]"
+      },
+      "site_tools_on_domain": {
+        "pass": true,
+        "detail": "off the restaurant's domain: []"
+      },
+      "site_tools_within_budget": {
+        "pass": true,
+        "detail": "over 4 tool calls: []"
+      },
+      "site_tools_used": {
+        "pass": true,
+        "detail": "no lookup at all: []"
+      },
+      "site_tools_well_formed": {
+        "pass": true,
+        "detail": "bad tool calls: []"
+      },
+      "site_tools_worked": {
+        "pass": true,
+        "detail": "0/25 tool calls failed: []"
+      }
+    },
+    "passed": 15,
+    "total": 15,
+    "picks": 5,
+    "from_kb": 5,
+    "from_web": 0,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb"
+    ],
+    "seconds": 52.9,
+    "model_calls": 36,
+    "tokens": 56135
+  }
+}

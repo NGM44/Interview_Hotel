@@ -17,6 +17,7 @@ Usage:
   uv run -m evals.judge                      judge every stored run (traces/ and evals/results/)
   uv run -m evals.judge --results DIR        only that eval results folder
   uv run -m evals.judge --calibrate          compare the judge with the human labels in review_sheet.csv
+                                             (judges labelled claims again if the rubric changed; writes calibration.json)
 Each claim is judged once and cached (evals/judge/claim_cache.json); reruns only pay for new claims.
 Results: evals/judge/results/<run>/ (claims.json, reports.json, judge_calls.json, summary.json)
 """
@@ -254,6 +255,45 @@ def agreement(rows: list[dict]) -> dict:
             "disagreements": {f"human {h} / judge {j}": n for (h, j), n in confusion.items() if h != j}}
 
 
+def calibrate(log=print) -> dict:
+    """Judge vs the human labels, twice. The sheet keeps the verdict the judge gave when the sheet was made,
+    and the rubric has changed since (PROMPT_VERSION), so the labelled claims the current rubric has not
+    judged are judged now (cached like any claim) and agreement is reported against both."""
+    rows = [r for r in read_sheet() if r["human_verdict"].strip()]
+    cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    claims = collect_claims(stored_runs(None))
+    stale = [r["id"] for r in rows if cache.get(r["id"], {}).get("rubric") != RUBRIC]
+    missing = [r for r in stale if r not in claims]  # its run was deleted: can't rebuild the claim
+    calls: list = []
+    stamp = datetime.now().isoformat(timespec="seconds")
+    if stale:
+        log(f"Judging {len(stale) - len(missing)} labelled claims with the current rubric ({RUBRIC})")
+        for cid, v in judge_claims([claims[i] for i in stale if i in claims], calls).items():
+            cache[cid] = {**v, "model": llm.ROUTES[JUDGE_MODEL_ROUTE][0], "rubric": RUBRIC, "judged_at": stamp}
+        CACHE.write_text(json.dumps(cache, indent=1, ensure_ascii=False))
+    now = [{**r, "judge_verdict": cache[r["id"]]["verdict"], "judge_reason": cache[r["id"]]["reason"]}
+           for r in rows if cache.get(r["id"], {}).get("rubric") == RUBRIC]
+    sheet = {r["id"]: r["judge_verdict"] for r in rows}
+    binary = lambda v: v == "supports"  # noqa: E731  proven vs not proven
+    out = {
+        "calibrated_at": stamp, "rubric": RUBRIC, "judge_model": llm.ROUTES[JUDGE_MODEL_ROUTE][0],
+        "at_sheet_time": agreement(rows),
+        "current_judge": {**agreement(now), "same_side": sum(binary(r["human_verdict"].strip()) == binary(r["judge_verdict"]) for r in now)},
+        "changed_since_sheet": [{"id": r["id"], "restaurant": r["restaurant"], "requirement": r["requirement"],
+                                 "sheet": sheet[r["id"]], "now": r["judge_verdict"], "human": r["human_verdict"].strip()}
+                                for r in now if r["judge_verdict"] != sheet[r["id"]]],
+        "disagree_now": [{"id": r["id"], "restaurant": r["restaurant"], "requirement": r["requirement"],
+                          "quote": r["quote"], "human": r["human_verdict"].strip(), "judge": r["judge_verdict"],
+                          "judge_reason": r["judge_reason"]}
+                         for r in now if r["human_verdict"].strip() != r["judge_verdict"]],
+        "not_rejudged": missing,
+    }
+    (JUDGE_DIR / "calibration.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    if calls:
+        (JUDGE_DIR / "calibration_calls.json").write_text(json.dumps(calls, indent=1, ensure_ascii=False))
+    return out
+
+
 def write_sheet(claims: dict[str, dict], cache: dict[str, dict], size: int = 30) -> None:
     """A sample for human labelling: every non-supporting claim the writer could see first, then supports."""
     if SHEET.exists():
@@ -365,7 +405,7 @@ def main() -> None:
     p.add_argument("--calibrate", action="store_true", help="compare the judge with the human labels")
     a = p.parse_args()
     if a.calibrate:
-        print(json.dumps(agreement(read_sheet()), indent=2))
+        print(json.dumps(calibrate(), indent=2, ensure_ascii=False))
         return
     run_judge(a.results)
 

@@ -29,6 +29,29 @@
       }
     },
     {
+      "id": "brief_holiday_thin",
+      "why": "Added 2026-12-11. The brief's example exactly: 8 people, one halal and one gluten-free diner, a public holiday, in a neighborhood the knowledge base covers thinly. It holds only the Mission, so Bernal Heights has no records at all: every pick has to come from the live web, Christmas hours can't come from regular hours, and whatever can't be confirmed must be said plainly. brief_holiday_group is the same request where the knowledge base is strong.",
+      "request": {
+        "neighborhood": "Bernal Heights",
+        "party_size": 8,
+        "diets": [
+          "halal",
+          "gluten_free"
+        ],
+        "date": "2026-12-25",
+        "time": "19:00",
+        "budget": "$$",
+        "near_lat": 37.739,
+        "near_lon": -122.416,
+        "near_label": "Cortland Ave, Bernal Heights"
+      },
+      "expect": {
+        "kb_has_none": true,
+        "went_to_web": true,
+        "says_unverified": true
+      }
+    },
+    {
       "id": "big_group_vegan",
       "why": "Shizen is fully vegan but says 'maximum party size is four people'; a group of 6 must not get it.",
       "request": {

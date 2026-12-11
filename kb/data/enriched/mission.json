@@ -8224,6 +8224,757 @@
         "at": "2026-12-11T09:37:37+00:00",
         "model": "gpt-5.4-mini"
       }
+    },
+    {
+      "seed": {
+        "id": "osm-node-6779456786",
+        "name": "Mijoté",
+        "neighborhood": "Mission",
+        "address": "2400 Harrison Street, San Francisco, CA",
+        "lat": 37.7589056,
+        "lon": -122.4126981,
+        "website": "https://www.mijotesf.com/",
+        "phone": null,
+        "cuisines": [
+          "french"
+        ],
+        "opening_hours_osm": "Mo, Tu, Fr-Su 17:00-21:00",
+        "diet_osm": {},
+        "osm_check_date": null,
+        "website_check": {
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.mijotesf.com/"
+        }
+      },
+      "site_status": "ok",
+      "fetched_at": "2026-12-11T08:38:52+00:00",
+      "source_urls": [
+        "https://www.mijotesf.com/",
+        "https://www.mijotesf.com/menu-1"
+      ],
+      "menu_urls": [
+        "https://www.mijotesf.com/menu-1"
+      ],
+      "pdf_menus": [],
+      "model": "gpt-5.4-mini",
+      "extraction": {
+        "is_restaurant_site": true,
+        "appears_closed": false,
+        "closed_evidence": null,
+        "description": "Mijoté is a restaurant in San Francisco’s Mission District. Its menu is grounded in French technique and uses ingredients from local farmers and producers, with natural wines also offered.",
+        "main_course_prices": [],
+        "stated_price_range": null,
+        "service_style": {
+          "value": "unknown",
+          "evidence": null
+        },
+        "good_for_groups": {
+          "value": "unknown",
+          "evidence": null
+        },
+        "takes_reservations": {
+          "value": "unknown",
+          "evidence": null
+        },
+        "vegetarian": {
+          "level": "unknown",
+          "evidence": null
+        },
+        "vegan": {
+          "level": "unknown",
+          "evidence": null
+        },
+        "gluten_free": {
+          "level": "unknown",
+          "evidence": null
+        },
+        "halal": {
+          "level": "unknown",
+          "evidence": null
+        },
+        "allergen_notes": null,
+        "menu_highlights": [],
+        "menu": [],
+        "hours_text": "thursday 5-9 pm friday 5-9 pm saturday 5-9 pm sunday 5-9 pm monday 5-9 pm tuesday closed wednesday closed",
+        "phone_on_site": "hello@mijotesf.com",
+        "price_level": {
+          "value": "unknown",
+          "basis": null
+        }
+      },
+      "downgrades": []
+    },
+    {
+      "seed": {
+        "id": "osm-node-6171912808",
+        "name": "Mandi House",
+        "neighborhood": "Mission",
+        "address": "680 Valencia Street, San Francisco, CA",
+        "lat": 37.7619864,
+        "lon": -122.4217976,
+        "website": "https://www.mandihouse.com/",
+        "phone": null,
+        "cuisines": [
+          "yemeni"
+        ],
+        "opening_hours_osm": null,
+        "diet_osm": {},
+        "osm_check_date": "2026-10-01",
+        "website_check": {
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.mandihouse.com/"
+        }
+      },
+      "site_status": "ok",
+      "fetched_at": "2026-12-11T08:38:52+00:00",
+      "source_urls": [
+        "https://www.mandihouse.com/",
+        "https://www.mandihouse.com/menu"
+      ],
+      "menu_urls": [
+        "https://www.mandihouse.com/menu"
+      ],
+      "pdf_menus": [],
+      "model": "gpt-5.4-mini",
+      "extraction": {
+        "is_restaurant_site": true,
+        "appears_closed": false,
+        "closed_evidence": null,
+        "description": "Mandi House is a Yemeni restaurant in San Francisco serving mandi, haneeth, madhbi, and other traditional dishes. The site says it offers pickup and delivery, and lists the Valencia Street location.",
+        "main_course_prices": [
+          22.0,
+          35.0,
+          6.99
+        ],
+        "stated_price_range": {
+          "value": "yes",
+          "evidence": "\"$22–$35 for shareable portions. Sides from $6.99.\""
+        },
+        "service_style": {
+          "value": "casual_sit_down",
+          "evidence": "\"Dine-in, pickup & delivery.\""
+        },
+        "good_for_groups": {
+          "value": "yes",
+          "evidence": "\"Call us for large group orders.\""
+        },
+        "takes_reservations": {
+          "value": "unknown",
+          "evidence": null
+        },
+        "vegetarian": {
+          "level": "some_options",
+          "evidence": "\"We offer salads, dips, stews, and sides that are vegetarian-friendly.\""
+        },
+        "vegan": {
+          "level": "unknown",
+          "evidence": null
+        },
+        "gluten_free": {
+          "level": "some_options",
+          "evidence": "\"Several dishes are naturally gluten-free.\""
+        },
+        "halal": {
+          "level": "dedicated",
+          "evidence": "\"100% halal\""
+        },
+        "allergen_notes": null,
+        "menu_highlights": [
+          "Lamb mandi",
+          "chicken mandi",
+          "haneeth",
+          "madhbi",
+          "fish mova",
+          "shafoot"
+        ],
+        "menu": [
+          {
+            "section": "Yemeni Classics",
+            "name": "Max Traditional Dish",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Classics",
+            "name": "Fasolia with Egg",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Classics",
+            "name": "Shak-Shookah",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Classics",
+            "name": "Yemeni Foul",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Classics",
+            "name": "Lamb Liver",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Classics",
+            "name": "Lamb Galaba (Mogalgal)",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Starters",
+            "name": "Lentil Soup",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Starters",
+            "name": "Zahaouq with Cheese",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Starters",
+            "name": "Yemeni Ground Beef",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Starters",
+            "name": "Hummus",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Starters",
+            "name": "Mutabbal",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Starters",
+            "name": "Spicy Potato",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Stews",
+            "name": "Seltah Fish",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Stews",
+            "name": "Hrada of Fahsah",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Stews",
+            "name": "Hrada of Seltah Vegetables",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Stews",
+            "name": "Hrada of Seltah",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Stews",
+            "name": "Mixed with Fahsah",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Yemeni Stews",
+            "name": "Hrada of Shripma",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Sides",
+            "name": "Mandi Rice",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Sides",
+            "name": "French Fries",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Sides",
+            "name": "Chicken Nuggets",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Sides",
+            "name": "Chapati Bread",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Sides",
+            "name": "Tandoor Bread",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Sides",
+            "name": "Extra Red Saus",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Mandi & Haneeth",
+            "name": "Madhbi - Grilled Lamb",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Mandi & Haneeth",
+            "name": "Chicken Mandi",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Mandi & Haneeth",
+            "name": "Lamb Haneeth",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Mandi & Haneeth",
+            "name": "Lamb Mandi with Salad",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Mandi & Haneeth",
+            "name": "Lamb Mandi",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Mandi & Haneeth",
+            "name": "Meat Burma with Soup (Meat Burma)",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Salads",
+            "name": "Regular Salad",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Salads",
+            "name": "Fattoush",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Salads",
+            "name": "Shafoot",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Salads",
+            "name": "Big Fattoush",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Seafood",
+            "name": "Fish Mova",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Seafood",
+            "name": "Grilled Seafood",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Seafood",
+            "name": "Mussels Big - Mova Fish",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Drinks",
+            "name": "Ayran Drink (Yogurt)",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Drinks",
+            "name": "Soft Drinks",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Drinks",
+            "name": "Can Mango Juice",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Drinks",
+            "name": "Fresh Orange Juice",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Drinks",
+            "name": "Apple Juice",
+            "price": null,
+            "description": null
+          },
+          {
+            "section": "Drinks",
+            "name": "Fresh Lemon Juice",
+            "price": null,
+            "description": null
+          }
+        ],
+        "hours_text": "Open daily, 11 AM – 12:30 AM.",
+        "phone_on_site": "+17148768215",
+        "price_level": {
+          "value": "$$",
+          "basis": "median of 3 main-course prices on the menu"
+        }
+      },
+      "downgrades": []
+    },
+    {
+      "seed": {
+        "id": "osm-node-4911533921",
+        "name": "Sangria & Salt",
+        "neighborhood": "Mission",
+        "address": "2327 Mission Street, San Francisco, CA 94110",
+        "lat": 37.7597918,
+        "lon": -122.41894,
+        "website": "https://sangriaandsalt.com/",
+        "phone": null,
+        "cuisines": [
+          "caribbean",
+          "tapas"
+        ],
+        "opening_hours_osm": null,
+        "diet_osm": {},
+        "osm_check_date": "2026-09-29",
+        "website_check": {
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://sangriaandsalt.com/"
+        }
+      },
+      "site_status": "homepage_failed_None",
+      "fetched_at": "2026-12-11T08:38:52+00:00",
+      "source_urls": [],
+      "menu_urls": [],
+      "pdf_menus": [],
+      "model": null,
+      "extraction": null
+    },
+    {
+      "seed": {
+        "id": "osm-way-342355386",
+        "name": "Kahnfections",
+        "neighborhood": "Mission",
+        "address": "3321 20th Street, San Francisco, CA 94110",
+        "lat": 37.7587446,
+        "lon": -122.4152285,
+        "website": "https://kahnfections.com/",
+        "phone": null,
+        "cuisines": [
+          "breakfast",
+          "coffee_shop"
+        ],
+        "opening_hours_osm": null,
+        "diet_osm": {},
+        "osm_check_date": null,
+        "website_check": {
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://kahnfections.com/"
+        }
+      },
+      "site_status": "ok",
+      "fetched_at": "2026-12-11T08:38:52+00:00",
+      "source_urls": [
+        "https://kahnfections.com/",
+        "https://kahnfections.com/store/927921?pickup=true&menuId=101893956"
+      ],
+      "menu_urls": [
+        "https://kahnfections.com/store/927921?pickup=true&menuId=101893956"
+      ],
+      "pdf_menus": [],
+      "model": "gpt-5.4-mini",
+      "extraction": {
+        "is_restaurant_site": true,
+        "appears_closed": false,
+        "closed_evidence": null,
+        "description": "Kahnfections is a bakery and cafe in San Francisco's Mission District serving handcrafted biscuits, pastries, breakfast sandwiches, and coffee. The site also offers catering and special orders.",
+        "main_course_prices": [
+          15.25,
+          12.5,
+          11.0,
+          8.75,
+          46.0,
+          79.0,
+          35.0,
+          35.0,
+          46.0,
+          31.0,
+          29.0,
+          21.0,
+          40.0,
+          75.0,
+          7.0,
+          10.0
+        ],
+        "stated_price_range": {
+          "value": "yes",
+          "evidence": "\"priceRange\": \"$$_\""
+        },
+        "service_style": {
+          "value": "counter_service",
+          "evidence": "\"order online\""
+        },
+        "good_for_groups": {
+          "value": "yes",
+          "evidence": "\"flexible catering options for groups of all sizes\""
+        },
+        "takes_reservations": {
+          "value": "unknown",
+          "evidence": null
+        },
+        "vegetarian": {
+          "level": "many_options",
+          "evidence": "\"(Vegetarian)\""
+        },
+        "vegan": {
+          "level": "many_options",
+          "evidence": "\"(VEGAN)\""
+        },
+        "gluten_free": {
+          "level": "many_options",
+          "evidence": "\"(VEGAN, GF)\""
+        },
+        "halal": {
+          "level": "unknown",
+          "evidence": null
+        },
+        "allergen_notes": "Contains nuts.",
+        "menu_highlights": [
+          "Biscuit Sandwich",
+          "Lox Special Sandwich",
+          "Financiers (Bag of 3)",
+          "Cold Brew",
+          "Orange Juice",
+          "Bulgur Kale Salad",
+          "Whole Quiche (Meat or Veggie)",
+          "House Granola (VEGAN, GF)"
+        ],
+        "menu": [
+          {
+            "section": "Featured Items",
+            "name": "Lox Special Sandwich",
+            "price": 15.25,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Buche de Noel",
+            "price": 45.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Biscuit Sandwiches (Biscuit, Spread, Cheese)",
+            "price": 79.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Assorted Fruit Platter (18”) (VEGAN)",
+            "price": 75.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Maple Bourbon Pecan Pie",
+            "price": 45.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Pumpkin Pie",
+            "price": 45.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Caramel Apple Pie",
+            "price": 45.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Gallon Orange Juice",
+            "price": 35.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Mini Cupcake Box",
+            "price": 34.5,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Biscuit Boxes",
+            "price": 31.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Quick Bread Loaf (Vegetarian)",
+            "price": 40.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Frozen Biscuits - Box of 6",
+            "price": 25.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Sweet Croissant Box (Vegetarian)",
+            "price": 35.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Whole Quiche (Meat or Veggie)",
+            "price": 46.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Savory Croissant Box",
+            "price": 35.0,
+            "description": null
+          },
+          {
+            "section": "Featured Items",
+            "name": "Frozen Scones - Box of 6",
+            "price": 25.0,
+            "description": null
+          }
+        ],
+        "hours_text": "Online ordering hours: 7:15 AM - 1:15 PM",
+        "phone_on_site": "(415) 525-3328",
+        "price_level": {
+          "value": "$$",
+          "basis": "median of 16 main-course prices on the menu"
+        }
+      },
+      "downgrades": []
+    },
+    {
+      "seed": {
+        "id": "osm-node-4947875276",
+        "name": "Dagwood & Scoops",
+        "neighborhood": "Mission",
+        "address": "2736 24th Street, San Francisco, CA 94110",
+        "lat": 37.7530166,
+        "lon": -122.4072134,
+        "website": "https://www.dagwoodandscoops.com/",
+        "phone": "+1-415-814-3459",
+        "cuisines": [
+          "sandwich"
+        ],
+        "opening_hours_osm": "Mo-Fr 13:00-17:45, Sa-Su 13:00-16:45",
+        "diet_osm": {},
+        "osm_check_date": "2023-02-11",
+        "website_check": {
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://dagwoodandscoops.com/"
+        }
+      },
+      "site_status": "ok",
+      "fetched_at": "2026-12-11T08:38:52+00:00",
+      "source_urls": [
+        "https://dagwoodandscoops.com/"
+      ],
+      "menu_urls": [],
+      "pdf_menus": [],
+      "model": "gpt-5.4-mini",
+      "extraction": {
+        "is_restaurant_site": true,
+        "appears_closed": false,
+        "closed_evidence": null,
+        "description": "A San Francisco sandwich and ice cream shop offering online ordering, pick-up, and delivery. The page emphasizes made-to-order sandwiches, Mitchell's ice cream, and some beverages and snacks.",
+        "main_course_prices": [],
+        "stated_price_range": null,
+        "service_style": {
+          "value": "counter_service",
+          "evidence": "\"Order Online Pick-up Delivery\""
+        },
+        "good_for_groups": {
+          "value": "unknown",
+          "evidence": null
+        },
+        "takes_reservations": {
+          "value": "unknown",
+          "evidence": null
+        },
+        "vegetarian": {
+          "level": "some_options",
+          "evidence": "\"if you're vegetarian, vegan\""
+        },
+        "vegan": {
+          "level": "some_options",
+          "evidence": "\"if you're vegetarian, vegan\""
+        },
+        "gluten_free": {
+          "level": "unknown",
+          "evidence": null
+        },
+        "halal": {
+          "level": "unknown",
+          "evidence": null
+        },
+        "allergen_notes": null,
+        "menu_highlights": [
+          "sandwiches",
+          "Mitchell's ice cream"
+        ],
+        "menu": [],
+        "hours_text": null,
+        "phone_on_site": "(415) 814-3459",
+        "price_level": {
+          "value": "unknown",
+          "basis": null
+        }
+      },
+      "downgrades": []
     }
   ]
 }

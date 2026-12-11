@@ -1,6 +1,6 @@
 {
   "neighborhood": "Mission",
-  "osm_fetched_at": "2026-12-11T08:35:34+00:00",
+  "osm_fetched_at": "2026-12-11T08:37:48+00:00",
   "license": "ODbL, (c) OpenStreetMap contributors",
   "selection_rule": "Step 2 of the knowledge base: choose which restaurants to enrich.\n\nRules, in order:\n1. Keep restaurants that have a name, a cuisine and a website. Without a website we can\n   neither verify a restaurant nor enrich it (the brief asks for website + phone).\n2. Check each website once. Only \"ok\" and \"blocks_bots\" sites are eligible:\n     ok            2xx/3xx\n     blocks_bots   401/403/429, the site exists but refuses scripts\n     broken_link   404/410, OSM's link is stale; the restaurant may still be open\n     server_error  5xx, try again later\n     unreachable   timeout or TLS error, try again later\n     domain_gone   DNS lookup fails, the strongest sign the restaurant has closed\n     redirected_offsite  the site sends us to a different domain. Kept out of automatic\n                   enrichment: in Mission 2 of 5 such sites were expired domains now\n                   serving gambling spam (e.g. La Taqueria's old domain). Review by hand.\n3. Rank by how well each record is already tagged (phone, hours, recent OSM check date)\n   and take the best, at most MAX_PER_CUISINE per cuisine so one cuisine can't dominate.",
   "restaurants": [
@@ -903,6 +903,113 @@
         "status": "ok",
         "http": 200,
         "final_url": "https://picarocafe.com/"
+      }
+    },
+    {
+      "id": "osm-node-6779456786",
+      "name": "Mijoté",
+      "neighborhood": "Mission",
+      "address": "2400 Harrison Street, San Francisco, CA",
+      "lat": 37.7589056,
+      "lon": -122.4126981,
+      "website": "https://www.mijotesf.com/",
+      "phone": null,
+      "cuisines": [
+        "french"
+      ],
+      "opening_hours_osm": "Mo, Tu, Fr-Su 17:00-21:00",
+      "diet_osm": {},
+      "osm_check_date": null,
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.mijotesf.com/"
+      }
+    },
+    {
+      "id": "osm-node-6171912808",
+      "name": "Mandi House",
+      "neighborhood": "Mission",
+      "address": "680 Valencia Street, San Francisco, CA",
+      "lat": 37.7619864,
+      "lon": -122.4217976,
+      "website": "https://www.mandihouse.com/",
+      "phone": null,
+      "cuisines": [
+        "yemeni"
+      ],
+      "opening_hours_osm": null,
+      "diet_osm": {},
+      "osm_check_date": "2026-10-01",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://www.mandihouse.com/"
+      }
+    },
+    {
+      "id": "osm-node-4911533921",
+      "name": "Sangria & Salt",
+      "neighborhood": "Mission",
+      "address": "2327 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7597918,
+      "lon": -122.41894,
+      "website": "https://sangriaandsalt.com/",
+      "phone": null,
+      "cuisines": [
+        "caribbean",
+        "tapas"
+      ],
+      "opening_hours_osm": null,
+      "diet_osm": {},
+      "osm_check_date": "2026-09-29",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://sangriaandsalt.com/"
+      }
+    },
+    {
+      "id": "osm-way-342355386",
+      "name": "Kahnfections",
+      "neighborhood": "Mission",
+      "address": "3321 20th Street, San Francisco, CA 94110",
+      "lat": 37.7587446,
+      "lon": -122.4152285,
+      "website": "https://kahnfections.com/",
+      "phone": null,
+      "cuisines": [
+        "breakfast",
+        "coffee_shop"
+      ],
+      "opening_hours_osm": null,
+      "diet_osm": {},
+      "osm_check_date": null,
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://kahnfections.com/"
+      }
+    },
+    {
+      "id": "osm-node-4947875276",
+      "name": "Dagwood & Scoops",
+      "neighborhood": "Mission",
+      "address": "2736 24th Street, San Francisco, CA 94110",
+      "lat": 37.7530166,
+      "lon": -122.4072134,
+      "website": "https://www.dagwoodandscoops.com/",
+      "phone": "+1-415-814-3459",
+      "cuisines": [
+        "sandwich"
+      ],
+      "opening_hours_osm": "Mo-Fr 13:00-17:45, Sa-Su 13:00-16:45",
+      "diet_osm": {},
+      "osm_check_date": "2023-02-11",
+      "website_check": {
+        "status": "ok",
+        "http": 200,
+        "final_url": "https://dagwoodandscoops.com/"
       }
     }
   ]

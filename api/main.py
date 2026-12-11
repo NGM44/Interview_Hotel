@@ -20,6 +20,7 @@ If frontend/dist exists (after `npm run build`), the React app is served at /.
 """
 
 import json
+import os
 import queue
 import sqlite3
 import threading
@@ -29,7 +30,7 @@ from fastapi import FastAPI, HTTPException
 from typing import Literal
 
 from pydantic import BaseModel, Field
-from fastapi.responses import StreamingResponse
+from fastapi.responses import JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
 from agent import ROOT, oe, oe_review
@@ -50,6 +51,37 @@ STARTS = {
 }
 
 app = FastAPI(title="SF restaurant planner")
+
+# On a public deployment (PUBLIC_DEMO=1) anyone with the link can plan a meal and read every page, but
+# not start the long, costly batch jobs (eval suite, judge) or change the knowledge base or the labels.
+ADMIN_ONLY = {"/api/kb/refresh", "/api/kb/review", "/api/evals/suite/run", "/api/evals/judge/run",
+              "/api/evals/judge/labels"}
+
+
+class PublicDemoGuard:
+    """Plain ASGI middleware, so the streamed (NDJSON) answers pass through untouched."""
+
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if (scope["type"] == "http" and os.environ.get("PUBLIC_DEMO") == "1"
+                and scope["method"] == "POST" and scope["path"] in ADMIN_ONLY):
+            resp = JSONResponse({"detail": "Turned off on the public demo. Run it locally to use this (see README)."},
+                                status_code=403)
+            return await resp(scope, receive, send)
+        return await self.app(scope, receive, send)
+
+
+app.add_middleware(PublicDemoGuard)
+
+
+@app.get("/api/health")
+def health() -> dict:
+    """For the host's health check: the knowledge base is there and readable."""
+    with sqlite3.connect(KB) as db:
+        (n,) = db.execute("SELECT COUNT(*) FROM restaurants").fetchone()
+    return {"ok": True, "restaurants": n, "public_demo": os.environ.get("PUBLIC_DEMO") == "1"}
 
 
 @app.get("/api/options")

@@ -1,0 +1,62 @@
+{
+ "judged_at": "2026-12-11T17:26:39",
+ "judge_model": "gpt-5.4",
+ "self_check": {
+  "cases": 16,
+  "agreed": 15,
+  "misses": [
+   {
+    "case": "one dish's price does not settle the typical main course; human review labelled it weak, the judge said supports, then (rubric 3) does_not_support because it did not know $ means mains under $15 (calibration 2026-12-11)",
+    "expected": "weak",
+    "judge": "does_not_support",
+    "reason": "A $12 burrito does not fit within a $ budget ceiling, so the quote does not support the match."
+   }
+  ]
+ },
+ "runs": 20,
+ "claims": 77,
+ "verdicts": {
+  "supports": 74,
+  "weak": 2,
+  "does_not_support": 1
+ },
+ "by_requirement": {
+  "budget": {
+   "supports": 1
+  },
+  "cuisine": {
+   "supports": 21,
+   "does_not_support": 1
+  },
+  "diet": {
+   "supports": 27
+  },
+  "dish": {
+   "supports": 3,
+   "weak": 1
+  },
+  "open": {
+   "supports": 10
+  },
+  "party": {
+   "supports": 12,
+   "weak": 1
+  }
+ },
+ "not_supported_in_top_4": 3,
+ "latest_eval_run": {
+  "folder": "evals/results/20261211-172439",
+  "claims": 3,
+  "verdicts": {
+   "supports": 3
+  },
+  "not_supported": []
+ },
+ "reports": {
+  "judged": 20,
+  "passed": 16,
+  "failed_on": {
+   "faithful": 4
+  }
+ }
+}

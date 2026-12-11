@@ -20,8 +20,8 @@ function Card({ x, request, requirements, i }) {
         <div>
           <h3 className="md-title-l">
             <span className="rank">{x.rank}</span>{x.name}
-            {x.origin === 'kb' && (
-              <span className="verified-mark" title="Verified: we've checked this place's details ourselves" role="img" aria-label="Verified">
+            {x.origin === 'kb' && x.coverage === 'website' && (
+              <span className="verified-mark" title="Verified: details checked on the restaurant's own website" role="img" aria-label="Verified">
                 <Icon name="verified" fill />
               </span>
             )}

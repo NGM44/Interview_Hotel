@@ -124,7 +124,7 @@ export default function Wizard({ options, form, setForm, onSearch, startAt = 0 }
               ))}
             </div>
             {Number(form.party_size) >= 5 && (
-              <p className="note md-body-m"><Icon name="groups" />We'll only suggest places that can seat {form.party_size} together.</p>
+              <p className="note md-body-m"><Icon name="groups" />We'll rule out places that can't seat {form.party_size} together, and tell you which ones to check with.</p>
             )}
           </>}
 

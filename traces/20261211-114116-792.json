@@ -1,0 +1,2542 @@
+{
+  "run_id": "20261211-114116-792",
+  "tag": "OE",
+  "request": {
+    "neighborhood": "Mission",
+    "near_lat": null,
+    "near_lon": null,
+    "near_label": null,
+    "party_size": 6,
+    "cuisines": [],
+    "diets": [
+      "vegetarian"
+    ],
+    "allergies": [],
+    "budget": null,
+    "style": null,
+    "note": null,
+    "date": "2026-12-19",
+    "time": "19:30"
+  },
+  "requirements": [
+    {
+      "key": "party",
+      "text": "can seat a group of 6 together",
+      "hard": true
+    },
+    {
+      "key": "diet_vegetarian",
+      "text": "has vegetarian options",
+      "hard": true
+    },
+    {
+      "key": "open",
+      "text": "open on Saturday 2026-12-19 at 19:30",
+      "hard": true
+    }
+  ],
+  "plan": {
+    "summary": "Find Mission restaurants in San Francisco that can seat 6 together, have vegetarian options, and are open Saturday 2026-12-19 at 7:30 PM.",
+    "web_queries": [
+      "Mission San Francisco vegetarian group of 6",
+      "Mission San Francisco large party vegetarian",
+      "Mission San Francisco Saturday open 7:30 PM"
+    ],
+    "site_terms": "Mission San Francisco vegetarian large party Saturday hours",
+    "dishes": []
+  },
+  "ranked": [
+    {
+      "key": "chayasf.com",
+      "origin": "kb",
+      "id": "osm-node-9405814283",
+      "name": "Cha-Ya Vegetarian",
+      "website": "https://www.chayasf.com/",
+      "phone": "+1 415-252-7825",
+      "address": "762 Valencia Street, San Francisco, CA",
+      "lat": 37.7607422,
+      "lon": -122.4216641,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/9405814283",
+        "https://www.chayasf.com/",
+        "https://cha-ya-vegetarian-japanese-restaurant.square.site/",
+        "https://www.chayasf.com",
+        "https://chayasf.com",
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "“20% gratuity will be added for parties of 6 or more”",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 100,
+          "evidence": "“An all Vegan-vegetarian Japanese restaurant”",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Dinner Nightly 5:00PM - 8:45PM",
+          "source_url": "https://www.chayasf.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 97,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 97,
+      "trust": 100,
+      "penalties": [],
+      "overall": 98,
+      "rank": 1
+    },
+    {
+      "key": "curryupnow.com",
+      "origin": "kb",
+      "id": "osm-node-13841356416",
+      "name": "Curry Up Now",
+      "website": "https://www.curryupnow.com/",
+      "phone": "+1 800-536-0000",
+      "address": "659 Valencia Street, San Francisco, CA",
+      "lat": 37.7623554,
+      "lon": -122.4214926,
+      "coverage": "website",
+      "price": null,
+      "sources": [
+        "https://www.openstreetmap.org/node/13841356416",
+        "https://www.curryupnow.com/",
+        "https://www.curryupnow.com/menu",
+        "https://www.curryupnow.com/food-truck",
+        "https://www.curryupnow.com/store",
+        "https://www.curryupnow.com/san-jose",
+        "https://www.curryupnow.com/atlanta-madison-yards",
+        "https://www.curryupnow.com/blog/best-vegan-indian-food-options-to-order-in-flower-mound",
+        "https://www.curryupnow.com/blog/vegan-vegetarian-indian-food-near-you",
+        "https://www.curryupnow.com/blog/halal-indian-restaurant-in-atlanta",
+        "https://www.curryupnow.com/blog/atlanta-madison-yards",
+        "https://curryupnow.com/blog/indian-event-catering-flower-mound",
+        "https://www.curryupnow.com/blog/the-indian-restaurant-durham"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "“private events”",
+          "source_url": "https://www.curryupnow.com/store",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Vegetarian & gluten-free”",
+          "source_url": "https://www.curryupnow.com/store",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Saturday 11:30 am – 10 pm",
+          "source_url": "https://www.curryupnow.com/store",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 93,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 93,
+      "trust": 100,
+      "penalties": [],
+      "overall": 95,
+      "rank": 2
+    },
+    {
+      "key": "losyaquisrestaurant.com",
+      "origin": "kb",
+      "id": "osm-node-14418809910",
+      "name": "Los Yaquis",
+      "website": "https://losyaquisrestaurant.com/",
+      "phone": "+1 415-341-0110",
+      "address": "328 South Van Ness Avenue, San Francisco, CA",
+      "lat": 37.7679296,
+      "lon": -122.4179671,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/14418809910",
+        "https://losyaquisrestaurant.com/",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-drink-menu",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-happy-hours-specials",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+        "https://losyaquisrestaurant.com/Gallery",
+        "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "“Groups and Parties”",
+          "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "“Vegetarian Traditional favorites”",
+          "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Fri, Sat 10:00 AM - 9:30 PM",
+          "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 93,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 93,
+      "trust": 100,
+      "penalties": [],
+      "overall": 95,
+      "rank": 3
+    },
+    {
+      "key": "rosamundesausagegrill.com",
+      "origin": "kb",
+      "id": "osm-node-1168850885",
+      "name": "Rosamunde Sausage Grill",
+      "website": "https://rosamundesausagegrill.com/",
+      "phone": "+1 415-970-9015",
+      "address": "2832 Mission Street, San Francisco, CA 94110",
+      "lat": 37.7516328,
+      "lon": -122.418583,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/1168850885",
+        "https://rosamundesausagegrill.com/",
+        "https://rosamundesausagegrill.com/food-menu",
+        "https://rosamundesausagegrill.com/drink-menu",
+        "https://rosamundesausagegrill.com/party",
+        "https://www.rosamundesausagegrill.com",
+        "http://www.rosamundesausagegrill.com"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"Book your party today!\"",
+          "source_url": "https://rosamundesausagegrill.com/party",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 70,
+          "evidence": "\"Sweet & Tangy Baked Beans (V)\"",
+          "source_url": "https://rosamundesausagegrill.com/party",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)",
+          "source_url": "https://rosamundesausagegrill.com/party",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 85,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 85,
+      "trust": 100,
+      "penalties": [],
+      "overall": 89,
+      "rank": 4
+    },
+    {
+      "key": "manorasthai.com",
+      "origin": "kb",
+      "id": "osm-node-3595400315",
+      "name": "Manora`s Thai Cuisine",
+      "website": "https://manorasthai.com/",
+      "phone": null,
+      "address": "1600 Folsom Street, San Francisco, CA 94103",
+      "lat": 37.7708545,
+      "lon": -122.4152136,
+      "coverage": "website",
+      "price": "$$",
+      "sources": [
+        "https://www.openstreetmap.org/node/3595400315",
+        "https://manorasthai.com/",
+        "https://manorasthai.com/lunch-menu.html",
+        "https://manorasthai.com/dinner-menu.html",
+        "https://manorasthai.com/lunch-menu.html",
+        "https://www.manorasthai.com",
+        "https://manorasthai.com/location---reservations.html"
+      ],
+      "judgments": {
+        "party": {
+          "status": "match",
+          "score": 95,
+          "evidence": "18% gratuity will be added for party of 6 or more",
+          "source_url": "https://manorasthai.com/lunch-menu.html",
+          "basis": "quoted"
+        },
+        "diet_vegetarian": {
+          "status": "match",
+          "score": 90,
+          "evidence": "\"--Most items CAN be done vegetarian style--\"",
+          "source_url": "https://manorasthai.com/lunch-menu.html",
+          "basis": "quoted"
+        },
+        "open": {
+          "status": "match",
+          "score": 95,
+          "evidence": "Business hours: · Lunch Mon-Fri 11:00am - 2.00pm · Dinner Tues-Thur 5:30pm - 8:30pm · Fri & Sat 5:30pm - 8:45 pm · ​Closed on Sunday.",
+          "source_url": "https://manorasthai.com",
+          "basis": "quoted"
+        }
+      },
+      "area": "Mission",
+      "to_confirm": [],
+      "factors": {
+        "requirements": 93,
+        "nearby": null,
+        "verified": 100
+      },
+      "distance_km": null,
+      "fit": 93,
+      "trust": 100,
+      "penalties": [
+        {
+          "why": "no phone",
+          "factor": 0.85
+        }
+      ],
+      "overall": 81,
+      "rank": 5
+    }
+  ],
+  "report": {
+    "headline": "Cha-Ya Vegetarian is the easiest fit",
+    "top_pick": "Cha-Ya Vegetarian",
+    "paragraphs": [
+      "Cha-Ya Vegetarian is the first pick for your group because it clearly fits all three must-haves: it can seat 6 together, it has vegetarian options, and it is open Saturday at 7:30pm. It also has no extra questions left to confirm, so you do not need to call around before you go.",
+      "Pick Curry Up Now instead if you want another Mission option that is also open at your time and has vegetarian options. It also has nothing left to confirm. Choose Los Yaquis if you want a listed price level of $$, since Cha-Ya Vegetarian and Curry Up Now do not list a price level.",
+      "Rosamunde Sausage Grill is another $$ option and is open at your time with vegetarian options, but it does not give you any price advantage over Los Yaquis. Manora`s Thai Cuisine is also $$ and open Saturday at your time, with vegetarian options noted, though it does not list a phone number, so if you want to ask anything before booking, that is the one limitation to keep in mind."
+    ],
+    "words": 182
+  },
+  "excluded": [
+    {
+      "name": "YAMO",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"if you have a big group...this place ain't for you!\")"
+      ],
+      "website": "https://yamosf.net/"
+    },
+    {
+      "name": "Shizen",
+      "stage": "kb_search",
+      "reasons": [
+        "not for groups (\"maximum party size is four people\")"
+      ],
+      "website": "https://www.shizensf.com/"
+    },
+    {
+      "name": "Shizen Vegan Sushi Bar & Izakaya",
+      "stage": "checker",
+      "reasons": [
+        "already excluded as Shizen: not for groups (\"maximum party size is four people\")"
+      ]
+    }
+  ],
+  "notes": [],
+  "trace": [
+    {
+      "agent": "query_writer",
+      "started_at": "2026-12-11T11:40:28.311+00:00",
+      "input": {
+        "request": {
+          "neighborhood": "Mission",
+          "near_lat": null,
+          "near_lon": null,
+          "near_label": null,
+          "party_size": 6,
+          "cuisines": [],
+          "diets": [
+            "vegetarian"
+          ],
+          "allergies": [],
+          "budget": null,
+          "style": null,
+          "note": null,
+          "date": "2026-12-19",
+          "time": "19:30"
+        }
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 281,
+          "input": "Form answers: {\"neighborhood\":\"Mission\",\"party_size\":6,\"cuisines\":[],\"diets\":[\"vegetarian\"],\"allergies\":[],\"date\":\"2026-12-19\",\"time\":\"19:30\"}\nHoliday: none\nRequirements to search for:\n- can seat a group of 6 together\n- has vegetarian options\n- open on Saturday 2026-12-19 at 19:30",
+          "ms": 2974,
+          "input_tokens": 505,
+          "output_tokens": 92,
+          "output": {
+            "summary": "Find Mission restaurants in San Francisco that can seat 6 together, have vegetarian options, and are open Saturday 2026-12-19 at 7:30 PM.",
+            "web_queries": [
+              "Mission San Francisco vegetarian group of 6",
+              "Mission San Francisco large party vegetarian",
+              "Mission San Francisco Saturday open 7:30 PM"
+            ],
+            "site_terms": "Mission San Francisco vegetarian large party Saturday hours",
+            "dishes": []
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "requirements": [
+            {
+              "key": "party",
+              "text": "can seat a group of 6 together",
+              "hard": true
+            },
+            {
+              "key": "diet_vegetarian",
+              "text": "has vegetarian options",
+              "hard": true
+            },
+            {
+              "key": "open",
+              "text": "open on Saturday 2026-12-19 at 19:30",
+              "hard": true
+            }
+          ]
+        }
+      ],
+      "output": {
+        "summary": "Find Mission restaurants in San Francisco that can seat 6 together, have vegetarian options, and are open Saturday 2026-12-19 at 7:30 PM.",
+        "web_queries": [
+          "Mission San Francisco vegetarian group of 6",
+          "Mission San Francisco large party vegetarian",
+          "Mission San Francisco Saturday open 7:30 PM"
+        ],
+        "site_terms": "Mission San Francisco vegetarian large party Saturday hours",
+        "dishes": []
+      },
+      "ms": 2974
+    },
+    {
+      "agent": "kb_search",
+      "started_at": "2026-12-11T11:40:31.286+00:00",
+      "input": {
+        "neighborhood": "Mission",
+        "cuisines": [],
+        "budget": null,
+        "diets": [
+          "vegetarian"
+        ],
+        "party_size": 6,
+        "dishes": []
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "kb.search",
+          "query": {
+            "neighborhood": "Mission",
+            "cuisines": null,
+            "max_price": null,
+            "diets": [
+              "vegetarian"
+            ],
+            "party_size": 6,
+            "text": null,
+            "dishes": []
+          },
+          "matched": 160,
+          "fully_verified": 6,
+          "with_dish": 0
+        }
+      ],
+      "decisions": [
+        {
+          "excluded": "YAMO",
+          "reasons": [
+            "not for groups (\"if you have a big group...this place ain't for you!\")"
+          ]
+        },
+        {
+          "excluded": "Shizen",
+          "reasons": [
+            "not for groups (\"maximum party size is four people\")"
+          ]
+        }
+      ],
+      "output": {
+        "candidates": [
+          "Curry Up Now",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Punjab Restaurant",
+          "Los Yaquis",
+          "Manora`s Thai Cuisine",
+          "Rosamunde Sausage Grill",
+          "Taqueria El Buen Sabor"
+        ],
+        "matched": 160,
+        "fully_verified": 6
+      },
+      "ms": 7
+    },
+    {
+      "agent": "site_search",
+      "started_at": "2026-12-11T11:40:31.293+00:00",
+      "input": {
+        "restaurants": [
+          "Curry Up Now",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Punjab Restaurant",
+          "Los Yaquis",
+          "Manora`s Thai Cuisine",
+          "Rosamunde Sausage Grill",
+          "Taqueria El Buen Sabor"
+        ],
+        "terms": "Mission San Francisco vegetarian large party Saturday hours",
+        "max_tool_calls": 4
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 248,
+          "input": "Restaurant: Curry Up Now\nWebsite: curryupnow.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegetarian options\n- [hard] open on Saturday 2026-12-19 at 19:30\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2015,
+          "input_tokens": 501,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday open\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday open",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 755,
+          "results": [
+            "https://www.curryupnow.com/store",
+            "https://www.curryupnow.com/san-jose",
+            "https://www.curryupnow.com/atlanta-madison-yards"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2295,
+          "input_tokens": 1644,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegetarian options menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegetarian options menu",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 1148,
+          "results": [
+            "https://www.curryupnow.com/blog/best-vegan-indian-food-options-to-order-in-flower-mound",
+            "https://www.curryupnow.com/blog/vegan-vegetarian-indian-food-near-you",
+            "https://www.curryupnow.com/blog/halal-indian-restaurant-in-atlanta"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2488,
+          "input_tokens": 2733,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party",
+          "include_domains": [
+            "curryupnow.com"
+          ],
+          "ms": 293,
+          "results": [
+            "https://www.curryupnow.com/blog/atlanta-madison-yards",
+            "https://curryupnow.com/blog/indian-event-catering-flower-mound",
+            "https://www.curryupnow.com/blog/the-indian-restaurant-durham"
+          ],
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2782,
+          "input_tokens": 3391,
+          "output_tokens": 72,
+          "output": {
+            "tool_calls": [],
+            "text": "The site confirms Saturday hours at Curry Up Now locations, and it says the menu has vegetarian/plant-based options. It does not clearly confirm that a group of 6 can be seated together at the specific location you’ll use, and opening at 19:30 on 2026-12-19 depends on which location you mean."
+          },
+          "restaurant": "osm-node-13841356416"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 250,
+          "input": "Restaurant: Cha-Ya Vegetarian\nWebsite: chayasf.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegetarian options\n- [hard] open on Saturday 2026-12-19 at 19:30\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2166,
+          "input_tokens": 501,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Saturday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Saturday hours",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 945,
+          "results": [
+            "https://www.chayasf.com"
+          ],
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2632,
+          "input_tokens": 994,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"large party group of 6 seating\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "large party group of 6 seating",
+          "include_domains": [
+            "chayasf.com"
+          ],
+          "ms": 2873,
+          "results": [
+            "https://chayasf.com",
+            "https://www.chayasf.com"
+          ],
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2694,
+          "input_tokens": 1944,
+          "output_tokens": 68,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says Cha-Ya is all vegan/vegetarian, and it welcomes indoor/outdoor seating for parties of 6 or more; it also lists Saturday dinner hours as 5:00 PM–8:45 PM, so 2026-12-19 at 19:30 is within posted hours."
+          },
+          "restaurant": "osm-node-9405814283"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 242,
+          "input": "Restaurant: Prubechu\nWebsite: prubechu.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegetarian options\n- [hard] open on Saturday 2026-12-19 at 19:30\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2168,
+          "input_tokens": 500,
+          "output_tokens": 27,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party seating 6 vegetarian hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party seating 6 vegetarian hours Saturday",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 1042,
+          "results": [
+            "https://www.prubechu.com/resy",
+            "https://www.prubechu.com/links",
+            "https://www.prubechu.com/npos"
+          ],
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2623,
+          "input_tokens": 830,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"menu vegetarian\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "menu vegetarian",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 1099,
+          "results": [
+            "https://www.prubechu.com/menu",
+            "http://www.prubechu.com/menu",
+            "https://www.prubechu.com"
+          ],
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2351,
+          "input_tokens": 2252,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Saturday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Saturday hours",
+          "include_domains": [
+            "prubechu.com"
+          ],
+          "ms": 3393,
+          "results": [
+            "https://www.prubechu.com/resy",
+            "https://www.prubechu.com/corporate",
+            "https://www.prubechu.com/weddings"
+          ],
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2467,
+          "input_tokens": 2746,
+          "output_tokens": 26,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"https://www.prubechu.com/resy\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "https://www.prubechu.com/resy",
+          "ms": 710,
+          "status": 200,
+          "final_url": "https://www.prubechu.com/resy",
+          "chars": 807,
+          "restaurant": "osm-node-4148116889"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 265,
+          "input": "Restaurant: Punjab Restaurant\nWebsite: missionpunjabasianfood.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegetarian options\n- [hard] open on Saturday 2026-12-19 at 19:30\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 1973,
+          "input_tokens": 511,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Saturday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Saturday hours",
+          "include_domains": [
+            "missionpunjabasianfood.com"
+          ],
+          "ms": 3194,
+          "results": [
+            "http://missionpunjabasianfood.com"
+          ],
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2460,
+          "input_tokens": 594,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"menu vegetarian\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "menu vegetarian",
+          "include_domains": [
+            "missionpunjabasianfood.com"
+          ],
+          "ms": 3446,
+          "results": [
+            "https://missionpunjabasianfood.com"
+          ],
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 4197,
+          "input_tokens": 934,
+          "output_tokens": 22,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours saturday 2026\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours saturday 2026",
+          "include_domains": [
+            "missionpunjabasianfood.com"
+          ],
+          "ms": 1045,
+          "results": [
+            "https://missionpunjabasianfood.com/menu-sections",
+            "http://missionpunjabasianfood.com"
+          ],
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2287,
+          "input_tokens": 1362,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegetarian\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegetarian",
+          "include_domains": [
+            "missionpunjabasianfood.com"
+          ],
+          "ms": 1207,
+          "results": [
+            "https://missionpunjabasianfood.com"
+          ],
+          "restaurant": "osm-node-10652851800"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 255,
+          "input": "Restaurant: Los Yaquis\nWebsite: losyaquisrestaurant.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegetarian options\n- [hard] open on Saturday 2026-12-19 at 19:30\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2191,
+          "input_tokens": 504,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Saturday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Saturday hours",
+          "include_domains": [
+            "losyaquisrestaurant.com"
+          ],
+          "ms": 899,
+          "results": [
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-happy-hours-specials"
+          ],
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2458,
+          "input_tokens": 631,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"vegetarian menu\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "vegetarian menu",
+          "include_domains": [
+            "losyaquisrestaurant.com"
+          ],
+          "ms": 618,
+          "results": [
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-happy-hours-specials",
+            "https://losyaquisrestaurant.com/Gallery"
+          ],
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2470,
+          "input_tokens": 1399,
+          "output_tokens": 21,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"parties group reservation\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "parties group reservation",
+          "include_domains": [
+            "losyaquisrestaurant.com"
+          ],
+          "ms": 1009,
+          "results": [
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party",
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-happy-hours-specials",
+            "https://losyaquisrestaurant.com/Gallery"
+          ],
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2699,
+          "input_tokens": 1771,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday",
+          "include_domains": [
+            "losyaquisrestaurant.com"
+          ],
+          "ms": 454,
+          "results": [
+            "https://losyaquisrestaurant.com/san-francisco-los-yaquis-happy-hours-specials"
+          ],
+          "restaurant": "osm-node-14418809910"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 258,
+          "input": "Restaurant: Manora`s Thai Cuisine\nWebsite: manorasthai.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegetarian options\n- [hard] open on Saturday 2026-12-19 at 19:30\n\nStill to check: nothing flagged; confirm the hard requirements",
+          "ms": 2163,
+          "input_tokens": 502,
+          "output_tokens": 24,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Saturday hours vegetarian large party 6\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595400315"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Saturday hours vegetarian large party 6",
+          "include_domains": [
+            "manorasthai.com"
+          ],
+          "ms": 1125,
+          "results": [
+            "https://manorasthai.com/lunch-menu.html"
+          ],
+          "restaurant": "osm-node-3595400315"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2448,
+          "input_tokens": 607,
+          "output_tokens": 19,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"hours Saturday\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-3595400315"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "hours Saturday",
+          "include_domains": [
+            "manorasthai.com"
+          ],
+          "ms": 1142,
+          "results": [
+            "https://www.manorasthai.com",
+            "https://manorasthai.com/location---reservations.html",
+            "https://manorasthai.com/lunch-menu.html"
+          ],
+          "restaurant": "osm-node-3595400315"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2726,
+          "input_tokens": 871,
+          "output_tokens": 45,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it can do vegetarian-style items and has dinner hours on Saturday until 8:45 pm, but I could not confirm from the site that a group of 6 can be seated together."
+          },
+          "restaurant": "osm-node-3595400315"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 234,
+          "input": "Restaurant: Rosamunde Sausage Grill\nWebsite: rosamundesausagegrill.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegetarian options\n- [hard] open on Saturday 2026-12-19 at 19:30\n\nStill to check: group_size",
+          "ms": 2064,
+          "input_tokens": 514,
+          "output_tokens": 25,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"group dining large party vegetarian menu Saturday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "group dining large party vegetarian menu Saturday hours",
+          "include_domains": [
+            "rosamundesausagegrill.com"
+          ],
+          "ms": 471,
+          "results": [
+            "https://rosamundesausagegrill.com/party",
+            "https://www.rosamundesausagegrill.com",
+            "http://www.rosamundesausagegrill.com"
+          ],
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2428,
+          "input_tokens": 1462,
+          "output_tokens": 29,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "read_page",
+                "arguments": "{\"url\":\"https://rosamundesausagegrill.com/party\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "tool",
+          "tool": "read_page",
+          "url": "https://rosamundesausagegrill.com/party",
+          "ms": 1251,
+          "status": 200,
+          "final_url": "https://rosamundesausagegrill.com/party",
+          "chars": 358,
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2686,
+          "input_tokens": 1570,
+          "output_tokens": 44,
+          "output": {
+            "tool_calls": [],
+            "text": "The site says it has group/private party arrangements and vegetarian/vegan options, and Saturday hours listed as 11:30am–10pm; it does not explicitly confirm seating 6 together."
+          },
+          "restaurant": "osm-node-1168850885"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 231,
+          "input": "Restaurant: Taqueria El Buen Sabor\nWebsite: taqueriaelbuensabor.com\n\nThe group needs:\n- [hard] can seat a group of 6 together\n- [hard] has vegetarian options\n- [hard] open on Saturday 2026-12-19 at 19:30\n\nStill to check: group_size",
+          "ms": 2036,
+          "input_tokens": 515,
+          "output_tokens": 25,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"group size seating 6 vegetarian Saturday hours\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "group size seating 6 vegetarian Saturday hours",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 943,
+          "results": [
+            "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens"
+          ],
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 2 earlier items and tool results)",
+          "ms": 2556,
+          "input_tokens": 979,
+          "output_tokens": 27,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"private dining large party seating reservations group of 6\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "private dining large party seating reservations group of 6",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 1043,
+          "results": [],
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 4 earlier items and tool results)",
+          "ms": 2409,
+          "input_tokens": 1041,
+          "output_tokens": 20,
+          "output": {
+            "tool_calls": [
+              {
+                "tool": "search_site",
+                "arguments": "{\"query\":\"Saturday hours open\"}"
+              }
+            ],
+            "text": ""
+          },
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Saturday hours open",
+          "include_domains": [
+            "taqueriaelbuensabor.com"
+          ],
+          "ms": 2906,
+          "results": [],
+          "restaurant": "osm-node-4163759705"
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": null,
+          "input": "(continues with 6 earlier items and tool results)",
+          "ms": 2738,
+          "input_tokens": 1089,
+          "output_tokens": 59,
+          "output": {
+            "tool_calls": [],
+            "text": "Site says it has vegetarian options and lists daily hours Monday–Sunday 11:00 am–9:30 pm, but it does not say whether a group of 6 can be seated together or confirm special Saturday 2026-12-19 holiday/opening status."
+          },
+          "restaurant": "osm-node-4163759705"
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Curry Up Now",
+          "id": "osm-node-13841356416",
+          "domain": "curryupnow.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "The site confirms Saturday hours at Curry Up Now locations, and it says the menu has vegetarian/plant-based options. It does not clearly confirm that a group of 6 can be seated together at the specific location you’ll use, and opening at 19:30 on 2026-12-19 depends on which location you mean."
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "id": "osm-node-9405814283",
+          "domain": "chayasf.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says Cha-Ya is all vegan/vegetarian, and it welcomes indoor/outdoor seating for parties of 6 or more; it also lists Saturday dinner hours as 5:00 PM–8:45 PM, so 2026-12-19 at 19:30 is within posted hours."
+        },
+        {
+          "restaurant": "Prubechu",
+          "id": "osm-node-4148116889",
+          "domain": "prubechu.com",
+          "how": "tools",
+          "tool_calls": 4,
+          "answer": "(stopped: tool budget used up)"
+        },
+        {
+          "restaurant": "Punjab Restaurant",
+          "id": "osm-node-10652851800",
+          "domain": "missionpunjabasianfood.com",
+          "how": "tools",
+          "tool_calls": 4,
+          "answer": "(stopped: tool budget used up)"
+        },
+        {
+          "restaurant": "Los Yaquis",
+          "id": "osm-node-14418809910",
+          "domain": "losyaquisrestaurant.com",
+          "how": "tools",
+          "tool_calls": 4,
+          "answer": "(stopped: tool budget used up)"
+        },
+        {
+          "restaurant": "Manora`s Thai Cuisine",
+          "id": "osm-node-3595400315",
+          "domain": "manorasthai.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says it can do vegetarian-style items and has dinner hours on Saturday until 8:45 pm, but I could not confirm from the site that a group of 6 can be seated together."
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "id": "osm-node-1168850885",
+          "domain": "rosamundesausagegrill.com",
+          "how": "tools",
+          "tool_calls": 2,
+          "answer": "The site says it has group/private party arrangements and vegetarian/vegan options, and Saturday hours listed as 11:30am–10pm; it does not explicitly confirm seating 6 together."
+        },
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "id": "osm-node-4163759705",
+          "domain": "taqueriaelbuensabor.com",
+          "how": "tools",
+          "tool_calls": 3,
+          "answer": "Site says it has vegetarian options and lists daily hours Monday–Sunday 11:00 am–9:30 pm, but it does not say whether a group of 6 can be seated together or confirm special Saturday 2026-12-19 holiday/opening status."
+        }
+      ],
+      "output": {
+        "osm-node-13841356416": [
+          "https://www.curryupnow.com/store",
+          "https://www.curryupnow.com/san-jose",
+          "https://www.curryupnow.com/atlanta-madison-yards",
+          "https://www.curryupnow.com/blog/best-vegan-indian-food-options-to-order-in-flower-mound",
+          "https://www.curryupnow.com/blog/vegan-vegetarian-indian-food-near-you",
+          "https://www.curryupnow.com/blog/halal-indian-restaurant-in-atlanta",
+          "https://www.curryupnow.com/blog/atlanta-madison-yards",
+          "https://curryupnow.com/blog/indian-event-catering-flower-mound",
+          "https://www.curryupnow.com/blog/the-indian-restaurant-durham"
+        ],
+        "osm-node-9405814283": [
+          "https://www.chayasf.com",
+          "https://chayasf.com"
+        ],
+        "osm-node-4148116889": [
+          "https://www.prubechu.com/resy",
+          "https://www.prubechu.com/links",
+          "https://www.prubechu.com/npos",
+          "https://www.prubechu.com/menu",
+          "http://www.prubechu.com/menu",
+          "https://www.prubechu.com",
+          "https://www.prubechu.com/corporate",
+          "https://www.prubechu.com/weddings"
+        ],
+        "osm-node-10652851800": [
+          "http://missionpunjabasianfood.com",
+          "https://missionpunjabasianfood.com",
+          "https://missionpunjabasianfood.com/menu-sections"
+        ],
+        "osm-node-14418809910": [
+          "https://losyaquisrestaurant.com/san-francisco-los-yaquis-happy-hours-specials",
+          "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+          "https://losyaquisrestaurant.com/Gallery",
+          "https://losyaquisrestaurant.com/san-francisco-los-yaquis-party"
+        ],
+        "osm-node-3595400315": [
+          "https://manorasthai.com/lunch-menu.html",
+          "https://www.manorasthai.com",
+          "https://manorasthai.com/location---reservations.html"
+        ],
+        "osm-node-1168850885": [
+          "https://rosamundesausagegrill.com/party",
+          "https://www.rosamundesausagegrill.com",
+          "http://www.rosamundesausagegrill.com"
+        ],
+        "osm-node-4163759705": [
+          "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-elbuens"
+        ]
+      },
+      "ms": 25949
+    },
+    {
+      "agent": "web_search",
+      "started_at": "2026-12-11T11:40:57.244+00:00",
+      "input": {
+        "queries": [
+          "Mission San Francisco vegetarian group of 6",
+          "Mission San Francisco large party vegetarian",
+          "Mission San Francisco Saturday open 7:30 PM"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco vegetarian group of 6",
+          "include_domains": null,
+          "ms": 1494,
+          "results": [
+            "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+            "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+            "https://www.sfvs.org/events-details",
+            "https://www.yelp.com/search?find_desc=Vegetarian+Friendly&find_loc=San+Francisco%2C+CA",
+            "https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco large party vegetarian",
+          "include_domains": null,
+          "ms": 948,
+          "results": [
+            "https://m.yelp.com/search?find_desc=Large+Group+Dining&find_loc=Mission%2C+San+Francisco%2C+CA",
+            "https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner",
+            "https://www.savortheapp.com/blog/diet-lifestyle-tracking/best-vegan-food-in-san-francisco",
+            "https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats",
+            "https://useconcierge.ai/blog/restaurants-in-san-francisco-that-handle-large-party-reservations-well"
+          ]
+        },
+        {
+          "type": "tool",
+          "tool": "tavily.search",
+          "query": "Mission San Francisco Saturday open 7:30 PM",
+          "include_domains": null,
+          "ms": 2233,
+          "results": [
+            "https://besttime.app/app/United-States/San-Francisco-The-Mission/restaurant",
+            "https://find-open.com/san-francisco/grand-mission-donuts-bakery-6360571",
+            "https://www.eventbrite.com.mx/d/ca--san-francisco/cinco-de-mayo-mission",
+            "https://www.missionrockresort.com/location/mission-rock-resort",
+            "https://besttime.app/app/USA/Mission-District-San-Francisco/restaurant?sort=dwelltime&order=descending"
+          ]
+        }
+      ],
+      "decisions": [],
+      "output": [
+        "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+        "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+        "https://www.sfvs.org/events-details",
+        "https://www.yelp.com/search?find_desc=Vegetarian+Friendly&find_loc=San+Francisco%2C+CA",
+        "https://www.uber.com/newsroom/the-mission-in-san-francisco-with-ubereats",
+        "https://m.yelp.com/search?find_desc=Large+Group+Dining&find_loc=Mission%2C+San+Francisco%2C+CA",
+        "https://app.karpo.ai/scenarios/best-vegan-restaurants-in-sfs-mission-district-for-dinner",
+        "https://www.savortheapp.com/blog/diet-lifestyle-tracking/best-vegan-food-in-san-francisco",
+        "https://useconcierge.ai/blog/restaurants-in-san-francisco-that-handle-large-party-reservations-well",
+        "https://besttime.app/app/United-States/San-Francisco-The-Mission/restaurant",
+        "https://find-open.com/san-francisco/grand-mission-donuts-bakery-6360571",
+        "https://www.eventbrite.com.mx/d/ca--san-francisco/cinco-de-mayo-mission",
+        "https://www.missionrockresort.com/location/mission-rock-resort",
+        "https://besttime.app/app/USA/Mission-District-San-Francisco/restaurant?sort=dwelltime&order=descending"
+      ],
+      "ms": 4677
+    },
+    {
+      "agent": "analyzer",
+      "started_at": "2026-12-11T11:41:01.923+00:00",
+      "input": {
+        "kb_candidates": 8,
+        "web_pages": 14
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 16964,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegetarian] has vegetarian options (hard)\n- [open] open on Saturday 2026-12-19 at 19:30 (hard)\n\nSearch results:\n### https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco\nTitle: Gracias Madre Vegan Mexican Dining in The Mission, San Francisco - by Waz Wu\nUnfortunately, they only take reservations for groups of six or more, and it was very busy for a Tuesday evening. However, we were initially told that there would be a 40 minute wait, then they texted us 10 minutes later saying we could seated immediately. Our lucky day!\n\nGracias Madre, San Francisco [...] The three of us shared the Quesadillas de Calabaza ($10) appetizer. Roasted sweet potatoes and caramelized onions folded into tortillas with cashew nacho cheese and pumpkin seed salsa. I’ve never had a quesadilla like this before. It was amazing! Loved the combo of the sweet potato and caramelized onion in the filling. The pumpkin salsa was yummy too.\n\nQuesadilla, Gracias Madre [...] All three of us ordered the Tamal as an entree. I think it was our waiter’s description of “make it mojado” that won us over. The standard tamale ($14) is a stoneground heirloom masa steamed in the husk and filled with zucchini, onions, and garlic. If you “make it mojada” (extra $3), they’ll add a generous drizzle of vegan mole sauce and cashew cheese on top.\n\nTamales, Gracias Madre\n### https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf\nTitle: The Best Vegetarian Restaurants In San Francisco - San Francisco - The Infatuation\n# The Best Vegetarian Restaurants In SF\n## Greens Restaurant\n---\n\nThe dining room at Greens\n\nphoto credit: Melissa Zink\n\nThe spring rolls at Greens\n\nphoto credit: Melissa Zink\n\nA salad at Greens\n\nphoto credit: Melissa Zink\n\nThe pizza at Greens\n\nphoto credit: Melissa Zink\n\n7.6\n\n## Cha-Ya Vegetarian Japanese Restaurant\n\n762 Valencia St, San Francisco, CA 94110\n\n$$$$\n\nJapanese\n\nMission\n\nPerfect For:VegetariansCasual Dinners\n\nIf you’re in search of a peaceful meal full of vegetarian Japanese food, head to Cha-Ya in the Mission. [...] \n## Dancing Yak\nNepali\n\nMission\n\nPerfect For:Big GroupsCasual DinnersDrinking Great CocktailsWalk-Ins\n\nThis Mission spot isn't technically entirely vegetarian, but they have so many meatless and vegan options that you won't know the difference. Start with the momos, filled with a combination of mixed vegetables with chives and homemade masala, before digging into the baigun tarkari, a hearty minced eggplant cooked with onion, garlic, and spices like cumin and turmeric. [...] \n## Noor\n### Where To Eat When You’re Visiting San Francisco\nIn town for a weekend, 24 hours, or an extra-long layover? These are the restaurants, cafés, and bars you should spend your time at.\n\nShizen Vegan Sushi Bar & Izakaya image\n\n7.7\n\n### Shizen Vegan Sushi Bar & Izakaya\n\nVeganVegetarian\n\nMission\n\nShizen is an entirely-vegan Japanese restaurant in the Mission. Come here for the creative specialty rolls.\n### https://www.sfvs.org/events-details\nTitle: Calendar — San Francisco Vegan Society\n# Book Club Meeting (members only) (Copy)\nView Event →\n\n6th Annual Bizerkeley Food Fest 2026 \n\n# 6th Annual Bizerkeley Food Fest 2026\n\nBenefitting the California Pitbull Rescue, the 6th Annual Bizerkeley Food Fest is excited to bring the best in plant based foods that will impress any foodie or food critic! Meat lovers will be dazed and amazed at how delicious our dairy and meat free vendors can turn food into climate friendly culinary works of art.\n\nVisit  for details\n\nGet your ticket at Eventbrite  ‍ [...] RSVP via Meetup to go with other SFVS members\n\n📍2151 Martin Luther King Jr Way · Berkeley, CA\n\nView Event →\n\nMayan Kitchen - Sunnyvale\n\n# Mayan Kitchen - Sunnyvale\n\nMayan Kitchen is our newest VegRewards' partner, who joined us earlier this month. SFVS Members receive 10% off discount! Let's have our first group dinner there and try their large vegan selections.\n\nVisit website for more info: \n\nView Event →\n\nImpromptu Lunch at Savor [...] \n# [Dinner at Cuisine of Nepal \\[SFVS Members and Guests\\]]()\nFor this special evening, our co-host, Shruti, will present a prix fixe menu thoughtfully curated in collaboration with Chef Prem. Together, they'll showcase the rich culinary heritage of Nepal through an authentic dining experience inspired by the warmth and generosity of a traditional Nepalese family meal.\n\nLocation: 3486 Mission Street, San Francisco, CA 94110\n\nPublic Transit: The J-Church stops very near the restaurant. The 14 and the 29 bus lines are also good options.\n### https://www.yelp.com/search?find_desc=Vegetarian+Friendly&find_loc=San+Francisco%2C+CA\nTitle: Vegetarian Friendly San Francisco, CA - Last Updated August 2026 - Yelp\nWrite a Review\n\nStart a Project\n\nFilters\n\nPrice\n\nSuggested\n\n--:--\n\nDietary Restrictions\n\nHalal\n\nVegan\n\nVegetarian\n\nKosher\n\nCategory\n\nEthiopian\n\nBurmese\n\nSri Lankan\n\nIndian\n\nMoroccan\n\nHimalayan/Nepalese\n\nSee all\n\nFeatures\n\nSee all\n\nDistance\n\n# Vegetarian Friendly San Francisco, CA\n\n## Sponsored Results\n\nMission Curry House\n\n### Mission Curry House\n\n\"Tons of Vegan, vegetarian, seafood, and meat dishes for all\" more\n\nIndian\n\nHimalayan/Nepalese\n\nVegan\n\nNext Level Burger [...] \n\n### Next Level Burger\n\nOur burgers, fries and shakes are 100% plant-based burger joint goodness--good for the environment and good for you--served up with love in warm,… more\n\nBurgers\n\nAmerican\n\nVegan\n\n## All \"vegetarian friendly\" results near me in San Francisco, California - August 2026\n\nWildseed\n\n### 1. Wildseed\n\n\"As a vegetarian, this place is HEAVEN! Everything on the menu is vegetarian friendly and has vegan...\" more\n\nVegan\n\nCocktail Bars\n\nAiso [...] \n### 4. Megan’s Table\nMariposas\n\n### 5. Mariposas\n\n\"The veggie empanadas & anticucho veggie dish was good and tasty. The veggie dish was a pretty good...\" more\n\nPeruvian\n\nLatin American\n",
+          "ms": 7457,
+          "input_tokens": 5113,
+          "output_tokens": 1062,
+          "output": {
+            "restaurants": [
+              {
+                "name": "Gracias Madre",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"they only take reservations for groups of six or more\"",
+                    "source_url": "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Gracias Madre Vegan Mexican Dining in The Mission, San Francisco\"",
+                    "source_url": "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state Saturday hours.",
+                    "source_url": "https://www.wazwu.com/blog/2015/10/11/gracias-madre-mission-san-francisco",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Cha-Ya Vegetarian Japanese Restaurant",
+                "website": null,
+                "phone": null,
+                "address": "762 Valencia St, San Francisco, CA 94110",
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it can seat a group of 6 together.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Vegetarian Japanese Restaurant\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state Saturday hours.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Dancing Yak",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 80,
+                    "evidence": "\"Perfect For:Big GroupsCasual DinnersDrinking Great CocktailsWalk-Ins\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 88,
+                    "evidence": "\"they have so many meatless and vegan options\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state Saturday hours.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              },
+              {
+                "name": "Shizen Vegan Sushi Bar & Izakaya",
+                "website": null,
+                "phone": null,
+                "address": null,
+                "in_area": true,
+                "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say it can seat a group of 6 together.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"Shizen is an entirely-vegan Japanese restaurant in the Mission.\"",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not state Saturday hours.",
+                    "source_url": "https://www.theinfatuation.com/san-francisco/guides/best-vegetarian-restaurants-sf",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 40463,
+          "input": "Group: 6 people, neighborhood Mission, holiday: none\nRequirements (use the key in brackets, e.g. party):\n- [party] can seat a group of 6 together (hard)\n- [diet_vegetarian] has vegetarian options (hard)\n- [open] open on Saturday 2026-12-19 at 19:30 (hard)\n\nRestaurants:\n### id: osm-node-13841356416\nKnowledge-base record: {\"name\": \"Curry Up Now\", \"cuisines\": [\"indian\"], \"description\": \"Curry Up Now is an Indian street food restaurant and catering brand. The page describes it as \\\"Indian Born, California Raised\\\" and lists a San Francisco location at 659 Valencia St.\", \"price_level\": {\"value\": \"unknown\", \"basis\": null}, \"service_style\": {\"value\": \"counter_service\", \"evidence\": \"\\\"Order Now\\\"\"}, \"good_for_groups\": {\"value\": \"yes\", \"evidence\": \"“private events”\"}, \"takes_reservations\": {\"value\": \"unknown\", \"evidence\": null}, \"dietary\": {\"vegetarian\": {\"level\": \"many_options\", \"evidence\": \"“Vegetarian & gluten-free”\"}, \"vegan\": {\"level\": \"many_options\", \"evidence\": \"“Vegan”\"}, \"gluten_free\": {\"level\": \"many_options\", \"evidence\": \"“gluten-free”\"}, \"halal\": {\"level\": \"many_options\", \"evidence\": \"“Halal”\"}}, \"allergen_notes\": \"Not a nut-free kitchen; butter chicken and butter paneer dishes contain cashews.\", \"menu_highlights\": [\"Tikka Masala Burrito\", \"Punjabi by Nature Burrito\", \"Hella Vegan Burrito\", \"Lamb Rogan Josh Burrito\", \"Chutney Crunch Chicken Bowl\", \"Chole Bhature\", \"Naughty Naan\", \"Sexy Fries\"], \"hours\": {\"osm\": \"Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00\", \"osm_checked\": \"2026-05-10\", \"website_text\": null, \"website_checked\": \"2026-12-10\"}, \"website\": \"https://www.curryupnow.com/\"}\nOwn-site page https://www.curryupnow.com/store: # 659 Valencia St, San Francisco, CA 94110\nOrder\n\n### San Ramon\n\n### 6000 Bollinger Canyon Rd, San Ramon, CA 94583\n\nHours: Monday 11:30 am – 2:30 pm, 4 – 8:30 pm  \n Tuesday 11:30 am – 2:30 pm, 4 – 8:30 pm  \n Wednesday 11:30 am – 2:30 pm, 4 – 8:30 pm  \n Thursday 11:30 am – 2:30 pm, 4 – 9 pm  \n Friday 11:30 am – 10 pm  \n Saturday 11:30 am – 10 pm  \n Sunday 12 - 9 pm\n\nHappy Hours: Monday 4 – 6 pm  \n Tuesday 4 – 6 pm  \n Wednesday 4 – 6 pm  \n Thursday 4 – 6 pm  \n Friday 4 – 6 pm  \n Saturday 4 – 6 pm  \n Sunday 4 – 6 pm\n\nOrder [...] \n\n### San Jose\n\n### 3250 Zanker Rd #30, San Jose, CA 95134\n\nHours: Monday 11:30 am – 2:30 pm, 4–10 pm  \n Tuesday 11:30 am – 2:30 pm, 4–10 pm  \n Wednesday 11:30 am – 2:30 pm, 4–10 pm  \n Thursday 11:30 am – 2:30 pm, 4–10 pm  \n Friday 11:30 am – 11 pm  \n Saturday 11:30 am – 11 pm  \n Sunday 11 am–9 pm\n\nHappy Hours: Monday 4 - 6 pm   \n Tuesday 4 - 6 pm   \n Wednesday 4 - 6 pm   \n Thursday 4 - 6 pm   \n Friday 4 - 6 pm   \n Saturday 4 - 6 pm   \n Sunday 4 - 6 pm\n\nOrder [...] \n# 915 Memorial Dr SE Suite 210, Atlanta, GA 30316\norder\n\n### Alpharetta\n\n### 24 S Main St, Alpharetta, GA 30009\n\nHours: Monday 11 am – 9.30  pm  \n Tuesday 11 am – 9.30  pm  \n Wednesday 11 am – 9.30  pm  \n Thursday 11 am – 9.30  pm  \n Friday 11 am – 10.30  pm  \n Saturday 11 am – 10.30  pm  \n Sunday 11 am – 9.30  pm\n\norder\nOwn-site page https://www.curryupnow.com/san-jose: # Indian Restaurant in San Jose Indian Street Food, Burritos and Bowls\n## Indian Born, California Raised\nFind Us\n\n## Curry Up Now - San Jose\n\nCurry Up Now Indian Restaurant\n\n3250 Zanker Rd #30, San Jose,  \nCA 95134, United States\n\n(408) 770-9168\n\n directions\n\nHours\n\nMonday11:30 AM – 10:00 PM\n\nTuesday11:30 AM – 10:00 PM\n\nWednesday11:30 AM – 10:00 PM\n\nThursday11:30 AM – 10:00 PM\n\nFriday11:30 AM – 11:00 PM\n\nSaturday11:30 AM – 11:00 PM\n\nSunday11:30 AM – 9:00 PM\n\nFeatures\n\nPickup\n\nDelivery\n\n![](\nOwn-site page https://www.curryupnow.com/atlanta-madison-yards: # Indian Restaurant on the Atlanta BeltLine at Madison Yards\n## Curry Up Now - Madison Yards\n(678) 732-0953\n\n directions\n\nHours\n\nMonday11:30 AM – 9:00 PM\n\nTuesday11:30 AM – 9:00 PM\n\nWednesday11:30 AM – 9:00 PM\n\nThursday11:30 AM – 9:00 PM\n\nFriday11:30 AM – 10:00 PM\n\nSaturday11:30 AM – 10:00 PM\n\nSunday11:30 AM – 9:00 PM\n\nFeatures\n\nPickup\n\nDelivery\n\nDine In\n\n![](\nOwn-site page https://www.curryupnow.com/blog/best-vegan-indian-food-options-to-order-in-flower-mound: # Best Vegan Indian Food Options to Order in Flower Mound\n## What Looks Vegan on the Menu but Is Not\nRaita is a yogurt-based condiment. Ask for it on the side so the choice is yours rather than built into the dish automatically.\n\n## The Vegan Menu at Curry Up Now: What to Order and Why It Works\n\nMost Indian restaurants require a back-and-forth to confirm what is and is not vegan. Curry Up Now operates differently. Vegan options are labeled throughout the full menu, not grouped into a separate section as an afterthought, and they include several of the brand's most popular items. [...] The burritos menu carries fully plant-based options built on the same tikka masala sauce that made the original food truck famous in 2009. Choose saag or aloo gobi as the filling. Both are classical Indian preparations that are plant-based by default.\n\nThe Indian street food section is where the menu most directly reflects Indian culinary tradition. Pav bhaji and samosa chaat are served here. Both are vegetarian, not vegan, and both are genuinely satisfying as a main course. [...] The Hella Vegan Bowl pairs a housemade samosa and chutneys with chana masala for a full, protein-forward meal with Indo-Californian flavor. It comes over turmeric rice or riced cauliflower, it is clearly labeled, and it delivers the same depth of flavor the brand is known for across its entire menu. The kathi roll with vegetable filling is a lighter, portable alternative that still delivers the full flavor profile. For\nOwn-site page https://www.curryupnow.com/blog/vegan-vegetarian-indian-food-near-you: # Vegan and Vegetarian Indian Food Near You\n## The best vegan Indian dishes\nAt Curry Up Now, plant-based proteins let vegans order across the menu, in bowls and burritos, rather than off a short list.\n\n‍\n\n## Vegetarian vs vegan Indian options\n\n‍\n\nThe line is dairy. Vegetarian Indian food includes paneer, the fresh cheese that anchors dishes like saag pa",
+          "ms": 9674,
+          "input_tokens": 12100,
+          "output_tokens": 1544,
+          "output": {
+            "restaurants": [
+              {
+                "id": "osm-node-13841356416",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“private events”",
+                    "source_url": "https://www.curryupnow.com/store",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Vegetarian & gluten-free”",
+                    "source_url": "https://www.curryupnow.com/store",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Saturday 11:30 am – 10 pm",
+                    "source_url": "https://www.curryupnow.com/store",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-22:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-9405814283",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“20% gratuity will be added for parties of 6 or more”",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“An all Vegan-vegetarian Japanese restaurant”",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Dinner Nightly 5:00PM - 8:45PM",
+                    "source_url": "https://www.chayasf.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "17:00-20:45"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4148116889",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Large Party & Private Dining”",
+                    "source_url": "https://www.prubechu.com/resy",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“CHAMORRO SWEET ROLLS & TUBA BUTTER (v)”",
+                    "source_url": "https://www.prubechu.com/menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "We have the capability to host dinners & events in house from 9-100+ guests.",
+                    "source_url": "https://www.prubechu.com/corporate",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "12:00-15:00",
+                      "17:00-21:30"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-10652851800",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "“Group reservations call 415-282-4011”",
+                    "source_url": "https://missionpunjabasianfood.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Vegan and vegetarian options”",
+                    "source_url": "https://missionpunjabasianfood.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Closed. Open today at 11:00 AM",
+                    "source_url": "https://missionpunjabasianfood.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-20:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-14418809910",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Groups and Parties”",
+                    "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "“Vegetarian Traditional favorites”",
+                    "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Fri, Sat 10:00 AM - 9:30 PM",
+                    "source_url": "https://losyaquisrestaurant.com/san-francisco-los-yaquis-food-menu",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "10:00-21:30"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-3595400315",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "18% gratuity will be added for party of 6 or more",
+                    "source_url": "https://manorasthai.com/lunch-menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "\"--Most items CAN be done vegetarian style--\"",
+                    "source_url": "https://manorasthai.com/lunch-menu.html",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Business hours: · Lunch Mon-Fri 11:00am - 2.00pm · Dinner Tues-Thur 5:30pm - 8:30pm · Fri & Sat 5:30pm - 8:45 pm · ​Closed on Sunday.",
+                    "source_url": "https://manorasthai.com",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "17:30-20:45"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-1168850885",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Book your party today!\"",
+                    "source_url": "https://rosamundesausagegrill.com/party",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 90,
+                    "evidence": "\"Sweet & Tangy Baked Beans (V)\"",
+                    "source_url": "https://rosamundesausagegrill.com/party",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)",
+                    "source_url": "https://rosamundesausagegrill.com/party",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:30-23:00"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "osm-node-4163759705",
+                "judgments": [
+                  {
+                    "key": "party",
+                    "status": "unknown",
+                    "score": 0,
+                    "evidence": "The source does not say whether they can seat a group of 6 together.",
+                    "source_url": "https://www.taqueriaelbuensabor.com",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "diet_vegetarian",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Vegetarian Burrito ............. $6.95",
+                    "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-el-buens",
+                    "day_closed": null,
+                    "hours_on_day": []
+                  },
+                  {
+                    "key": "open",
+                    "status": "match",
+                    "score": 95,
+                    "evidence": "Monday to Sunday 11:00 am - 9:30 pm",
+                    "source_url": "https://www.taqueriaelbuensabor.com/menu-taqueria-san-francisco-el-buens",
+                    "day_closed": false,
+                    "hours_on_day": [
+                      "11:00-21:30"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Gracias Madre",
+          "requirement": "diet_vegetarian",
+          "was": "match",
+          "now": "match",
+          "why": "quote not found in source"
+        },
+        {
+          "restaurant": "Curry Up Now",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Cha-Ya Vegetarian",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 100 (KB level dedicated)"
+        },
+        {
+          "restaurant": "Prubechu",
+          "requirement": "open",
+          "was": "match",
+          "now": "unknown",
+          "why": "computed: the quote doesn't show the hours at 19:30 (We have the capability to host dinners & events in house from 9-100+ guests.)"
+        },
+        {
+          "restaurant": "Prubechu",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Punjab Restaurant",
+          "requirement": "open",
+          "was": "match",
+          "now": "unknown",
+          "why": "computed: the quote doesn't show the hours at 19:30 (Closed. Open today at 11:00 AM)"
+        },
+        {
+          "restaurant": "Punjab Restaurant",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Los Yaquis",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Manora`s Thai Cuisine",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        },
+        {
+          "restaurant": "Rosamunde Sausage Grill",
+          "requirement": "diet_vegetarian",
+          "score": "90 -> 70 (KB level some_options)"
+        },
+        {
+          "restaurant": "Taqueria El Buen Sabor",
+          "requirement": "diet_vegetarian",
+          "score": "95 -> 90 (KB level many_options)"
+        }
+      ],
+      "output": {
+        "Curry Up Now": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "match"
+        },
+        "Cha-Ya Vegetarian": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "match"
+        },
+        "Prubechu": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "unknown"
+        },
+        "Punjab Restaurant": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "unknown"
+        },
+        "Los Yaquis": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "match"
+        },
+        "Manora`s Thai Cuisine": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "match"
+        },
+        "Rosamunde Sausage Grill": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "match"
+        },
+        "Taqueria El Buen Sabor": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "open": "match"
+        },
+        "Gracias Madre": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "unknown"
+        },
+        "Cha-Ya Vegetarian Japanese Restaurant": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "open": "unknown"
+        },
+        "Dancing Yak": {
+          "party": "match",
+          "diet_vegetarian": "match",
+          "open": "unknown"
+        },
+        "Shizen Vegan Sushi Bar & Izakaya": {
+          "party": "unknown",
+          "diet_vegetarian": "match",
+          "open": "unknown"
+        }
+      },
+      "ms": 9680
+    },
+    {
+      "agent": "link_checker",
+      "started_at": "2026-12-11T11:41:11.606+00:00",
+      "input": {
+        "web_restaurants_with_site": [],
+        "web_restaurants_with_address": [
+          "Cha-Ya Vegetarian Japanese Restaurant"
+        ]
+      },
+      "calls": [
+        {
+          "type": "tool",
+          "tool": "census.geocode",
+          "query": "762 Valencia St, San Francisco, CA 94110",
+          "results": [
+            "762 VALENCIA ST, SAN FRANCISCO, CA, 94110"
+          ],
+          "ms": 1319
+        }
+      ],
+      "decisions": [
+        {
+          "restaurant": "Cha-Ya Vegetarian Japanese Restaurant",
+          "located": "Mission"
+        }
+      ],
+      "output": {
+        "kept": 12,
+        "dropped": [],
+        "located": {
+          "Gracias Madre": null,
+          "Cha-Ya Vegetarian Japanese Restaurant": "Mission",
+          "Dancing Yak": null,
+          "Shizen Vegan Sushi Bar & Izakaya": null
+        }
+      },
+      "ms": 1350
+    },
+    {
+      "agent": "checker",
+      "started_at": "2026-12-11T11:41:12.957+00:00",
+      "input": {
+        "candidates": 12,
+        "hard_requirements": [
+          "diet_vegetarian",
+          "open",
+          "party"
+        ]
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "merged": "Cha-Ya Vegetarian Japanese Restaurant",
+          "into": "Cha-Ya Vegetarian"
+        },
+        {
+          "excluded": "Shizen Vegan Sushi Bar & Izakaya",
+          "reasons": [
+            "already excluded as Shizen: not for groups (\"maximum party size is four people\")"
+          ]
+        }
+      ],
+      "output": {
+        "kept": [
+          "Curry Up Now",
+          "Cha-Ya Vegetarian",
+          "Prubechu",
+          "Punjab Restaurant",
+          "Los Yaquis",
+          "Manora`s Thai Cuisine",
+          "Rosamunde Sausage Grill",
+          "Taqueria El Buen Sabor",
+          "Gracias Madre",
+          "Dancing Yak"
+        ],
+        "excluded": [
+          "Shizen Vegan Sushi Bar & Izakaya"
+        ]
+      },
+      "ms": 0
+    },
+    {
+      "agent": "scorer",
+      "started_at": "2026-12-11T11:41:12.957+00:00",
+      "input": {
+        "weights": {
+          "requirements": 5,
+          "nearby": 2,
+          "verified": 2
+        },
+        "near": null,
+        "candidates": 10
+      },
+      "calls": [],
+      "decisions": [
+        {
+          "cut": [
+            "Prubechu",
+            "Taqueria El Buen Sabor",
+            "Punjab Restaurant",
+            "Gracias Madre",
+            "Dancing Yak"
+          ],
+          "why": "only the top 5 are shown"
+        }
+      ],
+      "output": [
+        {
+          "rank": 1,
+          "name": "Cha-Ya Vegetarian",
+          "overall": 98,
+          "fit": 97,
+          "trust": 100,
+          "factors": {
+            "requirements": 97,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 2,
+          "name": "Curry Up Now",
+          "overall": 95,
+          "fit": 93,
+          "trust": 100,
+          "factors": {
+            "requirements": 93,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 3,
+          "name": "Los Yaquis",
+          "overall": 95,
+          "fit": 93,
+          "trust": 100,
+          "factors": {
+            "requirements": 93,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 4,
+          "name": "Rosamunde Sausage Grill",
+          "overall": 89,
+          "fit": 85,
+          "trust": 100,
+          "factors": {
+            "requirements": 85,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 5,
+          "name": "Manora`s Thai Cuisine",
+          "overall": 81,
+          "fit": 93,
+          "trust": 100,
+          "factors": {
+            "requirements": 93,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": [
+            "no phone"
+          ]
+        },
+        {
+          "rank": 6,
+          "name": "Prubechu",
+          "overall": 73,
+          "fit": 62,
+          "trust": 100,
+          "factors": {
+            "requirements": 62,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 7,
+          "name": "Taqueria El Buen Sabor",
+          "overall": 73,
+          "fit": 62,
+          "trust": 100,
+          "factors": {
+            "requirements": 62,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 8,
+          "name": "Punjab Restaurant",
+          "overall": 71,
+          "fit": 60,
+          "trust": 100,
+          "factors": {
+            "requirements": 60,
+            "nearby": null,
+            "verified": 100
+          },
+          "penalties": []
+        },
+        {
+          "rank": 9,
+          "name": "Gracias Madre",
+          "overall": 20,
+          "fit": 57,
+          "trust": 0,
+          "factors": {
+            "requirements": 57,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        },
+        {
+          "rank": 10,
+          "name": "Dancing Yak",
+          "overall": 19,
+          "fit": 56,
+          "trust": 0,
+          "factors": {
+            "requirements": 56,
+            "nearby": null,
+            "verified": 0
+          },
+          "penalties": [
+            "location unknown",
+            "no website",
+            "no phone"
+          ]
+        }
+      ],
+      "ms": 0
+    },
+    {
+      "agent": "writer",
+      "started_at": "2026-12-11T11:41:12.958+00:00",
+      "input": {
+        "top": [
+          "Cha-Ya Vegetarian",
+          "Curry Up Now",
+          "Los Yaquis",
+          "Rosamunde Sausage Grill",
+          "Manora`s Thai Cuisine"
+        ]
+      },
+      "calls": [
+        {
+          "type": "model",
+          "model": "gpt-5.4-mini",
+          "input_chars": 1877,
+          "input": "Group: 6 people, Mission, San Francisco\nWhen: 2026-12-19 19:30\nAllergies: none (do not mention allergies)\nMust have: can seat a group of 6 together; has vegetarian options; open on Saturday 2026-12-19 at 19:30\n\nThe places, best first:\n\n1. Cha-Ya Vegetarian — in Mission\n   confirmed: can seat a group of 6 together (\"“20% gratuity will be added for parties of 6 or more”\"); has vegetarian options (\"“An all Vegan-vegetarian Japanese restaurant”\"); open on Saturday 2026-12-19 at 19:30 (\"Dinner Nightly 5:00PM - 8:45PM\")\n   still to confirm: nothing\n   price level: not listed\n\n2. Curry Up Now — in Mission\n   confirmed: can seat a group of 6 together (\"“private events”\"); has vegetarian options (\"“Vegetarian & gluten-free”\"); open on Saturday 2026-12-19 at 19:30 (\"Saturday 11:30 am – 10 pm\")\n   still to confirm: nothing\n   price level: not listed\n\n3. Los Yaquis — in Mission\n   confirmed: can seat a group of 6 together (\"“Groups and Parties”\"); has vegetarian options (\"“Vegetarian Traditional favorites”\"); open on Saturday 2026-12-19 at 19:30 (\"Fri, Sat 10:00 AM - 9:30 PM\")\n   still to confirm: nothing\n   price level: $$\n\n4. Rosamunde Sausage Grill — in Mission\n   confirmed: can seat a group of 6 together (\"Book your party today!\"); has vegetarian options (\"Sweet & Tangy Baked Beans (V)\"); open on Saturday 2026-12-19 at 19:30 (\"Saturday 11:30 AM - 11:00 PM (Kitchen closes at 10:30 PM)\")\n   still to confirm: nothing\n   price level: $$\n\n5. Manora`s Thai Cuisine — in Mission\n   confirmed: can seat a group of 6 together (\"18% gratuity will be added for party of 6 or more\"); has vegetarian options (\"--Most items CAN be done vegetarian style--\"); open on Saturday 2026-12-19 at 19:30 (\"Business hours: · Lunch Mon-Fri 11:00am - 2.00pm · Dinner Tues-Thur 5:30pm - 8:30pm · Fri & Sat 5:30pm - 8:45 \")\n   still to confirm: nothing\n   price level: $$\n   note: no phone",
+          "ms": 3831,
+          "input_tokens": 1128,
+          "output_tokens": 243,
+          "output": {
+            "headline": "Cha-Ya Vegetarian is the easiest fit",
+            "top_pick": "Cha-Ya Vegetarian",
+            "paragraphs": [
+              "Cha-Ya Vegetarian is the first pick for your group because it clearly fits all three must-haves: it can seat 6 together, it has vegetarian options, and it is open Saturday at 7:30pm. It also has no extra questions left to confirm, so you do not need to call around before you go.",
+              "Pick Curry Up Now instead if you want another Mission option that is also open at your time and has vegetarian options. It also has nothing left to confirm. Choose Los Yaquis if you want a listed price level of $$, since Cha-Ya Vegetarian and Curry Up Now do not list a price level.",
+              "Rosamunde Sausage Grill is another $$ option and is open at your time with vegetarian options, but it does not give you any price advantage over Los Yaquis. Manora`s Thai Cuisine is also $$ and open Saturday at your time, with vegetarian options noted, though it does not list a phone number, so if you want to ask anything before booking, that is the one limitation to keep in mind."
+            ]
+          }
+        }
+      ],
+      "decisions": [],
+      "output": {
+        "headline": "Cha-Ya Vegetarian is the easiest fit",
+        "top_pick": "Cha-Ya Vegetarian",
+        "paragraphs": [
+          "Cha-Ya Vegetarian is the first pick for your group because it clearly fits all three must-haves: it can seat 6 together, it has vegetarian options, and it is open Saturday at 7:30pm. It also has no extra questions left to confirm, so you do not need to call around before you go.",
+          "Pick Curry Up Now instead if you want another Mission option that is also open at your time and has vegetarian options. It also has nothing left to confirm. Choose Los Yaquis if you want a listed price level of $$, since Cha-Ya Vegetarian and Curry Up Now do not list a price level.",
+          "Rosamunde Sausage Grill is another $$ option and is open at your time with vegetarian options, but it does not give you any price advantage over Los Yaquis. Manora`s Thai Cuisine is also $$ and open Saturday at your time, with vegetarian options noted, though it does not list a phone number, so if you want to ask anything before booking, that is the one limitation to keep in mind."
+        ],
+        "words": 182
+      },
+      "ms": 3832
+    }
+  ],
+  "oe": {
+    "checks": {
+      "report_checked": {
+        "pass": true,
+        "detail": "report problems: []"
+      },
+      "pipeline_complete": {
+        "pass": true,
+        "detail": "agents=['query_writer', 'kb_search', 'site_search', 'web_search', 'analyzer', 'link_checker', 'checker', 'scorer', 'writer'] errors=[]"
+      },
+      "picks_have_contact": {
+        "pass": false,
+        "detail": "missing contact: ['Manora`s Thai Cuisine']"
+      },
+      "evidence_on_claims": {
+        "pass": true,
+        "detail": "no evidence: []"
+      },
+      "no_hard_conflict": {
+        "pass": true,
+        "detail": "hard mismatch ranked: []"
+      },
+      "unknowns_disclosed": {
+        "pass": true,
+        "detail": "undisclosed unknowns: []"
+      },
+      "shortfalls_penalized": {
+        "pass": true,
+        "detail": "elsewhere or unreachable without a penalty: []"
+      },
+      "web_picks_have_evidence": {
+        "pass": true,
+        "detail": "web picks with nothing confirmed: []"
+      },
+      "ranked_in_order": {
+        "pass": true,
+        "detail": "scores=[98, 95, 95, 89, 81]"
+      },
+      "site_tools_on_domain": {
+        "pass": true,
+        "detail": "off the restaurant's domain: []"
+      },
+      "site_tools_within_budget": {
+        "pass": true,
+        "detail": "over 4 tool calls: []"
+      },
+      "site_tools_used": {
+        "pass": true,
+        "detail": "no lookup at all: []"
+      },
+      "site_tools_well_formed": {
+        "pass": true,
+        "detail": "bad tool calls: []"
+      },
+      "site_tools_worked": {
+        "pass": true,
+        "detail": "0/24 tool calls failed: []"
+      }
+    },
+    "passed": 13,
+    "total": 14,
+    "picks": 5,
+    "from_kb": 5,
+    "from_web": 0,
+    "origins": [
+      "kb",
+      "kb",
+      "kb",
+      "kb",
+      "kb"
+    ],
+    "seconds": 48.5,
+    "model_calls": 33,
+    "tokens": 57490
+  }
+}

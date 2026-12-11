@@ -1,0 +1,216 @@
+[
+ {
+  "agent": "evidence_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 1522,
+    "input": "Claims:\n[460e35a1d297] Curry Up Now · group of 8 · requirement: open on Friday 2026-12-18 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: \"Fr-Sa 11:30-23:00\"\n[05cef36fafc8] Loló · group of 3 · requirement: serves mexican food · status: match\n    quote: Non-traditional & uniquely inspired Mexican Food.\n[148082b71d51] Curry Up Now · group of 8 · requirement: has gluten-free options · status: match\n    quote: \"Gluten-Free Builds\"\n[3f9cb202baf4] Curry Up Now · group of 8 · requirement: typical main course within $$ · status: match\n    quote: “$$”\n[28a671a75bca] Hi Hat · group of 8 · requirement: typical main course within $$ · status: match\n    quote: \"price_level\": {\"value\": \"$$\", \"basis\": \"median of 30 main-course prices on the menu\"}\n[d918721f97de] Prubechu · group of 2 · requirement: open on Saturday 2026-12-12 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: \"We-Sa 12:00-15:00,17:00-21:30\"\n[af5e4b0c254b] El Gallo Giro · group of 3 · requirement: serves mexican food · status: match\n    quote: “Located in the Mission District, El Gallo Giro is a highly rated spot for flavorful, juicy tacos and burritos.”\n[490951abc335] Rosamunde Sausage Grill · group of 2 · requirement: open on Saturday 2026-12-12 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: \"Thursday-Saturday 11:30 AM - 11:00 PM\"\n[314c569be073] BoBop · group of 4 · requirement: serves korean food · status: match\n    quote: \"Cuisines:  Korean,  Bubble Tea,  Gluten-Free\"",
+    "ms": 7018,
+    "input_tokens": 1031,
+    "output_tokens": 367,
+    "output": {
+     "verdicts": [
+      {
+       "id": "460e35a1d297",
+       "verdict": "supports",
+       "reason": "The quote explicitly includes Friday hours of 11:30–23:00, which covers 19:00 on an ordinary Friday."
+      },
+      {
+       "id": "05cef36fafc8",
+       "verdict": "supports",
+       "reason": "The quote directly describes the restaurant as serving Mexican food, even if non-traditional."
+      },
+      {
+       "id": "148082b71d51",
+       "verdict": "supports",
+       "reason": "The quote explicitly names gluten-free builds, which supports that the restaurant has gluten-free options."
+      },
+      {
+       "id": "3f9cb202baf4",
+       "verdict": "supports",
+       "reason": "The quote states the price level is $$, directly matching a requirement of typical main course within $$."
+      },
+      {
+       "id": "28a671a75bca",
+       "verdict": "supports",
+       "reason": "The quote explicitly gives the restaurant's median main-course price level as $$, which is within the $$ budget requirement."
+      },
+      {
+       "id": "d918721f97de",
+       "verdict": "supports",
+       "reason": "The quote includes Saturday hours from 17:00 to 21:30, which covers 19:00 on Saturday."
+      },
+      {
+       "id": "af5e4b0c254b",
+       "verdict": "supports",
+       "reason": "The quote mentions tacos and burritos, which are typical Mexican dishes and therefore support Mexican food."
+      },
+      {
+       "id": "490951abc335",
+       "verdict": "supports",
+       "reason": "The quote shows Saturday hours of 11:30 AM to 11:00 PM, which includes 7:00 PM."
+      },
+      {
+       "id": "314c569be073",
+       "verdict": "supports",
+       "reason": "The quote explicitly lists Korean as one of the restaurant's cuisines, supporting that it serves Korean food."
+      }
+     ]
+    }
+   }
+  ],
+  "claims": [
+   "460e35a1d297",
+   "05cef36fafc8",
+   "148082b71d51",
+   "3f9cb202baf4",
+   "28a671a75bca",
+   "d918721f97de",
+   "af5e4b0c254b",
+   "490951abc335",
+   "314c569be073"
+  ]
+ },
+ {
+  "agent": "evidence_judge",
+  "calls": [
+   {
+    "type": "model",
+    "model": "gpt-5.4",
+    "input_chars": 3601,
+    "input": "Claims:\n[c5c80ff3b55c] Taqueria La Cumbre · group of 8 · requirement: can seat a group of 8 together · status: match\n    quote: \"Catering Have our delicious food catered at your next event!\"\n[c85f53245ff0] Señor Sisig · group of 6 · requirement: can seat a group of 6 together · status: match\n    quote: \"For every kind of event\"\n[210acd805404] Pancho Villa · group of 8 · requirement: can seat a group of 8 together · status: match\n    quote: \"Perfect for meetings, parties, and campus events.\"\n[d5bbfb6e027e] Taqueria La Cumbre · group of 6 · requirement: can seat a group of 6 together · status: match\n    quote: \"Catering Have our delicious food catered at your next event!\"\n[f66de319e45f] Rosamunde Sausage Grill · group of 8 · requirement: has gluten-free options · status: match\n    quote: \"Gluten Free Bun +$3.00\"\n[6d54f4a861de] Cha-Ya Vegetarian · group of 6 · requirement: can seat a group of 6 together · status: match\n    quote: \"We encourage eating “family style” Sharing is good!\"\n[f47c0072f347] Taqueria La Cumbre · group of 6 · requirement: can seat a group of 6 together · status: match\n    quote: \"Family Fiesta (serves 6 persons)\"\n[250c05cc340a] Pancho Villa · group of 6 · requirement: can seat a group of 6 together · status: match\n    quote: \"Perfect for meetings, parties, and campus events.\"\n[48cbed3b2fcf] Cha-Ya Vegetarian · group of 2 · requirement: open on Saturday 2026-12-12 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: \"Saturday & Sunday\\nWeekend Lunch 12:00PM - 2:30PM\"\n[b0cec809c6c0] Señor Sisig · group of 2 · requirement: open on Saturday 2026-12-12 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: \"Saturday: 9am - 8pm\"\n[e60a30b02ebe] Prubechu · group of 2 · requirement: open on Tuesday 2026-12-15 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: \"M-T [closed] W-Sa 12p-3pm | 5pm-9:30p Su 11a–3p\"\n[33326ac1d6d5] Reem’s California · group of 8 · requirement: has halal options · status: match\n    quote: “The Mission has an acclaimed Arab bakery and halal food trucks”\n[d768cb29b2e9] Apna Chulha · group of 8 · requirement: open on Friday 2026-12-25 at 19:00 (Christmas Day) · public holiday: Christmas Day · status: match\n    quote: \"Friday December 25th\"\n[cf7b5340b466] Rosamunde Sausage Grill · group of 8 · requirement: can seat a group of 8 together · status: match\n    quote: \"Choose us for your next special occasion or get-together\"\n[be20215c21d7] KABABAYAN · group of 4 · requirement: typical main course within $$ · status: match\n    quote: “$ Filipino, Barbeque, Fast Food”\n[6457cb50a728] Healthyish Republic · group of 6 · requirement: has vegan options · status: match\n    quote: “They have a wide selection of options for keto diets, paleo diets, vegan diets, and gluten free diets!”\n[d6d2751a238c] Curry Up Now · group of 2 · requirement: open on Saturday 2026-12-12 at 19:00 · public holiday: no, an ordinary day · status: match\n    quote: \"Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00\"\n[60e62e78d484] Dancing Yak · group of 6 · requirement: has vegan options · status: match\n    quote: \"This Mission spot isn't technically entirely vegetarian, but they have so many meatless and vegan options that you won't know the difference.\"\n[a293b092d8e7] Loló · group of 3 · requirement: typical main course within $ · status: match\n    quote: \"Chicken Tinga Burrito\\n\\nMexican red rice, refried beans, salsa fresca, pickled red onions\\n\\n$12\"\n[55cdfc3414a8] Namu Gaji · group of 4 · requirement: serves korean food · status: match\n    quote: \"San Francisco · Korean-Californian · $$\"",
+    "ms": 12415,
+    "input_tokens": 1651,
+    "output_tokens": 824,
+    "output": {
+     "verdicts": [
+      {
+       "id": "c5c80ff3b55c",
+       "verdict": "does_not_support",
+       "reason": "The quote is only about catering for events, which does not show the restaurant can seat a group of 8 together in-house."
+      },
+      {
+       "id": "c85f53245ff0",
+       "verdict": "weak",
+       "reason": "The quote suggests the restaurant handles events, but it does not specifically say it can seat a group of 6 together."
+      },
+      {
+       "id": "210acd805404",
+       "verdict": "weak",
+       "reason": "The quote points toward hosting groups and events, but it does not explicitly state seating for a group of 8 together."
+      },
+      {
+       "id": "d5bbfb6e027e",
+       "verdict": "does_not_support",
+       "reason": "The quote is about catering, not about seating a group of 6 together at the restaurant."
+      },
+      {
+       "id": "f66de319e45f",
+       "verdict": "supports",
+       "reason": "A clearly labeled gluten-free bun is a gluten-free option."
+      },
+      {
+       "id": "6d54f4a861de",
+       "verdict": "weak",
+       "reason": "Encouraging family-style eating suggests sharing, but it does not clearly state the restaurant can seat a group of 6 together."
+      },
+      {
+       "id": "f47c0072f347",
+       "verdict": "does_not_support",
+       "reason": "A meal package that serves 6 persons does not show the restaurant can seat 6 people together."
+      },
+      {
+       "id": "250c05cc340a",
+       "verdict": "weak",
+       "reason": "The quote indicates suitability for meetings and parties, but it does not directly confirm seating a group of 6 together."
+      },
+      {
+       "id": "48cbed3b2fcf",
+       "verdict": "does_not_support",
+       "reason": "The quote only gives Saturday lunch hours ending at 2:30PM, which do not cover 7:00PM."
+      },
+      {
+       "id": "b0cec809c6c0",
+       "verdict": "does_not_support",
+       "reason": "The quoted Saturday hours end at 8pm, so they do not include being open at 7:00PM? Wait 7:00PM is within 9am-8pm; therefore the quote does support it."
+      },
+      {
+       "id": "e60a30b02ebe",
+       "verdict": "does_not_support",
+       "reason": "The quote says the restaurant is closed Monday and Tuesday, so it does not support being open on Tuesday at 7:00PM."
+      },
+      {
+       "id": "33326ac1d6d5",
+       "verdict": "does_not_support",
+       "reason": "The quote refers to halal food trucks in the Mission, not to this restaurant offering halal options."
+      },
+      {
+       "id": "d768cb29b2e9",
+       "verdict": "does_not_support",
+       "reason": "The quote names Christmas Day's date but gives no hours or statement that the restaurant is open then."
+      },
+      {
+       "id": "cf7b5340b466",
+       "verdict": "weak",
+       "reason": "The quote suggests the restaurant is suitable for special occasions or get-togethers, but it does not explicitly confirm seating for 8 together."
+      },
+      {
+       "id": "be20215c21d7",
+       "verdict": "supports",
+       "reason": "The quote labels the restaurant as $, which is within a $$ budget ceiling."
+      },
+      {
+       "id": "6457cb50a728",
+       "verdict": "supports",
+       "reason": "The quote explicitly says they have a wide selection of vegan diet options."
+      },
+      {
+       "id": "d6d2751a238c",
+       "verdict": "supports",
+       "reason": "The quoted Saturday hours run until 23:00, which includes 19:00."
+      },
+      {
+       "id": "60e62e78d484",
+       "verdict": "supports",
+       "reason": "The quote explicitly states they have many vegan options."
+      },
+      {
+       "id": "a293b092d8e7",
+       "verdict": "does_not_support",
+       "reason": "A $12 main course is not within a $ budget."
+      },
+      {
+       "id": "55cdfc3414a8",
+       "verdict": "supports",
+       "reason": "The quote explicitly identifies the restaurant as Korean-Californian, which supports serving Korean food."
+      }
+     ]
+    }
+   }
+  ],
+  "claims": [
+   "c5c80ff3b55c",
+   "c85f53245ff0",
+   "210acd805404",
+   "d5bbfb6e027e",
+   "f66de319e45f",
+   "6d54f4a861de",
+   "f47c0072f347",
+   "250c05cc340a",
+   "48cbed3b2fcf",
+   "b0cec809c6c0",
+   "e60a30b02ebe",
+   "33326ac1d6d5",
+   "d768cb29b2e9",
+   "cf7b5340b466",
+   "be20215c21d7",
+   "6457cb50a728",
+   "d6d2751a238c",
+   "60e62e78d484",
+   "a293b092d8e7",
+   "55cdfc3414a8"
+  ]
+ }
+]

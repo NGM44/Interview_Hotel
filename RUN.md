@@ -3,7 +3,7 @@
 ## 1. Prerequisites
 
 - Python 3.12+ and [uv](https://docs.astral.sh/uv/)
-- Node 20+
+- Node 20.19+ or 22.12+ (required by Vite)
 - An OpenAI API key and a Tavily API key
 
 ## 2. Set up keys

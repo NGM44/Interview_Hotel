@@ -516,5 +516,229 @@
   "model": "gpt-5.4",
   "rubric": "a62f140c",
   "judged_at": "2026-12-11T15:21:43"
+ },
+ "c5c80ff3b55c": {
+  "verdict": "does_not_support",
+  "reason": "The quote is only about catering for events, which does not show the restaurant can seat a group of 8 together in-house.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "c85f53245ff0": {
+  "verdict": "weak",
+  "reason": "The quote suggests the restaurant handles events, but it does not specifically say it can seat a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "210acd805404": {
+  "verdict": "weak",
+  "reason": "The quote points toward hosting groups and events, but it does not explicitly state seating for a group of 8 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "d5bbfb6e027e": {
+  "verdict": "does_not_support",
+  "reason": "The quote is about catering, not about seating a group of 6 together at the restaurant.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "f66de319e45f": {
+  "verdict": "supports",
+  "reason": "A clearly labeled gluten-free bun is a gluten-free option.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "6d54f4a861de": {
+  "verdict": "weak",
+  "reason": "Encouraging family-style eating suggests sharing, but it does not clearly state the restaurant can seat a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "f47c0072f347": {
+  "verdict": "does_not_support",
+  "reason": "A meal package that serves 6 persons does not show the restaurant can seat 6 people together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "250c05cc340a": {
+  "verdict": "weak",
+  "reason": "The quote indicates suitability for meetings and parties, but it does not directly confirm seating a group of 6 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "48cbed3b2fcf": {
+  "verdict": "does_not_support",
+  "reason": "The quote only gives Saturday lunch hours ending at 2:30PM, which do not cover 7:00PM.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "b0cec809c6c0": {
+  "verdict": "does_not_support",
+  "reason": "The quoted Saturday hours end at 8pm, so they do not include being open at 7:00PM? Wait 7:00PM is within 9am-8pm; therefore the quote does support it.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "e60a30b02ebe": {
+  "verdict": "does_not_support",
+  "reason": "The quote says the restaurant is closed Monday and Tuesday, so it does not support being open on Tuesday at 7:00PM.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "33326ac1d6d5": {
+  "verdict": "does_not_support",
+  "reason": "The quote refers to halal food trucks in the Mission, not to this restaurant offering halal options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "d768cb29b2e9": {
+  "verdict": "does_not_support",
+  "reason": "The quote names Christmas Day's date but gives no hours or statement that the restaurant is open then.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "cf7b5340b466": {
+  "verdict": "weak",
+  "reason": "The quote suggests the restaurant is suitable for special occasions or get-togethers, but it does not explicitly confirm seating for 8 together.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "be20215c21d7": {
+  "verdict": "supports",
+  "reason": "The quote labels the restaurant as $, which is within a $$ budget ceiling.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "6457cb50a728": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says they have a wide selection of vegan diet options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "d6d2751a238c": {
+  "verdict": "supports",
+  "reason": "The quoted Saturday hours run until 23:00, which includes 19:00.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "60e62e78d484": {
+  "verdict": "supports",
+  "reason": "The quote explicitly states they have many vegan options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "a293b092d8e7": {
+  "verdict": "does_not_support",
+  "reason": "A $12 main course is not within a $ budget.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "55cdfc3414a8": {
+  "verdict": "supports",
+  "reason": "The quote explicitly identifies the restaurant as Korean-Californian, which supports serving Korean food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "460e35a1d297": {
+  "verdict": "supports",
+  "reason": "The quote explicitly includes Friday hours of 11:30–23:00, which covers 19:00 on an ordinary Friday.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "05cef36fafc8": {
+  "verdict": "supports",
+  "reason": "The quote directly describes the restaurant as serving Mexican food, even if non-traditional.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "148082b71d51": {
+  "verdict": "supports",
+  "reason": "The quote explicitly names gluten-free builds, which supports that the restaurant has gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "3f9cb202baf4": {
+  "verdict": "supports",
+  "reason": "The quote states the price level is $$, directly matching a requirement of typical main course within $$.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "28a671a75bca": {
+  "verdict": "supports",
+  "reason": "The quote explicitly gives the restaurant's median main-course price level as $$, which is within the $$ budget requirement.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "d918721f97de": {
+  "verdict": "supports",
+  "reason": "The quote includes Saturday hours from 17:00 to 21:30, which covers 19:00 on Saturday.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "af5e4b0c254b": {
+  "verdict": "supports",
+  "reason": "The quote mentions tacos and burritos, which are typical Mexican dishes and therefore support Mexican food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "490951abc335": {
+  "verdict": "supports",
+  "reason": "The quote shows Saturday hours of 11:30 AM to 11:00 PM, which includes 7:00 PM.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "314c569be073": {
+  "verdict": "supports",
+  "reason": "The quote explicitly lists Korean as one of the restaurant's cuisines, supporting that it serves Korean food.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:14:38"
+ },
+ "17d50d4a6ab1": {
+  "verdict": "supports",
+  "reason": "The quote explicitly states that most of the menu is gluten free, which clearly supports having gluten-free options.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:26:39"
+ },
+ "f9db5946fdd5": {
+  "verdict": "supports",
+  "reason": "The quote directly labels the restaurant as '$$', which supports that a typical main course is within the $$ budget.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:26:39"
+ },
+ "a47ca75fd9c6": {
+  "verdict": "supports",
+  "reason": "The quote explicitly says the restaurant offers gluten-free options, which supports the requirement.",
+  "model": "gpt-5.4",
+  "rubric": "a62f140c",
+  "judged_at": "2026-12-11T17:26:39"
  }
 }
